@@ -34,6 +34,7 @@ static class Pictures
         var need = size * scale;
         var px = need <= 20 ? 20 : need <= 32 ? 32 : need <= 48 ? 48 : need <= 96 ? 96 : need <= 160 ? 160 : need <= 256 ? 256 : 512;
         var ext = e.Extension;
+        if (e.InZip) return e.IsFolder ? (Icons.Get("winfolder"), false) : (Find("e|" + (OwnIcon.Contains(ext) ? "zip" : "") + ext + "|" + px, Zips.Sample(ext), px, true, false), false);
         var icon = e.IsFolder || OwnIcon.Contains(ext) ? Find("i|" + e.Path + "|" + px, e.Path, px, true, false) : Find("e|" + ext + "|" + px, e.Path, px, true, false);
         if (!e.IsFolder && size >= 28 && Seen.Contains(ext) && Find($"t|{e.Path}|{e.Modified.Ticks}|{px}", e.Path, px, false, e.InCloud) is { } photo) return (photo, true);
         return (icon ?? (e.IsFolder ? Icons.Get("winfolder") : null), false);

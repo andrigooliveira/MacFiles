@@ -30,6 +30,7 @@ public sealed class Settings
     public Dictionary<string, GroupBy> FolderGroups { get; set; } = [];
     /// <summary>Pastas fixadas na barra lateral. null: ainda nao trouxe as do Acesso rapido.</summary>
     public List<string>? Pins { get; set; }
+    public bool Animate { get; set; } = true;
     public bool Recents { get; set; } = true;
     /// <summary>Secoes da barra lateral recolhidas.</summary>
     public List<string> Closed { get; set; } = [];

@@ -53,7 +53,7 @@ public sealed class FileView : FrameworkElement
         ClipToBounds = true;
         AllowDrop = true;
         Loaded += (_, _) => { Pictures.Arrived += InvalidateVisual; Theme.Changed += Relabel; _scale = VisualTreeHelper.GetDpi(this).DpiScaleX; };
-        Unloaded += (_, _) => { Pictures.Arrived -= InvalidateVisual; Theme.Changed -= Relabel; Halt(); };
+        Unloaded += (_, _) => { Pictures.Arrived -= InvalidateVisual; Theme.Changed -= Relabel; Halt(); Settle(); };
     }
 
     protected override void OnDpiChanged(DpiScale oldDpi, DpiScale newDpi) { _scale = newDpi.DpiScaleX; Relabel(); }
@@ -161,6 +161,7 @@ public sealed class FileView : FrameworkElement
     /// <summary>Troca os itens. Com keep, a selecao e a rolagem ficam: e a mesma pasta, atualizada.</summary>
     public void Show(Entry[] items, bool keep)
     {
+        var (was, old) = (keep ? Snapshot() : null, _items);
         if (keep)
         {
             var chosen = Selection.Select(e => e.Path).ToHashSet();
@@ -181,6 +182,7 @@ public sealed class FileView : FrameworkElement
         Split();
         Count();
         _goal = _offset = Math.Clamp(_offset, 0, Reach);
+        Shuffle(was, old);
         InvalidateVisual();
         Scrolled?.Invoke();
     }
@@ -310,7 +312,13 @@ public sealed class FileView : FrameworkElement
         {
             var c = Cell(i);
             if (c.Y > ActualHeight) break;
-            var e = _items[i];
+            var (n, e) = (i, _items[i]);
+            Moved(dc, e, c, () => Tile(n, e, c));
+        }
+        DrawGhosts(dc, Tile);
+
+        void Tile(int i, Entry e, Rect c)
+        {
             var box = IconBox(c);
             var back = Rect.Inflate(box, 6, 4);
             if (e.Selected || i == _drop) dc.DrawRoundedRectangle(open, null, back, 10, 10);
@@ -325,7 +333,7 @@ public sealed class FileView : FrameworkElement
                 dc.DrawRoundedRectangle(alive ? accent : open, null, new(c.X + (c.Width - w) / 2, at.Y - 2, w, label.Height + 4), 6, 6);
             }
             Faded(dc, e, () => dc.DrawText(label, at));
-            if (!e.IsDrive) continue;
+            if (!e.IsDrive) return;
             DrawUse(dc, e, new(c.X + 14, at.Y + label.Height + 7, c.Width - 28, 5), accent);
             dc.DrawText(Text(Folder.UseText(e), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
         }
@@ -351,7 +359,14 @@ public sealed class FileView : FrameworkElement
         {
             var c = Cell(i);
             if (c.Y > ActualHeight) break;
-            var e = _items[i];
+            var (n, x) = (i, _items[i]);
+            Moved(dc, x, c, () => Line(n, x, c));
+        }
+        DrawGhosts(dc, Line);
+        dc.Pop();
+
+        void Line(int i, Entry e, Rect c)
+        {
             var white = e.Selected && alive;
             var back = e.Selected ? alive ? accent : open : i == _drop ? open : i == _hover ? hover : i % 2 == 1 ? zebra : null;
             if (back is not null) dc.DrawRoundedRectangle(back, null, c, 6, 6);
@@ -372,7 +387,6 @@ public sealed class FileView : FrameworkElement
             }
             if (!e.IsFolder || e.IsDrive) dc.DrawText(Text(Folder.SizeText(e.Size), SizeWidth - 14, soft, size: 12, align: TextAlignment.Right), new(sizeAt, y));
         }
-        dc.Pop();
         // O cabecalho, que tambem ordena.
         void Title(string text, SortBy by, double x, double w)
         {
@@ -455,6 +469,111 @@ public sealed class FileView : FrameworkElement
     internal void TurnForTrial(int way) => Zoomed?.Invoke(way);
     /// <summary>Quantos itens sao achados no proprio centro.</summary>
     internal int HitsForTrial() => Enumerable.Range(0, _items.Length).Count(i => { var c = Cell(i); return HitTestIndex(new(c.X + c.Width / 2, c.Y + c.Height / 2), true) == i || (!Grid && c.Y < Head); });
+
+    // ---- Itens que mudam de lugar ----
+
+    /// <param name="Leaving">Saiu da pasta: some onde estava. Se nao, desliza para fora da tela.</param>
+    sealed record Ghost(Entry Entry, int Index, Rect From, double Away, bool Leaving);
+    const double Span = 0.28;
+    readonly Dictionary<string, Vector> _shifts = new(StringComparer.OrdinalIgnoreCase);
+    readonly HashSet<string> _born = new(StringComparer.OrdinalIgnoreCase);
+    readonly List<Ghost> _ghosts = [];
+    bool _shuffling;
+    long _began;
+    double _held = -1;
+    double Progress => _held >= 0 ? _held : Motion.Ease(Stopwatch.GetElapsedTime(_began).TotalSeconds / Span);
+
+    /// <summary>Onde cada item aparece agora, ate no meio de uma animacao. null: nao ha o que animar.</summary>
+    Dictionary<string, (Entry Entry, int Index, Rect At)>? Snapshot()
+    {
+        if (!Motion.On || !IsVisible || ShowWhere || _items.Length == 0 || ActualWidth < 40 || ActualHeight < 20) return null;
+        var seen = new Dictionary<string, (Entry, int, Rect)>(StringComparer.OrdinalIgnoreCase);
+        var left = _shuffling ? 1 - Progress : 0;
+        for (var i = FirstAt(_offset + (Grid ? 0 : Head)); i < _items.Length; i++)
+        {
+            var c = Cell(i);
+            if (c.Y > ActualHeight) break;
+            if (left > 0 && _shifts.TryGetValue(_items[i].Path, out var s)) c.Offset(s * left);
+            seen[_items[i].Path] = (_items[i], i, c);
+        }
+        return seen;
+    }
+
+    void Shuffle(Dictionary<string, (Entry Entry, int Index, Rect At)>? was, Entry[] old)
+    {
+        Settle();
+        if (was is null || ShowWhere) return;
+        static Dictionary<string, int> Places(Entry[] all) { var d = new Dictionary<string, int>(all.Length, StringComparer.OrdinalIgnoreCase); for (var i = 0; i < all.Length; i++) d[all[i].Path] = i; return d; }
+        Dictionary<string, int>? before = null, after = null;
+        var shown = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        for (var i = _items.Length == 0 ? 0 : FirstAt(_offset + (Grid ? 0 : Head)); i < _items.Length; i++)
+        {
+            var c = Cell(i);
+            if (c.Y > ActualHeight) break;
+            var path = _items[i].Path;
+            shown.Add(path);
+            if (was.TryGetValue(path, out var w)) { if ((w.At.TopLeft - c.TopLeft).Length > 0.5) _shifts[path] = w.At.TopLeft - c.TopLeft; continue; }
+            // Estava fora da tela: entra pelo lado em que estava. Nao existia: surge.
+            if (!(before ??= Places(old)).TryGetValue(path, out var at)) _born.Add(path);
+            else _shifts[path] = new(0, was.Count > 0 && at < was.Values.Min(x => x.Index) ? -c.Bottom : ActualHeight - c.Y);
+        }
+        foreach (var (path, w) in was)
+        {
+            if (shown.Contains(path)) continue;
+            var there = (after ??= Places(_items)).TryGetValue(path, out var to);
+            _ghosts.Add(new(w.Entry, w.Index, w.At, !there ? 0 : to < FirstAt(_offset) ? -w.At.Bottom : ActualHeight - w.At.Y, !there));
+        }
+        if (_shifts.Count + _born.Count + _ghosts.Count == 0) return;
+        (_shuffling, _began) = (true, Stopwatch.GetTimestamp());
+        CompositionTarget.Rendering += Shift1;
+    }
+
+    void Shift1(object? s, EventArgs e) { if (Progress >= 1) Settle(); InvalidateVisual(); }
+
+    void Settle()
+    {
+        if (!_shuffling) return;
+        _shuffling = false;
+        CompositionTarget.Rendering -= Shift1;
+        _shifts.Clear(); _born.Clear(); _ghosts.Clear();
+    }
+
+    /// <summary>Desenha um item no ponto do caminho em que ele esta.</summary>
+    void Moved(DrawingContext dc, Entry e, Rect c, Action draw)
+    {
+        if (!_shuffling) { draw(); return; }
+        var k = Progress;
+        if (_born.Contains(e.Path)) { Popping(dc, c, k, draw); return; }
+        if (!_shifts.TryGetValue(e.Path, out var s)) { draw(); return; }
+        dc.PushTransform(new TranslateTransform(s.X * (1 - k), s.Y * (1 - k)));
+        draw();
+        dc.Pop();
+    }
+
+    void Popping(DrawingContext dc, Rect c, double k, Action draw)
+    {
+        dc.PushOpacity(k);
+        var size = Grid ? 0.7 + 0.3 * k : 1;
+        dc.PushTransform(new ScaleTransform(size, size, c.X + c.Width / 2, c.Y + c.Height / 2));
+        draw();
+        dc.Pop(); dc.Pop();
+    }
+
+    void DrawGhosts(DrawingContext dc, Action<int, Entry, Rect> draw)
+    {
+        if (!_shuffling) return;
+        var k = Progress;
+        foreach (var g in _ghosts)
+            if (g.Leaving) Popping(dc, g.From, 1 - k, () => draw(g.Index, g.Entry, g.From));
+            else { var c = g.From; c.Offset(0, g.Away * k); draw(g.Index, g.Entry, c); }
+    }
+
+    /// <summary>O meio de uma animacao, parado para a foto. negativo: segue.</summary>
+    internal void HoldForTrial(double at) { _held = at; InvalidateVisual(); }
+    internal string MotionForTrial => $"{_shifts.Count} deslizam, {_born.Count} surgem, {_ghosts.Count(g => g.Leaving)} somem, {_ghosts.Count(g => !g.Leaving)} saem da tela";
+
+    /// <summary>O icone do item, em pontos da tela.</summary>
+    public Point OnScreen(Entry e) { var i = Array.IndexOf(_items, e); return PointToScreen(i < 0 ? new() : IconBox(Cell(i)).TopLeft); }
 
     // ---- Mouse ----
 
@@ -568,13 +687,16 @@ public sealed class FileView : FrameworkElement
     {
         var i = HitTestIndex(e.GetPosition(this));
         if (i >= 0 && (!_items[i].IsFolder || (_dragging && _items[i].Selected))) i = -1;
+        if (InZip) i = -1;
         if (i != _drop) { _drop = i; InvalidateVisual(); }
-        e.Effects = !e.Data.GetDataPresent(DataFormats.FileDrop) || (_dragging && i < 0) ? DragDropEffects.None
+        e.Effects = InZip || !e.Data.GetDataPresent(DataFormats.FileDrop) || (_dragging && i < 0) ? DragDropEffects.None
+            : e.Data.GetDataPresent(Zips.Format) ? DragDropEffects.Copy
             : (e.KeyStates & DragDropKeyStates.ControlKey) != 0 ? DragDropEffects.Copy : (e.KeyStates & DragDropKeyStates.ShiftKey) != 0 ? DragDropEffects.Move
             : (e.AllowedEffects & DragDropEffects.Move) != 0 && SameDrive(e, i) ? DragDropEffects.Move : DragDropEffects.Copy;
         e.Handled = true;
     }
     public string Here { get; set; } = "";
+    public bool InZip { get; set; }
     bool SameDrive(DragEventArgs e, int i) => e.Data.GetData(DataFormats.FileDrop) is string[] { Length: > 0 } f && string.Equals(Path.GetPathRoot(f[0]), Path.GetPathRoot(i >= 0 ? _items[i].Path : Here), StringComparison.OrdinalIgnoreCase);
     protected override void OnDragLeave(DragEventArgs e) { _drop = -1; InvalidateVisual(); }
     protected override void OnDrop(DragEventArgs e)

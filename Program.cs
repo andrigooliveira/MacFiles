@@ -69,6 +69,7 @@ public static class Program
         Lang.Everywhere();
         ShellApi.DarkMenus();
         var app = new Application { ShutdownMode = ShutdownMode.OnExplicitShutdown };
+        if (test is null) Zips.Sweep();
         Theme.Start(app);
         if (args.Contains("--passos"))
         {

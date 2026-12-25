@@ -20,6 +20,8 @@ public sealed class Entry
     public FileAttributes Attributes;
     /// <summary>Em uma busca, a pasta onde o arquivo esta.</summary>
     public string? Where;
+    /// <summary>Esta dentro de um zip: nao existe como arquivo.</summary>
+    public bool InZip;
     public bool Selected;
     public SortKey? Key;
     /// <summary>O grupo em que aparece, quando a pasta esta agrupada.</summary>
@@ -83,6 +85,7 @@ public static class Folder
     public static Entry[] Read(string path, bool hidden)
     {
         if (path == Computer) return Drives();
+        if (Zips.Split(path) is { } z) return Zips.Read(z.File, z.Inner);
         // Oculto com "sistema" (desktop.ini, Thumbs.db) nunca interessa, como no Explorer.
         var list = new FileSystemEnumerable<Entry>(path, Make, Rules(hidden, false))
         {
@@ -112,6 +115,12 @@ public static class Folder
         var batch = new List<Entry>();
         var total = 0;
         var last = Environment.TickCount64;
+        if (Zips.Split(root) is { } z)
+        {
+            foreach (var e in Zips.Search(z.File, z.Inner, words).Take(most)) { stop.ThrowIfCancellationRequested(); e.Where = Path.GetDirectoryName(e.Path); batch.Add(e); }
+            found(batch);
+            return;
+        }
         foreach (var from in roots)
         {
             var all = new FileSystemEnumerable<Entry>(from, Make, Rules(hidden, true))

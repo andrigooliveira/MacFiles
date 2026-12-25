@@ -183,6 +183,7 @@ sealed class SettingsWindow : Window
         Choice("layers", Tr("Agrupar por"), S.Group, Browser.Groupings, v => { S.Group = v; Kept(); });
         Note(Tr("Para agrupar só uma pasta, use o botão de ordem no alto da janela dela."));
         Group();
+        Switch("play", Tr("Animar os arquivos ao mover"), S.Animate, on => { S.Animate = on; S.Save(false); });
         Switch("hide", Tr("Mostrar arquivos ocultos"), S.ShowHidden, on => { S.ShowHidden = on; S.Save(false); Browser.Follow(true); });
         static void Kept() { S.Save(false); Browser.Follow(); }
     }

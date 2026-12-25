@@ -13,6 +13,8 @@ Explorador de arquivos para Windows com o visual do MacBar e do MacSnap. A meta 
 - **Botão direito** (`ShellMenu.cs`): as opções do Windows e dos outros programas entram no meio das nossas, lidas em uma linha separada. Se demorarem mais de 250 ms, o menu abre e elas chegam depois.
 - **Grupos**: o padrão fica nos Ajustes e cada pasta pode ter o seu (`FolderGroups`).
 - **Barra lateral** (`Places.cs`): Favoritos, Galeria, Fixados, Recentes, Nuvem e Locais. Os fixados são nossos; na primeira vez vêm do Acesso rápido. O topo dela fica na faixa que arrasta a janela: item novo ali precisa de `SetIsHitTestVisibleInChrome`.
+- **Zips** (`Zips.cs`, `Working.cs`): `C:\x.zip\pasta` é um caminho como outro, só leitura. Não usa o Explorer, que perde o .zip quando o WinRAR é o dono. Extrai ao lado, em `.macfiles-*`, e só então põe no lugar. Cópias para abrir ou arrastar ficam em `%TEMP%\MacFiles` por dois dias. Falta: zip com senha, rar e 7z, e mudar um zip por dentro.
+- **Movimento** (`Motion.cs` e o trecho "Itens que mudam de lugar" em `FileView.cs`): compara onde cada item estava e está; só anima o que aparece na tela.
 - **Ajustes** (`SettingsWindow.cs`): a engrenagem ou Ctrl+vírgula.
 - **Copiar, mover, lixeira** (`ShellApi.cs`): o motor do próprio Windows, com o progresso e as perguntas dele.
 - **Residente** (`Program.cs`): o app fica aberto com uma janela de reserva pronta (`Browser.Prepare`).

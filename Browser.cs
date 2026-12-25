@@ -87,7 +87,12 @@ sealed class Browser : Window
         WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 88, GlassFrameThickness = new(-1), ResizeBorderThickness = new(6), CornerRadius = new(0), UseAeroCaptionButtons = false });
 
         // ---- Barra lateral ----
-        var side = new Border { Child = new ScrollViewer { VerticalScrollBarVisibility = ScrollBarVisibility.Hidden, Content = _side, Margin = new(0, 14, 0, 0), Focusable = false } };
+        var side = new Border { Child = new ScrollViewer { VerticalScrollBarVisibility = ScrollBarVisibility.Hidden, Content = new Grid { Children = { _side, _mark } }, Margin = new(0, 14, 0, 0), Focusable = false } };
+        _mark.SetResourceReference(System.Windows.Shapes.Shape.FillProperty, "Accent");
+        (_side.Background, _side.AllowDrop) = (Brushes.Transparent, true);
+        _side.PreviewDragOver += OnSideDrag;
+        _side.PreviewDrop += OnSideDrop;
+        _side.DragLeave += (_, e) => { var p = e.GetPosition(_side); if (p.X <= 0 || p.Y <= 0 || p.X >= _side.ActualWidth || p.Y >= _side.ActualHeight) { OpenSlot(-1); _carried = default; } };
         side.SetResourceReference(Border.BackgroundProperty, "SidePane");
 
         // ---- Barra de cima ----
@@ -138,6 +143,10 @@ sealed class Browser : Window
         _order = Tool(Glyph("\uE8CB", 14), Tr("Ordenar e agrupar"), OrderMenu);
         Put(_order, Dock.Right);
         Put(Tool(Glyph("\uE8F4", 14), Tr("Nova pasta") + "  Ctrl+Shift+N", NewFolder), Dock.Right);
+        Put(_extract, Dock.Right);
+        _extract.Click += (_, _) => { if (Zips.Split(_tab.Path) is { } z) _ = Unzip([z.File]); };
+        _extract.SetResourceReference(StyleProperty, "BarButton");
+        _extract.SetResourceReference(BackgroundProperty, "Accent");
         address.Margin = new(6, 0, 6, 0);
         top.Children.Add(address);
 
@@ -313,16 +322,29 @@ sealed class Browser : Window
         Then(Places.Recent(), l => _recent = l);
     }
 
-    void DrawSide()
+    /// <param name="move">O que mudou de lugar desliza ate o novo.</param>
+    void DrawSide(bool move = false)
     {
+        // Onde cada linha aparece agora, contando a que ainda esta sendo arrastada.
+        var was = move && Motion.On && IsVisible ? _side.Children.OfType<FrameworkElement>().Where(e => e.Uid != "").GroupBy(e => e.Uid).ToDictionary(g => g.Key, g => g.First().TranslatePoint(new(), _side).Y) : null;
+        (_grab, _pinHead, _slot) = (null, null, -1);
+        _pinRows.Clear();
         _side.Children.Clear();
         Section(Tr("Favoritos"), Places.Top());
         Section(Tr("Galeria"), Places.Gallery());
-        Section(Tr("Fixados"), _pins, Tr("Botão direito em uma pasta para fixar"));
+        Section(Tr("Fixados"), _pins, Tr("Arraste uma pasta para cá"));
         if (_recent.Count > 0) Section(Tr("Recentes"), _recent);
         if (_clouds.Count > 0) Section(Tr("Nuvem"), _clouds);
         Section(Tr("Locais"), [new(Tr("Este computador"), Folder.Computer, "laptop"), .. _drives]);
         MarkSide();
+        if (was is null) return;
+        _side.UpdateLayout();
+        foreach (var e in _side.Children.OfType<FrameworkElement>())
+        {
+            if (!was.TryGetValue(e.Uid, out var y)) { Motion.Appear(e); continue; }
+            y -= VisualTreeHelper.GetOffset(e).Y;
+            if (Math.Abs(y) > 0.5) Motion.Slide(e, 0, y, 230);
+        }
     }
 
     static IEnumerable<Browser> All => Application.Current.Windows.OfType<Browser>();
@@ -336,8 +358,154 @@ sealed class Browser : Window
         var all = paths.All(IsPinned);
         foreach (var path in paths) if (all) pins.RemoveAll(p => p.Equals(path, StringComparison.OrdinalIgnoreCase)); else if (!IsPinned(path)) pins.Add(path);
         if (!all) Settings.Current.Closed.Remove(Tr("Fixados")); // recolhida, pareceria que nada aconteceu
+        PinsChanged();
+    }
+
+    static void PinsChanged()
+    {
         Settings.Current.Save(false);
-        FillSides();
+        foreach (var b in All)
+        {
+            // Os que ja estavam nao sao lidos de novo: um disco de rede desligado prenderia a janela.
+            var old = b._pins.ToDictionary(p => p.Path, StringComparer.OrdinalIgnoreCase);
+            b._pins = [.. Settings.Current.Pins!.Select(p => old.TryGetValue(p, out var o) ? o : new Place(Folder.TitleOf(p), p, p.Length <= 3 ? "drive" : "winfolder"))];
+            b._filling++;
+            b.DrawSide(true);
+        }
+    }
+
+    // ---- Fixados: arrastar para fixar e para mudar a ordem ----
+
+    readonly List<Border> _pinRows = [];
+    FrameworkElement? _pinHead;
+    readonly System.Windows.Shapes.Rectangle _mark = new() { Height = 3, RadiusX = 1.5, RadiusY = 1.5, IsHitTestVisible = false, VerticalAlignment = VerticalAlignment.Top, Visibility = Visibility.Collapsed };
+    readonly Button _extract = new() { Content = Tr("Extrair tudo"), Foreground = Brushes.White, Height = 30, Focusable = false, Visibility = Visibility.Collapsed, VerticalAlignment = VerticalAlignment.Center };
+    Border? _grab;
+    double _grabY;
+    bool _grabbed;
+    int _slot = -1;
+    (string Key, bool Folders) _carried;
+
+    // Pela posicao de repouso: as linhas que estao deslizando nao mudam a conta.
+    static double RestOf(FrameworkElement e) => VisualTreeHelper.GetOffset(e).Y;
+
+    /// <summary>Em que lugar dos fixados o que esta nesta altura entraria. -1: em cima de uma pasta ou fora da secao.</summary>
+    int SlotAt(double y)
+    {
+        if (_pinHead is null || y < RestOf(_pinHead)) return -1;
+        if (y < RestOf(_pinHead) + _pinHead.ActualHeight + 4) return 0;
+        for (var i = 0; i < _pinRows.Count; i++)
+        {
+            double top = RestOf(_pinRows[i]), h = _pinRows[i].ActualHeight;
+            if (y < top + h * 0.28) return i;
+            if (y < top + h * 0.72) return -1;
+        }
+        var end = _pinRows.Count > 0 ? RestOf(_pinRows[^1]) + _pinRows[^1].ActualHeight : RestOf(_pinHead) + _pinHead.ActualHeight + 34;
+        return y < end + 10 ? _pinRows.Count : -1;
+    }
+
+    /// <summary>Abre um vao no lugar, com uma marca. -1 fecha.</summary>
+    void OpenSlot(int slot)
+    {
+        if (slot == _slot) return;
+        _slot = slot;
+        for (var i = 0; i < _pinRows.Count; i++) Motion.Slide(_pinRows[i], slot >= 0 && i >= slot ? 9 : 0);
+        _mark.Visibility = slot >= 0 ? Visibility.Visible : Visibility.Collapsed;
+        if (slot < 0 || _pinHead is null) return;
+        var y = slot < _pinRows.Count ? RestOf(_pinRows[slot]) : _pinRows.Count > 0 ? RestOf(_pinRows[^1]) + _pinRows[^1].ActualHeight : RestOf(_pinHead) + _pinHead.ActualHeight;
+        _mark.Margin = new(18, _side.Margin.Top + y + 3, 18, 0);
+    }
+
+    bool Carries(IDataObject data)
+    {
+        if (data.GetDataPresent(Zips.Format) || data.GetData(DataFormats.FileDrop) is not string[] { Length: > 0 } f) return false;
+        var key = f.Length + "|" + f[0];
+        if (_carried.Key != key) _carried = (key, f.All(Directory.Exists)); // uma vez por arrasto, e nao a cada passo do mouse
+        return _carried.Folders;
+    }
+
+    void OnSideDrag(object s, DragEventArgs e)
+    {
+        var slot = Carries(e.Data) ? SlotAt(e.GetPosition(_side).Y) : -1;
+        OpenSlot(slot);
+        if (slot < 0) return; // as linhas cuidam do resto
+        MarkSide();
+        // "Atalho": quem mandou a pasta nao pode achar que ela foi movida.
+        e.Effects = (e.AllowedEffects & DragDropEffects.Link) != 0 ? DragDropEffects.Link : e.AllowedEffects & DragDropEffects.Copy;
+        e.Handled = true;
+    }
+
+    void OnSideDrop(object s, DragEventArgs e)
+    {
+        var slot = Carries(e.Data) ? SlotAt(e.GetPosition(_side).Y) : -1;
+        OpenSlot(-1);
+        _carried = default;
+        if (slot < 0) return;
+        e.Effects = (e.AllowedEffects & DragDropEffects.Link) != 0 ? DragDropEffects.Link : e.AllowedEffects & DragDropEffects.Copy;
+        e.Handled = true;
+        PinAt(slot, (string[])e.Data.GetData(DataFormats.FileDrop)!);
+    }
+
+    /// <summary>Fixa neste lugar. O que ja estava fixado so muda de posicao.</summary>
+    static void PinAt(int slot, string[] paths)
+    {
+        var pins = Settings.Current.Pins ??= [];
+        paths = [.. paths.Select(p => p.Length > 3 ? p.TrimEnd('\\') : p).Distinct(StringComparer.OrdinalIgnoreCase)];
+        bool Moving(string p) => paths.Contains(p, StringComparer.OrdinalIgnoreCase);
+        slot = Math.Clamp(slot, 0, pins.Count);
+        slot -= pins.Take(slot).Count(Moving);
+        pins.RemoveAll(Moving);
+        pins.InsertRange(slot, paths);
+        Settings.Current.Closed.Remove(Tr("Fixados"));
+        PinsChanged();
+    }
+
+    /// <summary>Para onde a linha agarrada iria.</summary>
+    int GrabbedTo(double y)
+    {
+        var from = _pinRows.IndexOf(_grab!);
+        var center = RestOf(_grab!) + y - _grabY + _grab!.ActualHeight / 2;
+        var to = 0;
+        for (var i = 0; i < _pinRows.Count; i++) if (i != from && center > RestOf(_pinRows[i]) + (i < from ? _pinRows[i].ActualHeight : 0)) to++; // troca ao passar da metade do caminho
+        return to;
+    }
+
+    void GrabPin(Border row, double y) => (_grab, _grabY, _grabbed) = (row, y, false);
+
+    void DragPin(double y)
+    {
+        if (_grab is null || (!_grabbed && Math.Abs(y - _grabY) < 5)) return;
+        if (!_grabbed) { _grabbed = true; Panel.SetZIndex(_grab, 1); _grab.SetResourceReference(Border.BackgroundProperty, "FlyoutBrush"); _slot = -1; }
+        // Fica dentro da secao.
+        var (low, high) = (RestOf(_pinRows[0]) - RestOf(_grab), RestOf(_pinRows[^1]) - RestOf(_grab));
+        var t = new TranslateTransform(0, Math.Clamp(y - _grabY, low - 6, high + 6));
+        _grab.RenderTransform = t;
+        int from = _pinRows.IndexOf(_grab), to = GrabbedTo(y);
+        if (to == _slot) return;
+        _slot = to;
+        for (var i = 0; i < _pinRows.Count; i++)
+            if (i != from) Motion.Slide(_pinRows[i], i > from && i <= to ? -_grab.ActualHeight : i < from && i >= to ? _grab.ActualHeight : 0);
+    }
+
+    /// <summary>true: era um arrasto, e nao um clique.</summary>
+    bool DropPin(double y, bool keep = true)
+    {
+        if (_grab is not { } row) return false;
+        if (!_grabbed) { _grab = null; return false; }
+        var (from, to) = (_pinRows.IndexOf(row), GrabbedTo(y));
+        (_grab, _grabbed, _slot) = (null, false, -1);
+        if (keep && from != to && Settings.Current.Pins is { } pins && from < pins.Count) { var p = pins[from]; pins.RemoveAt(from); pins.Insert(Math.Min(to, pins.Count), p); PinsChanged(); }
+        else DrawSide(true);
+        return true;
+    }
+
+    void MovePin(string path, int way)
+    {
+        var pins = Settings.Current.Pins!;
+        var i = pins.FindIndex(p => p.Equals(path, StringComparison.OrdinalIgnoreCase));
+        if (i < 0 || i + way < 0 || i + way >= pins.Count) return;
+        (pins[i], pins[i + way]) = (pins[i + way], pins[i]);
+        PinsChanged();
     }
 
     void SideMenu(Place p)
@@ -349,6 +517,10 @@ sealed class Browser : Window
         if (folder && _picker is null) Add("newwindow", Tr("Abrir em nova guia"), () => AddTab(p.Path));
         if (!folder) Add("folder", Tr("Mostrar na pasta"), () => Go(Path.GetDirectoryName(p.Path)!, p.Path));
         if (folder && p.Path != Folder.Computer) Add(IsPinned(p.Path) ? "unpin" : "pin", IsPinned(p.Path) ? Tr("Desafixar") : Tr("Fixar na barra lateral"), () => TogglePin(p.Path));
+        void Move(string glyph, string text, int way) { var i = new MenuItem { Header = text, Icon = Glyph(glyph, 12) }; i.Click += (_, _) => MovePin(p.Path, way); m.Items.Add(i); }
+        var at = Settings.Current.Pins?.FindIndex(x => x.Equals(p.Path, StringComparison.OrdinalIgnoreCase)) ?? -1;
+        if (at > 0) Move("\uE74A", Tr("Mover para cima"), -1);
+        if (at >= 0 && at < Settings.Current.Pins!.Count - 1) Move("\uE74B", Tr("Mover para baixo"), 1);
         m.IsOpen = true;
     }
 
@@ -370,7 +542,10 @@ sealed class Browser : Window
         WindowChrome.SetIsHitTestVisibleInChrome(bar, true);
         bar.MouseEnter += (_, _) => arrow.Visibility = Visibility.Visible;
         bar.MouseLeave += (_, _) => arrow.Visibility = closed ? Visibility.Visible : Visibility.Hidden;
-        bar.MouseLeftButtonUp += (_, _) => { if (!Settings.Current.Closed.Remove(title)) Settings.Current.Closed.Add(title); Settings.Current.Save(false); foreach (var w in All) w.DrawSide(); };
+        bar.MouseLeftButtonUp += (_, _) => { if (!Settings.Current.Closed.Remove(title)) Settings.Current.Closed.Add(title); Settings.Current.Save(false); foreach (var w in All) w.DrawSide(true); };
+        bar.Uid = title;
+        var pinned = title == Tr("Fixados");
+        if (pinned) _pinHead = bar;
         _side.Children.Add(bar);
         if (closed) return;
         if (places.Count == 0 && hint != "") { var h = Dim(11.5); (h.Text, h.Margin, h.TextWrapping) = (hint, new(9, 0, 6, 4), TextWrapping.Wrap); _side.Children.Add(h); }
@@ -398,18 +573,57 @@ sealed class Browser : Window
             WindowChrome.SetIsHitTestVisibleInChrome(b, true);
             b.MouseRightButtonUp += (_, e) => { SideMenu(p); e.Handled = true; };
             if (p.Detail != "") b.ToolTip = p.Detail;
-            b.MouseEnter += (_, _) => { if (!IsHere(b)) b.SetResourceReference(Border.BackgroundProperty, "HoverBrush"); };
-            b.MouseLeave += (_, _) => MarkSide();
-            b.MouseLeftButtonUp += (_, _) => OpenPlace(p);
+            b.MouseEnter += (_, _) => { if (!IsHere(b) && _grab is null) b.SetResourceReference(Border.BackgroundProperty, "HoverBrush"); };
+            b.MouseLeave += (_, _) => { if (_grab is null) MarkSide(); };
+            b.Uid = title + "|" + p.Path;
+            if (pinned)
+            {
+                _pinRows.Add(b);
+                b.MouseLeftButtonDown += (_, e) => { GrabPin(b, e.GetPosition(_side).Y); b.CaptureMouse(); };
+                b.MouseMove += (_, e) => { if (b.IsMouseCaptured) DragPin(e.GetPosition(_side).Y); };
+                b.LostMouseCapture += (_, _) => { if (_grab == b) DropPin(0, false); }; // Alt+Tab no meio: tudo volta
+            }
+            b.MouseLeftButtonUp += (_, e) =>
+            {
+                var dragged = pinned && DropPin(e.GetPosition(_side).Y);
+                b.ReleaseMouseCapture();
+                if (!dragged) OpenPlace(p);
+            };
             b.MouseDown += (_, e) => { if (e.ChangedButton == MouseButton.Middle && _picker is null && p.Picture is null) AddTab(p.Path); };
             b.DragOver += (_, e) => { e.Effects = e.Data.GetDataPresent(DataFormats.FileDrop) ? (e.KeyStates & DragDropKeyStates.ShiftKey) != 0 ? DragDropEffects.Move : DragDropEffects.Copy : DragDropEffects.None; b.SetResourceReference(Border.BackgroundProperty, "OpenBrush"); e.Handled = true; };
             b.DragLeave += (_, _) => MarkSide();
-            b.Drop += (_, e) => { MarkSide(); if (e.Data.GetData(DataFormats.FileDrop) is string[] f) _ = ShellApi.Transfer(f, p.Path, (e.KeyStates & DragDropKeyStates.ShiftKey) != 0, _handle); };
+            b.Drop += (_, e) => { MarkSide(); Land(e.Data, p.Path, (e.KeyStates & DragDropKeyStates.ShiftKey) != 0); };
             _side.Children.Add(b);
         }
     }
 
     internal void ToggleForTrial(string title) => _side.Children.OfType<DockPanel>().First(d => d.Children.OfType<TextBlock>().Any(t => t.Text == title)).RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, 0, MouseButton.Left) { RoutedEvent = MouseLeftButtonUpEvent });
+    // Para os testes: os mesmos eventos que o Windows manda durante um arrasto.
+    static readonly System.Reflection.ConstructorInfo DragMaker = typeof(DragEventArgs).GetConstructors(System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)[0];
+    internal (DragDropEffects Effects, int Slot) DragForTrial(string[] paths, int row, double part, bool drop)
+    {
+        var over = row < 0 ? _pinHead! : _pinRows[row];
+        var at = new Point(40, over.ActualHeight * part - over.RenderTransform.Value.OffsetY); // o mouse fica parado enquanto a linha desliza
+        DragEventArgs Raise(RoutedEvent first, RoutedEvent second)
+        {
+            var e = (DragEventArgs)DragMaker.Invoke([ShellApi.Pack(paths, false), DragDropKeyStates.LeftMouseButton, DragDropEffects.All | DragDropEffects.Link, over, at]);
+            e.RoutedEvent = first; over.RaiseEvent(e);
+            if (!e.Handled) { e.RoutedEvent = second; over.RaiseEvent(e); }
+            return e;
+        }
+        var r = Raise(DragDrop.PreviewDragOverEvent, DragDrop.DragOverEvent);
+        var slot = _slot;
+        if (drop) r = Raise(DragDrop.PreviewDropEvent, DragDrop.DropEvent);
+        return (r.Effects, slot);
+    }
+    internal void OpenForTrial() => OpenEntry(_tab.View.Focused!);
+    internal void GrabForTrial(int row, int to, string end)
+    {
+        double from = RestOf(_pinRows[row]) + 10, y = RestOf(_pinRows[to]) + 10;
+        GrabPin(_pinRows[row], from);
+        for (var k = 1; k <= 8; k++) DragPin(from + (y - from) * k / 8);
+        if (end != "") DropPin(y, end == "solta");
+    }
     internal List<(string, Point)> PointsForTrial() => [.. _side.Children.OfType<Border>().Where(b => b.TranslatePoint(new(0, 0), this).Y < ActualHeight - 30).Select(b => ((string)b.Tag, b.PointToScreen(new(60, 12))))];
     internal List<(string, Action)> SideForTrial() => [.. _side.Children.OfType<Border>().Select(b => ((string)b.Tag, (Action)(() => _side.Children.OfType<Border>().First(x => (string)x.Tag == (string)b.Tag).RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, 0, MouseButton.Left) { RoutedEvent = MouseLeftButtonUpEvent }))))];
 
@@ -425,8 +639,8 @@ sealed class Browser : Window
         if (_picker is { } p) { v.Many = p.Many; t.Filter = p.Accepts; }
         t.Changed += () => { if (t == _tab) Refresh(); DrawTabs(); };
         v.Opened += e => OpenEntry(e);
-        v.OpenedAside += e => { if (e.IsFolder && _picker is null) AddTab(e.Path); };
-        v.SelectionChanged += () => { if (t != _tab) return; Count(); if (_peek is not null && v.Focused is { } f) _peek.Show(f); _picker?.Chose([.. v.Selection]); };
+        v.OpenedAside += e => { if ((e.IsFolder || (Zips.IsZip(e) && !e.InZip)) && _picker is null) AddTab(e.Path); };
+        v.SelectionChanged += () => { if (t != _tab) return; Count(); if (_peek is not null && v.Focused is { } f) PeekAt(f); _picker?.Chose([.. v.Selection]); };
         v.Scrolled += () => { if (t == _tab) SyncBar(); EndRename(true); };
         v.SortAsked += by => { var s = Settings.Current; (s.Descending, s.Sort) = (s.Sort == by ? !s.Descending : by is SortBy.Date or SortBy.Size, by); s.Save(false); foreach (var x in _tabs) x.Resort(); };
         v.MenuAsked += e => OpenMenu(e);
@@ -440,9 +654,14 @@ sealed class Browser : Window
         v.DragAsked += () =>
         {
             var paths = v.Selection.Select(x => x.Path).ToList();
-            DragDrop.DoDragDrop(v, ShellApi.Pack(paths, false), DragDropEffects.Copy | DragDropEffects.Move | DragDropEffects.Link);
+            if (paths.Count == 0) return;
+            var stack = new DragStack([.. v.Selection.Take(3), .. v.Selection.Skip(3)], v.OnScreen(v.Focused is { Selected: true } f ? f : v.Selection.First()), VisualTreeHelper.GetDpi(v).DpiScaleX);
+            stack.Show();
+            var done = DragDropEffects.None;
+            try { done = t.InZip ? DragDrop.DoDragDrop(v, new DataObject(new Zips.Carried([.. paths], () => PullNow(paths))), DragDropEffects.Copy) : DragDrop.DoDragDrop(v, ShellApi.Pack(paths, false), DragDropEffects.Copy | DragDropEffects.Move | DragDropEffects.Link); }
+            finally { stack.End(done != DragDropEffects.None); }
         };
-        v.Dropped += (to, e) => { if (e.Data.GetData(DataFormats.FileDrop) is string[] f) _ = ShellApi.Transfer(f, to?.Path ?? t.Path, e.Effects == DragDropEffects.Move, _handle); };
+        v.Dropped += (to, e) => Land(e.Data, to?.Path ?? t.Path, e.Effects == DragDropEffects.Move);
         _tabs.Add(t);
         t.Start(path);
         Pick(t);
@@ -517,7 +736,7 @@ sealed class Browser : Window
     {
         text = Environment.ExpandEnvironmentVariables(text.Trim().Trim('"'));
         _tab.View.Focus();
-        if (Directory.Exists(text)) Go(text);
+        if (Directory.Exists(text) || (_picker is null && Zips.Has(text))) Go(text);
         else if (File.Exists(text)) Go(Path.GetDirectoryName(text)!, text);
         else if (text.Contains("://") || text.StartsWith("shell:") || text.StartsWith("ms-")) ShellApi.Execute(text);
         else System.Media.SystemSounds.Beep.Play();
@@ -529,6 +748,7 @@ sealed class Browser : Window
     void Refresh()
     {
         if (_picker is null) Title = _tab.Title;
+        _extract.Visibility = _tab.InZip && _picker is null ? Visibility.Visible : Visibility.Collapsed;
         _backButton.IsEnabled = _tab.CanBack;
         _forwardButton.IsEnabled = _tab.CanForward;
         if (_tab.Query == "" && _find.Text != "") _find.Text = "";
@@ -606,24 +826,30 @@ sealed class Browser : Window
     {
         if (e.IsFolder) { Go(e.Path); return; }
         if (_picker is { } p) { p.Accept(); return; }
+        if (e.InZip) { OpenInside(e, null); return; }
         Places.Used(e.Path);
+        if (Zips.IsZip(e)) { Go(e.Path); return; }
         if (!ShellApi.Execute(e.Path, null, _handle)) ShellApi.Execute(e.Path, "openas", _handle);
     }
 
     List<string> Chosen => [.. _tab.View.Selection.Select(e => e.Path)];
 
-    void Copy(bool cut)
+    async void Copy(bool cut)
     {
         var paths = Chosen;
         if (paths.Count == 0) return;
+        if (_tab.InZip) { cut = false; if (await Pull(paths) is not { } out1) return; paths = out1; }
         try { Clipboard.SetDataObject(ShellApi.Pack(paths, cut), true); }
         catch (System.Runtime.InteropServices.COMException) { return; } // outro programa segurava a area de transferencia
         foreach (var t in _tabs) { t.View.Cut.Clear(); if (cut) t.View.Cut.UnionWith(paths); t.View.InvalidateVisual(); }
     }
 
+    /// <summary>Um lugar onde se pode criar e mudar arquivos.</summary>
+    bool Real => _tab.Path != Folder.Computer && !_tab.InZip;
+
     async void Paste()
     {
-        if (_tab.Path == Folder.Computer) return;
+        if (!Real) { System.Media.SystemSounds.Beep.Play(); return; }
         IDataObject? data;
         try { data = Clipboard.GetDataObject(); } catch (System.Runtime.InteropServices.COMException) { return; }
         if (data?.GetData(DataFormats.FileDrop) is string[] files)
@@ -648,7 +874,7 @@ sealed class Browser : Window
         }
     }
 
-    static string Free(string path)
+    internal static string Free(string path)
     {
         var (dir, name, ext) = (Path.GetDirectoryName(path)!, Path.GetFileNameWithoutExtension(path), Path.GetExtension(path));
         for (var i = 2; Path.Exists(path); i++) path = Path.Combine(dir, $"{name} {i}{ext}");
@@ -657,7 +883,7 @@ sealed class Browser : Window
 
     async void NewFolder()
     {
-        if (_tab.Path == Folder.Computer) return;
+        if (!Real) return;
         try
         {
             var to = Free(Path.Combine(_tab.Path, Tr("Nova pasta")));
@@ -671,7 +897,7 @@ sealed class Browser : Window
     void BeginRename()
     {
         var v = _tab.View;
-        if (v.Focused is not { IsDrive: false } e) return;
+        if (v.Focused is not { IsDrive: false, InZip: false } e) return;
         var r = v.NameBox(v.FocusIndex);
         _renaming = e;
         _rename.Text = e.Name;
@@ -697,7 +923,7 @@ sealed class Browser : Window
     async void Delete(bool forever)
     {
         var paths = Chosen;
-        if (paths.Count == 0 || _tab.Path == Folder.Computer) return;
+        if (paths.Count == 0 || !Real) return;
         await ShellApi.Delete(paths, forever, _handle);
     }
 
@@ -718,11 +944,71 @@ sealed class Browser : Window
         _tab.SelectWhenThere(to);
     }
 
-    async void Unzip(string zip)
+    // ---- Zips ----
+
+    /// <summary>Extrai cada zip inteiro. Sem pasta escolhida, fica ao lado dele.</summary>
+    internal async Task Unzip(IReadOnlyList<string> zips, string? folder = null)
     {
-        var to = Free(Path.Combine(Path.GetDirectoryName(zip)!, Path.GetFileNameWithoutExtension(zip)));
-        await Trying(() => ZipFile.ExtractToDirectory(zip, to), () => { }, () => { });
-        _tab.SelectWhenThere(to);
+        foreach (var zip in zips)
+        {
+            var to = await Working.Run(this, Tr("Extraindo {0}…", Path.GetFileName(zip)), (p, stop) => Zips.ExtractAll(zip, folder ?? Path.GetDirectoryName(zip)!, p, stop));
+            if (to is null) return;
+            if (_tab.InZip) { if (zips.Count == 1) Go(Path.GetDirectoryName(to)!, to); }
+            else if (_tab.Path.TrimEnd('\\').Equals(Path.GetDirectoryName(to)!.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase)) _tab.SelectWhenThere(to);
+        }
+    }
+
+    string? AskFolder()
+    {
+        var d = new Microsoft.Win32.OpenFolderDialog { Title = Tr("Extrair para"), InitialDirectory = Path.GetDirectoryName(Zips.Split(_tab.Path)?.File ?? _tab.Path + "\\x") };
+        return d.ShowDialog(this) == true ? d.FolderName : null;
+    }
+
+    static List<string> PullFrom(IReadOnlyList<string> paths, IProgress<double>? p, CancellationToken stop)
+    {
+        var file = Zips.Split(paths[0])!.Value.File;
+        return Zips.Extract(file, paths.Select(x => x[(file.Length + 1)..]), Zips.NewTemp(), p, stop);
+    }
+
+    /// <summary>Tira estes itens do zip para uma pasta passageira.</summary>
+    internal Task<List<string>?> Pull(IReadOnlyList<string> paths) => Working.Run(this, Tr("Extraindo…"), (p, stop) => PullFrom(paths, p, stop));
+
+    /// <summary>No meio de um arrasto para outro programa, que espera os arquivos na hora.</summary>
+    static string[]? PullNow(IReadOnlyList<string> paths)
+    {
+        try { return [.. PullFrom(paths, null, default)]; }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or InvalidDataException or NotSupportedException) { return null; }
+    }
+
+    /// <summary>Extrai estes itens nesta pasta. Se ja houver um com o mesmo nome, o Windows pergunta.</summary>
+    internal async Task PullTo(IReadOnlyList<string> paths, string folder)
+    {
+        if (await Pull(paths) is { } files) await ShellApi.Transfer(files, folder, true, _handle);
+    }
+
+    /// <summary>O que foi solto chega a esta pasta.</summary>
+    void Land(IDataObject data, string folder, bool move)
+    {
+        if (data.GetData(Zips.Format) is string[] inside) _ = PullTo(inside, folder);
+        else if (data.GetData(DataFormats.FileDrop) is string[] f) _ = ShellApi.Transfer(f, folder, move, _handle);
+    }
+
+    /// <summary>Abre uma copia. So leitura, para ninguem editar achando que muda o zip.</summary>
+    async void OpenInside(Entry e, string? verb)
+    {
+        if (await Pull([e.Path]) is not [var file]) return;
+        if (verb is null && Zips.IsZip(e)) { Go(file); return; }
+        try { File.SetAttributes(file, File.GetAttributes(file) | FileAttributes.ReadOnly); } catch (Exception x) when (x is IOException or UnauthorizedAccessException) { }
+        if (!ShellApi.Execute(file, verb, _handle) && verb is null) ShellApi.Execute(file, "openas", _handle);
+    }
+
+    async void PeekAt(Entry e)
+    {
+        if (!e.InZip) { _peek?.Show(e); return; }
+        if (e.IsFolder || await Pull([e.Path]) is not [var file]) return;
+        // Pode ter mudado de escolha enquanto extraia.
+        if (_tab.View.Focused != e) return;
+        _peek?.Show(new Entry { Name = e.Name, Path = file, Size = e.Size, Modified = e.Modified });
     }
 
     async Task Trying(Action work, Action after, Action undo)
@@ -743,7 +1029,7 @@ sealed class Browser : Window
         var m = MenuFor(on);
         var at = Mouse.GetPosition(v);
         (m.Placement, m.PlacementRectangle) = (PlacementMode.RelativePoint, new(at, new Size(0, 0)));
-        if (on is null && _tab.Path == Folder.Computer) { m.IsOpen = true; return; }
+        if (_tab.InZip || (on is null && _tab.Path == Folder.Computer)) { m.IsOpen = true; return; }
         var ask = ShellMenu.Ask(Chosen, on is null ? _tab.Path : Path.GetDirectoryName(on.Path) ?? on.Path, on is null, _handle, (Keyboard.Modifiers & ModifierKeys.Shift) != 0);
         // Quase sempre chega a tempo; se um programa demorar, o nosso menu abre e o resto entra depois.
         await Task.WhenAny(ask, Task.Delay(250));
@@ -840,16 +1126,16 @@ sealed class Browser : Window
         }
         void Line(string? tag = null) => m.Items.Add(new Separator { Tag = tag });
         void Pin(params string[] paths) { var on = paths.All(IsPinned); Add(on ? Tr("Desafixar da barra lateral") : Tr("Fixar na barra lateral"), on ? "unpin" : "pin", () => TogglePin(paths)); }
-        var (real, one) = (_tab.Path != Folder.Computer, v.SelectedCount == 1);
+        var (real, one) = (Real, v.SelectedCount == 1);
         if (on is not null)
         {
             Add(Tr("Abrir"), "open", () => OpenEntry(on), "Enter");
             if (on.IsFolder && _picker is null) Add(Tr("Abrir em nova guia"), "newwindow", () => AddTab(on.Path));
             if (!on.IsFolder) Add(Tr("Espiar"), "hide", TogglePeek, Tr("Espaço"));
-            if (!on.IsFolder && _picker is null) Add(Tr("Abrir com…"), "apps", () => ShellApi.Execute(on.Path, "openas", _handle)).Tag = "openas";
+            if (!on.IsFolder && _picker is null) Add(Tr("Abrir com…"), "apps", () => { if (on.InZip) OpenInside(on, "openas"); else ShellApi.Execute(on.Path, "openas", _handle); }).Tag = "openas";
             if (_tab.Query != "") Add(Tr("Mostrar na pasta"), "folder", () => Go(Path.GetDirectoryName(on.Path)!, on.Path));
-            if (on.IsFolder && v.Selection.All(x => x.IsFolder)) Pin([.. v.Selection.Select(x => x.Path)]);
-            if (_picker is null && MacBar.CanPin(on) && MacBar.Here) Add(Tr("Manter no Dock"), "dock", () => MacBar.Pin([on.Path]));
+            if (!on.InZip && on.IsFolder && v.Selection.All(x => x.IsFolder)) Pin([.. v.Selection.Select(x => x.Path)]);
+            if (_picker is null && !on.InZip && MacBar.CanPin(on) && MacBar.Here) Add(Tr("Manter no Dock"), "dock", () => MacBar.Pin([on.Path]));
             Line();
             Line("windows");
             Add(Tr("Recortar"), "crop", () => Copy(true), "Ctrl+X", real);
@@ -857,15 +1143,26 @@ sealed class Browser : Window
             Add(Tr("Copiar caminho"), "text", () => { try { Clipboard.SetText(string.Join(Environment.NewLine, Chosen)); } catch (System.Runtime.InteropServices.COMException) { } }, "Ctrl+Shift+C");
             Add(Tr("Duplicar"), "layers", () => _ = ShellApi.Transfer(Chosen, _tab.Path, false, _handle), "Ctrl+D", real);
             Line();
-            if (on.Extension == ".zip" && one) Add(Tr("Extrair aqui"), "save", () => Unzip(on.Path));
+            if (_tab.InZip) Add(Tr("Extrair para…"), "save", () => { var paths = Chosen; if (AskFolder() is { } to) _ = PullTo(paths, to); });
+            else if (v.Selection.All(Zips.IsZip))
+            {
+                Add(Tr("Extrair aqui"), "save", () => _ = Unzip(Chosen));
+                Add(Tr("Extrair para…"), "save", () => { var paths = Chosen; if (AskFolder() is { } to) _ = Unzip(paths, to); });
+            }
             Add(Tr("Compactar"), "divider", Zip, enabled: real);
             Add(Tr("Renomear"), "pen", BeginRename, "F2", real && one);
             Add(Tr("Mover para a Lixeira"), "trash", () => Delete(false), "Del", real);
             Line();
-            Add(Tr("Propriedades"), "info", () => ShellApi.Execute(on.Path, "properties", _handle), "Alt+Enter");
+            Add(Tr("Propriedades"), "info", () => ShellApi.Execute(on.Path, "properties", _handle), "Alt+Enter", !on.InZip);
         }
         else
         {
+            if (Zips.Split(_tab.Path) is { } zip)
+            {
+                Add(Tr("Extrair tudo"), "save", () => _ = Unzip([zip.File]));
+                Add(Tr("Extrair tudo para…"), "save", () => { if (AskFolder() is { } to) _ = Unzip([zip.File], to); });
+                Line();
+            }
             Add(Tr("Nova pasta"), "winfolder", NewFolder, "Ctrl+Shift+N", real);
             Add(Tr("Colar"), "copy", Paste, "Ctrl+V", real);
             Line();
@@ -879,7 +1176,7 @@ sealed class Browser : Window
             if (real) Pin(_tab.Path);
             if (real && _picker is null && MacBar.Here) Add(Tr("Manter esta pasta no Dock"), "dock", () => MacBar.Pin([_tab.Path]));
             Add(Tr("Abrir no Terminal"), "terminal", OpenTerminal, enabled: real).Tag = "terminal";
-            Add(Tr("Abrir no Explorer do Windows"), "window", () => Explorer.Real(_tab.Path));
+            Add(Tr("Abrir no Explorer do Windows"), "window", () => Explorer.Real(_tab.Path), enabled: !_tab.InZip);
             Line();
             Add(Tr("Propriedades"), "info", () => ShellApi.Execute(_tab.Path, "properties", _handle), enabled: real);
         }
@@ -898,8 +1195,9 @@ sealed class Browser : Window
     {
         if (_peek is not null) { HidePeek(); return; }
         if (_tab.View.Focused is not { } e) return;
+        if (e is { InZip: true, IsFolder: true }) return;
         _peek = new Peek(this);
-        _peek.Show(e);
+        PeekAt(e);
     }
     void HidePeek() { _peek?.Close(); _peek = null; }
 
@@ -937,14 +1235,14 @@ sealed class Browser : Window
             (false, false, false, Key.Back) => _tab.Back,
             (false, false, false, Key.F2) => BeginRename,
             (false, false, false, Key.Enter) => () => { if (_tab.View.Selection.ToList() is { Count: > 0 } l) { if (l.Count == 1 || _picker is not null) OpenEntry(l[0]); else foreach (var x in l.Where(x => !x.IsFolder).Take(15)) OpenEntry(x); } else _picker?.Accept(); },
-            (false, false, true, Key.Enter) => () => { if (_tab.View.Focused is { } f) ShellApi.Execute(f.Path, "properties", _handle); },
+            (false, false, true, Key.Enter) => () => { if (_tab.View.Focused is { InZip: false } f) ShellApi.Execute(f.Path, "properties", _handle); },
             (false, _, false, Key.Delete) => () => Delete(shift),
             (true, false, false, Key.A) => _tab.View.SelectAll,
             (true, false, false, Key.C) => () => Copy(false),
             (true, true, false, Key.C) => () => { if (Chosen is { Count: > 0 } c) Clipboard.SetText(string.Join(Environment.NewLine, c)); },
             (true, false, false, Key.X) => () => Copy(true),
             (true, false, false, Key.V) => Paste,
-            (true, false, false, Key.D) => () => { if (_tab.Path != Folder.Computer && Chosen is { Count: > 0 } c) _ = ShellApi.Transfer(c, _tab.Path, false, _handle); },
+            (true, false, false, Key.D) => () => { if (Real && Chosen is { Count: > 0 } c) _ = ShellApi.Transfer(c, _tab.Path, false, _handle); },
             _ => null
         };
         if (act is null) return;

@@ -18,6 +18,8 @@ sealed class Tab : IDisposable
 
     public FileView View { get; } = new();
     public string Path { get; private set; } = Folder.Computer;
+    /// <summary>Dentro de um zip: da para olhar e tirar, e nao para mudar.</summary>
+    public bool InZip { get; private set; }
     public string Title => Folder.TitleOf(Path);
     public string Query { get; private set; } = "";
     public string Trouble { get; private set; } = "";
@@ -61,6 +63,7 @@ sealed class Tab : IDisposable
     async Task Enter(string path, double offset)
     {
         Path = View.Here = path;
+        View.InZip = InZip = Zips.Has(path);
         Query = "";
         View.ShowWhere = false;
         Trouble = "";
@@ -92,11 +95,11 @@ sealed class Tab : IDisposable
             Trouble = "";
         }
         catch (OperationCanceledException) { return; }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException or ArgumentException or NotSupportedException)
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or ArgumentException or NotSupportedException or InvalidDataException)
         {
             if (stop.IsCancellationRequested) return;
             items = [];
-            Trouble = e is UnauthorizedAccessException ? Tr("O Windows não deixa abrir esta pasta.") : e is DirectoryNotFoundException ? Tr("Esta pasta não existe mais.") : Tr("Não deu para abrir esta pasta.");
+            Trouble = e is InvalidDataException ? Tr("Este zip está danificado ou incompleto.") : e is UnauthorizedAccessException ? Tr("O Windows não deixa abrir esta pasta.") : e is DirectoryNotFoundException ? Tr("Esta pasta não existe mais.") : Tr("Não deu para abrir esta pasta.");
         }
         LastMs = clock.Elapsed.TotalMilliseconds;
         Busy = false;
@@ -173,7 +176,7 @@ sealed class Tab : IDisposable
         Task.Run(() =>
         {
             try { Folder.Search(root, text, hidden, batch => View.Dispatcher.Invoke(() => Add(batch), DispatcherPriority.Background, stop), stop); }
-            catch (Exception e) when (e is OperationCanceledException or IOException or UnauthorizedAccessException) { }
+            catch (Exception e) when (e is OperationCanceledException or IOException or UnauthorizedAccessException or InvalidDataException) { }
             View.Dispatcher.BeginInvoke(() => { if (stop.IsCancellationRequested) return; Busy = false; Changed?.Invoke(); });
         }, stop);
 
@@ -203,7 +206,8 @@ sealed class Tab : IDisposable
         {
             try
             {
-                var w = new FileSystemWatcher(path) { NotifyFilter = NotifyFilters.FileName | NotifyFilters.DirectoryName | NotifyFilters.Size | NotifyFilters.LastWrite | NotifyFilters.Attributes };
+                var zip = Zips.Split(path)?.File;
+                var w = new FileSystemWatcher(zip is null ? path : System.IO.Path.GetDirectoryName(zip)!, zip is null ? "" : System.IO.Path.GetFileName(zip)) { NotifyFilter = NotifyFilters.FileName | NotifyFilters.DirectoryName | NotifyFilters.Size | NotifyFilters.LastWrite | NotifyFilters.Attributes };
                 void Ping(object _, EventArgs __) => View.Dispatcher.BeginInvoke(() => { if (Path == path && !_settle.IsEnabled) _settle.Start(); });
                 w.Created += Ping; w.Deleted += Ping; w.Changed += Ping; w.Renamed += Ping;
                 w.EnableRaisingEvents = true;

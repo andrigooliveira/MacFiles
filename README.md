@@ -12,6 +12,9 @@ Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com
 - **Abrir e Salvar:** as janelas de escolher arquivo dos outros programas também viram a do MacFiles.
 - **Guias**, busca nas subpastas, ícones ou lista, ordem e grupos por nome, data, tipo ou tamanho.
 - **Barra lateral** com a galeria, as pastas que você fixar, os recentes, as nuvens e os discos, com o espaço usado.
+- **Fixar arrastando:** solte uma pasta em Fixados, e arraste para mudar a ordem.
+- **Zips** abrem como pastas, e dá para extrair tudo ou só o que você arrastar para fora.
+- **Animações** quando arquivos entram, saem ou mudam de lugar, com opção de desligar.
 - **Botão direito** com as opções do Windows e dos seus programas, junto das do MacFiles.
 - **Espiar** um arquivo com a barra de espaço.
 - **Com o MacBar aberto**, pastas e programas vão para o Dock pelo botão direito. Precisa de um MacBar mais novo que o 1.17.0.
