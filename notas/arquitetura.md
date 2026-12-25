@@ -4,12 +4,12 @@ Explorador de arquivos para Windows com o visual do MacBar e do MacSnap. A meta 
 
 ## Como funciona
 
-- **Lista** (`FileView.cs`): desenhada à mão, só com o que está na tela.
+- **Lista** (`FileView.cs`): desenhada à mão, só com o que está na tela. Cinco visualizações (`ViewMode`); só Detalhes tem cabeçalho e colunas.
 - **Pastas** (`Folder.cs`, `Tab.cs`): lidas fora da tela; as 40 últimas aparecem na hora e são conferidas em seguida. Ícones e miniaturas (`Pictures.cs`) vêm depois e nunca atrasam a lista. Arquivos só da nuvem não são baixados.
 - **Abrir e Salvar** (`Dialogs.cs`, `Picker.cs`): a janela do Windows continua aberta, transparente, e recebe o caminho escolhido na nossa. Nada é injetado nos programas.
 - **Janelas do Explorer** (`Explorer.cs`): Win+E, pastas abertas por outros programas e "mostrar na pasta". A janela `CabinetWClass` nasce transparente, diz a pasta e o arquivo escolhido, e é fechada. A que o Windows 11 deixa pronta para o Win+E também fica transparente. Lixeira, Painel de Controle, zip e bibliotecas voltam a aparecer no Explorer. `explorer.exe pasta` sempre passa por aqui: ele ignora o registro.
 - **Abrir pastas direto** (`FolderLink.cs`): os outros pedidos de abrir pasta ou disco vêm pelo registro da pessoa (`HKCU\Software\Classes\Directory` e `Drive`, verbo `open`), sem abrir o Explorer: cerca de 140 ms no ensaio. Liga e desliga nos Ajustes ou com `--ligar-pastas` e `--desligar-pastas`; desligar devolve o que havia. O instalador passa o registro para a cópia instalada, e a remoção o devolve.
-- **MacBar** (`MacBar.cs`): com ele aberto, o botão direito ganha "Manter no Dock" (canal `MacBar.Dock`). Do lado dele, `FileManager.cs` abre pastas aqui e junta nossas janelas no ícone do Explorador, e `DockDoor.cs` recebe o que fixar. Precisa de um MacBar mais novo que o 1.17.0.
+- **MacBar** (`MacBar.cs`): com ele aberto, o botão direito ganha "Manter no Dock" (canal `MacBar.Dock`). Do lado dele, `FileManager.cs` abre pastas aqui e junta nossas janelas no ícone do Explorador, e `DockDoor.cs` recebe o que fixar. Precisa do MacBar 1.18.0. `MacBar.Find` o procura na pasta escolhida nos Ajustes, no programa aberto, no registro do instalador e na pasta padrão.
 - **Botão direito** (`ShellMenu.cs`): as opções do Windows e dos outros programas entram no meio das nossas, lidas em uma linha separada. Se demorarem mais de 250 ms, o menu abre e elas chegam depois.
 - **Grupos**: o padrão fica nos Ajustes e cada pasta pode ter o seu (`FolderGroups`).
 - **Barra lateral** (`Places.cs`): Favoritos, Galeria, Fixados, Recentes, Nuvem e Locais. Os fixados são nossos; na primeira vez vêm do Acesso rápido. O topo dela fica na faixa que arrasta a janela: item novo ali precisa de `SetIsHitTestVisibleInChrome`.

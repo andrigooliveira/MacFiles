@@ -9,6 +9,10 @@ namespace MacFiles;
 static class Pictures
 {
     const int Most = 1800;
+    /// <summary>Pelo tamanho, e nao so pela quantidade: 1800 fotos grandes passariam de um gigabyte.</summary>
+    const long MostBytes = 72 << 20;
+    static long _bytes;
+    static long Weight(ImageSource? i) => i is BitmapSource b ? (long)b.PixelWidth * b.PixelHeight * 4 : 0;
     static readonly HashSet<string> OwnIcon = [".exe", ".lnk", ".ico", ".url", ".cur", ".ani", ".scr", ".msi", ".appref-ms", ".library-ms"];
     static readonly HashSet<string> Seen = [".png", ".jpg", ".jpeg", ".jfif", ".gif", ".bmp", ".webp", ".tif", ".tiff", ".heic", ".heif", ".avif", ".jxl", ".svg", ".psd", ".ai", ".eps", ".raw", ".cr2", ".cr3", ".nef", ".arw", ".dng",
         ".mp4", ".mov", ".mkv", ".avi", ".webm", ".wmv", ".m4v", ".pdf", ".docx", ".xlsx", ".pptx", ".mp3", ".flac", ".m4a", ".blend", ".stl", ".3mf", ".fig", ".sketch", ".html"];
@@ -82,7 +86,8 @@ static class Pictures
             {
                 Asked.Remove(job.Key);
                 Cache[job.Key] = Order.AddLast((job.Key, image));
-                while (Order.Count > Most) { Cache.Remove(Order.First!.Value.Key); Order.RemoveFirst(); }
+                _bytes += Weight(image);
+                while (Order.Count > Most || (_bytes > MostBytes && Order.Count > 1)) { var old = Order.First!.Value; _bytes -= Weight(old.Image); Cache.Remove(old.Key); Order.RemoveFirst(); }
                 if (_told) continue;
                 _told = true;
             }
@@ -96,6 +101,8 @@ static class Pictures
         lock (Gate) { foreach (var j in Waiting) Asked.Remove(j.Key); Waiting.Clear(); }
     }
 
+    internal static (int Count, long Bytes) HeldForTrial() { lock (Gate) return (Order.Count, Order.Sum(x => x.Image is BitmapSource b ? (long)b.PixelWidth * b.PixelHeight * 4 : 0)); }
+
     /// <summary>Sem janela aberta, devolve a memoria.</summary>
-    public static void Drop() { lock (Gate) { Cache.Clear(); Order.Clear(); } }
+    public static void Drop() { lock (Gate) { Cache.Clear(); Order.Clear(); _bytes = 0; } }
 }

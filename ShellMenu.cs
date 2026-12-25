@@ -177,5 +177,9 @@ sealed class ShellMenu
     });
 
     /// <summary>Depois que o menu fecha e a escolha, se houve, ja rodou.</summary>
-    public void Drop() => Own().BeginInvoke(DispatcherPriority.ApplicationIdle, () => DestroyMenu(_popup));
+    public void Drop() => Own().BeginInvoke(DispatcherPriority.ApplicationIdle, () =>
+    {
+        DestroyMenu(_popup);
+        Marshal.FinalReleaseComObject(_menu); // cada programa do menu so solta o que e dele aqui
+    });
 }

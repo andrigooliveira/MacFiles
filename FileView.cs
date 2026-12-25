@@ -28,7 +28,10 @@ public sealed class FileView : FrameworkElement
     object _stamp = new();
 
     public bool Many { get; set; } = true;
-    public bool Grid { get; set { field = value; Relabel(); } } = true;
+    public ViewMode Mode { get; set { if (field == value) return; field = value; Settle(); Relabel(); } }
+    bool Grid => Mode == ViewMode.Icons;
+    /// <summary>Uma linha por item, com colunas e cabecalho.</summary>
+    bool Flat => Mode == ViewMode.Details;
     public double IconSize { get; set { field = value; Relabel(); } } = 84;
     public SortBy Sort { get; set; }
     public bool Descending { get; set; }
@@ -73,7 +76,7 @@ public sealed class FileView : FrameworkElement
     Section[] _sections = [];
     bool _grouped;
     double _end;
-    (int, double, bool, Entry[]?) _laid;
+    (int, double, ViewMode, Entry[]?) _laid;
 
     void Split()
     {
@@ -89,9 +92,9 @@ public sealed class FileView : FrameworkElement
     /// <summary>A altura em que cada grupo comeca. So refaz quando a largura, o tamanho ou os itens mudam.</summary>
     void Lay()
     {
-        var (columns, height) = (Columns, Grid ? CellHeight : Row);
-        if (_laid == (columns, height, Grid, _items)) return;
-        _laid = (columns, height, Grid, _items);
+        var (columns, height) = (Columns, CellHeight);
+        if (_laid == (columns, height, Mode, _items)) return;
+        _laid = (columns, height, Mode, _items);
         var y = Top;
         foreach (var s in _sections)
         {
@@ -115,12 +118,12 @@ public sealed class FileView : FrameworkElement
         if (_items.Length == 0) return 0;
         Lay();
         var s = _sections[SectionBy(s => s.Y <= y)];
-        return s.Start + Math.Clamp((int)((y - s.Y) / (Grid ? CellHeight : Row)) * Columns, 0, s.Count - 1);
+        return s.Start + Math.Clamp((int)((y - s.Y) / CellHeight) * Columns, 0, s.Count - 1);
     }
 
     Section? HeadAt(Point p)
     {
-        if (!_grouped || (!Grid && p.Y < Head)) return null;
+        if (!_grouped || (Flat && p.Y < Head)) return null;
         Lay();
         var y = p.Y + _offset;
         return _sections.FirstOrDefault(s => y >= s.Y - GroupHead && y < s.Y);
@@ -218,11 +221,12 @@ public sealed class FileView : FrameworkElement
     // ---- Medidas ----
 
     bool Disks => Here == Folder.Computer;
-    double CellWidth => Math.Max(IconSize + 30, Disks ? 190 : 104);
-    double CellHeight => IconSize + (Disks ? 74 : 56);
-    int Columns => Grid ? Math.Max(1, (int)((ActualWidth - Pad * 2) / CellWidth)) : 1;
+    /// <summary>A menor largura: fora dos icones, o item estica ate encher a coluna.</summary>
+    double CellWidth => Mode switch { ViewMode.Icons => Math.Max(IconSize + 30, Disks ? 190 : 104), ViewMode.Compact => 220, _ => 250 };
+    double CellHeight => Mode switch { ViewMode.Icons => IconSize + (Disks ? 74 : 56), ViewMode.Compact => 28, ViewMode.Tiles => 68, ViewMode.Content => 58, _ => Row };
+    int Columns => Flat || Mode == ViewMode.Content ? 1 : Math.Max(1, (int)((ActualWidth - Pad * 2) / CellWidth));
     double Step => (ActualWidth - Pad * 2) / Columns;
-    double Top => Grid ? 8 : Head + 4;
+    double Top => Flat ? Head + 4 : 8;
     double Extent { get { Lay(); return Math.Max(Top, _end) + 12; } }
     public double Reach => Math.Max(0, Extent - ActualHeight);
     public double ScrollExtent => Extent;
@@ -232,17 +236,25 @@ public sealed class FileView : FrameworkElement
         Lay();
         var s = _sections[SectionBy(s => s.Start <= i)];
         i -= s.Start;
-        return Grid
-            ? new(Pad + i % Columns * Step + (Step - CellWidth) / 2, s.Y + i / Columns * CellHeight - _offset, CellWidth, CellHeight)
-            : new(10, s.Y + i * Row - _offset, Math.Max(0, ActualWidth - 24), Row);
+        if (Flat) return new(10, s.Y + i * Row - _offset, Math.Max(0, ActualWidth - 24), Row);
+        double x = Pad + i % Columns * Step, y = s.Y + i / Columns * CellHeight - _offset;
+        return Grid ? new(x + (Step - CellWidth) / 2, y, CellWidth, CellHeight) : new(x + 2, y + 1, Math.Max(0, Step - 4), CellHeight - 2);
     }
 
-    Rect IconBox(Rect c) => Grid ? new(c.X + (c.Width - IconSize) / 2, c.Y + 6, IconSize, IconSize) : new(c.X + 10, c.Y + 5, 20, 20);
+    Rect IconBox(Rect c)
+    {
+        if (Grid) return new(c.X + (c.Width - IconSize) / 2, c.Y + 6, IconSize, IconSize);
+        var size = Mode switch { ViewMode.Tiles => 48, ViewMode.Content => 40, ViewMode.Compact => 18, _ => 20 };
+        return new(c.X + 10, c.Y + (c.Height - size) / 2, size, size);
+    }
 
     public Rect NameBox(int i)
     {
         var c = Cell(i);
-        return Grid ? new(c.X, c.Y + IconSize + 14, c.Width, 24) : new(c.X + 34, c.Y + 2, Math.Max(120, NameWidth - 4), Row - 4);
+        if (Grid) return new(c.X, c.Y + IconSize + 14, c.Width, 24);
+        if (Flat) return new(c.X + 34, c.Y + 2, Math.Max(120, NameWidth - 4), Row - 4);
+        var from = IconBox(c).Right + 6;
+        return new(from, Mode == ViewMode.Compact ? c.Y : c.Y + 6, Math.Max(120, (Mode == ViewMode.Content ? c.X + c.Width - Aside : c.Right) - from - 4), 26);
     }
     public int FocusIndex => _focus;
 
@@ -254,14 +266,14 @@ public sealed class FileView : FrameworkElement
 
     int HitTestIndex(Point p, bool loose = false)
     {
-        if (!Grid && p.Y < Head) return -1;
+        if (Flat && p.Y < Head) return -1;
         if (_items.Length == 0) return -1;
         Lay();
         var s = _sections[SectionBy(s => s.Y <= p.Y + _offset)];
         var y = p.Y + _offset - s.Y;
         if (y < 0) return -1;
         int i;
-        if (Grid)
+        if (!Flat)
         {
             var col = (int)((p.X - Pad) / Step);
             if (p.X < Pad || col >= Columns) return -1;
@@ -270,7 +282,7 @@ public sealed class FileView : FrameworkElement
             i += s.Start;
             if (loose) return i;
             var c = Cell(i);
-            c.Inflate(-8, -2);
+            if (Grid) c.Inflate(-8, -2);
             return c.Contains(p) ? i : -1;
         }
         i = (int)(y / Row);
@@ -289,7 +301,7 @@ public sealed class FileView : FrameworkElement
         if (ActualWidth < 40 || ActualHeight < 20) return;
         Brush fg = Theme.Of("Fg"), dim = Theme.Of("Dim"), accent = Theme.Of("Accent"), hover = Theme.Of("HoverBrush"), open = Theme.Of("OpenBrush");
         var alive = IsKeyboardFocusWithin;
-        if (Grid) DrawGrid(dc, fg, accent, hover, open, alive); else DrawRows(dc, fg, dim, accent, hover, open, alive);
+        if (Grid) DrawGrid(dc, fg, accent, hover, open, alive); else if (!Flat) DrawCards(dc, fg, dim, accent, hover, open, alive); else DrawRows(dc, fg, dim, accent, hover, open, alive);
         if (_banding)
         {
             var band = new Rect(new Point(_from.X, _from.Y - _offset), _to);
@@ -336,6 +348,55 @@ public sealed class FileView : FrameworkElement
             if (!e.IsDrive) return;
             DrawUse(dc, e, new(c.X + 14, at.Y + label.Height + 7, c.Width - 28, 5), accent);
             dc.DrawText(Text(Folder.UseText(e), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
+        }
+    }
+
+    /// <summary>A coluna da direita em Conteudo.</summary>
+    double Aside => ActualWidth > 480 ? 210 : 0;
+
+    /// <summary>Compacta, lado a lado e conteudo: icone a esquerda e texto ao lado.</summary>
+    void DrawCards(DrawingContext dc, Brush fg, Brush dim, Brush accent, Brush hover, Brush open, bool alive)
+    {
+        DrawHeads(dc, fg, dim);
+        for (var i = FirstAt(_offset); i < _items.Length; i++)
+        {
+            var c = Cell(i);
+            if (c.Y > ActualHeight) break;
+            var (n, e) = (i, _items[i]);
+            Moved(dc, e, c, () => Card(n, e, c));
+        }
+        DrawGhosts(dc, Card);
+
+        void Card(int i, Entry e, Rect c)
+        {
+            var white = e.Selected && alive;
+            var back = e.Selected ? alive ? accent : open : i == _drop ? open : i == _hover ? hover : null;
+            if (back is not null) dc.DrawRoundedRectangle(back, null, c, 8, 8);
+            var soft = white ? Brushes.White : dim;
+            var box = IconBox(c);
+            var (x, content) = (box.Right + 10, Mode == ViewMode.Content);
+            var width = Math.Max(20, c.Right - (content ? Aside : 0) - x - 10);
+            var top = Mode == ViewMode.Compact ? c.Y + 4 : content ? c.Y + 10 : c.Y + 7;
+            Faded(dc, e, () =>
+            {
+                DrawIcon(dc, e, box);
+                dc.DrawText(white ? Text(e.Shown, width, Brushes.White) : Label(e, () => Text(e.Shown, width, fg)), new(x, top));
+            });
+            if (Mode == ViewMode.Compact) return;
+            void Small(string text, double y, double at, double w) { if (text != "" && w > 0) dc.DrawText(Text(text, w, soft, size: 11.5), new(at, y)); }
+            var size = e.IsFolder ? "" : Folder.SizeText(e.Size);
+            if (e.IsDrive)
+            {
+                var (at, w) = content && Aside > 0 ? (c.Right - Aside, Aside - 14) : (x, width);
+                DrawUse(dc, e, new(at, content && Aside > 0 ? c.Y + 15 : top + 23, w, 5), white ? Brushes.White : accent);
+                Small(Folder.UseText(e), content && Aside > 0 ? c.Y + 27 : top + 33, at, w);
+                if (content && Aside > 0) Small(e.Kind, top + 19, x, width);
+                return;
+            }
+            Small(ShowWhere && e.Where is { } where ? where : e.Kind, top + 19, x, width);
+            if (!content) { Small(size != "" ? size : Folder.DateText(e.Modified), top + 35, x, width); return; }
+            Small(Folder.DateText(e.Modified), top + (size == "" ? 9 : 1), c.Right - Aside, Aside - 14);
+            Small(size, top + 19, c.Right - Aside, Aside - 14);
         }
     }
 
@@ -447,7 +508,7 @@ public sealed class FileView : FrameworkElement
     {
         var c = Cell(i);
         var under = _grouped && i - _sections[SectionBy(s => s.Start <= i)].Start < Columns ? GroupHead : 0; // na primeira linha, o nome do grupo vem junto
-        double top = c.Y + _offset - (Grid ? 0 : Head) - under, bottom = c.Bottom + _offset;
+        double top = c.Y + _offset - (Flat ? Head : 0) - under, bottom = c.Bottom + _offset;
         if (top < _goal) ScrollTo(top); else if (bottom > _goal + ActualHeight) ScrollTo(bottom - ActualHeight + 6);
     }
 
@@ -468,7 +529,7 @@ public sealed class FileView : FrameworkElement
 
     internal void TurnForTrial(int way) => Zoomed?.Invoke(way);
     /// <summary>Quantos itens sao achados no proprio centro.</summary>
-    internal int HitsForTrial() => Enumerable.Range(0, _items.Length).Count(i => { var c = Cell(i); return HitTestIndex(new(c.X + c.Width / 2, c.Y + c.Height / 2), true) == i || (!Grid && c.Y < Head); });
+    internal int HitsForTrial() => Enumerable.Range(0, _items.Length).Count(i => { var c = Cell(i); return HitTestIndex(new(c.X + c.Width / 2, c.Y + c.Height / 2), true) == i || (Flat && c.Y < Head); });
 
     // ---- Itens que mudam de lugar ----
 
@@ -489,7 +550,7 @@ public sealed class FileView : FrameworkElement
         if (!Motion.On || !IsVisible || ShowWhere || _items.Length == 0 || ActualWidth < 40 || ActualHeight < 20) return null;
         var seen = new Dictionary<string, (Entry, int, Rect)>(StringComparer.OrdinalIgnoreCase);
         var left = _shuffling ? 1 - Progress : 0;
-        for (var i = FirstAt(_offset + (Grid ? 0 : Head)); i < _items.Length; i++)
+        for (var i = FirstAt(_offset + (Flat ? Head : 0)); i < _items.Length; i++)
         {
             var c = Cell(i);
             if (c.Y > ActualHeight) break;
@@ -506,7 +567,7 @@ public sealed class FileView : FrameworkElement
         static Dictionary<string, int> Places(Entry[] all) { var d = new Dictionary<string, int>(all.Length, StringComparer.OrdinalIgnoreCase); for (var i = 0; i < all.Length; i++) d[all[i].Path] = i; return d; }
         Dictionary<string, int>? before = null, after = null;
         var shown = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        for (var i = _items.Length == 0 ? 0 : FirstAt(_offset + (Grid ? 0 : Head)); i < _items.Length; i++)
+        for (var i = _items.Length == 0 ? 0 : FirstAt(_offset + (Flat ? Head : 0)); i < _items.Length; i++)
         {
             var c = Cell(i);
             if (c.Y > ActualHeight) break;
@@ -584,7 +645,7 @@ public sealed class FileView : FrameworkElement
     {
         Focus();
         var p = e.GetPosition(this);
-        if (!Grid && p.Y < Head && e.ChangedButton == MouseButton.Left) { AskSort(p.X); return; }
+        if (Flat && p.Y < Head && e.ChangedButton == MouseButton.Left) { AskSort(p.X); return; }
         var i = HitTestIndex(p);
         if (e.ChangedButton == MouseButton.Middle) { if (i >= 0) OpenedAside?.Invoke(_items[i]); return; }
         if (e.ChangedButton == MouseButton.Right) { if (i >= 0 && !_items[i].Selected) Select(i, false); else if (i < 0) SelectNone(); return; }
@@ -659,7 +720,7 @@ public sealed class FileView : FrameworkElement
     {
         if (e.ChangedButton == MouseButton.Right)
         {
-            if (Grid || e.GetPosition(this).Y >= Head) MenuAsked?.Invoke(SelectedCount > 0 ? Selection.First() : null);
+            if (!Flat || e.GetPosition(this).Y >= Head) MenuAsked?.Invoke(SelectedCount > 0 ? Selection.First() : null);
             return;
         }
         if (e.ChangedButton != MouseButton.Left) return;
@@ -689,15 +750,19 @@ public sealed class FileView : FrameworkElement
         if (i >= 0 && (!_items[i].IsFolder || (_dragging && _items[i].Selected))) i = -1;
         if (InZip) i = -1;
         if (i != _drop) { _drop = i; InvalidateVisual(); }
-        e.Effects = InZip || !e.Data.GetDataPresent(DataFormats.FileDrop) || (_dragging && i < 0) ? DragDropEffects.None
-            : e.Data.GetDataPresent(Zips.Format) ? DragDropEffects.Copy
-            : (e.KeyStates & DragDropKeyStates.ControlKey) != 0 ? DragDropEffects.Copy : (e.KeyStates & DragDropKeyStates.ShiftKey) != 0 ? DragDropEffects.Move
-            : (e.AllowedEffects & DragDropEffects.Move) != 0 && SameDrive(e, i) ? DragDropEffects.Move : DragDropEffects.Copy;
+        e.Effects = InZip || (_dragging && i < 0) ? DragDropEffects.None : Way(e, i >= 0 ? _items[i].Path : Here);
         e.Handled = true;
     }
+
+    /// <summary>Mover ou copiar, como no Explorer: no mesmo disco move, em outro copia, e Ctrl ou Shift decidem.</summary>
+    internal static DragDropEffects Way(DragEventArgs e, string to) =>
+        !e.Data.GetDataPresent(DataFormats.FileDrop) ? DragDropEffects.None
+        : e.Data.GetDataPresent(Zips.Format) ? DragDropEffects.Copy
+        : (e.KeyStates & DragDropKeyStates.ControlKey) != 0 ? DragDropEffects.Copy : (e.KeyStates & DragDropKeyStates.ShiftKey) != 0 ? DragDropEffects.Move
+        : (e.AllowedEffects & DragDropEffects.Move) != 0 && SameDrive(e, to) ? DragDropEffects.Move : DragDropEffects.Copy;
     public string Here { get; set; } = "";
     public bool InZip { get; set; }
-    bool SameDrive(DragEventArgs e, int i) => e.Data.GetData(DataFormats.FileDrop) is string[] { Length: > 0 } f && string.Equals(Path.GetPathRoot(f[0]), Path.GetPathRoot(i >= 0 ? _items[i].Path : Here), StringComparison.OrdinalIgnoreCase);
+    static bool SameDrive(DragEventArgs e, string to) => e.Data.GetData(DataFormats.FileDrop) is string[] { Length: > 0 } f && string.Equals(Path.GetPathRoot(f[0]), Path.GetPathRoot(to), StringComparison.OrdinalIgnoreCase);
     protected override void OnDragLeave(DragEventArgs e) { _drop = -1; InvalidateVisual(); }
     protected override void OnDrop(DragEventArgs e)
     {
@@ -713,11 +778,11 @@ public sealed class FileView : FrameworkElement
     protected override void OnKeyDown(KeyEventArgs e)
     {
         if (_items.Length == 0) return;
-        var page = Math.Max(1, (int)(ActualHeight / (Grid ? CellHeight : Row)) - 1) * Columns;
+        var page = Math.Max(1, (int)(ActualHeight / CellHeight) - 1) * Columns;
         int? to = e.Key switch
         {
             Key.Down => _focus < 0 ? 0 : Beside(_focus, 1), Key.Up => _focus < 0 ? 0 : Beside(_focus, -1),
-            Key.Right when Grid => _focus + 1, Key.Left when Grid => _focus < 0 ? 0 : _focus - 1,
+            Key.Right when !Flat => _focus + 1, Key.Left when !Flat => _focus < 0 ? 0 : _focus - 1,
             Key.Home => 0, Key.End => _items.Length - 1, Key.PageDown => _focus + page, Key.PageUp => _focus - page, _ => null
         };
         if (to is not { } i || (Keyboard.Modifiers & ModifierKeys.Alt) != 0) return;

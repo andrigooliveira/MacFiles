@@ -5,6 +5,8 @@ namespace MacFiles;
 
 public enum ThemeChoice { Auto, Light, Dark }
 public enum SortBy { Name, Date, Kind, Size }
+/// <summary>Como os arquivos aparecem. Compact: so icone e nome, em colunas. Tiles: lado a lado.</summary>
+public enum ViewMode { Icons, Details, Compact, Tiles, Content }
 public enum GroupBy { None, Name, Date, Kind, Size }
 
 /// <summary>Ajustes da pessoa, em %USERPROFILE%\.macfiles\settings.json.</summary>
@@ -19,7 +21,10 @@ public sealed class Settings
 
     public ThemeChoice Theme { get; set; }
     public string Accent { get; set; } = "#0A84FF";
+    /// <summary>Ate a 0.2.0 so havia icones ou lista. Continua gravado, para quem voltar de versao.</summary>
     public bool Grid { get; set; } = true;
+    public ViewMode? View { get; set; }
+    [JsonIgnore] public ViewMode Mode { get => View ?? (Grid ? ViewMode.Icons : ViewMode.Details); set => (View, Grid) = (value, value == ViewMode.Icons); }
     public double IconSize { get; set; } = 84;
     public bool ShowHidden { get; set; }
     public SortBy Sort { get; set; }
@@ -40,6 +45,8 @@ public sealed class Settings
     public bool Dialogs { get; set; } = true;
     /// <summary>Abrir aqui o que abriria uma janela do Explorer.</summary>
     public bool Explorer { get; set; } = true;
+    /// <summary>Onde o MacBar esta, se a pessoa precisou mostrar.</summary>
+    public string MacBarFolder { get; set; } = "";
     public bool AutoUpdate { get; set; } = true;
     /// <summary>Programas, sem .exe, que ficam com a janela do Windows.</summary>
     public List<string> KeepDialogs { get; set; } = [];
@@ -51,12 +58,16 @@ public sealed class Settings
         Save(false);
     }
 
+    public const double Narrowest = 520, Lowest = 340;
+
     public static void Load(string folder)
     {
         Directory.CreateDirectory(folder);
         _file = Path.Combine(folder, "settings.json");
         try { if (File.Exists(_file)) Current = JsonSerializer.Deserialize<Settings>(File.ReadAllText(_file), Options) ?? new(); }
         catch (JsonException) { File.Copy(_file, _file + ".invalido", true); }
+        // A 0.2.0 gravava 0 por 0 ao encerrar, e tudo abria no menor tamanho.
+        if (!(Current.Width >= Narrowest && Current.Height >= Lowest)) (Current.Width, Current.Height) = (new Settings().Width, new Settings().Height);
     }
 
     public void Save(bool tell = true)

@@ -171,12 +171,12 @@ sealed class SettingsWindow : Window
     void Views()
     {
         Group();
-        Choice("apps", Tr("Mostrar como"), S.Grid, [(true, Tr("Ícones")), (false, Tr("Lista"))], v => { S.Grid = v; Kept(); });
+        Choice("apps", Tr("Mostrar como"), S.Mode, Browser.Looks, v => { S.Mode = v; Kept(); });
         var size = new Slider { Minimum = 48, Maximum = 220, Width = 190, Value = S.IconSize };
         size.ValueChanged += (_, _) => { S.IconSize = Math.Round(size.Value); Browser.Follow(); };
         size.LostMouseCapture += (_, _) => S.Save(false);
         Row("size", Tr("Tamanho dos ícones"), size);
-        Note(Tr("Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira lista."));
+        Note(Tr("Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes."));
         Group(Tr("Ordem"));
         Choice("sliders", Tr("Ordenar por"), S.Sort, [(SortBy.Name, Tr("Nome")), (SortBy.Date, Tr("Data")), (SortBy.Kind, Tr("Tipo")), (SortBy.Size, Tr("Tamanho"))], v => { S.Sort = v; Kept(); });
         Choice("scroll", Tr("Sentido"), S.Descending, [(false, Tr("Crescente")), (true, Tr("Decrescente"))], v => { S.Descending = v; Kept(); });
@@ -214,10 +214,39 @@ sealed class SettingsWindow : Window
         box.LostKeyboardFocus += (_, _) => { S.KeepDialogs = [.. box.Text.Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries).Select(n => n.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) ? n[..^4] : n)]; S.Save(); };
         Row("lock", Tr("Nomes, separados por vírgula"), box);
         Note(Tr("Exemplo: photoshop, winword."));
+        Bar();
+    }
+
+    void Bar(string trouble = "")
+    {
         Group("MacBar");
-        var state = new TextBlock { Text = MacBar.Here ? Tr("Conectado") : Tr("Não encontrado") };
-        state.SetResourceReference(TextBlock.ForegroundProperty, "Dim");
-        Row("dock", Tr("Fixar pastas e programas no Dock"), state);
+        TextBlock Quiet(string text) { var t = new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center, MaxWidth = 250, TextTrimming = TextTrimming.CharacterEllipsis, ToolTip = text }; t.SetResourceReference(TextBlock.ForegroundProperty, "Dim"); return t; }
+        var (found, here) = (MacBar.Find(), MacBar.Here);
+        var old = found is { } f && f.Version < MacBar.Needs;
+        Row("dock", Tr("Fixar pastas e programas no Dock"), Quiet(here ? Tr("Conectado") : found is null ? Tr("Não encontrado") : old ? Tr("Precisa da versão {0}", MacBar.Needs) : Tr("O MacBar está fechado")));
+        var line = new StackPanel { Orientation = Orientation.Horizontal, Children = { Quiet(found is { } at ? Path.GetDirectoryName(at.Exe)! : Tr("Não encontrada")) } };
+        var pick = Plain(Tr("Escolher…"), () =>
+        {
+            var ask = new Microsoft.Win32.OpenFolderDialog { Title = Tr("Onde está o MacBar?") };
+            if (found is { } now) ask.InitialDirectory = Path.GetDirectoryName(now.Exe);
+            if (ask.ShowDialog(this) == true) ChooseBar(ask.FolderName);
+        });
+        pick.Margin = new(10, 0, 0, 0);
+        line.Children.Add(pick);
+        Row("folder", Tr("Pasta do MacBar"), line);
+        if (trouble != "") Note(trouble);
+        else if (old && !here) Note(Tr("A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo.", found!.Value.Version));
+    }
+
+    internal void ChooseBar(string folder)
+    {
+        var good = MacBar.In(folder) is not null;
+        if (good) { S.MacBarFolder = folder; S.Save(false); }
+        // So a parte do MacBar muda: a pagina fica onde esta.
+        var from = _page.Children.OfType<TextBlock>().First(t => t.Text == "MacBar");
+        for (var i = _page.Children.IndexOf(from); i < _page.Children.Count;) _page.Children.RemoveAt(i);
+        Bar(good ? "" : Tr("Não há um MacBar.exe nessa pasta."));
+        _scroll.ScrollToBottom();
     }
 
     void Keys()
@@ -230,8 +259,8 @@ sealed class SettingsWindow : Window
         Key("window", Tr("Nova janela"), "Ctrl+N");
         Group(Tr("Ver"));
         Key("hide", Tr("Espiar o arquivo"), Tr("Espaço"));
-        Key("size", Tr("Mudar o tamanho, até virar lista"), "Ctrl+" + Tr("roda do mouse"));
-        Key("apps", Tr("Ícones ou lista"), "Ctrl+1, Ctrl+2");
+        Key("size", Tr("Mudar o tamanho, até virar detalhes"), "Ctrl+" + Tr("roda do mouse"));
+        Key("apps", Tr("Trocar a visualização"), Tr("Ctrl+1 a Ctrl+5"));
         Key("search", Tr("Buscar"), "Ctrl+F");
         Key("text", Tr("Digitar um caminho"), "Ctrl+L");
         Key("gear", Tr("Ajustes"), "Ctrl+,");

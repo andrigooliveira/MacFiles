@@ -10,7 +10,7 @@ Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com
 
 - **No lugar do Explorer:** Win+E, pastas abertas por outros programas e "mostrar na pasta" abrem no MacFiles.
 - **Abrir e Salvar:** as janelas de escolher arquivo dos outros programas também viram a do MacFiles.
-- **Guias**, busca nas subpastas, ícones ou lista, ordem e grupos por nome, data, tipo ou tamanho.
+- **Guias**, busca nas subpastas, cinco visualizações (ícones, detalhes, compacta, lado a lado e conteúdo), ordem e grupos por nome, data, tipo ou tamanho.
 - **Barra lateral** com a galeria, as pastas que você fixar, os recentes, as nuvens e os discos, com o espaço usado.
 - **Fixar arrastando:** solte uma pasta em Fixados, e arraste para mudar a ordem.
 - **Zips** abrem como pastas, e dá para extrair tudo ou só o que você arrastar para fora.
@@ -23,7 +23,7 @@ Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com
 |---|---|
 | `Ctrl+T`, `Ctrl+W` | Nova guia, fechar guia |
 | `Espaço` | Espiar o arquivo |
-| `Ctrl+roda do mouse` | Tamanho dos ícones, até virar lista |
+| `Ctrl+roda do mouse` | Tamanho dos ícones, até virar detalhes |
 | `Ctrl+F`, `Ctrl+L` | Buscar, digitar um caminho |
 | `Ctrl+,` | Ajustes, com todos os outros atalhos |
 

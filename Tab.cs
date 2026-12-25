@@ -42,7 +42,7 @@ sealed class Tab : IDisposable
     public void Look()
     {
         var s = Settings.Current;
-        (View.Grid, View.IconSize, View.Sort, View.Descending) = (s.Grid, s.IconSize, s.Sort, s.Descending);
+        (View.Mode, View.IconSize, View.Sort, View.Descending) = (s.Mode, s.IconSize, s.Sort, s.Descending);
     }
 
     public Task Go(string path, string? select = null, bool remember = true)

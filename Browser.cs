@@ -29,7 +29,7 @@ sealed class Browser : Window
     readonly Canvas _over = new() { ClipToBounds = false };
     readonly Slider _zoom = new() { Minimum = 48, Maximum = 220, Width = 110, VerticalAlignment = VerticalAlignment.Center, ToolTip = Tr("Tamanho dos ícones") };
     readonly Button _backButton, _forwardButton;
-    readonly RadioButton _asGrid, _asList;
+    readonly Button _look;
     readonly Grid _root = new();
     Entry? _renaming;
     Peek? _peek;
@@ -81,7 +81,7 @@ sealed class Browser : Window
     {
         var s = Settings.Current;
         (Title, FontFamily, FontSize, UseLayoutRounding) = ("MacFiles", new("Segoe UI Variable Text"), 13, true);
-        (Width, Height, MinWidth, MinHeight) = (s.Width, s.Height, 520, 340);
+        (Width, Height, MinWidth, MinHeight) = (s.Width, s.Height, Settings.Narrowest, Settings.Lowest);
         SetResourceReference(ForegroundProperty, "Fg");
         Background = Brushes.Transparent;
         WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 88, GlassFrameThickness = new(-1), ResizeBorderThickness = new(6), CornerRadius = new(0), UseAeroCaptionButtons = false });
@@ -112,11 +112,6 @@ sealed class Browser : Window
             e.Handled = true;
             Visit(_edit.Text);
         };
-        _asGrid = Styled(new RadioButton { Content = Glyph("\uF0E2", 14), ToolTip = Tr("Ícones") + "  Ctrl+1", Focusable = false, IsChecked = s.Grid }, "ToolToggle");
-        _asList = Styled(new RadioButton { Content = Glyph("\uE8FD", 14), ToolTip = Tr("Lista") + "  Ctrl+2", Focusable = false, IsChecked = !s.Grid }, "ToolToggle");
-        _asGrid.Click += (_, _) => SetGrid(true);
-        _asList.Click += (_, _) => SetGrid(false);
-        foreach (var r in new[] { _asGrid, _asList }) { r.Height = 32; r.Width = 34; WindowChrome.SetIsHitTestVisibleInChrome(r, true); }
         var hint = Dim(12.5);
         hint.Text = Tr("Buscar");
         hint.IsHitTestVisible = false;
@@ -138,8 +133,8 @@ sealed class Browser : Window
         Cap("\uE922", "", () => WindowState = WindowState == WindowState.Maximized ? WindowState.Normal : WindowState.Maximized);
         Cap("\uE8BB", "close", Close);
         Put(search, Dock.Right);
-        var views = new StackPanel { Orientation = Orientation.Horizontal, Margin = new(6, 0, 8, 0), VerticalAlignment = VerticalAlignment.Center, Children = { _asGrid, _asList } };
-        Put(views, Dock.Right);
+        _look = Tool(Glyph(FaceOf(s.Mode), 14), Tr("Visualização"), LookMenu);
+        Put(_look, Dock.Right);
         _order = Tool(Glyph("\uE8CB", 14), Tr("Ordenar e agrupar"), OrderMenu);
         Put(_order, Dock.Right);
         Put(Tool(Glyph("\uE8F4", 14), Tr("Nova pasta") + "  Ctrl+Shift+N", NewFolder), Dock.Right);
@@ -180,7 +175,7 @@ sealed class Browser : Window
 
         // ---- Rodape ----
         _zoom.Value = s.IconSize;
-        _zoom.Visibility = s.Grid ? Visibility.Visible : Visibility.Hidden;
+        _zoom.Visibility = s.Mode == ViewMode.Icons ? Visibility.Visible : Visibility.Hidden;
         _zoom.ValueChanged += (_, _) => { Settings.Current.IconSize = Math.Round(_zoom.Value); foreach (var t in _tabs) t.View.IconSize = Settings.Current.IconSize; };
         _zoom.PreviewMouseLeftButtonUp += (_, _) => Settings.Current.Save(false);
         var dock = new DockPanel { Margin = new(16, 0, 8, 0), Height = 32 };
@@ -206,7 +201,7 @@ sealed class Browser : Window
         SourceInitialized += (_, _) => Dress();
         Theme.Changed += Dress;
         Closed += (_, _) => { Theme.Changed -= Dress; foreach (var t in _tabs) t.Dispose(); };
-        Closing += (_, _) => { if (_picker is null && WindowState == WindowState.Normal) { (Settings.Current.Width, Settings.Current.Height) = (ActualWidth, ActualHeight); Settings.Current.Save(false); } };
+        Closing += (_, _) => { if (_picker is null && IsVisible && WindowState == WindowState.Normal) { (Settings.Current.Width, Settings.Current.Height) = (ActualWidth, ActualHeight); Settings.Current.Save(false); } };
         PreviewKeyDown += Keys;
         PreviewMouseDown += (_, e) => { if (e.ChangedButton == MouseButton.XButton1) _tab.Back(); if (e.ChangedButton == MouseButton.XButton2) _tab.Forward(); };
         Deactivated += (_, _) => HidePeek();
@@ -237,8 +232,7 @@ sealed class Browser : Window
         _spare = null;
         if (picker is not null) w.Become(picker); else (w.Width, w.Height) = (Settings.Current.Width, Settings.Current.Height);
         w._tab.Look();
-        (w._asGrid.IsChecked, w._asList.IsChecked) = (Settings.Current.Grid, !Settings.Current.Grid);
-        w._zoom.Visibility = Settings.Current.Grid ? Visibility.Visible : Visibility.Hidden;
+        w.ShowLook();
         _ = w._tab.Go(start, select, false);
         w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, w.FillSide); // os discos podem ter mudado
         return w;
@@ -288,8 +282,8 @@ sealed class Browser : Window
         if (again) Tab.ForgetAll();
         foreach (var b in All)
         {
-            (b._asGrid.IsChecked, b._asList.IsChecked, b._zoom.Value) = (s.Grid, !s.Grid, s.IconSize);
-            b._zoom.Visibility = s.Grid ? Visibility.Visible : Visibility.Hidden;
+            b._zoom.Value = s.IconSize;
+            b.ShowLook();
             foreach (var t in b._tabs) { t.Resort(); if (again) _ = t.Read(true); }
         }
     }
@@ -600,13 +594,20 @@ sealed class Browser : Window
     internal void ToggleForTrial(string title) => _side.Children.OfType<DockPanel>().First(d => d.Children.OfType<TextBlock>().Any(t => t.Text == title)).RaiseEvent(new MouseButtonEventArgs(Mouse.PrimaryDevice, 0, MouseButton.Left) { RoutedEvent = MouseLeftButtonUpEvent });
     // Para os testes: os mesmos eventos que o Windows manda durante um arrasto.
     static readonly System.Reflection.ConstructorInfo DragMaker = typeof(DragEventArgs).GetConstructors(System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)[0];
+    internal DragDropEffects PathDragForTrial(string[] paths, int part, bool drop, bool ctrl = false) => DragOnto(_path.Children.OfType<Border>().ElementAt(part), new(8, 8), paths, drop, ctrl).Effects;
+    internal string[] PathForTrial => [.. _path.Children.OfType<Border>().Select(b => ((TextBlock)b.Child).Text)];
+    internal void LookForTrial(ViewMode m) => SetLook(m);
+    internal string LookNow => $"{_tab.View.Mode}, regua {_zoom.Visibility}";
     internal (DragDropEffects Effects, int Slot) DragForTrial(string[] paths, int row, double part, bool drop)
     {
         var over = row < 0 ? _pinHead! : _pinRows[row];
-        var at = new Point(40, over.ActualHeight * part - over.RenderTransform.Value.OffsetY); // o mouse fica parado enquanto a linha desliza
+        return DragOnto(over, new(40, over.ActualHeight * part - over.RenderTransform.Value.OffsetY), paths, drop, false); // o mouse fica parado enquanto a linha desliza
+    }
+    (DragDropEffects Effects, int Slot) DragOnto(FrameworkElement over, Point at, string[] paths, bool drop, bool ctrl)
+    {
         DragEventArgs Raise(RoutedEvent first, RoutedEvent second)
         {
-            var e = (DragEventArgs)DragMaker.Invoke([ShellApi.Pack(paths, false), DragDropKeyStates.LeftMouseButton, DragDropEffects.All | DragDropEffects.Link, over, at]);
+            var e = (DragEventArgs)DragMaker.Invoke([ShellApi.Pack(paths, false), DragDropKeyStates.LeftMouseButton | (ctrl ? DragDropKeyStates.ControlKey : 0), DragDropEffects.All | DragDropEffects.Link, over, at]);
             e.RoutedEvent = first; over.RaiseEvent(e);
             if (!e.Handled) { e.RoutedEvent = second; over.RaiseEvent(e); }
             return e;
@@ -646,9 +647,9 @@ sealed class Browser : Window
         v.MenuAsked += e => OpenMenu(e);
         v.Zoomed += d =>
         {
-            // Diminuir alem do menor icone vira lista; aumentar na lista volta aos icones.
-            if (!v.Grid) { if (d > 0) { _zoom.Value = _zoom.Minimum; SetGrid(true); } }
-            else if (d < 0 && _zoom.Value <= _zoom.Minimum) SetGrid(false);
+            // Diminuir alem do menor icone vira detalhes; aumentar volta aos icones.
+            if (v.Mode != ViewMode.Icons) { if (d > 0) { _zoom.Value = _zoom.Minimum; SetLook(ViewMode.Icons); } else SetLook(ViewMode.Details); }
+            else if (d < 0 && _zoom.Value <= _zoom.Minimum) SetLook(ViewMode.Details);
             else _zoom.Value *= d > 0 ? 1.18 : 1 / 1.18;
         };
         v.DragAsked += () =>
@@ -787,8 +788,35 @@ sealed class Browser : Window
             b.MouseEnter += (_, _) => b.SetResourceReference(Border.BackgroundProperty, "HoverBrush");
             b.MouseLeave += (_, _) => b.Background = Brushes.Transparent;
             b.MouseLeftButtonDown += (_, e) => { if (!last) { Go(p); e.Handled = true; } };
+            b.AllowDrop = true;
+            b.DragOver += (_, e) =>
+            {
+                e.Effects = OntoPath(e, p);
+                if (e.Effects == DragDropEffects.None) { b.Background = Brushes.Transparent; t.ClearValue(TextBlock.ForegroundProperty); }
+                else { b.SetResourceReference(Border.BackgroundProperty, "Accent"); t.Foreground = Brushes.White; }
+                e.Handled = true;
+            };
+            b.DragLeave += (_, _) => { b.Background = Brushes.Transparent; t.ClearValue(TextBlock.ForegroundProperty); };
+            b.Drop += (_, e) =>
+            {
+                b.Background = Brushes.Transparent; t.ClearValue(TextBlock.ForegroundProperty);
+                e.Handled = true;
+                if ((e.Effects = OntoPath(e, p)) != DragDropEffects.None) Land(e.Data, p, e.Effects == DragDropEffects.Move);
+            };
             _path.Children.Add(b);
         }
+    }
+
+    /// <summary>Soltar em uma pasta do caminho. Nao vale onde os itens ja estao, nem dentro deles mesmos.</summary>
+    static DragDropEffects OntoPath(DragEventArgs e, string to)
+    {
+        if (to == Folder.Computer || Zips.Split(to) is not null) return DragDropEffects.None;
+        var way = FileView.Way(e, to);
+        if (way == DragDropEffects.None || e.Data.GetDataPresent(Zips.Format) || e.Data.GetData(DataFormats.FileDrop) is not string[] all) return way;
+        static string Bare(string? p) => (p ?? "").TrimEnd('\\') + "\\";
+        var at = Bare(to);
+        if (all.Any(f => at.StartsWith(Bare(f), StringComparison.OrdinalIgnoreCase))) return DragDropEffects.None;
+        return way == DragDropEffects.Move && all.All(f => Bare(Path.GetDirectoryName(f)).Equals(at, StringComparison.OrdinalIgnoreCase)) ? DragDropEffects.None : way;
     }
 
     void Count()
@@ -811,13 +839,45 @@ sealed class Browser : Window
         _bar.Visibility = v.Reach > 1 ? Visibility.Visible : Visibility.Collapsed;
     }
 
-    void SetGrid(bool on)
+    // ---- Visualizacao ----
+
+    internal static (ViewMode, string)[] Looks => [(ViewMode.Icons, Tr("Ícones")), (ViewMode.Details, Tr("Detalhes")), (ViewMode.Compact, Tr("Compacta")), (ViewMode.Tiles, Tr("Lado a lado")), (ViewMode.Content, Tr("Conteúdo"))];
+    static string FaceOf(ViewMode m) => m switch { ViewMode.Icons => "\uF0E2", ViewMode.Compact => "\uE71D", ViewMode.Tiles => "\uECA5", ViewMode.Content => "\uE8A1", _ => "\uE8FD" };
+
+    void SetLook(ViewMode mode)
     {
-        (_asGrid.IsChecked, _asList.IsChecked) = (on, !on);
-        Settings.Current.Grid = on;
+        if (Settings.Current.Mode == mode && _tab.View.Mode == mode) return;
+        Settings.Current.Mode = mode;
         Settings.Current.Save(false);
         foreach (var t in _tabs) t.Look();
-        _zoom.Visibility = on ? Visibility.Visible : Visibility.Hidden;
+        ShowLook();
+        SyncBar();
+    }
+
+    void ShowLook()
+    {
+        ((TextBlock)_look.Content).Text = FaceOf(Settings.Current.Mode);
+        _zoom.Visibility = Settings.Current.Mode == ViewMode.Icons ? Visibility.Visible : Visibility.Hidden;
+    }
+
+    MenuItem LookItems()
+    {
+        var (now, size) = (Settings.Current.Mode, Settings.Current.IconSize);
+        var m = new MenuItem { Header = Tr("Ver como"), Icon = Icon("apps", 16) };
+        (double Size, string Name)[] sizes = [(200, Tr("Ícones extragrandes")), (128, Tr("Ícones grandes")), (84, Tr("Ícones médios")), (48, Tr("Ícones pequenos"))];
+        var near = sizes.MinBy(x => Math.Abs(x.Size - size)).Size;
+        foreach (var (px, name) in sizes) m.Items.Add(Choice(name, now == ViewMode.Icons && near == px, () => { SetLook(ViewMode.Icons); _zoom.Value = px; Settings.Current.Save(false); }));
+        m.Items.Add(new Separator());
+        foreach (var (mode, name) in Looks.Skip(1)) { var i = Choice(name, now == mode, () => SetLook(mode)); i.InputGestureText = "Ctrl+" + ((int)mode + 1); m.Items.Add(i); }
+        return m;
+    }
+
+    void LookMenu()
+    {
+        var m = new ContextMenu { PlacementTarget = _look, Placement = PlacementMode.Bottom };
+        var from = LookItems();
+        foreach (var i in from.Items.Cast<object>().ToList()) { from.Items.Remove(i); m.Items.Add(i); }
+        m.IsOpen = true;
     }
 
     // ---- Acoes ----
@@ -901,7 +961,7 @@ sealed class Browser : Window
         var r = v.NameBox(v.FocusIndex);
         _renaming = e;
         _rename.Text = e.Name;
-        (_rename.Width, _rename.TextAlignment) = (Math.Min(r.Width, 420), v.Grid ? TextAlignment.Center : TextAlignment.Left);
+        (_rename.Width, _rename.TextAlignment) = (Math.Min(r.Width, 420), v.Mode == ViewMode.Icons ? TextAlignment.Center : TextAlignment.Left);
         Canvas.SetLeft(_rename, r.X);
         Canvas.SetTop(_rename, r.Y - 1);
         _rename.Visibility = Visibility.Visible;
@@ -1166,9 +1226,9 @@ sealed class Browser : Window
             Add(Tr("Nova pasta"), "winfolder", NewFolder, "Ctrl+Shift+N", real);
             Add(Tr("Colar"), "copy", Paste, "Ctrl+V", real);
             Line();
+            m.Items.Add(LookItems());
             m.Items.Add(SortItems());
             m.Items.Add(GroupItems());
-            Add(v.Grid ? Tr("Ver como lista") : Tr("Ver como ícones"), "apps", () => SetGrid(!v.Grid), v.Grid ? "Ctrl+2" : "Ctrl+1");
             Add(Settings.Current.ShowHidden ? Tr("Esconder arquivos ocultos") : Tr("Mostrar arquivos ocultos"), "hide", ToggleHidden, "Ctrl+H");
             Add(Tr("Atualizar"), "restart", () => _ = _tab.Read(true), "F5");
             Line();
@@ -1219,8 +1279,7 @@ sealed class Browser : Window
             (true, true, false, Key.N) => NewFolder,
             (true, false, false, Key.H) => ToggleHidden,
             (true, false, false, Key.OemComma) => SettingsWindow.Open,
-            (true, false, false, Key.D1) => () => SetGrid(true),
-            (true, false, false, Key.D2) => () => SetGrid(false),
+            (true, false, false, >= Key.D1 and <= Key.D5) => () => SetLook((ViewMode)(key - Key.D1)),
             (false, false, true, Key.Left) => _tab.Back,
             (false, false, true, Key.Right) => _tab.Forward,
             (false, false, true, Key.Up) => _tab.Up,

@@ -9,6 +9,15 @@ namespace MacFiles;
 /// <summary>Fotos e medidas para os testes, com as janelas fora da tela.</summary>
 static class Trials
 {
+    [System.Runtime.InteropServices.StructLayout(System.Runtime.InteropServices.LayoutKind.Sequential)] struct Region { public nint Base, Alloc; public uint First; public nint Size; public uint State, Protect, Type; }
+    [System.Runtime.InteropServices.DllImport("kernel32")] static extern unsafe nint VirtualQuery(nint at, Region* r, nint size);
+    /// <summary>Megabytes que o driver de video reservou neste processo.</summary>
+    static unsafe long OfVideo()
+    {
+        long sum = 0; nint at = 0; Region r;
+        while (VirtualQuery(at, &r, sizeof(Region)) != 0) { if (r.State == 0x1000 && (r.Protect & 0x400) != 0) sum += r.Size; at = r.Base + r.Size; if (at <= 0 || at > 0x7fffffff0000) break; }
+        return sum >> 20;
+    }
     static string _dir = "";
     public static void Say(string text) { try { File.AppendAllText(Path.Combine(_dir, "passos.txt"), text + "\n"); } catch (IOException) { } }
 
@@ -82,8 +91,8 @@ static class Trials
             switch (steps[i])
             {
                 case "tema": Settings.Current.Theme = Enum.Parse<ThemeChoice>(steps[++i]); Settings.Current.Save(); break;
-                case "grade": Settings.Current.Grid = true; break;
-                case "lista": Settings.Current.Grid = false; break;
+                case "grade": Settings.Current.Mode = ViewMode.Icons; break;
+                case "lista": Settings.Current.Mode = ViewMode.Details; break;
                 case "foto":
                 {
                     var (path, name) = (steps[++i], steps[++i]);
@@ -140,6 +149,86 @@ static class Trials
                     w.Close();
                     break;
                 }
+                case "visoes": // visoes <pasta> <nome>: cada visualizacao, com foto
+                {
+                    var (path, name) = (steps[++i], steps[++i]);
+                    var w = Open(path);
+                    await Quiet(700);
+                    foreach (var mode in Enum.GetValues<ViewMode>())
+                    {
+                        w.LookForTrial(mode);
+                        await Quiet(500);
+                        var v = w.Current.View;
+                        if (v.Items.Length > 1) v.Select(1);
+                        await Quiet();
+                        Photo(w, $"{name}-{mode}");
+                        Say($"{(v.HitsForTrial() == v.Items.Length && v.Mode == mode ? "ok    " : "FALHA ")}{name} {mode}: {v.HitsForTrial()} de {v.Items.Length} achados no lugar; {w.LookNow}; gravado {Settings.Current.Mode}");
+                    }
+                    w.Close();
+                    break;
+                }
+                case "caminho":
+                {
+                    var root = Path.Combine(_dir, "caminho");
+                    var deep = Directory.CreateDirectory(Path.Combine(root, "Alfa", "Beta")).FullName;
+                    string Put(string n) { var f = Path.Combine(deep, n); if (n.Contains('.')) File.WriteAllText(f, "x"); else Directory.CreateDirectory(f); return f; }
+                    void Check(string what, bool ok, string more = "") => Say((ok ? "ok    " : "FALHA ") + what + (more == "" ? "" : ": " + more));
+                    var (pasta, um, dois) = (Put("Mover"), Put("um.txt"), Put("dois.txt"));
+                    var w = Open(deep);
+                    await Quiet(900);
+                    var parts = w.PathForTrial;
+                    var last = parts.Length - 1;
+                    Check("o caminho aparece", parts[last] == "Beta" && parts[last - 1] == "Alfa", string.Join(" > ", parts));
+                    Check("na propria pasta, nada", w.PathDragForTrial([pasta], last, false) == DragDropEffects.None);
+                    Check("copia na propria pasta com Ctrl", w.PathDragForTrial([pasta], last, false, true) == DragDropEffects.Copy);
+                    Check("dentro dela mesma, nada", w.PathDragForTrial([Path.GetDirectoryName(deep)!], last, false) == DragDropEffects.None);
+                    Check("mesmo disco: move", w.PathDragForTrial([pasta], last - 1, false) == DragDropEffects.Move);
+                    await Quiet();
+                    Photo(w, "caminho-sobre");
+                    w.PathDragForTrial([pasta, um], last - 1, true);
+                    await Task.Delay(1500);
+                    Check("moveu a pasta e o arquivo", Directory.Exists(Path.Combine(root, "Alfa", "Mover")) && File.Exists(Path.Combine(root, "Alfa", "um.txt")) && !Directory.Exists(pasta) && !File.Exists(um));
+                    w.PathDragForTrial([dois], last - 2, true, true);
+                    await Task.Delay(1500);
+                    Check("com Ctrl, copiou", File.Exists(dois) && File.Exists(Path.Combine(root, "dois.txt")));
+                    Check("a lista acompanhou", w.Current.View.Items.Length == 1, w.Current.View.Items.Length + " item");
+                    w.Close();
+                    break;
+                }
+                case "tamanho": // a de reserva fecha por ultimo, como ao encerrar
+                {
+                    void Check(string what, bool ok, string more = "") => Say((ok ? "ok    " : "FALHA ") + what + (more == "" ? "" : ": " + more));
+                    var w = Open(_dir);
+                    (w.Width, w.Height) = (900, 600);
+                    await Quiet(500);
+                    w.Close();
+                    Browser.Prepare();
+                    Application.Current.Windows.OfType<Browser>().First(Browser.IsSpare).Close();
+                    Settings.Load(_dir);
+                    Check("fechar a de reserva nao muda o tamanho", (Settings.Current.Width, Settings.Current.Height) == (900, 600), $"{Settings.Current.Width} x {Settings.Current.Height}");
+                    (Settings.Current.Width, Settings.Current.Height) = (0, 0);
+                    Settings.Current.Save(false);
+                    Settings.Load(_dir);
+                    Check("o zero ja gravado volta ao normal", (Settings.Current.Width, Settings.Current.Height) == (1080, 680), $"{Settings.Current.Width} x {Settings.Current.Height}");
+                    break;
+                }
+                case "macbar":
+                {
+                    var found = MacBar.Find();
+                    Say($"{(found is null ? "FALHA " : "ok    ")}MacBar em {found?.Exe}, versao {found?.Version}; canal aberto: {MacBar.Here}");
+                    var w = new SettingsWindow { Left = -9000, Top = -9000, WindowStartupLocation = WindowStartupLocation.Manual, ShowActivated = false, ShowInTaskbar = false };
+                    w.Show();
+                    w.Show(3);
+                    foreach (var (folder, name) in new[] { (_dir, "macbar-errada"), (Path.GetDirectoryName(found?.Exe) ?? _dir, "macbar-certa") })
+                    {
+                        w.ChooseBar(folder);
+                        await Quiet(200);
+                        Photo(w, name);
+                        Say($"      escolher {name}: gravado '{Settings.Current.MacBarFolder}'");
+                    }
+                    w.Close();
+                    break;
+                }
                 case "clique": // o ponto de cada item da lateral responde como clique ou como barra de titulo?
                 {
                     var w = Open(Folder.Computer);
@@ -156,10 +245,10 @@ static class Trials
                     var v = w.Current.View;
                     void Turn(int d) { v.TurnForTrial(d); }
                     var n = 0;
-                    while (v.Grid && n < 40) { Turn(-1); n++; }
-                    Say($"roda para baixo: lista depois de {n}; lista: {!v.Grid}; icone {Settings.Current.IconSize}");
+                    while (v.Mode == ViewMode.Icons && n < 40) { Turn(-1); n++; }
+                    Say($"roda para baixo: lista depois de {n}; agora: {v.Mode}; icone {Settings.Current.IconSize}");
                     Turn(1);
-                    Say($"roda para cima: icones de novo: {v.Grid}, tamanho {v.IconSize}");
+                    Say($"roda para cima: de novo: {v.Mode}, tamanho {v.IconSize}");
                     w.Close();
                     break;
                 }
@@ -408,9 +497,9 @@ static class Trials
                     var w = Open(steps[++i]);
                     await Quiet(900);
                     var v = w.Current.View;
-                    foreach (var grid in new[] { true, false })
+                    foreach (var mode in Enum.GetValues<ViewMode>())
                     {
-                        v.Grid = Settings.Current.Grid = grid;
+                        v.Mode = Settings.Current.Mode = mode;
                         await Quiet();
                         Settings.Current.Descending ^= true;
                         var c = Stopwatch.StartNew();
@@ -418,7 +507,7 @@ static class Trials
                         var start = c.Elapsed.TotalMilliseconds;
                         var frames = new List<double>();
                         for (var k = 1; k <= 60; k++) { v.HoldForTrial(k / 61.0); c.Restart(); v.UpdateLayout(); frames.Add(c.Elapsed.TotalMilliseconds); }
-                        Say($"{(grid ? "icones" : "lista")}, {v.Items.Length} itens: ordenar e preparar {start:0.0} ms, {v.MotionForTrial}; quadro medio {frames.Average():0.00} ms, pior {frames.Max():0.00} ms");
+                        Say($"{mode}, {v.Items.Length} itens: ordenar e preparar {start:0.0} ms, {v.MotionForTrial}; quadro medio {frames.Average():0.00} ms, pior {frames.Max():0.00} ms");
                         v.HoldForTrial(-1);
                         await Task.Delay(400);
                     }
@@ -459,6 +548,138 @@ static class Trials
                     break;
                 }
                 case "operar": await Operate(); break;
+                case "memoria": // memoria <muitos> <fotos> <programa|placa>
+                {
+                    var (many, photos, how) = (steps[++i], steps[++i], steps[++i]);
+                    if (how == "programa") System.Windows.Media.RenderOptions.ProcessRenderMode = System.Windows.Interop.RenderMode.SoftwareOnly;
+                    async Task Note(string what, bool settle = true)
+                    {
+                        if (settle) await Quiet(500);
+                        using var me = Process.GetCurrentProcess();
+                        var (n, bytes) = Pictures.HeldForTrial();
+                        Say($"{what,-34} privada {me.PrivateMemorySize64 >> 20,4}  em uso {me.WorkingSet64 >> 20,4}  .NET {GC.GetGCMemoryInfo().TotalCommittedBytes >> 20,4} (vivo {GC.GetTotalMemory(false) >> 20,4})  imagens {n,4} = {bytes >> 20,4} MB");
+                    }
+                    await Note("app sem janela");
+                    var w = Open(Folder.Computer);
+                    await Note("janela em Este computador");
+                    var v = w.Current.View;
+                    v.IconSize = 69;
+                    async Task Roll() { for (double y = 0; y <= v.Reach; y += v.ActualHeight * 0.9) { v.ScrollTo(y); v.UpdateLayout(); await Task.Delay(8); if (Pictures.Pending > 60) await Quiet(20); } }
+                    await w.Current.Go(many); await Note("pasta de 10 mil");
+                    await Roll(); await Note("  rolada inteira");
+                    await w.Current.Go(photos); await Roll(); await Note("600 fotos, icone 69");
+                    v.IconSize = 160; await Quiet(); await Roll(); await Note("600 fotos, icone 160");
+                    v.IconSize = 256; await Quiet(); await Roll(); await Note("600 fotos, icone 256");
+                    await w.Current.Go(Folder.Computer); await Task.Delay(1000); await Note("de volta ao computador");
+                    w.Close(); w = null!; v = null!;
+                    Pictures.Drop(); Lean.Soon();
+                    await Task.Delay(15000);
+                    await Note("fechada, 15 s depois", false);
+                    break;
+                }
+                case "sobra": // sobra <pasta> <menu|janelas|usadas|nada>: o que fica depois de fechar
+                {
+                    var (folder, how) = (steps[++i], steps[++i]);
+                    void Note(string what)
+                    {
+                        using var me = Process.GetCurrentProcess();
+                        Say($"{how,-8} {what,-22} privada {me.PrivateMemorySize64 >> 20,4}  em uso {me.WorkingSet64 >> 20,4}  .NET {GC.GetGCMemoryInfo().TotalCommittedBytes >> 20,4} (vivo {GC.GetTotalMemory(false) >> 20,4})  threads {me.Threads.Count}  handles {me.HandleCount}  modulos {me.Modules.Count}  video {OfVideo()}");
+                    }
+                    var had = Process.GetCurrentProcess().Modules.Cast<ProcessModule>().Select(m => m.ModuleName).ToHashSet();
+                    var w = Open(folder); await Quiet(800); Note("janela");
+                    if (how == "menu")
+                        for (var k = 0; k < 6; k++)
+                        {
+                            var file = w.Current.View.Items[k].Path;
+                            var m = await ShellMenu.Ask([file], folder, false, new System.Windows.Interop.WindowInteropHelper(w).Handle, false);
+                            await Task.Delay(150); m?.Drop();
+                            if (k is 0 or 5) Note("menu " + (k + 1));
+                        }
+                    if (how is "rolar" or "zoom")
+                    {
+                        var v = w.Current.View;
+                        v.IconSize = how == "zoom" ? 200 : 69;
+                        for (var turn = 0; turn < 2; turn++) { for (double y = 0; y <= v.Reach; y += Math.Max(50, v.ActualHeight * 0.8)) { v.ScrollTo(y); v.UpdateLayout(); await Quiet(20); } Note("rolada " + (turn + 1)); }
+                        var (n, bytes) = Pictures.HeldForTrial(); Say($"  imagens {n} = {bytes >> 20} MB");
+                        v = null!;
+                    }
+                    if (how == "janelas")
+                        for (var k = 0; k < 12; k++) { var x = Open(folder); await Task.Delay(350); x.Close(); if (k is 0 or 5 or 11) Note("aberta e fechada " + (k + 1)); }
+                    if (how == "usadas")
+                        for (var k = 0; k < 12; k++) { Browser.Prepare(); await Task.Delay(150); var x = Browser.Take(folder); (x.Left, x.Top, x.ShowActivated) = (-9000, -9000, false); x.Show(); await Task.Delay(300); x.Close(); if (k is 0 or 5 or 11) Note("de reserva " + (k + 1)); }
+                    if (how is "fotos" or "video")
+                    {
+                        foreach (var e in w.Current.View.Items.Where(e => (e.Extension == ".mp4") == (how == "video")).Take(6).ToList())
+                        {
+                            var peek = new Peek(w) { ShowActivated = false }; peek.Show(e); await Task.Delay(1500); Note("espiando"); peek.Close();
+                        }
+                    }
+                    if (how == "busca") { w.Current.Find("dll"); await Task.Delay(6000); Note("busca, " + w.Current.View.Items.Length); await w.Current.Go(Folder.Computer); }
+                    if (how.StartsWith("real"))
+                    {
+                        Browser.Prepare(); await Task.Delay(300);
+                        (w.Width, w.Height) = (2300, 1300); var v = w.Current.View;
+                        foreach (var size in new[] { 69.0, 256, 120 }) { v.IconSize = size; for (var k = 0; k < 14; k++) { v.ScrollTo(v.Offset + 900, true); await Task.Delay(120); } Settings.Current.Descending ^= true; w.Current.Resort(); await Task.Delay(400); }
+                        v = null!; Note("usada");
+                    }
+                    if (how is "grande" or "tudo") { (w.Width, w.Height) = (2400, 1340); await Quiet(600); w.Current.View.ScrollTo(400, true); await Task.Delay(600); Note("janela grande"); }
+                    if (how is "tudo") { ShellMenu.Warm(0); await Task.Delay(2500); Note("com o menu"); }
+                    w.Close(); w = null!;
+                    Pictures.Drop(); Lean.Soon();
+                    if (how is "reserva" or "tudo") Browser.Prepare();
+                    await Task.Delay(15000);
+                    Note("fechada, 15 s");
+                    if (how.StartsWith("real"))
+                        for (var k = 0; k < 3; k++)
+                        {
+                            Browser.Prepare(); await Task.Delay(700);
+                            var c = Stopwatch.StartNew(); var drawn = new TaskCompletionSource();
+                            var x = Browser.Take(folder); (x.Left, x.Top, x.ShowActivated) = (-9000, -9000, false); x.ContentRendered += (_, _) => drawn.TrySetResult(); x.Show(); await drawn.Task;
+                            Note($"reaberta em {c.ElapsedMilliseconds} ms"); await Task.Delay(500); x.Close(); Browser.Prepare();
+                        }
+                    if (how is "grande") { var c = Stopwatch.StartNew(); w = Open(folder); await w.Dispatcher.InvokeAsync(() => { }, DispatcherPriority.ContextIdle); Note($"reaberta em {c.ElapsedMilliseconds} ms"); await Task.Delay(800); Note("  depois"); w.Close(); }
+                    if (how is "menu" or "rolar") Say("  carregou: " + string.Join(", ", Process.GetCurrentProcess().Modules.Cast<ProcessModule>().Where(m => !had.Contains(m.ModuleName) && !m.FileName.StartsWith(@"C:\WINDOWS\", StringComparison.OrdinalIgnoreCase) && !m.FileName.Contains("dotnet")).Select(m => $"{m.ModuleName} {m.ModuleMemorySize >> 20}MB")));
+                    break;
+                }
+                case "alvo": // obedece ao medidor externo: "ir|pasta", "abrir|pasta", "fechar", "fim"
+                {
+                    Browser.Prepare();
+                    var made = new List<Browser>();
+                    var over = new TaskCompletionSource();
+                    _ = Task.Run(async () =>
+                    {
+                        while (!over.Task.IsCompleted)
+                        {
+                            using var s = new System.IO.Pipes.NamedPipeServerStream("MacFiles.Medida", System.IO.Pipes.PipeDirection.In);
+                            s.WaitForConnection();
+                            var ask = Stopwatch.StartNew();
+                            var text = new StreamReader(s).ReadToEnd();
+                            var got = ask.ElapsedMilliseconds;
+                            await Application.Current.Dispatcher.InvokeAsync(() =>
+                            {
+                                var (what, path) = text.Split('|') is { Length: 2 } p ? (p[0], p[1]) : (text, "");
+                                if (what == "ir") made[^1].Go(path);
+                                else if (what == "abrir")
+                                {
+                                    var c = Stopwatch.StartNew();
+                                    var x = Browser.Take(path);
+                                    var taken = c.ElapsedMilliseconds;
+                                    (x.WindowStartupLocation, x.Left, x.Top, x.Width, x.Height, x.ShowActivated) = (WindowStartupLocation.Manual, -9000, -9000, 1280, 800, false);
+                                    x.ShowInTaskbar = false;
+                                    var sized = c.ElapsedMilliseconds;
+                                    made.Add(x); x.ContentRendered += (_, _) => Say($"  desenhada {c.ElapsedMilliseconds}"); x.Show();
+                                    Native.GetWindowRect(new System.Windows.Interop.WindowInteropHelper(x).Handle, out var at);
+                                    Say($"abrir: leu {got}, atendeu {ask.ElapsedMilliseconds - c.ElapsedMilliseconds}; pega {taken}, tamanho {sized}, mostra {c.ElapsedMilliseconds} ms, em {at.Left},{at.Top}");
+                                    x.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, Browser.Prepare);
+                                }
+                                else if (what == "fechar") { made[^1].Close(); made.RemoveAt(made.Count - 1); if (made.Count == 0) { Pictures.Drop(); Lean.Soon(); } }
+                                else if (what == "fim") over.TrySetResult();
+                            });
+                        }
+                    });
+                    await over.Task;
+                    break;
+                }
                 case "medir": await Measure(steps[++i]); break;
             }
     }
