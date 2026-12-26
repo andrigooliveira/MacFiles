@@ -1,0 +1,256 @@
+# Português | Galego
+Tamanho dos ícones | Tamaño das iconas
+Voltar | Atrás
+Avançar | Adiante
+Buscar | Buscar
+Visualização | Vista
+Ordenar e agrupar | Ordenar e agrupar
+Nova pasta | Novo cartafol
+Nova guia | Novo separador
+Ajustes | Configuración
+Favoritos | Favoritos
+Galeria | Galería
+Fixados | Fixado
+Arraste uma pasta para cá | Arrastra un cartafol aquí
+Recentes | Recentes
+Nuvem | Nube
+Locais | Localizacións
+Este computador | Este PC
+Extrair tudo | Extraer todo
+Abrir | Abrir
+Abrir em nova guia | Abrir nun novo separador
+Mostrar na pasta | Mostrar no cartafol
+Desafixar | Soltar
+Fixar na barra lateral | Fixar na barra lateral
+Mover para cima | Mover cara arriba
+Mover para baixo | Mover cara abaixo
+Fechar guia | Pechar separador
+Duplicar guia | Duplicar separador
+Fechar as outras guias | Pechar os outros separadores
+Nada encontrado | Non se atopou nada
+Pasta vazia | Este cartafol está baleiro
+1 item | 1 elemento
+{0} itens | {0} elementos
+{0} de {1} selecionados | {0} de {1} seleccionados
+procurando… | buscando…
+Ícones | Iconas
+Detalhes | Detalles
+Compacta | Compacta
+Lado a lado | Mosaicos
+Conteúdo | Contido
+Ver como | Ver como
+Ícones extragrandes | Iconas moi grandes
+Ícones grandes | Iconas grandes
+Ícones médios | Iconas medianas
+Ícones pequenos | Iconas pequenas
+Imagem colada | Imaxe pegada
+Texto colado | Texto pegado
+Extraindo {0}… | Extraendo {0}…
+Extrair para | Extraer en
+Extraindo… | Extraendo…
+Vazio | Baleiro
+Abrir com | Abrir con
+Ordenar por | Ordenar por
+Nome | Nome
+Data | Data
+Tipo | Tipo
+Tamanho | Tamaño
+Crescente | Ascendente
+Decrescente | Descendente
+Agrupar por | Agrupar por
+Nenhum | Ningún
+Agrupar esta pasta por | Agrupar este cartafol por
+Desafixar da barra lateral | Soltar da barra lateral
+Espiar | Vista previa
+Espaço | Espazo
+Abrir com… | Abrir con…
+Manter no Dock | Manter no Dock
+Recortar | Cortar
+Copiar | Copiar
+Copiar caminho | Copiar como ruta
+Duplicar | Duplicar
+Extrair para… | Extraer en…
+Extrair aqui | Extraer aquí
+Compactar | Comprimir
+Renomear | Cambiar nome
+Mover para a Lixeira | Mover á Papeleira de reciclaxe
+Propriedades | Propiedades
+Extrair tudo para… | Extraer todo en…
+Colar | Pegar
+Esconder arquivos ocultos | Non mostrar os ficheiros ocultos
+Mostrar arquivos ocultos | Mostrar os ficheiros ocultos
+Atualizar | Actualizar
+Manter esta pasta no Dock | Manter este cartafol no Dock
+Abrir no Terminal | Abrir na Terminal
+Abrir no Explorer do Windows | Abrir no Explorador de ficheiros
+Local | Localización
+Uso | Uso
+Modificado | Data de modificación
+Disco | Unidade
+Pasta | Cartafol de ficheiros
+Disco removível | Disco extraíble
+Disco local | Disco local
+Pastas | Cartafoles
+No futuro | No futuro
+Hoje | Hoxe
+Ontem | Onte
+Nesta semana | A principios desta semana
+Semana passada | A semana pasada
+Neste mês | A principios deste mes
+Mês passado | O mes pasado
+Neste ano | A principios deste ano
+Há mais tempo | Hai moito tempo
+Enormes, de 1 GB ou mais | Enormes, de 1 GB ou máis
+Muito grandes, de 128 MB a 1 GB | Moi grandes, de 128 MB a 1 GB
+Grandes, de 16 a 128 MB | Grandes, de 16 a 128 MB
+Médios, de 1 a 16 MB | Medianos, de 1 a 16 MB
+Pequenos, de 16 KB a 1 MB | Pequenos, de 16 KB a 1 MB
+Minúsculos, até 16 KB | Diminutos, ata 16 KB
+Vazios | Baleiros
+{0} de {1} usados | {0} de {1} en uso
+Hoje, {0} | Hoxe, {0}
+Ontem, {0} | Onte, {0}
+Salvar | Gardar
+Selecionar pasta | Seleccionar cartafol
+Cancelar | Cancelar
+Usar a janela do Windows desta vez | Usar a xanela de Windows esta vez
+{0} livres de {1} | {0} dispoñibles de {1}
+Ajustes do MacFiles | Configuración de MacFiles
+Geral | Xeral
+Barra lateral | Barra lateral
+No lugar do Explorer | En vez do Explorador
+Atalhos | Atallos
+Sobre | Acerca de
+Iniciar com o Windows | Iniciar con Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Queda listo en segundo plano para que os cartafoles se abran ao instante.
+Aparência | Aparencia
+Tema | Tema
+Automático | Auto
+Claro | Claro
+Escuro | Escuro
+Azul | Azul
+Roxo | Morado
+Rosa | Rosa
+Vermelho | Vermello
+Laranja | Laranxa
+Verde | Verde
+Grafite | Grafito
+Cor de destaque | Cor de realce
+Encerrar o MacFiles | Saír de MacFiles
+Encerrar | Saír
+Mostrar como | Mostrar como
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | En calquera cartafol, Ctrl e a roda do rato cambian o tamaño. Por debaixo da icona máis pequena, pásase a detalles.
+Ordem | Orde
+Sentido | Sentido
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Para agrupar un só cartafol, usa o botón de orde na parte superior da súa xanela.
+Animar os arquivos ao mover | Animar os ficheiros ao movelos
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Unha sección desactivada queda contraída: fai clic no seu nome para abrila. Recentes desaparece por completo.
+Pastas fixadas | Cartafoles fixados
+Nenhuma: use o botão direito em uma pasta para fixar | Ningún: fai clic co botón dereito nun cartafol para fixalo
+Abrir pastas e discos no MacFiles | Abrir cartafoles e unidades en MacFiles
+Trocar as janelas do Explorer | Substituír as xanelas do Explorador
+Trocar as janelas de Abrir e Salvar | Substituír as xanelas de Abrir e Gardar
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | A primeira opción cambia o rexistro do teu usuario e déixao como estaba cando a desactivas. A segunda encárgase de Win+E e dos programas que abren o Explorador. A Papeleira de reciclaxe e o Panel de control seguen abríndose nel.
+Programas que ficam com a janela do Windows | Programas que conservan a xanela de Windows
+Nomes, separados por vírgula | Nomes separados por comas
+Exemplo: photoshop, winword. | Exemplo: photoshop, winword.
+Fixar pastas e programas no Dock | Manter cartafoles e programas no Dock
+Conectado | Conectado
+Não encontrado | Non atopado
+Precisa da versão {0} | Require a versión {0}
+O MacBar está fechado | MacBar está pechado
+Não encontrada | Non atopado
+Escolher… | Escoller…
+Onde está o MacBar? | Onde está MacBar?
+Pasta do MacBar | Cartafol de MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | A versión {0} está instalada. Actualízaa desde a Configuración de MacBar e volve abrir esta páxina.
+Não há um MacBar.exe nessa pasta. | Non hai ningún MacBar.exe nese cartafol.
+Guias | Separadores
+Reabrir a última fechada | Volver abrir o último pechado
+Nova janela | Nova xanela
+Ver | Vista
+Espiar o arquivo | Vista previa do ficheiro
+Mudar o tamanho, até virar detalhes | Cambiar o tamaño, ata pasar a detalles
+roda do mouse | roda do rato
+Trocar a visualização | Cambiar a vista
+Ctrl+1 a Ctrl+5 | Ctrl+1 a Ctrl+5
+Digitar um caminho | Escribir unha ruta
+Arquivos | Ficheiros
+Versão | Versión
+Atualização | Actualizacións
+Atualizar sozinho | Actualizar automaticamente
+Há a versão {0} | A versión {0} está dispoñible
+Versão nova | Nova versión
+Procurar | Buscar
+Atualizar agora | Actualizar agora
+Baixando: {0}% | Descargando: {0}%
+Você já tem a última | Xa tes a última versión
+Sem conexão para procurar agora | Sen conexión para buscar agora
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Busca en GitHub cada seis horas e actualízase cando non hai ningunha xanela de MacFiles aberta.
+Pasta dos ajustes | Cartafol de configuración
+Este zip está danificado ou incompleto. | Este zip está danado ou incompleto.
+O Windows não deixa abrir esta pasta. | Windows non permite abrir este cartafol.
+Esta pasta não existe mais. | Este cartafol xa non existe.
+Não deu para abrir esta pasta. | Non se puido abrir este cartafol.
+A atualização publicada não tem a assinatura certa. | A actualización publicada non ten a sinatura correcta.
+O arquivo baixado não confere com o publicado. | O ficheiro descargado non coincide co publicado.
+O pacote veio incompleto. | O paquete está incompleto.
+O arquivo é grande demais. | O ficheiro é demasiado grande.
+Este item não está mais no zip. | Este elemento xa non está no zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Este zip ten contrasinal, e MacFiles aínda non abre ficheiros zip con contrasinal. Usa “Abrir con…” para escoller outro programa.
+Baixando o .NET da Microsoft… | Descargando .NET de Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | O .NET descargado non ten a sinatura de Microsoft, así que non se abriu. Téntao de novo.
+Instalando o .NET. O Windows vai pedir sua permissão… | Instalando .NET. Windows vaiche pedir permiso…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles precisa .NET 11 para abrirse, e a súa instalación cancelouse.
+Não deu para instalar o .NET 11 (código {0}). | Non se puido instalar .NET 11 (código {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Sen conexión para descargar .NET 11. Comproba a túa conexión a Internet e téntao de novo.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles require Windows 10 (2004) ou posterior.
+Fechando o MacFiles… | Pechando MacFiles…
+Copiando os arquivos… | Copiando os ficheiros…
+Criando os atalhos… | Creando os atallos…
+Pronto | Feito
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows non permite gardar neste cartafol. Volve atrás e escolle un cartafol teu.
+Este arquivo não traz o MacFiles dentro. | Este ficheiro non contén MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | O paquete está danado. Volve descargar o instalador.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles segue aberto. Usa “Saír” na súa Configuración e téntao de novo.
+O MacFiles não está mais nesta pasta. | MacFiles xa non está neste cartafol.
+Tirando os atalhos… | Quitando os atallos…
+Apagando os arquivos… | Eliminando os ficheiros…
+Levando seus ajustes para a Lixeira… | Movendo a túa configuración á Papeleira de reciclaxe…
+Instalador do MacFiles | Instalador de MacFiles
+Minimizar | Minimizar
+Fechar janela | Pechar xanela
+Explorador de arquivos para Windows | Explorador de ficheiros para Windows
+Desinstalar | Desinstalar
+Instalar | Instalar
+Idioma | Idioma
+Local de instalação | Localización da instalación
+Adicionar atalho na área de trabalho | Engadir un atallo no escritorio
+Apagar os arquivos de configuração | Eliminar os ficheiros de configuración
+Seus ajustes vão para a Lixeira | A túa configuración irá á Papeleira de reciclaxe
+Fechar | Pechar
+Versão {0} | Versión {0}
+Desinstalador do MacFiles | Desinstalador de MacFiles
+O MacFiles não está instalado | MacFiles non está instalado
+Desinstalar o MacFiles | Desinstalar MacFiles
+Como você quer instalar? | Como queres instalalo?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | A aplicación e os seus atallos quitaranse do PC. Os teus ficheiros quedan como están.
+Escolha a pasta e os atalhos. | Escolle o cartafol e os atallos.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles precisa .NET 11, que falta neste PC. Descargarase de Microsoft (ata 75 MB) e Windows pedirache permiso.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles substitúe as xanelas do Explorador e as de Abrir e Gardar. Podes desactivalo na súa Configuración.
+Desinstalando o MacFiles | Desinstalando MacFiles
+Instalando o MacFiles | Instalando MacFiles
+Atualizando o MacFiles | Actualizando MacFiles
+Preparando… | Preparando…
+Não deu certo | Algo saíu mal
+MacFiles desinstalado | MacFiles desinstalado
+Tudo pronto! | Todo listo!
+Valeu por ter usado. | Grazas por usalo.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles está instalado e xa se pode abrir.
+Abrir o MacFiles | Abrir MacFiles
+Onde instalar o MacFiles | Onde instalar MacFiles
+Escolher | Escoller
+Desenvolvido por | Desenvolvido por
+O idioma novo aparece quando o MacFiles reabrir. | O novo idioma aparecerá cando MacFiles se volva abrir.
+Reabrir agora | Volver abrir agora
+bytes KB MB GB TB | bytes KB MB GB TB

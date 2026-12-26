@@ -1,0 +1,256 @@
+# Português | Қазақ тілі
+Tamanho dos ícones | Белгішелер өлшемі
+Voltar | Артқа
+Avançar | Алға
+Buscar | Іздеу
+Visualização | Көрініс
+Ordenar e agrupar | Сұрыптау және топтау
+Nova pasta | Жаңа қалта
+Nova guia | Жаңа қойынды
+Ajustes | Параметрлер
+Favoritos | Таңдаулылар
+Galeria | Галерея
+Fixados | Бекітілгендер
+Arraste uma pasta para cá | Қалтаны осында сүйреңіз
+Recentes | Соңғылар
+Nuvem | Бұлт
+Locais | Орындар
+Este computador | Осы компьютер
+Extrair tudo | Барлығын шығару
+Abrir | Ашу
+Abrir em nova guia | Жаңа қойындыда ашу
+Mostrar na pasta | Қалтада көрсету
+Desafixar | Босату
+Fixar na barra lateral | Бүйірлік тақтаға бекіту
+Mover para cima | Жоғары жылжыту
+Mover para baixo | Төмен жылжыту
+Fechar guia | Қойындыны жабу
+Duplicar guia | Қойындыны қосарлау
+Fechar as outras guias | Басқа қойындыларды жабу
+Nada encontrado | Ештеңе табылмады
+Pasta vazia | Қалта бос
+1 item | 1 элемент
+{0} itens | {0} элемент
+{0} de {1} selecionados | Таңдалғаны: {0}/{1}
+procurando… | ізделуде…
+Ícones | Белгішелер
+Detalhes | Мәліметтер
+Compacta | Ықшам
+Lado a lado | Тақташалар
+Conteúdo | Мазмұн
+Ver como | Көрсету түрі
+Ícones extragrandes | Өте үлкен белгішелер
+Ícones grandes | Үлкен белгішелер
+Ícones médios | Орташа белгішелер
+Ícones pequenos | Кішкентай белгішелер
+Imagem colada | Қойылған сурет
+Texto colado | Қойылған мәтін
+Extraindo {0}… | Шығарылуда: {0}…
+Extrair para | Шығару орны
+Extraindo… | Шығарылуда…
+Vazio | Бос
+Abrir com | Басқаша ашу
+Ordenar por | Сұрыптау негізі
+Nome | Аты
+Data | Күні
+Tipo | Түрі
+Tamanho | Өлшемі
+Crescente | Өсу ретімен
+Decrescente | Кему ретімен
+Agrupar por | Топтау негізі
+Nenhum | Жоқ
+Agrupar esta pasta por | Осы қалтаны топтау негізі
+Desafixar da barra lateral | Бүйірлік тақтадан босату
+Espiar | Жылдам қарау
+Espaço | Бос орын
+Abrir com… | Басқаша ашу…
+Manter no Dock | Dock тақтасында қалдыру
+Recortar | Қиып алу
+Copiar | Көшіру
+Copiar caminho | Жол ретінде көшіру
+Duplicar | Қосарлау
+Extrair para… | Басқа орынға шығару…
+Extrair aqui | Осында шығару
+Compactar | Қысу
+Renomear | Атын өзгерту
+Mover para a Lixeira | Себетке жылжыту
+Propriedades | Сипаттар
+Extrair tudo para… | Барлығын басқа орынға шығару…
+Colar | Қою
+Esconder arquivos ocultos | Жасырын файлдарды жасыру
+Mostrar arquivos ocultos | Жасырын файлдарды көрсету
+Atualizar | Жаңарту
+Manter esta pasta no Dock | Осы қалтаны Dock тақтасында қалдыру
+Abrir no Terminal | Терминалда ашу
+Abrir no Explorer do Windows | Файл жетекшісінде ашу
+Local | Орналасуы
+Uso | Бос емес орын
+Modificado | Өзгертілген күні
+Disco | Диск
+Pasta | Қалта
+Disco removível | Алынбалы диск
+Disco local | Жергілікті диск
+Pastas | Қалталар
+No futuro | Болашақта
+Hoje | Бүгін
+Ontem | Кеше
+Nesta semana | Осы аптаның басында
+Semana passada | Өткен аптада
+Neste mês | Осы айдың басында
+Mês passado | Өткен айда
+Neste ano | Осы жылдың басында
+Há mais tempo | Баяғыда
+Enormes, de 1 GB ou mais | Алып, 1 ГБ және одан көп
+Muito grandes, de 128 MB a 1 GB | Өте үлкен, 128 МБ – 1 ГБ
+Grandes, de 16 a 128 MB | Үлкен, 16–128 МБ
+Médios, de 1 a 16 MB | Орташа, 1–16 МБ
+Pequenos, de 16 KB a 1 MB | Кішкентай, 16 КБ – 1 МБ
+Minúsculos, até 16 KB | Өте кішкентай, 16 КБ-қа дейін
+Vazios | Бос файлдар
+{0} de {1} usados | {1} ішінен {0} бос емес
+Hoje, {0} | Бүгін, {0}
+Ontem, {0} | Кеше, {0}
+Salvar | Сақтау
+Selecionar pasta | Қалтаны таңдау
+Cancelar | Бас тарту
+Usar a janela do Windows desta vez | Бұл жолы Windows терезесін пайдалану
+{0} livres de {1} | {1} ішінен {0} бос
+Ajustes do MacFiles | MacFiles параметрлері
+Geral | Жалпы
+Barra lateral | Бүйірлік тақта
+No lugar do Explorer | Жетекшінің орнына
+Atalhos | Пернелер тіркесімі
+Sobre | Бағдарлама туралы
+Iniciar com o Windows | Windows жүйесімен бірге іске қосу
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Қалталар бірден ашылуы үшін фондық режимде дайын тұрады.
+Aparência | Сыртқы көрініс
+Tema | Тақырып
+Automático | Авто
+Claro | Ашық
+Escuro | Күңгірт
+Azul | Көк
+Roxo | Күлгін
+Rosa | Қызғылт
+Vermelho | Қызыл
+Laranja | Қызғылт сары
+Verde | Жасыл
+Grafite | Графит
+Cor de destaque | Екпін түсі
+Encerrar o MacFiles | MacFiles жұмысын аяқтау
+Encerrar | Аяқтау
+Mostrar como | Көрсету түрі
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Кез келген қалтада Ctrl пернесін басып тұрып, тінтуір дөңгелегімен өлшемді өзгертуге болады. Ең кішкентай белгішеден кейін мәліметтер көрінісі ашылады.
+Ordem | Сұрыптау
+Sentido | Реті
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Тек бір қалтаны топтау үшін оның терезесінің жоғарғы жағындағы сұрыптау түймесін пайдаланыңыз.
+Animar os arquivos ao mover | Файлдардың жылжуын анимациялау
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Өшірілген бөлім жиылып тұрады: ашу үшін оның атын басыңыз. «Соңғылар» бөлімі мүлдем жоғалады.
+Pastas fixadas | Бекітілген қалталар
+Nenhuma: use o botão direito em uma pasta para fixar | Жоқ. Бекіту үшін қалтаны тінтуірдің оң жақ түймесімен басыңыз
+Abrir pastas e discos no MacFiles | Қалталар мен дискілерді MacFiles ішінде ашу
+Trocar as janelas do Explorer | Файл жетекшісінің терезелерін алмастыру
+Trocar as janelas de Abrir e Salvar | Ашу және сақтау терезелерін алмастыру
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Бірінші параметр пайдаланушы тізілімін өзгертеді, ал өшірілгенде бәрін бұрынғы қалпына келтіреді. Екіншісі Win+E пернелеріне және Файл жетекшісін шақыратын бағдарламаларға қатысты. Себет пен Басқару тақтасы бұрынғыша сонда ашылады.
+Programas que ficam com a janela do Windows | Windows терезесі қалатын бағдарламалар
+Nomes, separados por vírgula | Үтірмен бөлінген атаулар
+Exemplo: photoshop, winword. | Мысалы: photoshop, winword.
+Fixar pastas e programas no Dock | Қалталар мен бағдарламаларды Dock тақтасына бекіту
+Conectado | Қосылған
+Não encontrado | Табылмады
+Precisa da versão {0} | {0} нұсқасы қажет
+O MacBar está fechado | MacBar жабық
+Não encontrada | Табылмады
+Escolher… | Таңдау…
+Onde está o MacBar? | MacBar қайда орналасқан?
+Pasta do MacBar | MacBar қалтасы
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} нұсқасы орнатылған. MacBar бағдарламасын оның параметрлерінде жаңартып, осы бетті қайта ашыңыз.
+Não há um MacBar.exe nessa pasta. | Бұл қалтада MacBar.exe жоқ.
+Guias | Қойындылар
+Reabrir a última fechada | Соңғы жабылғанын қайта ашу
+Nova janela | Жаңа терезе
+Ver | Көрініс
+Espiar o arquivo | Файлды жылдам қарау
+Mudar o tamanho, até virar detalhes | Өлшемін мәліметтерге дейін өзгерту
+roda do mouse | тінтуір дөңгелегі
+Trocar a visualização | Көріністі өзгерту
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Жолды енгізу
+Arquivos | Файлдар
+Versão | Нұсқа
+Atualização | Жаңарту
+Atualizar sozinho | Автоматты түрде жаңарту
+Há a versão {0} | {0} нұсқасы қолжетімді
+Versão nova | Жаңа нұсқа
+Procurar | Тексеру
+Atualizar agora | Қазір жаңарту
+Baixando: {0}% | Жүктеп алынуда: {0}%
+Você já tem a última | Сізде ең соңғы нұсқа
+Sem conexão para procurar agora | Байланыс жоқ, тексеру мүмкін болмады
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | GitHub сайтын алты сағат сайын тексереді және MacFiles терезелері жабық кезде жаңартылады.
+Pasta dos ajustes | Параметрлер қалтасы
+Este zip está danificado ou incompleto. | Бұл ZIP файлы зақымдалған немесе толық емес.
+O Windows não deixa abrir esta pasta. | Windows бұл қалтаны ашуға рұқсат бермейді.
+Esta pasta não existe mais. | Бұл қалта енді жоқ.
+Não deu para abrir esta pasta. | Бұл қалтаны ашу мүмкін болмады.
+A atualização publicada não tem a assinatura certa. | Жарияланған жаңартудың қолтаңбасы дұрыс емес.
+O arquivo baixado não confere com o publicado. | Жүктеп алынған файл жарияланған файлға сәйкес келмейді.
+O pacote veio incompleto. | Бума толық емес.
+O arquivo é grande demais. | Файл тым үлкен.
+Este item não está mais no zip. | Бұл элемент ZIP файлында енді жоқ.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Бұл ZIP файлы құпия сөзбен қорғалған, ал MacFiles ондай файлдарды әзірге ашпайды. «Басқаша ашу…» арқылы басқа бағдарламаны таңдаңыз.
+Baixando o .NET da Microsoft… | .NET Microsoft сайтынан жүктеп алынуда…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Жүктеп алынған .NET файлында Microsoft қолтаңбасы жоқ, сондықтан ол ашылмады. Әрекетті қайталаңыз.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET орнатылуда. Windows рұқсатыңызды сұрайды…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ашылуы үшін .NET 11 қажет, бірақ оны орнатудан бас тартылды.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 орнату мүмкін болмады (код: {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 жүктеп алу үшін байланыс жоқ. Интернетті тексеріп, әрекетті қайталаңыз.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles үшін Windows 10 (2004) немесе одан жаңа нұсқа қажет.
+Fechando o MacFiles… | MacFiles жабылуда…
+Copiando os arquivos… | Файлдар көшірілуде…
+Criando os atalhos… | Таңбашалар жасалуда…
+Pronto | Дайын
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows бұл қалтаға жазуға рұқсат бермейді. Артқа қайтып, өз қалтаңызды таңдаңыз.
+Este arquivo não traz o MacFiles dentro. | Бұл файлда MacFiles жоқ.
+O pacote está estragado. Baixe o instalador de novo. | Бума зақымдалған. Орнатқышты қайта жүктеп алыңыз.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles әлі ашық. Оның параметрлерінде жұмысын аяқтап, әрекетті қайталаңыз.
+O MacFiles não está mais nesta pasta. | MacFiles бұл қалтада енді жоқ.
+Tirando os atalhos… | Таңбашалар жойылуда…
+Apagando os arquivos… | Файлдар жойылуда…
+Levando seus ajustes para a Lixeira… | Параметрлер себетке жылжытылуда…
+Instalador do MacFiles | MacFiles орнатқышы
+Minimizar | Қайыру
+Fechar janela | Терезені жабу
+Explorador de arquivos para Windows | Windows жүйесіне арналған файл менеджері
+Desinstalar | Жою
+Instalar | Орнату
+Idioma | Тіл
+Local de instalação | Орнату орны
+Adicionar atalho na área de trabalho | Жұмыс үстеліне таңбаша қосу
+Apagar os arquivos de configuração | Параметр файлдарын жою
+Seus ajustes vão para a Lixeira | Параметрлер себетке жылжытылады
+Fechar | Жабу
+Versão {0} | Нұсқа: {0}
+Desinstalador do MacFiles | MacFiles жойғышы
+O MacFiles não está instalado | MacFiles орнатылмаған
+Desinstalar o MacFiles | MacFiles жою
+Como você quer instalar? | Қалай орнатқыңыз келеді?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Қолданба мен оның таңбашалары компьютерден жойылады. Файлдарыңыз сол күйінде қалады.
+Escolha a pasta e os atalhos. | Қалта мен таңбашаларды таңдаңыз.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles үшін .NET 11 қажет, ол бұл компьютерде жоқ. Ол Microsoft сайтынан жүктеп алынады (75 МБ-қа дейін), содан кейін Windows рұқсатыңызды сұрайды.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles Файл жетекшісінің терезелерін, сондай-ақ ашу және сақтау терезелерін алмастырады. Мұны оның параметрлерінде өшіруге болады.
+Desinstalando o MacFiles | MacFiles жойылуда
+Instalando o MacFiles | MacFiles орнатылуда
+Atualizando o MacFiles | MacFiles жаңартылуда
+Preparando… | Дайындалуда…
+Não deu certo | Сәтсіз аяқталды
+MacFiles desinstalado | MacFiles жойылды
+Tudo pronto! | Бәрі дайын!
+Valeu por ter usado. | Пайдаланғаныңызға рақмет.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles орнатылды, оны қазір ашуға болады.
+Abrir o MacFiles | MacFiles ашу
+Onde instalar o MacFiles | MacFiles қайда орнатылады
+Escolher | Таңдау
+Desenvolvido por | Әзірлеуші:
+O idioma novo aparece quando o MacFiles reabrir. | Жаңа тіл MacFiles қайта ашылғанда көрінеді.
+Reabrir agora | Қазір қайта ашу
+bytes KB MB GB TB | байт КБ МБ ГБ ТБ

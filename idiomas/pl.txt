@@ -1,0 +1,256 @@
+# Português | Polski
+Tamanho dos ícones | Rozmiar ikon
+Voltar | Wstecz
+Avançar | Dalej
+Buscar | Szukaj
+Visualização | Widok
+Ordenar e agrupar | Sortowanie i grupowanie
+Nova pasta | Nowy folder
+Nova guia | Nowa karta
+Ajustes | Ustawienia
+Favoritos | Ulubione
+Galeria | Galeria
+Fixados | Przypięte
+Arraste uma pasta para cá | Przeciągnij folder tutaj
+Recentes | Ostatnie
+Nuvem | Chmura
+Locais | Miejsca
+Este computador | Ten komputer
+Extrair tudo | Wyodrębnij wszystkie
+Abrir | Otwórz
+Abrir em nova guia | Otwórz w nowej karcie
+Mostrar na pasta | Pokaż w folderze
+Desafixar | Odepnij
+Fixar na barra lateral | Przypnij do paska bocznego
+Mover para cima | Przenieś w górę
+Mover para baixo | Przenieś w dół
+Fechar guia | Zamknij kartę
+Duplicar guia | Duplikuj kartę
+Fechar as outras guias | Zamknij inne karty
+Nada encontrado | Nic nie znaleziono
+Pasta vazia | Folder jest pusty
+1 item | 1 element
+{0} itens | Elementy: {0}
+{0} de {1} selecionados | Zaznaczono: {0} z {1}
+procurando… | wyszukiwanie…
+Ícones | Ikony
+Detalhes | Szczegóły
+Compacta | Kompaktowo
+Lado a lado | Kafelki
+Conteúdo | Zawartość
+Ver como | Pokaż jako
+Ícones extragrandes | Bardzo duże ikony
+Ícones grandes | Duże ikony
+Ícones médios | Średnie ikony
+Ícones pequenos | Małe ikony
+Imagem colada | Wklejony obraz
+Texto colado | Wklejony tekst
+Extraindo {0}… | Wyodrębnianie: {0}…
+Extrair para | Wyodrębnij do
+Extraindo… | Wyodrębnianie…
+Vazio | Pusto
+Abrir com | Otwórz za pomocą
+Ordenar por | Sortuj według
+Nome | Nazwa
+Data | Data
+Tipo | Typ
+Tamanho | Rozmiar
+Crescente | Rosnąco
+Decrescente | Malejąco
+Agrupar por | Grupuj według
+Nenhum | Brak
+Agrupar esta pasta por | Grupuj ten folder według
+Desafixar da barra lateral | Odepnij od paska bocznego
+Espiar | Szybki przegląd
+Espaço | Spacja
+Abrir com… | Otwórz za pomocą…
+Manter no Dock | Zatrzymaj w Docku
+Recortar | Wytnij
+Copiar | Kopiuj
+Copiar caminho | Kopiuj jako ścieżkę
+Duplicar | Duplikuj
+Extrair para… | Wyodrębnij do…
+Extrair aqui | Wyodrębnij tutaj
+Compactar | Kompresuj
+Renomear | Zmień nazwę
+Mover para a Lixeira | Przenieś do Kosza
+Propriedades | Właściwości
+Extrair tudo para… | Wyodrębnij wszystkie do…
+Colar | Wklej
+Esconder arquivos ocultos | Ukryj ukryte pliki
+Mostrar arquivos ocultos | Pokaż ukryte pliki
+Atualizar | Odśwież
+Manter esta pasta no Dock | Zatrzymaj ten folder w Docku
+Abrir no Terminal | Otwórz w Terminalu
+Abrir no Explorer do Windows | Otwórz w Eksploratorze Windows
+Local | Lokalizacja
+Uso | Zajęte
+Modificado | Data modyfikacji
+Disco | Dysk
+Pasta | Folder
+Disco removível | Dysk wymienny
+Disco local | Dysk lokalny
+Pastas | Foldery
+No futuro | W przyszłości
+Hoje | Dzisiaj
+Ontem | Wczoraj
+Nesta semana | Wcześniej w tym tygodniu
+Semana passada | W zeszłym tygodniu
+Neste mês | Wcześniej w tym miesiącu
+Mês passado | W zeszłym miesiącu
+Neste ano | Wcześniej w tym roku
+Há mais tempo | Dawno temu
+Enormes, de 1 GB ou mais | Gigantyczne, od 1 GB
+Muito grandes, de 128 MB a 1 GB | Ogromne, od 128 MB do 1 GB
+Grandes, de 16 a 128 MB | Duże, od 16 do 128 MB
+Médios, de 1 a 16 MB | Średnie, od 1 do 16 MB
+Pequenos, de 16 KB a 1 MB | Małe, od 16 KB do 1 MB
+Minúsculos, até 16 KB | Malutkie, do 16 KB
+Vazios | Puste
+{0} de {1} usados | Zajęte {0} z {1}
+Hoje, {0} | Dzisiaj, {0}
+Ontem, {0} | Wczoraj, {0}
+Salvar | Zapisz
+Selecionar pasta | Wybierz folder
+Cancelar | Anuluj
+Usar a janela do Windows desta vez | Tym razem użyj okna systemu Windows
+{0} livres de {1} | {0} wolnych z {1}
+Ajustes do MacFiles | Ustawienia MacFiles
+Geral | Ogólne
+Barra lateral | Pasek boczny
+No lugar do Explorer | Zamiast Eksploratora
+Atalhos | Skróty klawiszowe
+Sobre | Informacje
+Iniciar com o Windows | Uruchamiaj z systemem Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Działa w tle, dzięki czemu foldery otwierają się od razu.
+Aparência | Wygląd
+Tema | Motyw
+Automático | Auto
+Claro | Jasny
+Escuro | Ciemny
+Azul | Niebieski
+Roxo | Fioletowy
+Rosa | Różowy
+Vermelho | Czerwony
+Laranja | Pomarańczowy
+Verde | Zielony
+Grafite | Grafitowy
+Cor de destaque | Kolor akcentu
+Encerrar o MacFiles | Zakończ MacFiles
+Encerrar | Zakończ
+Mostrar como | Pokaż jako
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | W każdym folderze rozmiar zmienisz kółkiem myszy z wciśniętym klawiszem Ctrl. Poniżej najmniejszych ikon włącza się widok szczegółów.
+Ordem | Sortowanie
+Sentido | Kolejność
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Aby pogrupować tylko jeden folder, użyj przycisku sortowania u góry jego okna.
+Animar os arquivos ao mover | Animuj przenoszenie plików
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Wyłączona sekcja pozostaje zwinięta: kliknij jej nazwę, aby ją otworzyć. Sekcja „Ostatnie” znika całkowicie.
+Pastas fixadas | Przypięte foldery
+Nenhuma: use o botão direito em uma pasta para fixar | Brak. Aby przypiąć folder, kliknij go prawym przyciskiem myszy
+Abrir pastas e discos no MacFiles | Otwieraj foldery i dyski w MacFiles
+Trocar as janelas do Explorer | Zastępuj okna Eksploratora
+Trocar as janelas de Abrir e Salvar | Zastępuj okna otwierania i zapisywania
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Pierwsza opcja zmienia rejestr Twojego konta, a po wyłączeniu przywraca poprzedni stan. Druga obsługuje Win+E i programy, które wywołują Eksploratora. Kosz i Panel sterowania nadal otwierają się w Eksploratorze.
+Programas que ficam com a janela do Windows | Programy, które zachowują okno systemu Windows
+Nomes, separados por vírgula | Nazwy rozdzielone przecinkami
+Exemplo: photoshop, winword. | Przykład: photoshop, winword.
+Fixar pastas e programas no Dock | Przypinaj foldery i programy do Docka
+Conectado | Połączono
+Não encontrado | Nie znaleziono
+Precisa da versão {0} | Wymagana wersja {0}
+O MacBar está fechado | MacBar nie jest uruchomiony
+Não encontrada | Nie znaleziono
+Escolher… | Wybierz…
+Onde está o MacBar? | Gdzie jest MacBar?
+Pasta do MacBar | Folder MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Zainstalowana jest wersja {0}. Zaktualizuj MacBar w jego Ustawieniach i otwórz tę stronę ponownie.
+Não há um MacBar.exe nessa pasta. | W tym folderze nie ma pliku MacBar.exe.
+Guias | Karty
+Reabrir a última fechada | Otwórz ponownie ostatnio zamkniętą
+Nova janela | Nowe okno
+Ver | Widok
+Espiar o arquivo | Szybki przegląd pliku
+Mudar o tamanho, até virar detalhes | Zmień rozmiar, aż do widoku szczegółów
+roda do mouse | kółko myszy
+Trocar a visualização | Zmień widok
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Wpisz ścieżkę
+Arquivos | Pliki
+Versão | Wersja
+Atualização | Aktualizacja
+Atualizar sozinho | Aktualizuj automatycznie
+Há a versão {0} | Dostępna jest wersja {0}
+Versão nova | Nowa wersja
+Procurar | Sprawdź
+Atualizar agora | Aktualizuj
+Baixando: {0}% | Pobieranie: {0}%
+Você já tem a última | Masz najnowszą wersję
+Sem conexão para procurar agora | Brak połączenia, nie można sprawdzić
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Sprawdza GitHub co sześć godzin i aktualizuje się, gdy żadne okno MacFiles nie jest otwarte.
+Pasta dos ajustes | Folder ustawień
+Este zip está danificado ou incompleto. | Ten plik ZIP jest uszkodzony lub niekompletny.
+O Windows não deixa abrir esta pasta. | System Windows nie pozwala otworzyć tego folderu.
+Esta pasta não existe mais. | Ten folder już nie istnieje.
+Não deu para abrir esta pasta. | Nie udało się otworzyć tego folderu.
+A atualização publicada não tem a assinatura certa. | Opublikowana aktualizacja nie ma prawidłowego podpisu.
+O arquivo baixado não confere com o publicado. | Pobrany plik różni się od opublikowanego.
+O pacote veio incompleto. | Pakiet jest niekompletny.
+O arquivo é grande demais. | Plik jest za duży.
+Este item não está mais no zip. | Tego elementu nie ma już w pliku ZIP.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Ten plik ZIP jest chroniony hasłem, a MacFiles jeszcze nie otwiera takich plików. Użyj polecenia „Otwórz za pomocą…”, aby wybrać inny program.
+Baixando o .NET da Microsoft… | Pobieranie platformy .NET od firmy Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Pobrany plik .NET nie ma podpisu firmy Microsoft, więc nie został uruchomiony. Spróbuj ponownie.
+Instalando o .NET. O Windows vai pedir sua permissão… | Instalowanie platformy .NET. System Windows poprosi o zgodę…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles wymaga platformy .NET 11, ale jej instalacja została anulowana.
+Não deu para instalar o .NET 11 (código {0}). | Nie udało się zainstalować platformy .NET 11 (kod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Brak połączenia, aby pobrać platformę .NET 11. Sprawdź internet i spróbuj ponownie.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles wymaga systemu Windows 10 (2004) lub nowszego.
+Fechando o MacFiles… | Zamykanie MacFiles…
+Copiando os arquivos… | Kopiowanie plików…
+Criando os atalhos… | Tworzenie skrótów…
+Pronto | Gotowe
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | System Windows nie pozwala zapisywać w tym folderze. Wróć i wybierz własny folder.
+Este arquivo não traz o MacFiles dentro. | Ten plik nie zawiera MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Pakiet jest uszkodzony. Pobierz instalator ponownie.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles jest nadal otwarty. Zakończ go w jego Ustawieniach i spróbuj ponownie.
+O MacFiles não está mais nesta pasta. | MacFiles nie ma już w tym folderze.
+Tirando os atalhos… | Usuwanie skrótów…
+Apagando os arquivos… | Usuwanie plików…
+Levando seus ajustes para a Lixeira… | Przenoszenie ustawień do Kosza…
+Instalador do MacFiles | Instalator MacFiles
+Minimizar | Minimalizuj
+Fechar janela | Zamknij okno
+Explorador de arquivos para Windows | Menedżer plików dla systemu Windows
+Desinstalar | Odinstaluj
+Instalar | Zainstaluj
+Idioma | Język
+Local de instalação | Lokalizacja instalacji
+Adicionar atalho na área de trabalho | Dodaj skrót na pulpicie
+Apagar os arquivos de configuração | Usuń pliki ustawień
+Seus ajustes vão para a Lixeira | Ustawienia trafią do Kosza
+Fechar | Zamknij
+Versão {0} | Wersja {0}
+Desinstalador do MacFiles | Dezinstalator MacFiles
+O MacFiles não está instalado | MacFiles nie jest zainstalowany
+Desinstalar o MacFiles | Odinstaluj MacFiles
+Como você quer instalar? | Jak chcesz zainstalować?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikacja i jej skróty znikną z komputera. Twoje pliki pozostaną bez zmian.
+Escolha a pasta e os atalhos. | Wybierz folder i skróty.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles wymaga platformy .NET 11, której brakuje na tym komputerze. Zostanie ona pobrana od firmy Microsoft (do 75 MB), a system Windows poprosi o zgodę.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles zastępuje okna Eksploratora oraz okna otwierania i zapisywania. Możesz to wyłączyć w jego Ustawieniach.
+Desinstalando o MacFiles | Odinstalowywanie MacFiles
+Instalando o MacFiles | Instalowanie MacFiles
+Atualizando o MacFiles | Aktualizowanie MacFiles
+Preparando… | Przygotowywanie…
+Não deu certo | Nie udało się
+MacFiles desinstalado | Odinstalowano MacFiles
+Tudo pronto! | Wszystko gotowe!
+Valeu por ter usado. | Dzięki za korzystanie.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles jest zainstalowany i można go już otworzyć.
+Abrir o MacFiles | Otwórz MacFiles
+Onde instalar o MacFiles | Gdzie zainstalować MacFiles
+Escolher | Wybierz
+Desenvolvido por | Twórca:
+O idioma novo aparece quando o MacFiles reabrir. | Nowy język pojawi się po ponownym uruchomieniu MacFiles.
+Reabrir agora | Uruchom ponownie
+bytes KB MB GB TB | bytes KB MB GB TB

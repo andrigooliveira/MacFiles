@@ -1,0 +1,256 @@
+# Português | 한국어
+Tamanho dos ícones | 아이콘 크기
+Voltar | 뒤로
+Avançar | 앞으로
+Buscar | 검색
+Visualização | 보기
+Ordenar e agrupar | 정렬 및 분류
+Nova pasta | 새 폴더
+Nova guia | 새 탭
+Ajustes | 설정
+Favoritos | 즐겨찾기
+Galeria | 갤러리
+Fixados | 고정됨
+Arraste uma pasta para cá | 여기로 폴더를 끌어오세요
+Recentes | 최근 항목
+Nuvem | 클라우드
+Locais | 위치
+Este computador | 내 PC
+Extrair tudo | 압축 풀기
+Abrir | 열기
+Abrir em nova guia | 새 탭에서 열기
+Mostrar na pasta | 폴더에서 보기
+Desafixar | 고정 해제
+Fixar na barra lateral | 사이드바에 고정
+Mover para cima | 위로 이동
+Mover para baixo | 아래로 이동
+Fechar guia | 탭 닫기
+Duplicar guia | 탭 복제
+Fechar as outras guias | 다른 탭 닫기
+Nada encontrado | 검색 결과 없음
+Pasta vazia | 빈 폴더
+1 item | 1개 항목
+{0} itens | {0}개 항목
+{0} de {1} selecionados | {1}개 중 {0}개 선택됨
+procurando… | 검색 중…
+Ícones | 아이콘
+Detalhes | 자세히
+Compacta | 간단히
+Lado a lado | 나란히 보기
+Conteúdo | 내용
+Ver como | 보기 방식
+Ícones extragrandes | 아주 큰 아이콘
+Ícones grandes | 큰 아이콘
+Ícones médios | 보통 아이콘
+Ícones pequenos | 작은 아이콘
+Imagem colada | 붙여넣은 이미지
+Texto colado | 붙여넣은 텍스트
+Extraindo {0}… | {0} 압축 푸는 중…
+Extrair para | 압축 풀 위치
+Extraindo… | 압축 푸는 중…
+Vazio | 비어 있음
+Abrir com | 연결 프로그램
+Ordenar por | 정렬 기준
+Nome | 이름
+Data | 날짜
+Tipo | 유형
+Tamanho | 크기
+Crescente | 오름차순
+Decrescente | 내림차순
+Agrupar por | 분류 방법
+Nenhum | 없음
+Agrupar esta pasta por | 이 폴더의 분류 방법
+Desafixar da barra lateral | 사이드바에서 고정 해제
+Espiar | 미리 보기
+Espaço | 스페이스바
+Abrir com… | 연결 프로그램…
+Manter no Dock | Dock에 유지
+Recortar | 잘라내기
+Copiar | 복사
+Copiar caminho | 경로 복사
+Duplicar | 복제
+Extrair para… | 다른 위치에 압축 풀기…
+Extrair aqui | 여기에 압축 풀기
+Compactar | 압축
+Renomear | 이름 바꾸기
+Mover para a Lixeira | 휴지통으로 이동
+Propriedades | 속성
+Extrair tudo para… | 압축 풀기…
+Colar | 붙여넣기
+Esconder arquivos ocultos | 숨김 파일 숨기기
+Mostrar arquivos ocultos | 숨김 파일 표시
+Atualizar | 새로 고침
+Manter esta pasta no Dock | 이 폴더를 Dock에 유지
+Abrir no Terminal | 터미널에서 열기
+Abrir no Explorer do Windows | 파일 탐색기에서 열기
+Local | 위치
+Uso | 사용량
+Modificado | 수정한 날짜
+Disco | 드라이브
+Pasta | 파일 폴더
+Disco removível | 이동식 디스크
+Disco local | 로컬 디스크
+Pastas | 폴더
+No futuro | 미래 날짜
+Hoje | 오늘
+Ontem | 어제
+Nesta semana | 이번 주 초
+Semana passada | 지난 주
+Neste mês | 이번 달 초
+Mês passado | 지난 달
+Neste ano | 올해 초
+Há mais tempo | 오래 전
+Enormes, de 1 GB ou mais | 굉장히 큼(1GB 이상)
+Muito grandes, de 128 MB a 1 GB | 매우 큼(128MB~1GB)
+Grandes, de 16 a 128 MB | 큼(16~128MB)
+Médios, de 1 a 16 MB | 보통(1~16MB)
+Pequenos, de 16 KB a 1 MB | 작음(16KB~1MB)
+Minúsculos, até 16 KB | 아주 작음(16KB 이하)
+Vazios | 비어 있음(0KB)
+{0} de {1} usados | {1} 중 {0} 사용
+Hoje, {0} | 오늘 {0}
+Ontem, {0} | 어제 {0}
+Salvar | 저장
+Selecionar pasta | 폴더 선택
+Cancelar | 취소
+Usar a janela do Windows desta vez | 이번에는 Windows 창 사용
+{0} livres de {1} | {1} 중 {0} 사용 가능
+Ajustes do MacFiles | MacFiles 설정
+Geral | 일반
+Barra lateral | 사이드바
+No lugar do Explorer | 파일 탐색기 대체
+Atalhos | 단축키
+Sobre | 정보
+Iniciar com o Windows | Windows 시작 시 실행
+Fica pronto em segundo plano, para as pastas abrirem na hora. | 백그라운드에서 대기하다가 폴더를 바로 엽니다.
+Aparência | 모양
+Tema | 테마
+Automático | 자동
+Claro | 밝게
+Escuro | 어둡게
+Azul | 파랑
+Roxo | 보라
+Rosa | 분홍
+Vermelho | 빨강
+Laranja | 주황
+Verde | 초록
+Grafite | 그래파이트
+Cor de destaque | 강조 색
+Encerrar o MacFiles | MacFiles 종료
+Encerrar | 종료
+Mostrar como | 보기 방식
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | 어느 폴더에서나 Ctrl 키를 누른 채 마우스 휠을 돌리면 크기가 바뀝니다. 가장 작은 아이콘보다 더 줄이면 자세히 보기로 바뀝니다.
+Ordem | 정렬
+Sentido | 정렬 순서
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | 한 폴더만 분류하려면 해당 창 위쪽의 정렬 단추를 사용하세요.
+Animar os arquivos ao mover | 파일을 옮길 때 애니메이션 표시
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | 끈 섹션은 접힌 상태로 표시되며, 이름을 클릭하면 펼쳐집니다. ‘최근 항목’은 완전히 사라집니다.
+Pastas fixadas | 고정된 폴더
+Nenhuma: use o botão direito em uma pasta para fixar | 없음. 폴더를 마우스 오른쪽 단추로 클릭해 고정하세요
+Abrir pastas e discos no MacFiles | 폴더와 드라이브를 MacFiles로 열기
+Trocar as janelas do Explorer | 파일 탐색기 창 대체
+Trocar as janelas de Abrir e Salvar | 열기 및 저장 창 대체
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | 첫 번째 옵션은 현재 사용자의 레지스트리를 변경하며, 끄면 원래대로 돌아갑니다. 두 번째 옵션은 Win+E와 파일 탐색기를 호출하는 앱에 적용됩니다. 휴지통과 제어판은 계속 파일 탐색기에서 열립니다.
+Programas que ficam com a janela do Windows | Windows 창을 그대로 쓸 앱
+Nomes, separados por vírgula | 쉼표로 구분한 이름
+Exemplo: photoshop, winword. | 예: photoshop, winword
+Fixar pastas e programas no Dock | 폴더와 앱을 Dock에 유지
+Conectado | 연결됨
+Não encontrado | 찾을 수 없음
+Precisa da versão {0} | 버전 {0} 필요
+O MacBar está fechado | MacBar가 실행 중이 아닙니다
+Não encontrada | 찾을 수 없음
+Escolher… | 선택…
+Onde está o MacBar? | MacBar가 어디에 있나요?
+Pasta do MacBar | MacBar 폴더
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | 버전 {0}이(가) 설치되어 있습니다. MacBar 설정에서 업데이트한 후 이 페이지를 다시 여세요.
+Não há um MacBar.exe nessa pasta. | 이 폴더에 MacBar.exe가 없습니다.
+Guias | 탭
+Reabrir a última fechada | 마지막으로 닫은 탭 다시 열기
+Nova janela | 새 창
+Ver | 보기
+Espiar o arquivo | 파일 미리 보기
+Mudar o tamanho, até virar detalhes | 크기 변경(끝까지 줄이면 자세히)
+roda do mouse | 마우스 휠
+Trocar a visualização | 보기 방식 전환
+Ctrl+1 a Ctrl+5 | Ctrl+1~Ctrl+5
+Digitar um caminho | 경로 입력
+Arquivos | 파일
+Versão | 버전
+Atualização | 업데이트
+Atualizar sozinho | 자동 업데이트
+Há a versão {0} | 버전 {0} 사용 가능
+Versão nova | 새 버전
+Procurar | 확인
+Atualizar agora | 지금 업데이트
+Baixando: {0}% | 다운로드 중: {0}%
+Você já tem a última | 최신 버전입니다
+Sem conexão para procurar agora | 인터넷에 연결되지 않아 확인할 수 없습니다
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | 6시간마다 GitHub에서 확인하고, 열려 있는 MacFiles 창이 없을 때 업데이트합니다.
+Pasta dos ajustes | 설정 폴더
+Este zip está danificado ou incompleto. | 이 zip 파일은 손상되었거나 완전하지 않습니다.
+O Windows não deixa abrir esta pasta. | Windows에서 이 폴더에 대한 액세스를 거부했습니다.
+Esta pasta não existe mais. | 이 폴더는 더 이상 존재하지 않습니다.
+Não deu para abrir esta pasta. | 이 폴더를 열지 못했습니다.
+A atualização publicada não tem a assinatura certa. | 게시된 업데이트의 서명이 올바르지 않습니다.
+O arquivo baixado não confere com o publicado. | 다운로드한 파일이 게시된 파일과 일치하지 않습니다.
+O pacote veio incompleto. | 패키지가 완전하지 않습니다.
+O arquivo é grande demais. | 파일이 너무 큽니다.
+Este item não está mais no zip. | 이 항목은 더 이상 zip 파일에 없습니다.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | 이 zip 파일에는 암호가 있으며, MacFiles는 아직 암호가 있는 zip 파일을 열 수 없습니다. ‘연결 프로그램…’에서 다른 앱을 선택하세요.
+Baixando o .NET da Microsoft… | Microsoft에서 .NET 다운로드 중…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | 다운로드한 .NET에 Microsoft 서명이 없어 실행하지 않았습니다. 다시 시도하세요.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET을 설치하는 중입니다. Windows에서 권한을 요청합니다…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles를 실행하려면 .NET 11이 필요하지만 설치가 취소되었습니다.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11을 설치하지 못했습니다(코드 {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | 인터넷에 연결되지 않아 .NET 11을 다운로드할 수 없습니다. 연결을 확인하고 다시 시도하세요.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles를 사용하려면 Windows 10(2004) 이상이 필요합니다.
+Fechando o MacFiles… | MacFiles 종료 중…
+Copiando os arquivos… | 파일 복사 중…
+Criando os atalhos… | 바로 가기 만드는 중…
+Pronto | 완료
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows에서 이 폴더에 쓰는 것을 허용하지 않습니다. 뒤로 돌아가 내 폴더를 선택하세요.
+Este arquivo não traz o MacFiles dentro. | 이 파일에는 MacFiles가 들어 있지 않습니다.
+O pacote está estragado. Baixe o instalador de novo. | 패키지가 손상되었습니다. 설치 프로그램을 다시 다운로드하세요.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles가 아직 실행 중입니다. MacFiles 설정에서 종료한 후 다시 시도하세요.
+O MacFiles não está mais nesta pasta. | MacFiles가 더 이상 이 폴더에 없습니다.
+Tirando os atalhos… | 바로 가기 제거 중…
+Apagando os arquivos… | 파일 삭제 중…
+Levando seus ajustes para a Lixeira… | 설정을 휴지통으로 이동하는 중…
+Instalador do MacFiles | MacFiles 설치 프로그램
+Minimizar | 최소화
+Fechar janela | 창 닫기
+Explorador de arquivos para Windows | Windows용 파일 관리자
+Desinstalar | 제거
+Instalar | 설치
+Idioma | 언어
+Local de instalação | 설치 위치
+Adicionar atalho na área de trabalho | 바탕 화면에 바로 가기 추가
+Apagar os arquivos de configuração | 설정 파일 삭제
+Seus ajustes vão para a Lixeira | 설정이 휴지통으로 이동됩니다
+Fechar | 닫기
+Versão {0} | 버전 {0}
+Desinstalador do MacFiles | MacFiles 제거 프로그램
+O MacFiles não está instalado | MacFiles가 설치되어 있지 않습니다
+Desinstalar o MacFiles | MacFiles 제거
+Como você quer instalar? | 어떻게 설치할까요?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | 앱과 바로 가기가 PC에서 제거됩니다. 내 파일은 그대로 유지됩니다.
+Escolha a pasta e os atalhos. | 폴더와 바로 가기를 선택하세요.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles에 필요한 .NET 11이 이 PC에 없습니다. Microsoft에서 다운로드하며(최대 75MB), Windows에서 권한을 요청합니다.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles가 파일 탐색기 창과 열기 및 저장 창을 대체합니다. MacFiles 설정에서 끌 수 있습니다.
+Desinstalando o MacFiles | MacFiles 제거 중
+Instalando o MacFiles | MacFiles 설치 중
+Atualizando o MacFiles | MacFiles 업데이트 중
+Preparando… | 준비 중…
+Não deu certo | 완료하지 못했습니다
+MacFiles desinstalado | MacFiles가 제거되었습니다
+Tudo pronto! | 준비가 끝났습니다!
+Valeu por ter usado. | 이용해 주셔서 감사합니다.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles가 설치되었습니다. 지금 열 수 있습니다.
+Abrir o MacFiles | MacFiles 열기
+Onde instalar o MacFiles | MacFiles 설치 위치
+Escolher | 선택
+Desenvolvido por | 개발자:
+O idioma novo aparece quando o MacFiles reabrir. | 새 언어는 MacFiles를 다시 열면 적용됩니다.
+Reabrir agora | 지금 다시 열기
+bytes KB MB GB TB | bytes KB MB GB TB

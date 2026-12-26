@@ -1,0 +1,256 @@
+# Português | English
+Tamanho dos ícones | Icon size
+Voltar | Back
+Avançar | Forward
+Buscar | Search
+Visualização | View
+Ordenar e agrupar | Sort and group
+Nova pasta | New folder
+Nova guia | New tab
+Ajustes | Settings
+Favoritos | Favorites
+Galeria | Gallery
+Fixados | Pinned
+Arraste uma pasta para cá | Drag a folder here
+Recentes | Recent
+Nuvem | Cloud
+Locais | Locations
+Este computador | This PC
+Extrair tudo | Extract all
+Abrir | Open
+Abrir em nova guia | Open in new tab
+Mostrar na pasta | Show in folder
+Desafixar | Unpin
+Fixar na barra lateral | Pin to sidebar
+Mover para cima | Move up
+Mover para baixo | Move down
+Fechar guia | Close tab
+Duplicar guia | Duplicate tab
+Fechar as outras guias | Close other tabs
+Nada encontrado | Nothing found
+Pasta vazia | This folder is empty
+1 item | 1 item
+{0} itens | {0} items
+{0} de {1} selecionados | {0} of {1} selected
+procurando… | searching…
+Ícones | Icons
+Detalhes | Details
+Compacta | Compact
+Lado a lado | Tiles
+Conteúdo | Content
+Ver como | View as
+Ícones extragrandes | Extra large icons
+Ícones grandes | Large icons
+Ícones médios | Medium icons
+Ícones pequenos | Small icons
+Imagem colada | Pasted image
+Texto colado | Pasted text
+Extraindo {0}… | Extracting {0}…
+Extrair para | Extract to
+Extraindo… | Extracting…
+Vazio | Empty
+Abrir com | Open with
+Ordenar por | Sort by
+Nome | Name
+Data | Date
+Tipo | Type
+Tamanho | Size
+Crescente | Ascending
+Decrescente | Descending
+Agrupar por | Group by
+Nenhum | None
+Agrupar esta pasta por | Group this folder by
+Desafixar da barra lateral | Unpin from sidebar
+Espiar | Preview
+Espaço | Space
+Abrir com… | Open with…
+Manter no Dock | Keep in Dock
+Recortar | Cut
+Copiar | Copy
+Copiar caminho | Copy as path
+Duplicar | Duplicate
+Extrair para… | Extract to…
+Extrair aqui | Extract here
+Compactar | Compress
+Renomear | Rename
+Mover para a Lixeira | Move to Recycle Bin
+Propriedades | Properties
+Extrair tudo para… | Extract all to…
+Colar | Paste
+Esconder arquivos ocultos | Hide hidden files
+Mostrar arquivos ocultos | Show hidden files
+Atualizar | Refresh
+Manter esta pasta no Dock | Keep this folder in Dock
+Abrir no Terminal | Open in Terminal
+Abrir no Explorer do Windows | Open in File Explorer
+Local | Location
+Uso | Usage
+Modificado | Date modified
+Disco | Drive
+Pasta | File folder
+Disco removível | Removable Disk
+Disco local | Local Disk
+Pastas | Folders
+No futuro | In the future
+Hoje | Today
+Ontem | Yesterday
+Nesta semana | Earlier this week
+Semana passada | Last week
+Neste mês | Earlier this month
+Mês passado | Last month
+Neste ano | Earlier this year
+Há mais tempo | A long time ago
+Enormes, de 1 GB ou mais | Huge, 1 GB or more
+Muito grandes, de 128 MB a 1 GB | Very large, 128 MB to 1 GB
+Grandes, de 16 a 128 MB | Large, 16 to 128 MB
+Médios, de 1 a 16 MB | Medium, 1 to 16 MB
+Pequenos, de 16 KB a 1 MB | Small, 16 KB to 1 MB
+Minúsculos, até 16 KB | Tiny, up to 16 KB
+Vazios | Empty
+{0} de {1} usados | {0} of {1} used
+Hoje, {0} | Today, {0}
+Ontem, {0} | Yesterday, {0}
+Salvar | Save
+Selecionar pasta | Select folder
+Cancelar | Cancel
+Usar a janela do Windows desta vez | Use the Windows dialog this time
+{0} livres de {1} | {0} free of {1}
+Ajustes do MacFiles | MacFiles Settings
+Geral | General
+Barra lateral | Sidebar
+No lugar do Explorer | Replace File Explorer
+Atalhos | Shortcuts
+Sobre | About
+Iniciar com o Windows | Start with Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Stays ready in the background so folders open instantly.
+Aparência | Appearance
+Tema | Theme
+Automático | Auto
+Claro | Light
+Escuro | Dark
+Azul | Blue
+Roxo | Purple
+Rosa | Pink
+Vermelho | Red
+Laranja | Orange
+Verde | Green
+Grafite | Graphite
+Cor de destaque | Accent color
+Encerrar o MacFiles | Quit MacFiles
+Encerrar | Quit
+Mostrar como | Show as
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | In any folder, hold Ctrl and turn the mouse wheel to change the size. Below the smallest icon, it switches to details.
+Ordem | Sorting
+Sentido | Direction
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | To group just one folder, use the sort button at the top of its window.
+Animar os arquivos ao mover | Animate files when they move
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | A section that’s turned off stays collapsed: click its name to open it. Recent disappears completely.
+Pastas fixadas | Pinned folders
+Nenhuma: use o botão direito em uma pasta para fixar | None: right-click a folder to pin it
+Abrir pastas e discos no MacFiles | Open folders and drives in MacFiles
+Trocar as janelas do Explorer | Replace File Explorer windows
+Trocar as janelas de Abrir e Salvar | Replace Open and Save dialogs
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | The first option changes the registry for your user account and restores it when you turn it off. The second handles Win+E and programs that open File Explorer. Recycle Bin and Control Panel still open there.
+Programas que ficam com a janela do Windows | Programs that keep the Windows dialog
+Nomes, separados por vírgula | Names, separated by commas
+Exemplo: photoshop, winword. | Example: photoshop, winword.
+Fixar pastas e programas no Dock | Keep folders and programs in the Dock
+Conectado | Connected
+Não encontrado | Not found
+Precisa da versão {0} | Requires version {0}
+O MacBar está fechado | MacBar is closed
+Não encontrada | Not found
+Escolher… | Choose…
+Onde está o MacBar? | Where is MacBar?
+Pasta do MacBar | MacBar folder
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Version {0} is installed. Update it in MacBar Settings, then open this page again.
+Não há um MacBar.exe nessa pasta. | There’s no MacBar.exe in that folder.
+Guias | Tabs
+Reabrir a última fechada | Reopen last closed tab
+Nova janela | New window
+Ver | View
+Espiar o arquivo | Preview the file
+Mudar o tamanho, até virar detalhes | Change the size, down to details
+roda do mouse | mouse wheel
+Trocar a visualização | Change the view
+Ctrl+1 a Ctrl+5 | Ctrl+1 to Ctrl+5
+Digitar um caminho | Type a path
+Arquivos | Files
+Versão | Version
+Atualização | Updates
+Atualizar sozinho | Update automatically
+Há a versão {0} | Version {0} is available
+Versão nova | New version
+Procurar | Check
+Atualizar agora | Update now
+Baixando: {0}% | Downloading: {0}%
+Você já tem a última | You have the latest version
+Sem conexão para procurar agora | Can’t check right now: no connection
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Checks GitHub every six hours and updates when no MacFiles windows are open.
+Pasta dos ajustes | Settings folder
+Este zip está danificado ou incompleto. | This zip is damaged or incomplete.
+O Windows não deixa abrir esta pasta. | Windows won’t allow this folder to be opened.
+Esta pasta não existe mais. | This folder no longer exists.
+Não deu para abrir esta pasta. | Couldn’t open this folder.
+A atualização publicada não tem a assinatura certa. | The published update doesn’t have the right signature.
+O arquivo baixado não confere com o publicado. | The downloaded file doesn’t match the published one.
+O pacote veio incompleto. | The package is incomplete.
+O arquivo é grande demais. | The file is too large.
+Este item não está mais no zip. | This item is no longer in the zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | This zip is password-protected, and MacFiles can’t open those yet. Use “Open with…” to choose another program.
+Baixando o .NET da Microsoft… | Downloading .NET from Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | The downloaded .NET file isn’t signed by Microsoft, so it wasn’t opened. Try again.
+Instalando o .NET. O Windows vai pedir sua permissão… | Installing .NET. Windows will ask for your permission…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles needs .NET 11 to run, and its installation was canceled.
+Não deu para instalar o .NET 11 (código {0}). | Couldn’t install .NET 11 (code {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | No connection to download .NET 11. Check your internet connection and try again.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles requires Windows 10 (2004) or later.
+Fechando o MacFiles… | Closing MacFiles…
+Copiando os arquivos… | Copying files…
+Criando os atalhos… | Creating shortcuts…
+Pronto | Done
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows won’t allow saving to this folder. Go back and choose one of your own folders.
+Este arquivo não traz o MacFiles dentro. | This file doesn’t contain MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | The package is damaged. Download the installer again.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles is still open. Quit it from its Settings and try again.
+O MacFiles não está mais nesta pasta. | MacFiles is no longer in this folder.
+Tirando os atalhos… | Removing shortcuts…
+Apagando os arquivos… | Deleting files…
+Levando seus ajustes para a Lixeira… | Moving your settings to the Recycle Bin…
+Instalador do MacFiles | MacFiles Installer
+Minimizar | Minimize
+Fechar janela | Close window
+Explorador de arquivos para Windows | File explorer for Windows
+Desinstalar | Uninstall
+Instalar | Install
+Idioma | Language
+Local de instalação | Install location
+Adicionar atalho na área de trabalho | Add a desktop shortcut
+Apagar os arquivos de configuração | Delete settings files
+Seus ajustes vão para a Lixeira | Your settings go to the Recycle Bin
+Fechar | Close
+Versão {0} | Version {0}
+Desinstalador do MacFiles | MacFiles Uninstaller
+O MacFiles não está instalado | MacFiles isn’t installed
+Desinstalar o MacFiles | Uninstall MacFiles
+Como você quer instalar? | How do you want to install?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | The app and its shortcuts will be removed from this computer. Your files stay as they are.
+Escolha a pasta e os atalhos. | Choose the folder and shortcuts.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles needs .NET 11, which is missing from this computer. It will be downloaded from Microsoft (up to 75 MB), and Windows will ask for your permission.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles replaces File Explorer windows and the Open and Save dialogs. You can turn this off in its Settings.
+Desinstalando o MacFiles | Uninstalling MacFiles
+Instalando o MacFiles | Installing MacFiles
+Atualizando o MacFiles | Updating MacFiles
+Preparando… | Preparing…
+Não deu certo | Something went wrong
+MacFiles desinstalado | MacFiles uninstalled
+Tudo pronto! | All set!
+Valeu por ter usado. | Thanks for using it.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles is installed and ready to open.
+Abrir o MacFiles | Open MacFiles
+Onde instalar o MacFiles | Where to install MacFiles
+Escolher | Choose
+Desenvolvido por | Developed by
+O idioma novo aparece quando o MacFiles reabrir. | The new language will appear when MacFiles reopens.
+Reabrir agora | Reopen now
+bytes KB MB GB TB | bytes KB MB GB TB

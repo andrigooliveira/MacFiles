@@ -1,0 +1,256 @@
+# Português | ᏣᎳᎩ
+Tamanho dos ícones | ᎠᎢᎧᏂ ᎢᎩᏓ
+Voltar | ᎠᏏᎾᎦᏗ
+Avançar | ᎢᎬᏱᏗᏜ
+Buscar | ᎠᏱᏍᏗ
+Visualização | ᎠᎪᎵᏰᏗ
+Ordenar e agrupar | ᏗᎦᏅᏃᏙᏗ ᎠᎴ ᎤᎾᏓᏡᎬᎢ
+Nova pasta | ᎢᏤ ᏗᏴᏈᏛᎥᏍᎩ
+Nova guia | ᎢᏤ ᎦᏛᏗ
+Ajustes | ᎠᏛᏅᎢᏍᏙᏗ
+Favoritos | ᏗᎸᏉᏗ
+Galeria | ᏗᏟᎶᏍᏔᏅ
+Fixados | ᎤᏠᏯᏍᏔᏅ
+Arraste uma pasta para cá | ᎠᎭᏂ ᎭᏓᏅᎾ ᏗᏴᏈᏛᎥᏍᎩ
+Recentes | ᎾᏞᎬ ᏥᎨᏒ
+Nuvem | ᎤᎶᎩᎳ
+Locais | ᎤᎿ ᎢᎬᎾᏕᎾ
+Este computador | ᎯᎠ PC
+Extrair tudo | ᏂᎦᏓ ᎯᏄᎪᏩ
+Abrir | ᎯᏍᏚᎢ
+Abrir em nova guia | ᎢᏤ ᎦᏛᏗ ᎯᏍᏚᎢ
+Mostrar na pasta | ᏗᏴᏈᏛᎥᏍᎩ ᎬᏂᎨᏒ ᏅᎦ
+Desafixar | ᏅᏅᏓᎩ
+Fixar na barra lateral | ᎭᏠᏯᏍᏓ ᎠᏍᎦᏂ ᎦᎾᎸᏗ
+Mover para cima | ᎯᎲᎾ ᎦᎸᎳᏗ ᏗᏜ
+Mover para baixo | ᎯᎲᎾ ᎡᎳᏗ ᏗᏜ
+Fechar guia | ᎦᏛᏗ ᎯᏍᏚᎲᎦ
+Duplicar guia | ᎦᏛᏗ ᏔᎵ ᏅᎦ
+Fechar as outras guias | ᏗᏐᎢ ᎦᏛᏗ ᎯᏍᏚᎲᎦ
+Nada encontrado | Ꮭ ᎪᎱᏍᏗ ᎠᏩᏛᏓ ᏱᎩ
+Pasta vazia | Ꮭ ᎪᎱᏍᏗ ᏱᎦᎳ ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ
+1 item | 1 ᏑᏓᎴᎩ
+{0} itens | {0} ᎢᏳᏓᎴᎩ
+{0} de {1} selecionados | {0} ᎾᎿ {1} ᎠᏑᏰᏓ
+procurando… | ᎠᏲᎭ…
+Ícones | ᎠᎢᎧᏂ
+Detalhes | ᎧᏃᎮᏢᎥᏍᎩ
+Compacta | ᎤᏍᏗ
+Lado a lado | ᏗᎧᏁᏌᎢ
+Conteúdo | ᎭᏫᏂ ᎠᎲᎢ
+Ver como | ᏄᏍᏛ ᎠᎪᎵᏰᏗ
+Ícones extragrandes | ᎤᏟ ᎡᏆ ᎠᎢᎧᏂ
+Ícones grandes | ᎡᏆ ᎠᎢᎧᏂ
+Ícones médios | ᎠᏰᎵ ᎢᎦᎢ ᎠᎢᎧᏂ
+Ícones pequenos | ᎤᏍᏗ ᎠᎢᎧᏂ
+Imagem colada | ᎠᏍᎪᎸᏓ ᏗᏟᎶᏍᏔᏅ
+Texto colado | ᎠᏍᎪᎸᏓ ᎪᏪᎸᎢ
+Extraindo {0}… | ᎦᏄᎪᏫᏍᎬᎢ {0}…
+Extrair para | ᎯᏄᎪᏩ ᎾᎿ
+Extraindo… | ᎦᏄᎪᏫᏍᎬᎢ…
+Vazio | ᏝᎪᎱᏍᏗ
+Abrir com | ᎯᏍᏚᎢ ᎬᏗ
+Ordenar por | ᏗᎦᏅᏃᏙᏗ ᎬᏗ
+Nome | ᏚᏙᎥᎢ
+Data | ᎢᎪᎯ
+Tipo | ᎢᏳᏍᏗ
+Tamanho | ᎢᎩᏓ
+Crescente | ᎦᎸᎳᏗ ᏗᏜ
+Decrescente | ᎡᎳᏗ ᏗᏜ
+Agrupar por | ᎤᎾᏓᏡᎬᎢ ᎬᏗ
+Nenhum | ᎧᏂᎩᏛ
+Agrupar esta pasta por | ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ ᎤᎾᏓᏡᎬᎢ ᎬᏗ
+Desafixar da barra lateral | ᏅᏅᏓᎩ ᎾᎿ ᎠᏍᎦᏂ ᎦᎾᎸᏗ
+Espiar | ᎭᎦᏙᏍᏓ
+Espaço | Space
+Abrir com… | ᎯᏍᏚᎢ ᎬᏗ…
+Manter no Dock | Dock ᎯᏍᏆᏂᎪᏓ
+Recortar | ᎯᎦᎳ
+Copiar | ᏗᏟᎶᏍᏔᏅᎯ
+Copiar caminho | ᎠᏍᏓᏩᏛᏍᏗ ᏗᏟᎶᏍᏔᏅᎯ
+Duplicar | ᏔᎵ ᏅᎦ
+Extrair para… | ᎯᏄᎪᏩ ᎾᎿ…
+Extrair aqui | ᎠᎭᏂ ᎯᏄᎪᏩ
+Compactar | ZIP ᎰᏢᎾ
+Renomear | ᎯᏁᏟᏴᏍᏓ ᏚᏙᎥᎢ
+Mover para a Lixeira | ᎭᏓᏅᎾ ᎾᎿ ᎠᏕᎦᏗ ᎧᏁᏌᎢ
+Propriedades | ᎦᏙᎯ
+Extrair tudo para… | ᏂᎦᏓ ᎯᏄᎪᏩ ᎾᎿ…
+Colar | ᏘᎦᏣᎴᏍᏙᏓ
+Esconder arquivos ocultos | ᏧᏕᎵᏛ ᏗᏍᏆᏂᎪᏙᏗ ᎭᏍᎦᎳ
+Mostrar arquivos ocultos | ᏧᏕᎵᏛ ᏗᏍᏆᏂᎪᏙᏗ ᎬᏂᎨᏒ ᏅᎦ
+Atualizar | ᎢᏤ ᏅᎦ
+Manter esta pasta no Dock | ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ Dock ᎯᏍᏆᏂᎪᏓ
+Abrir no Terminal | Terminal ᎯᏍᏚᎢ
+Abrir no Explorer do Windows | File Explorer ᎯᏍᏚᎢ
+Local | ᎤᎿ ᎢᎬᎾᏕᎾ
+Uso | ᎬᏔᏅ
+Modificado | ᎤᏁᏟᏴᏒᎢ
+Disco | ᎠᏠᏓᎪᎵᏰᏍᎩ
+Pasta | ᏗᏴᏈᏛᎥᏍᎩ
+Disco removível | ᎠᎲᏏᏓᏍᏗ ᎠᏠᏓᎪᎵᏰᏍᎩ
+Disco local | ᎠᎭᏂ ᎡᎯ ᎠᏠᏓᎪᎵᏰᏍᎩ
+Pastas | ᏗᏴᏈᏛᎥᏍᎩ
+No futuro | ᎣᏂ ᎨᏎᏍᏗ
+Hoje | ᎪᎯ ᎢᎦ
+Ontem | ᏒᎯ
+Nesta semana | ᎪᎯ ᏑᎾᏙᏓᏆᏍᏗ
+Semana passada | ᏑᎾᏙᏓᏆᏍᏗ ᏥᎨᏒ
+Neste mês | ᎪᎯ ᏏᏅᏓ
+Mês passado | ᏏᏅᏓ ᏥᎨᏒ
+Neste ano | ᎪᎯ ᏑᏕᏘᏴᏓ
+Há mais tempo | ᎪᎯᎩ ᏥᎨᏒ
+Enormes, de 1 GB ou mais | ᎤᏣᏘ ᎡᏆ, 1 GB ᎠᎴ ᎤᏟ ᎢᎦᎢ
+Muito grandes, de 128 MB a 1 GB | ᎤᏟ ᎡᏆ, 128 MB - 1 GB
+Grandes, de 16 a 128 MB | ᎡᏆ, 16 - 128 MB
+Médios, de 1 a 16 MB | ᎠᏰᎵ ᎢᎦᎢ, 1 - 16 MB
+Pequenos, de 16 KB a 1 MB | ᎤᏍᏗ, 16 KB - 1 MB
+Minúsculos, até 16 KB | ᎤᏟ ᎤᏍᏗ, 0 - 16 KB
+Vazios | ᏝᎪᎱᏍᏗ
+{0} de {1} usados | {0} ᎾᎿ {1} ᎬᏔᏅ
+Hoje, {0} | ᎪᎯ ᎢᎦ, {0}
+Ontem, {0} | ᏒᎯ, {0}
+Salvar | ᎭᎵᏏᏅᏓ
+Selecionar pasta | ᎭᏑᏯᎩ ᏗᏴᏈᏛᎥᏍᎩ
+Cancelar | ᎠᏎᏒᏗ
+Usar a janela do Windows desta vez | ᎪᎯ ᏌᏊ ᎢᏳᏩᎬᏘ Windows ᏦᎳᏂ ᎬᏙᏗ
+{0} livres de {1} | {0} ᎾᎿ {1} ᎡᎵᏊ ᎬᏙᏗ
+Ajustes do MacFiles | MacFiles ᎠᏛᏅᎢᏍᏙᏗ
+Geral | ᏂᎦᏓᏊ
+Barra lateral | ᎠᏍᎦᏂ ᎦᎾᎸᏗ
+No lugar do Explorer | Explorer ᎦᏁᏟᏴᏍᏗ
+Atalhos | ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ
+Sobre | ᎾᏍᎩ ᎧᏃᎮᏍᎩ
+Iniciar com o Windows | Windows ᎢᏧᎳᎭ ᎠᎴᏅᏙᏗ
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ᎠᏛᏅᎢᏍᏔᏅ ᎨᏐ, ᎾᏍᎩ ᏗᏴᏈᏛᎥᏍᎩ ᎩᎳᏊ ᎢᏴᏛ ᎠᏍᏚᎢᏍᏗ.
+Aparência | ᏄᏍᏛ ᎠᎪᏩᏛᏗ
+Tema | ᏄᏍᏛ ᏑᏫᏍᏗ
+Automático | ᎤᏩᏒ
+Claro | ᎢᎦᎦᏘ
+Escuro | ᎤᎵᏏᎩ
+Azul | ᏌᎪᏂᎨ
+Roxo | ᎠᏓᎱᎵᎨ
+Rosa | ᎩᎦᎨ ᎤᏍᎪᎸ
+Vermelho | ᎩᎦᎨ
+Laranja | ᎠᏓᎶᏁᎨ
+Verde | ᎢᏤ ᎢᏳᏍᏗ
+Grafite | ᎤᏍᎪᎸ ᎬᎿᎨ
+Cor de destaque | ᎤᎬᏫᏳ ᏑᏫᏍᏗ
+Encerrar o MacFiles | MacFiles ᎯᏍᏆᏓ
+Encerrar | ᎯᏍᏆᏓ
+Mostrar como | ᏄᏍᏛ ᎬᏂᎨᏒ ᏅᎦ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ᏂᎦᏓ ᏗᏴᏈᏛᎥᏍᎩ, Ctrl ᎠᎴ mouse wheel ᎬᏗ ᎯᏁᏟᏴᏍᏓ ᎢᎩᏓ. ᎤᏟ ᎤᏍᏗ ᎠᎢᎧᏂ ᎣᏂ, ᎧᏃᎮᏢᎥᏍᎩ ᎬᏂᎨᏒ ᎨᏎᏍᏗ.
+Ordem | ᏗᎦᏅᏃᏙᏗ
+Sentido | ᎢᏗᏜ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ᏌᏊᏉ ᏗᏴᏈᏛᎥᏍᎩ ᎤᎾᏓᏡᎬᎢ ᏱᏣᏚᎵ, ᎭᏐᏅᏍᏓ ᏗᎦᏅᏃᏙᏗ ᎠᏐᏅᏍᏗᏍᎩ ᎦᎸᎳᏗ ᎾᎿ ᏦᎳᏂ.
+Animar os arquivos ao mover | ᏗᏍᏆᏂᎪᏙᏗ ᎠᎾᎵᏖᎸᎲᏍᎬ ᎬᏂᎨᏒ ᏅᎦ
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ᎠᏍᏚᎭ ᏱᎩ, ᎤᏍᏚᎭ ᎨᏎᏍᏗ: ᏚᏙᎥᎢ ᎭᏐᏅᏍᏓ ᎾᏍᎩ ᎠᏍᏚᎢᏍᏗ. ᎾᏞᎬ ᏥᎨᏒ Ꮭ ᎬᏂᎨᏒ ᏱᎨᏎᏍᏗ.
+Pastas fixadas | ᎤᏠᏯᏍᏔᏅ ᏗᏴᏈᏛᎥᏍᎩ
+Nenhuma: use o botão direito em uma pasta para fixar | ᎧᏂᎩᏛ: ᎠᎦᏘᏏ ᎠᏐᏅᏍᏗᏍᎩ ᎬᏗ ᎭᏐᏅᏍᏓ ᏗᏴᏈᏛᎥᏍᎩ, ᎿᏉ ᎭᏠᏯᏍᏓ
+Abrir pastas e discos no MacFiles | MacFiles ᎬᏗ ᎯᏍᏚᎢ ᏗᏴᏈᏛᎥᏍᎩ ᎠᎴ ᎠᏠᏓᎪᎵᏰᏍᎩ
+Trocar as janelas do Explorer | ᎯᏁᏟᏴᏍᏓ File Explorer ᏗᏦᎳᏂ
+Trocar as janelas de Abrir e Salvar | ᎯᏁᏟᏴᏍᏓ ᎯᏍᏚᎢ ᎠᎴ ᎭᎵᏏᏅᏓ ᏗᏦᎳᏂ
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ᎢᎬᏱᏱ ᎦᏁᏟᏴᏍᎪ ᏣᏤᎵ Windows registry, ᎠᎴ ᎠᏍᏚᎭ ᏱᎩ ᎤᏩᏒ ᎪᏢᎯᏏᏍᎪᎢ. ᏔᎵᏁ ᎬᏙᏗ Win+E ᎠᎴ ᎤᎾᏙᏢᏒ ᎾᏍᎩ File Explorer ᎠᏂᏍᏚᎢᏍᎩ. ᎠᏕᎦᏗ ᎧᏁᏌᎢ ᎠᎴ Control Panel ᎾᎿᏊ ᎠᏍᏚᎢᏍᏗ.
+Programas que ficam com a janela do Windows | ᎤᎾᏙᏢᏒ ᎾᏍᎩ Windows ᏦᎳᏂ ᎠᏂᏍᏆᏂᎪᏗᏍᎩ
+Nomes, separados por vírgula | ᏚᎾᏙᎥᎢ, ᎠᏓᏍᎦᏃᎳᏗᏍᎩ (,) ᎬᏗ
+Exemplo: photoshop, winword. | ᏯᏛᎿ: photoshop, winword.
+Fixar pastas e programas no Dock | Dock ᎯᏍᏆᏂᎪᏓ ᏗᏴᏈᏛᎥᏍᎩ ᎠᎴ ᎤᎾᏙᏢᏒ
+Conectado | ᎤᏠᏯᏍᏔᏅ
+Não encontrado | Ꮭ ᎠᏩᏛᏓ ᏱᎩ
+Precisa da versão {0} | ᎤᏚᎸᏗ ᏄᏓᎴᏒᎢ {0}
+O MacBar está fechado | MacBar ᎤᏍᏚᎭ
+Não encontrada | Ꮭ ᎠᏩᏛᏓ ᏱᎩ
+Escolher… | ᎭᏑᏯᎩ…
+Onde está o MacBar? | ᎭᏢ MacBar?
+Pasta do MacBar | MacBar ᏗᏴᏈᏛᎥᏍᎩ
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ᏄᏓᎴᏒᎢ {0} ᎪᏢᎯᏌᏅ. MacBar ᎠᏛᏅᎢᏍᏙᏗ ᎬᏗ ᎯᏤᎯᏍᏓ, ᎠᎴ ᏔᎵᏁ ᎯᏍᏚᎢ ᎯᎠ ᎤᎦᏅᏓᏛᎢ.
+Não há um MacBar.exe nessa pasta. | Ꮭ MacBar.exe ᏱᎦᎳ ᎾᎿ ᏗᏴᏈᏛᎥᏍᎩ.
+Guias | ᏗᎦᏛᏗ
+Reabrir a última fechada | ᏔᎵᏁ ᎯᏍᏚᎢ ᎣᏂ ᎤᏍᏚᎲ ᎦᏛᏗ
+Nova janela | ᎢᏤ ᏦᎳᏂ
+Ver | ᎠᎪᎵᏰᏗ
+Espiar o arquivo | ᎭᎦᏙᏍᏓ ᎠᏍᏆᏂᎪᏙᏗ
+Mudar o tamanho, até virar detalhes | ᎯᏁᏟᏴᏍᏓ ᎢᎩᏓ, ᎧᏃᎮᏢᎥᏍᎩ ᎢᏴᏛ
+roda do mouse | mouse wheel
+Trocar a visualização | ᎯᏁᏟᏴᏍᏓ ᎠᎪᎵᏰᏗ
+Ctrl+1 a Ctrl+5 | Ctrl+1 - Ctrl+5
+Digitar um caminho | ᎰᏪᎸᎦ ᎠᏍᏓᏩᏛᏍᏗ
+Arquivos | ᏗᏍᏆᏂᎪᏙᏗ
+Versão | ᏄᏓᎴᏒᎢ
+Atualização | ᎤᏤᎯᏍᏔᏅᎢ
+Atualizar sozinho | ᎤᏩᏒ ᎠᏤᎯᏍᏗ
+Há a versão {0} | ᏄᏓᎴᏒᎢ {0} ᎡᎵᏊ ᎬᏙᏗ
+Versão nova | ᎢᏤ ᏄᏓᎴᏒᎢ
+Procurar | ᎯᎪᎵᏯ
+Atualizar agora | ᏃᏊ ᎯᏤᎯᏍᏓ
+Baixando: {0}% | ᎡᎳᏓᎬᏘ ᎦᏢᏍᎬᎢ: {0}%
+Você já tem a última | ᎤᏟ ᎢᏤ ᏄᏓᎴᏒᎢ ᏣᎭ
+Sem conexão para procurar agora | Ꮭ ᏰᎵ ᏃᏊ ᎬᎪᎵᏰᏗ: Ꮭ ᏧᎾᏚᏓᎵ ᏱᎩ
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ᏑᏓᎵ ᎢᏳᏟᎶᏓ ᎢᏳᏓᎵ GitHub ᎠᎪᎵᏰᏍᎪ, ᎠᎴ ᎠᏤᎯᏍᏗᏍᎪ ᎢᏳᏃ Ꮭ MacFiles ᏦᎳᏂ ᏱᎬᏍᏚᎢᏓ.
+Pasta dos ajustes | ᎠᏛᏅᎢᏍᏙᏗ ᏗᏴᏈᏛᎥᏍᎩ
+Este zip está danificado ou incompleto. | ᎯᎠ zip ᎤᏲᏨᎯ ᎠᎴ ᏱᎩ Ꮭ ᏂᎦᏓ ᏱᎩ.
+O Windows não deixa abrir esta pasta. | Windows Ꮭ ᏰᎵ ᎬᏍᏚᎢᏍᏗ ᏱᎩ ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ.
+Esta pasta não existe mais. | ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ ᎥᏝ ᏃᏊ ᏱᏄᏍᏗ.
+Não deu para abrir esta pasta. | Ꮭ ᏰᎵ ᎬᏍᏚᎢᏍᏗ ᏱᎨᏎ ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ.
+A atualização publicada não tem a assinatura certa. | ᎤᏤᎯᏍᏔᏅᎢ Ꮭ ᎣᏍᏓ ᏚᏙᎥ ᎪᏪᎸᎢ ᏳᎭ.
+O arquivo baixado não confere com o publicado. | ᎡᎳᏗ ᎠᎲ ᎠᏍᏆᏂᎪᏙᏗ Ꮭ ᎤᏠᏱ ᏱᎩ.
+O pacote veio incompleto. | Ꮭ ᏂᎦᏓ ᏱᎩ ᎧᏁᏌᎢ.
+O arquivo é grande demais. | ᎤᏣᏘ ᎡᏆ ᎠᏍᏆᏂᎪᏙᏗ.
+Este item não está mais no zip. | ᎯᎠ ᏑᏓᎴᎩ ᎥᏝ ᏃᏊ zip ᏱᎦᎳ.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ᎯᎠ zip ᎤᎭ ᎠᏍᏚᎢᏍᏙᏗ ᎥᎧᏁᎬᎢ, ᎠᎴ MacFiles Ꮭ ᏏᏊ ᏰᎵ ᎬᏍᏚᎢᏍᏗ ᏱᎩ. “ᎯᏍᏚᎢ ᎬᏗ…” ᎬᏗ ᎭᏑᏯᎩ ᏐᎢ ᎤᏙᏢᏒ.
+Baixando o .NET da Microsoft… | .NET ᎡᎳᏓᎬᏘ ᎦᏢᏍᎬᎢ, Microsoft ᏅᏓᏳᏓᎴᏅᎯ…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | .NET Ꮭ Microsoft ᏚᏙᎥ ᎪᏪᎸᎢ ᏳᎭ, ᎾᏍᎩ ᎢᏳᏍᏗ Ꮭ ᎠᏍᏚᎢᏓ ᏱᎩ. ᏏᏊ ᎭᏁᎸᏓ.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ᎪᏢᎯᏏᎭ. Windows ᏓᏣᏛᏛᎾᏂ ᎡᏣᎵᏍᎪᎸᏓᏁᏗᎢ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ᎤᏚᎸᏗ .NET 11 ᎾᏍᎩ ᎠᏍᏚᎢᏍᏗ, ᎠᏎᏃ ᎠᏎᏒᏗ ᎾᎬᏁᎸ.
+Não deu para instalar o .NET 11 (código {0}). | Ꮭ ᏰᎵ ᎬᏢᎯᏐᏗ ᏱᎨᏎ .NET 11 ({0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Ꮭ ᏧᎾᏚᏓᎵ ᏱᎩ .NET 11 ᎠᎩᏍᏗ. ᎯᎪᎵᏯ ᏧᎾᏚᏓᎵ ᎠᎴ ᏏᏊ ᎭᏁᎸᏓ.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ᎤᏚᎸᏗ Windows 10 (2004) ᎠᎴ ᏱᎩ ᎤᏟ ᎢᏤ.
+Fechando o MacFiles… | MacFiles ᎠᏍᏚᎲᏍᎦ…
+Copiando os arquivos… | ᏗᏍᏆᏂᎪᏙᏗ ᏓᏟᎶᏍᏗᎭ…
+Criando os atalhos… | ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ ᎪᏢᏍᎦ…
+Pronto | ᎠᏍᏆᏛ
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows Ꮭ ᏰᎵ ᎬᎵᏏᏅᏙᏗ ᏱᎩ ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ. ᎠᏏᎾᎦᏗ ᎭᏐᏅᏍᏓ ᎠᎴ ᎭᏑᏯᎩ ᏣᏤᎵ ᏗᏴᏈᏛᎥᏍᎩ.
+Este arquivo não traz o MacFiles dentro. | Ꮭ MacFiles ᏱᎦᎳ ᎯᎠ ᎠᏍᏆᏂᎪᏙᏗ.
+O pacote está estragado. Baixe o instalador de novo. | ᎤᏲᏨᎯ ᎧᏁᏌᎢ. ᏔᎵᏁ ᎯᎩ ᎪᏢᎯᏏᏍᎩ.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ᏏᏊ ᎠᏍᏚᎢᏓ. ᎾᏍᎩ ᎠᏛᏅᎢᏍᏙᏗ ᎾᎿ ᎯᏍᏆᏓ ᎭᏐᏅᏍᏓ, ᎠᎴ ᏏᏊ ᎭᏁᎸᏓ.
+O MacFiles não está mais nesta pasta. | MacFiles ᎥᏝ ᏃᏊ ᏱᎦᎳ ᎯᎠ ᏗᏴᏈᏛᎥᏍᎩ.
+Tirando os atalhos… | ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ ᎠᎲᏍᎦ…
+Apagando os arquivos… | ᏗᏍᏆᏂᎪᏙᏗ ᎠᏍᎪᎸᏗᎭ…
+Levando seus ajustes para a Lixeira… | ᏣᏤᎵ ᎠᏛᏅᎢᏍᏙᏗ ᎠᏕᎦᏗ ᎧᏁᏌᎢ ᏩᎲᏍᎦ…
+Instalador do MacFiles | MacFiles ᎪᏢᎯᏏᏍᎩ
+Minimizar | ᎤᏍᏗ ᏅᎦ
+Fechar janela | ᏦᎳᏂ ᎯᏍᏚᎲᎦ
+Explorador de arquivos para Windows | ᏗᏍᏆᏂᎪᏙᏗ ᎠᎪᎵᏰᏍᎩ Windows ᎤᏤᎵ
+Desinstalar | ᎯᎲᎦ
+Instalar | ᎰᏢᎯᏌ
+Idioma | ᎦᏬᏂᎯᏍᏗ
+Local de instalação | ᎤᎿ ᎢᎬᎾᏕᎾ
+Adicionar atalho na área de trabalho | ᎧᏁᏉᏍᏗ ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ ᎾᎿ ᎠᏰᏙᎳᏛᎢ
+Apagar os arquivos de configuração | ᎯᏍᎪᎸᏓ ᎠᏛᏅᎢᏍᏙᏗ ᏗᏍᏆᏂᎪᏙᏗ
+Seus ajustes vão para a Lixeira | ᏣᏤᎵ ᎠᏛᏅᎢᏍᏙᏗ ᎠᏕᎦᏗ ᎧᏁᏌᎢ ᏮᏓᏳᏂ
+Fechar | ᎯᏍᏚᎲᎦ
+Versão {0} | ᏄᏓᎴᏒᎢ {0}
+Desinstalador do MacFiles | MacFiles ᎠᎲᏍᎩ
+O MacFiles não está instalado | MacFiles Ꮭ ᎪᏢᎯᏌᏅ ᏱᎩ
+Desinstalar o MacFiles | MacFiles ᎯᎲᎦ
+Como você quer instalar? | ᎦᏙ ᎤᏍᏗ ᏣᏚᎵ ᏦᏢᎯᏐᏗ?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ᎯᎠ ᎬᏙᏗ ᎠᎴ ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ ᎯᎠ PC ᏓᎦᎲᏏ. ᏣᏤᎵ ᏗᏍᏆᏂᎪᏙᏗ Ꮭ ᏴᎬᏁᏟᏴᎾ.
+Escolha a pasta e os atalhos. | ᎭᏑᏯᎩ ᏗᏴᏈᏛᎥᏍᎩ ᎠᎴ ᎠᏍᏆᎳᎯᎨ ᎠᏍᏓᏩᏛᏍᏗ.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ᎤᏚᎸᏗ .NET 11, ᎠᏎᏃ Ꮭ ᎯᎠ PC ᏱᎦᎳ. Microsoft ᏅᏓᏳᏓᎴᏅᎯ ᎨᏎᏍᏗ (75 MB), ᎠᎴ Windows ᏓᏣᏛᏛᎾᏂ ᎡᏣᎵᏍᎪᎸᏓᏁᏗᎢ.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ᎦᏁᏟᏴᏍᎪ File Explorer ᏗᏦᎳᏂ ᎠᎴ ᎯᏍᏚᎢ ᎠᎴ ᎭᎵᏏᏅᏓ ᏗᏦᎳᏂ. ᎾᏍᎩ ᎠᏛᏅᎢᏍᏙᏗ ᎾᎿ ᎡᎵᏊ ᎬᏍᏚᏗ.
+Desinstalando o MacFiles | MacFiles ᎠᎲᏍᎦ
+Instalando o MacFiles | MacFiles ᎪᏢᎯᏏᎭ
+Atualizando o MacFiles | MacFiles ᎠᏤᎯᏍᏗᎭ
+Preparando… | ᎠᏛᏅᎢᏍᏗᎭ…
+Não deu certo | ᎪᎱᏍᏗ Ꮭ ᏱᏚᎸᏫᏍᏓᏏ
+MacFiles desinstalado | MacFiles ᎠᎲᏒ
+Tudo pronto! | ᏂᎦᏓ ᎠᏛᏅᎢᏍᏔᏅ!
+Valeu por ter usado. | ᏩᏙ ᏨᏔᏅ.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ᎪᏢᎯᏌᏅ, ᎠᎴ ᏃᏊ ᎡᎵᏊ ᎬᏍᏚᎢᏍᏗ.
+Abrir o MacFiles | MacFiles ᎯᏍᏚᎢ
+Onde instalar o MacFiles | ᎭᏢ ᎬᏢᎯᏐᏗ MacFiles
+Escolher | ᎭᏑᏯᎩ
+Desenvolvido por | ᎤᏬᏢᏅ:
+O idioma novo aparece quando o MacFiles reabrir. | ᎢᏤ ᎦᏬᏂᎯᏍᏗ ᎬᏂᎨᏒ ᎨᏎᏍᏗ ᎢᏳᏃ MacFiles ᏔᎵᏁ ᎠᏍᏚᎢᏓ.
+Reabrir agora | ᏃᏊ ᏔᎵᏁ ᎯᏍᏚᎢ
+bytes KB MB GB TB | bytes KB MB GB TB

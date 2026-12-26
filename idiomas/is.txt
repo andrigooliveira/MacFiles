@@ -1,0 +1,256 @@
+# Português | Íslenska
+Tamanho dos ícones | Stærð tákna
+Voltar | Til baka
+Avançar | Áfram
+Buscar | Leita
+Visualização | Skoða
+Ordenar e agrupar | Raða og flokka
+Nova pasta | Ný mappa
+Nova guia | Nýr flipi
+Ajustes | Stillingar
+Favoritos | Eftirlæti
+Galeria | Gallerí
+Fixados | Fest
+Arraste uma pasta para cá | Dragðu möppu hingað
+Recentes | Nýlegt
+Nuvem | Ský
+Locais | Staðsetningar
+Este computador | Þessi tölva
+Extrair tudo | Draga allt út
+Abrir | Opna
+Abrir em nova guia | Opna í nýjum flipa
+Mostrar na pasta | Sýna í möppu
+Desafixar | Losa
+Fixar na barra lateral | Festa á hliðarstiku
+Mover para cima | Færa upp
+Mover para baixo | Færa niður
+Fechar guia | Loka flipa
+Duplicar guia | Tvöfalda flipa
+Fechar as outras guias | Loka öðrum flipum
+Nada encontrado | Ekkert fannst
+Pasta vazia | Mappan er tóm
+1 item | 1 atriði
+{0} itens | {0} atriði
+{0} de {1} selecionados | {0} af {1} valin
+procurando… | leita…
+Ícones | Tákn
+Detalhes | Upplýsingar
+Compacta | Þétt
+Lado a lado | Reitir
+Conteúdo | Innihald
+Ver como | Skoða sem
+Ícones extragrandes | Mjög stór tákn
+Ícones grandes | Stór tákn
+Ícones médios | Meðalstór tákn
+Ícones pequenos | Lítil tákn
+Imagem colada | Límd mynd
+Texto colado | Límdur texti
+Extraindo {0}… | Dreg út {0}…
+Extrair para | Draga út í
+Extraindo… | Dreg út…
+Vazio | Tómt
+Abrir com | Opna með
+Ordenar por | Raða eftir
+Nome | Heiti
+Data | Dagsetning
+Tipo | Gerð
+Tamanho | Stærð
+Crescente | Hækkandi
+Decrescente | Lækkandi
+Agrupar por | Flokka eftir
+Nenhum | Ekkert
+Agrupar esta pasta por | Flokka þessa möppu eftir
+Desafixar da barra lateral | Losa af hliðarstiku
+Espiar | Forskoða
+Espaço | Bilslá
+Abrir com… | Opna með…
+Manter no Dock | Hafa áfram í Dock
+Recortar | Klippa
+Copiar | Afrita
+Copiar caminho | Afrita sem slóð
+Duplicar | Tvöfalda
+Extrair para… | Draga út í…
+Extrair aqui | Draga út hér
+Compactar | Þjappa
+Renomear | Endurnefna
+Mover para a Lixeira | Færa í ruslafötu
+Propriedades | Eiginleikar
+Extrair tudo para… | Draga allt út í…
+Colar | Líma
+Esconder arquivos ocultos | Fela faldar skrár
+Mostrar arquivos ocultos | Sýna faldar skrár
+Atualizar | Endurnýja
+Manter esta pasta no Dock | Hafa þessa möppu áfram í Dock
+Abrir no Terminal | Opna í endastöð
+Abrir no Explorer do Windows | Opna í Skráavafra
+Local | Staðsetning
+Uso | Notkun
+Modificado | Breytt
+Disco | Drif
+Pasta | Skráamappa
+Disco removível | Fjarlægjanlegur diskur
+Disco local | Staðbundinn diskur
+Pastas | Möppur
+No futuro | Í framtíðinni
+Hoje | Í dag
+Ontem | Í gær
+Nesta semana | Fyrr í vikunni
+Semana passada | Í síðustu viku
+Neste mês | Fyrr í mánuðinum
+Mês passado | Í síðasta mánuði
+Neste ano | Fyrr á árinu
+Há mais tempo | Fyrir löngu
+Enormes, de 1 GB ou mais | Risastórar (1 GB eða meira)
+Muito grandes, de 128 MB a 1 GB | Mjög stórar (128 MB–1 GB)
+Grandes, de 16 a 128 MB | Stórar (16–128 MB)
+Médios, de 1 a 16 MB | Meðalstórar (1–16 MB)
+Pequenos, de 16 KB a 1 MB | Litlar (16 KB–1 MB)
+Minúsculos, até 16 KB | Örsmáar (allt að 16 KB)
+Vazios | Tómar
+{0} de {1} usados | {0} af {1} í notkun
+Hoje, {0} | Í dag kl. {0}
+Ontem, {0} | Í gær kl. {0}
+Salvar | Vista
+Selecionar pasta | Velja möppu
+Cancelar | Hætta við
+Usar a janela do Windows desta vez | Nota Windows-gluggann í þetta sinn
+{0} livres de {1} | {0} laus af {1}
+Ajustes do MacFiles | Stillingar MacFiles
+Geral | Almennt
+Barra lateral | Hliðarstika
+No lugar do Explorer | Í stað Skráavafra
+Atalhos | Flýtileiðir
+Sobre | Um
+Iniciar com o Windows | Ræsa með Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Er til taks í bakgrunni svo að möppur opnist strax.
+Aparência | Útlit
+Tema | Þema
+Automático | Sjálfvirkt
+Claro | Ljóst
+Escuro | Dökkt
+Azul | Blár
+Roxo | Fjólublár
+Rosa | Bleikur
+Vermelho | Rauður
+Laranja | Appelsínugulur
+Verde | Grænn
+Grafite | Grafít
+Cor de destaque | Áherslulitur
+Encerrar o MacFiles | Hætta í MacFiles
+Encerrar | Hætta
+Mostrar como | Sýna sem
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Haltu Ctrl niðri og snúðu músarhjólinu til að breyta stærðinni í hvaða möppu sem er. Fyrir neðan minnstu táknin birtast upplýsingar.
+Ordem | Röðun
+Sentido | Stefna
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Til að flokka aðeins eina möppu skaltu nota röðunarhnappinn efst í glugga hennar.
+Animar os arquivos ao mover | Sýna hreyfingu þegar skrár færast
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Hluti sem slökkt er á er felldur saman: smelltu á heitið til að opna hann. Nýlegt hverfur alveg.
+Pastas fixadas | Festar möppur
+Nenhuma: use o botão direito em uma pasta para fixar | Engar: hægrismelltu á möppu til að festa hana
+Abrir pastas e discos no MacFiles | Opna möppur og drif í MacFiles
+Trocar as janelas do Explorer | Koma í stað glugga Skráavafra
+Trocar as janelas de Abrir e Salvar | Koma í stað glugganna Opna og Vista
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Fyrri valkosturinn breytir skrásetningu (registry) notandans og færir hana í fyrra horf þegar þú slekkur á honum. Sá seinni sér um Win+E og forrit sem opna Skráavafra. Ruslafatan og stjórnborðið opnast áfram þar.
+Programas que ficam com a janela do Windows | Forrit sem halda Windows-glugganum
+Nomes, separados por vírgula | Heiti, aðskilin með kommu
+Exemplo: photoshop, winword. | Dæmi: photoshop, winword.
+Fixar pastas e programas no Dock | Hafa möppur og forrit áfram í Dock
+Conectado | Tengt
+Não encontrado | Fannst ekki
+Precisa da versão {0} | Þarf útgáfu {0}
+O MacBar está fechado | MacBar er lokað
+Não encontrada | Fannst ekki
+Escolher… | Velja…
+Onde está o MacBar? | Hvar er MacBar?
+Pasta do MacBar | Mappa MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Útgáfa {0} er uppsett. Uppfærðu í stillingum MacBar og opnaðu þessa síðu aftur.
+Não há um MacBar.exe nessa pasta. | Það er engin MacBar.exe í þessari möppu.
+Guias | Flipar
+Reabrir a última fechada | Opna síðast lokaðan aftur
+Nova janela | Nýr gluggi
+Ver | Skoða
+Espiar o arquivo | Forskoða skrána
+Mudar o tamanho, até virar detalhes | Breyta stærð, allt niður í upplýsingar
+roda do mouse | músarhjól
+Trocar a visualização | Skipta um yfirlit
+Ctrl+1 a Ctrl+5 | Ctrl+1 til Ctrl+5
+Digitar um caminho | Slá inn slóð
+Arquivos | Skrár
+Versão | Útgáfa
+Atualização | Uppfærsla
+Atualizar sozinho | Uppfæra sjálfkrafa
+Há a versão {0} | Útgáfa {0} er í boði
+Versão nova | Ný útgáfa
+Procurar | Leita
+Atualizar agora | Uppfæra núna
+Baixando: {0}% | Sæki: {0}%
+Você já tem a última | Þú ert með nýjustu útgáfuna
+Sem conexão para procurar agora | Ekki hægt að leita núna: engin tenging
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Leitar á GitHub á sex klukkustunda fresti og uppfærir þegar enginn MacFiles-gluggi er opinn.
+Pasta dos ajustes | Stillingamappa
+Este zip está danificado ou incompleto. | Þessi zip-skrá er skemmd eða ófullgerð.
+O Windows não deixa abrir esta pasta. | Windows leyfir ekki að þessi mappa sé opnuð.
+Esta pasta não existe mais. | Þessi mappa er ekki lengur til.
+Não deu para abrir esta pasta. | Ekki tókst að opna þessa möppu.
+A atualização publicada não tem a assinatura certa. | Útgefna uppfærslan er ekki með rétta undirskrift.
+O arquivo baixado não confere com o publicado. | Skráin sem var sótt passar ekki við þá sem var gefin út.
+O pacote veio incompleto. | Pakkinn er ófullgerður.
+O arquivo é grande demais. | Skráin er of stór.
+Este item não está mais no zip. | Þetta atriði er ekki lengur í zip-skránni.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Þessi zip-skrá er varin með aðgangsorði og MacFiles getur ekki opnað slíkar skrár enn. Notaðu „Opna með…“ til að velja annað forrit.
+Baixando o .NET da Microsoft… | Sæki .NET frá Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | .NET-skráin sem var sótt er ekki undirrituð af Microsoft og var því ekki opnuð. Reyndu aftur.
+Instalando o .NET. O Windows vai pedir sua permissão… | Set upp .NET. Windows mun biðja um leyfi þitt…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles þarf .NET 11 og hætt var við uppsetningu þess.
+Não deu para instalar o .NET 11 (código {0}). | Ekki tókst að setja upp .NET 11 (kóði {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Engin tenging til að sækja .NET 11. Athugaðu nettenginguna og reyndu aftur.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles þarf Windows 10 (2004) eða nýrra.
+Fechando o MacFiles… | Loka MacFiles…
+Copiando os arquivos… | Afrita skrár…
+Criando os atalhos… | Bý til flýtileiðir…
+Pronto | Lokið
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows leyfir ekki að vistað sé í þessa möppu. Farðu til baka og veldu eina af þínum eigin möppum.
+Este arquivo não traz o MacFiles dentro. | Þessi skrá inniheldur ekki MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Pakkinn er skemmdur. Sæktu uppsetningarforritið aftur.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles er enn opið. Veldu Hætta í stillingum MacFiles og reyndu aftur.
+O MacFiles não está mais nesta pasta. | MacFiles er ekki lengur í þessari möppu.
+Tirando os atalhos… | Fjarlægi flýtileiðir…
+Apagando os arquivos… | Eyði skrám…
+Levando seus ajustes para a Lixeira… | Færi stillingarnar þínar í ruslafötuna…
+Instalador do MacFiles | Uppsetning MacFiles
+Minimizar | Lágmarka
+Fechar janela | Loka glugga
+Explorador de arquivos para Windows | Skráastjóri fyrir Windows
+Desinstalar | Fjarlægja
+Instalar | Setja upp
+Idioma | Tungumál
+Local de instalação | Uppsetningarstaður
+Adicionar atalho na área de trabalho | Bæta flýtileið við skjáborðið
+Apagar os arquivos de configuração | Eyða stillingaskrám
+Seus ajustes vão para a Lixeira | Stillingarnar þínar fara í ruslafötuna
+Fechar | Loka
+Versão {0} | Útgáfa {0}
+Desinstalador do MacFiles | Fjarlæging MacFiles
+O MacFiles não está instalado | MacFiles er ekki uppsett
+Desinstalar o MacFiles | Fjarlægja MacFiles
+Como você quer instalar? | Hvernig viltu setja upp?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Forritið og flýtileiðir þess verða fjarlægð úr tölvunni. Skrárnar þínar haldast óbreyttar.
+Escolha a pasta e os atalhos. | Veldu möppu og flýtileiðir.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles þarf .NET 11, sem vantar á þessa tölvu. Það verður sótt frá Microsoft (allt að 75 MB) og Windows mun biðja um leyfi þitt.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles kemur í stað glugga Skráavafra og glugganna Opna og Vista. Þú getur slökkt á þessu í stillingum MacFiles.
+Desinstalando o MacFiles | Fjarlægi MacFiles
+Instalando o MacFiles | Set upp MacFiles
+Atualizando o MacFiles | Uppfæri MacFiles
+Preparando… | Undirbý…
+Não deu certo | Eitthvað fór úrskeiðis
+MacFiles desinstalado | MacFiles hefur verið fjarlægt
+Tudo pronto! | Allt tilbúið!
+Valeu por ter usado. | Takk fyrir að nota MacFiles.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles er uppsett og tilbúið til notkunar.
+Abrir o MacFiles | Opna MacFiles
+Onde instalar o MacFiles | Hvar á að setja upp MacFiles?
+Escolher | Velja
+Desenvolvido por | Þróað af
+O idioma novo aparece quando o MacFiles reabrir. | Nýja tungumálið birtist þegar MacFiles er opnað aftur.
+Reabrir agora | Opna aftur núna
+bytes KB MB GB TB | bæti KB MB GB TB

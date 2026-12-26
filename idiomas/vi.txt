@@ -1,0 +1,256 @@
+# Português | Tiếng Việt
+Tamanho dos ícones | Kích thước biểu tượng
+Voltar | Quay lại
+Avançar | Tiến
+Buscar | Tìm kiếm
+Visualização | Xem
+Ordenar e agrupar | Sắp xếp và nhóm
+Nova pasta | Thư mục mới
+Nova guia | Tab mới
+Ajustes | Cài đặt
+Favoritos | Yêu thích
+Galeria | Bộ sưu tập
+Fixados | Đã ghim
+Arraste uma pasta para cá | Kéo thư mục vào đây
+Recentes | Gần đây
+Nuvem | Đám mây
+Locais | Vị trí
+Este computador | PC này
+Extrair tudo | Giải nén tất cả
+Abrir | Mở
+Abrir em nova guia | Mở trong tab mới
+Mostrar na pasta | Hiện trong thư mục
+Desafixar | Bỏ ghim
+Fixar na barra lateral | Ghim vào thanh bên
+Mover para cima | Chuyển lên
+Mover para baixo | Chuyển xuống
+Fechar guia | Đóng tab
+Duplicar guia | Nhân đôi tab
+Fechar as outras guias | Đóng các tab khác
+Nada encontrado | Không tìm thấy kết quả
+Pasta vazia | Thư mục trống
+1 item | 1 mục
+{0} itens | {0} mục
+{0} de {1} selecionados | Đã chọn {0}/{1}
+procurando… | đang tìm…
+Ícones | Biểu tượng
+Detalhes | Chi tiết
+Compacta | Gọn
+Lado a lado | Lát xếp
+Conteúdo | Nội dung
+Ver como | Xem dạng
+Ícones extragrandes | Biểu tượng cực lớn
+Ícones grandes | Biểu tượng lớn
+Ícones médios | Biểu tượng trung bình
+Ícones pequenos | Biểu tượng nhỏ
+Imagem colada | Ảnh đã dán
+Texto colado | Văn bản đã dán
+Extraindo {0}… | Đang giải nén {0}…
+Extrair para | Giải nén vào
+Extraindo… | Đang giải nén…
+Vazio | Trống
+Abrir com | Mở bằng
+Ordenar por | Sắp xếp theo
+Nome | Tên
+Data | Ngày
+Tipo | Loại
+Tamanho | Kích cỡ
+Crescente | Tăng dần
+Decrescente | Giảm dần
+Agrupar por | Nhóm theo
+Nenhum | Không
+Agrupar esta pasta por | Nhóm thư mục này theo
+Desafixar da barra lateral | Bỏ ghim khỏi thanh bên
+Espiar | Xem nhanh
+Espaço | Phím cách
+Abrir com… | Mở bằng…
+Manter no Dock | Giữ trong Dock
+Recortar | Cắt
+Copiar | Sao chép
+Copiar caminho | Sao chép đường dẫn
+Duplicar | Nhân đôi
+Extrair para… | Giải nén vào…
+Extrair aqui | Giải nén tại đây
+Compactar | Nén
+Renomear | Đổi tên
+Mover para a Lixeira | Chuyển vào Thùng rác
+Propriedades | Thuộc tính
+Extrair tudo para… | Giải nén tất cả vào…
+Colar | Dán
+Esconder arquivos ocultos | Ẩn các tệp ẩn
+Mostrar arquivos ocultos | Hiện các tệp ẩn
+Atualizar | Làm mới
+Manter esta pasta no Dock | Giữ thư mục này trong Dock
+Abrir no Terminal | Mở trong Bảng điều khiển
+Abrir no Explorer do Windows | Mở trong File Explorer
+Local | Vị trí
+Uso | Sử dụng
+Modificado | Ngày sửa đổi
+Disco | Ổ đĩa
+Pasta | Thư mục tệp
+Disco removível | Ổ đĩa di động
+Disco local | Ổ đĩa cục bộ
+Pastas | Thư mục
+No futuro | Trong tương lai
+Hoje | Hôm nay
+Ontem | Hôm qua
+Nesta semana | Tuần này
+Semana passada | Tuần trước
+Neste mês | Tháng này
+Mês passado | Tháng trước
+Neste ano | Năm nay
+Há mais tempo | Đã lâu
+Enormes, de 1 GB ou mais | Khổng lồ, từ 1 GB trở lên
+Muito grandes, de 128 MB a 1 GB | Rất lớn, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Lớn, 16 – 128 MB
+Médios, de 1 a 16 MB | Trung bình, 1 – 16 MB
+Pequenos, de 16 KB a 1 MB | Nhỏ, 16 KB – 1 MB
+Minúsculos, até 16 KB | Rất nhỏ, tối đa 16 KB
+Vazios | Trống
+{0} de {1} usados | Đã dùng {0} / {1}
+Hoje, {0} | Hôm nay, {0}
+Ontem, {0} | Hôm qua, {0}
+Salvar | Lưu
+Selecionar pasta | Chọn thư mục
+Cancelar | Hủy
+Usar a janela do Windows desta vez | Dùng cửa sổ của Windows lần này
+{0} livres de {1} | Còn trống {0} / {1}
+Ajustes do MacFiles | Cài đặt MacFiles
+Geral | Chung
+Barra lateral | Thanh bên
+No lugar do Explorer | Thay File Explorer
+Atalhos | Phím tắt
+Sobre | Giới thiệu
+Iniciar com o Windows | Khởi động cùng Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Chạy sẵn trong nền để thư mục mở ra ngay.
+Aparência | Giao diện
+Tema | Chủ đề
+Automático | Tự động
+Claro | Sáng
+Escuro | Tối
+Azul | Xanh dương
+Roxo | Tím
+Rosa | Hồng
+Vermelho | Đỏ
+Laranja | Cam
+Verde | Xanh lục
+Grafite | Than chì
+Cor de destaque | Màu nhấn
+Encerrar o MacFiles | Thoát MacFiles
+Encerrar | Thoát
+Mostrar como | Xem dạng
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Trong mọi thư mục, giữ Ctrl và lăn chuột để đổi kích thước. Nhỏ hơn biểu tượng nhỏ nhất sẽ chuyển sang dạng chi tiết.
+Ordem | Thứ tự
+Sentido | Chiều
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Để chỉ nhóm một thư mục, hãy dùng nút sắp xếp ở đầu cửa sổ của thư mục đó.
+Animar os arquivos ao mover | Tạo hiệu ứng khi di chuyển tệp
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Mục đã tắt sẽ được thu gọn: bấm vào tên để mở. Riêng Gần đây sẽ ẩn hoàn toàn.
+Pastas fixadas | Thư mục đã ghim
+Nenhuma: use o botão direito em uma pasta para fixar | Chưa có: bấm chuột phải vào thư mục để ghim
+Abrir pastas e discos no MacFiles | Mở thư mục và ổ đĩa bằng MacFiles
+Trocar as janelas do Explorer | Thay cửa sổ File Explorer
+Trocar as janelas de Abrir e Salvar | Thay cửa sổ Mở và Lưu
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Tùy chọn đầu thay đổi sổ đăng ký của người dùng hiện tại và khôi phục như cũ khi bạn tắt. Tùy chọn thứ hai xử lý Win+E và các chương trình gọi File Explorer. Thùng rác và Panel điều khiển vẫn mở trong File Explorer.
+Programas que ficam com a janela do Windows | Chương trình vẫn dùng cửa sổ của Windows
+Nomes, separados por vírgula | Tên, phân tách bằng dấu phẩy
+Exemplo: photoshop, winword. | Ví dụ: photoshop, winword.
+Fixar pastas e programas no Dock | Ghim thư mục và chương trình vào Dock
+Conectado | Đã kết nối
+Não encontrado | Không tìm thấy
+Precisa da versão {0} | Cần phiên bản {0}
+O MacBar está fechado | MacBar chưa mở
+Não encontrada | Không tìm thấy
+Escolher… | Chọn…
+Onde está o MacBar? | MacBar nằm ở đâu?
+Pasta do MacBar | Thư mục MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Phiên bản hiện có là {0}. Hãy cập nhật trong Cài đặt MacBar rồi mở lại trang này.
+Não há um MacBar.exe nessa pasta. | Không có MacBar.exe trong thư mục này.
+Guias | Tab
+Reabrir a última fechada | Mở lại tab vừa đóng
+Nova janela | Cửa sổ mới
+Ver | Xem
+Espiar o arquivo | Xem nhanh tệp
+Mudar o tamanho, até virar detalhes | Đổi kích thước, đến khi thành dạng chi tiết
+roda do mouse | con lăn chuột
+Trocar a visualização | Đổi kiểu xem
+Ctrl+1 a Ctrl+5 | Ctrl+1 đến Ctrl+5
+Digitar um caminho | Nhập đường dẫn
+Arquivos | Tệp
+Versão | Phiên bản
+Atualização | Cập nhật
+Atualizar sozinho | Tự động cập nhật
+Há a versão {0} | Đã có phiên bản {0}
+Versão nova | Phiên bản mới
+Procurar | Kiểm tra
+Atualizar agora | Cập nhật ngay
+Baixando: {0}% | Đang tải xuống: {0}%
+Você já tem a última | Bạn đang dùng bản mới nhất
+Sem conexão para procurar agora | Không có kết nối để kiểm tra lúc này
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Kiểm tra GitHub sáu giờ một lần và cập nhật khi không có cửa sổ MacFiles nào đang mở.
+Pasta dos ajustes | Thư mục cài đặt
+Este zip está danificado ou incompleto. | Tệp zip này bị hỏng hoặc không đầy đủ.
+O Windows não deixa abrir esta pasta. | Windows không cho phép mở thư mục này.
+Esta pasta não existe mais. | Thư mục này không còn tồn tại.
+Não deu para abrir esta pasta. | Không mở được thư mục này.
+A atualização publicada não tem a assinatura certa. | Bản cập nhật đã phát hành không có chữ ký hợp lệ.
+O arquivo baixado não confere com o publicado. | Tệp đã tải xuống không khớp với tệp được phát hành.
+O pacote veio incompleto. | Gói nhận được không đầy đủ.
+O arquivo é grande demais. | Tệp quá lớn.
+Este item não está mais no zip. | Mục này không còn trong tệp zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Tệp zip này có mật khẩu và MacFiles chưa mở được loại tệp này. Hãy dùng “Mở bằng…” để chọn chương trình khác.
+Baixando o .NET da Microsoft… | Đang tải .NET từ Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Bản .NET đã tải xuống không có chữ ký của Microsoft nên không được mở. Hãy thử lại.
+Instalando o .NET. O Windows vai pedir sua permissão… | Đang cài đặt .NET. Windows sẽ hỏi quyền của bạn…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles cần .NET 11 để chạy, nhưng quá trình cài đặt đã bị hủy.
+Não deu para instalar o .NET 11 (código {0}). | Không cài đặt được .NET 11 (mã {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Không có kết nối để tải .NET 11. Hãy kiểm tra Internet rồi thử lại.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles cần Windows 10 (2004) trở lên.
+Fechando o MacFiles… | Đang đóng MacFiles…
+Copiando os arquivos… | Đang sao chép tệp…
+Criando os atalhos… | Đang tạo lối tắt…
+Pronto | Xong
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows không cho phép ghi vào thư mục này. Hãy quay lại và chọn một thư mục của bạn.
+Este arquivo não traz o MacFiles dentro. | Tệp này không chứa MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Gói bị hỏng. Hãy tải lại trình cài đặt.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles vẫn đang mở. Hãy thoát trong phần Cài đặt của ứng dụng rồi thử lại.
+O MacFiles não está mais nesta pasta. | MacFiles không còn trong thư mục này.
+Tirando os atalhos… | Đang gỡ lối tắt…
+Apagando os arquivos… | Đang xóa tệp…
+Levando seus ajustes para a Lixeira… | Đang chuyển cài đặt của bạn vào Thùng rác…
+Instalador do MacFiles | Trình cài đặt MacFiles
+Minimizar | Thu nhỏ
+Fechar janela | Đóng cửa sổ
+Explorador de arquivos para Windows | Trình quản lý tệp cho Windows
+Desinstalar | Gỡ cài đặt
+Instalar | Cài đặt
+Idioma | Ngôn ngữ
+Local de instalação | Vị trí cài đặt
+Adicionar atalho na área de trabalho | Thêm lối tắt vào màn hình nền
+Apagar os arquivos de configuração | Xóa các tệp cấu hình
+Seus ajustes vão para a Lixeira | Cài đặt của bạn sẽ được chuyển vào Thùng rác
+Fechar | Đóng
+Versão {0} | Phiên bản {0}
+Desinstalador do MacFiles | Trình gỡ cài đặt MacFiles
+O MacFiles não está instalado | MacFiles chưa được cài đặt
+Desinstalar o MacFiles | Gỡ cài đặt MacFiles
+Como você quer instalar? | Bạn muốn cài đặt như thế nào?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Ứng dụng và các lối tắt sẽ bị gỡ khỏi máy tính. Tệp của bạn vẫn được giữ nguyên.
+Escolha a pasta e os atalhos. | Chọn thư mục và lối tắt.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles cần .NET 11, nhưng máy tính này chưa có. Thành phần này sẽ được tải từ Microsoft (tối đa 75 MB) và Windows sẽ hỏi quyền của bạn.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles sẽ thay cửa sổ File Explorer cùng các cửa sổ Mở và Lưu. Bạn có thể tắt trong Cài đặt MacFiles.
+Desinstalando o MacFiles | Đang gỡ cài đặt MacFiles
+Instalando o MacFiles | Đang cài đặt MacFiles
+Atualizando o MacFiles | Đang cập nhật MacFiles
+Preparando… | Đang chuẩn bị…
+Não deu certo | Đã xảy ra sự cố
+MacFiles desinstalado | Đã gỡ cài đặt MacFiles
+Tudo pronto! | Hoàn tất!
+Valeu por ter usado. | Cảm ơn bạn đã sử dụng.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles đã được cài đặt và có thể mở ngay.
+Abrir o MacFiles | Mở MacFiles
+Onde instalar o MacFiles | Nơi cài đặt MacFiles
+Escolher | Chọn
+Desenvolvido por | Phát triển bởi
+O idioma novo aparece quando o MacFiles reabrir. | Ngôn ngữ mới sẽ hiển thị khi MacFiles được mở lại.
+Reabrir agora | Mở lại ngay
+bytes KB MB GB TB | bytes KB MB GB TB

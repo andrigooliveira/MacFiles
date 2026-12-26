@@ -82,6 +82,7 @@ sealed class Picker
         }
         foreach (var p in new[] { Control.ForegroundProperty, System.Windows.Controls.Primitives.TextBoxBase.CaretBrushProperty }) _name.SetResourceReference(p, "Fg");
         _name.Text = Name;
+        Lang.Follow(_name);
         var pill = new Border { CornerRadius = new(9), Padding = new(9, 0, 9, 0), Child = _name };
         pill.SetResourceReference(Border.BackgroundProperty, "Field");
         dock.Children.Add(pill);

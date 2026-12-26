@@ -1,0 +1,256 @@
+# Português | Norsk bokmål
+Tamanho dos ícones | Ikonstørrelse
+Voltar | Tilbake
+Avançar | Frem
+Buscar | Søk
+Visualização | Visning
+Ordenar e agrupar | Sorter og grupper
+Nova pasta | Ny mappe
+Nova guia | Ny fane
+Ajustes | Innstillinger
+Favoritos | Favoritter
+Galeria | Galleri
+Fixados | Festet
+Arraste uma pasta para cá | Dra en mappe hit
+Recentes | Nylige
+Nuvem | Sky
+Locais | Plasseringer
+Este computador | Denne PCen
+Extrair tudo | Pakk ut alle
+Abrir | Åpne
+Abrir em nova guia | Åpne i ny fane
+Mostrar na pasta | Vis i mappe
+Desafixar | Løsne
+Fixar na barra lateral | Fest til sidepanelet
+Mover para cima | Flytt opp
+Mover para baixo | Flytt ned
+Fechar guia | Lukk fane
+Duplicar guia | Dupliser fane
+Fechar as outras guias | Lukk andre faner
+Nada encontrado | Ingen treff
+Pasta vazia | Mappen er tom
+1 item | 1 element
+{0} itens | {0} elementer
+{0} de {1} selecionados | {0} av {1} valgt
+procurando… | søker…
+Ícones | Ikoner
+Detalhes | Detaljer
+Compacta | Kompakt
+Lado a lado | Fliser
+Conteúdo | Innhold
+Ver como | Vis som
+Ícones extragrandes | Ekstra store ikoner
+Ícones grandes | Store ikoner
+Ícones médios | Middels store ikoner
+Ícones pequenos | Små ikoner
+Imagem colada | Innlimt bilde
+Texto colado | Innlimt tekst
+Extraindo {0}… | Pakker ut {0}…
+Extrair para | Pakk ut til
+Extraindo… | Pakker ut…
+Vazio | Tom
+Abrir com | Åpne med
+Ordenar por | Sorter etter
+Nome | Navn
+Data | Dato
+Tipo | Type
+Tamanho | Størrelse
+Crescente | Stigende
+Decrescente | Synkende
+Agrupar por | Grupper etter
+Nenhum | Ingen
+Agrupar esta pasta por | Grupper denne mappen etter
+Desafixar da barra lateral | Løsne fra sidepanelet
+Espiar | Forhåndsvis
+Espaço | Mellomrom
+Abrir com… | Åpne med…
+Manter no Dock | Behold i Dock
+Recortar | Klipp ut
+Copiar | Kopier
+Copiar caminho | Kopier som bane
+Duplicar | Dupliser
+Extrair para… | Pakk ut til…
+Extrair aqui | Pakk ut her
+Compactar | Komprimer
+Renomear | Gi nytt navn
+Mover para a Lixeira | Flytt til papirkurven
+Propriedades | Egenskaper
+Extrair tudo para… | Pakk ut alle til…
+Colar | Lim inn
+Esconder arquivos ocultos | Skjul skjulte filer
+Mostrar arquivos ocultos | Vis skjulte filer
+Atualizar | Oppdater
+Manter esta pasta no Dock | Behold denne mappen i Dock
+Abrir no Terminal | Åpne i Terminal
+Abrir no Explorer do Windows | Åpne i Filutforsker
+Local | Plassering
+Uso | Bruk
+Modificado | Dato endret
+Disco | Stasjon
+Pasta | Filmappe
+Disco removível | Flyttbar disk
+Disco local | Lokal disk
+Pastas | Mapper
+No futuro | I fremtiden
+Hoje | I dag
+Ontem | I går
+Nesta semana | Tidligere denne uken
+Semana passada | Forrige uke
+Neste mês | Tidligere denne måneden
+Mês passado | Forrige måned
+Neste ano | Tidligere i år
+Há mais tempo | For lenge siden
+Enormes, de 1 GB ou mais | Enorm (1 GB eller mer)
+Muito grandes, de 128 MB a 1 GB | Veldig stor (128 MB – 1 GB)
+Grandes, de 16 a 128 MB | Stor (16–128 MB)
+Médios, de 1 a 16 MB | Middels (1–16 MB)
+Pequenos, de 16 KB a 1 MB | Liten (16 kB – 1 MB)
+Minúsculos, até 16 KB | Veldig liten (opptil 16 kB)
+Vazios | Tomme
+{0} de {1} usados | {0} av {1} brukt
+Hoje, {0} | I dag kl. {0}
+Ontem, {0} | I går kl. {0}
+Salvar | Lagre
+Selecionar pasta | Velg mappe
+Cancelar | Avbryt
+Usar a janela do Windows desta vez | Bruk Windows-dialogboksen denne gangen
+{0} livres de {1} | {0} ledig av {1}
+Ajustes do MacFiles | Innstillinger for MacFiles
+Geral | Generelt
+Barra lateral | Sidepanel
+No lugar do Explorer | Erstatt Filutforsker
+Atalhos | Snarveier
+Sobre | Om
+Iniciar com o Windows | Start sammen med Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Ligger klar i bakgrunnen, så mapper åpnes med en gang.
+Aparência | Utseende
+Tema | Tema
+Automático | Auto
+Claro | Lyst
+Escuro | Mørkt
+Azul | Blå
+Roxo | Lilla
+Rosa | Rosa
+Vermelho | Rød
+Laranja | Oransje
+Verde | Grønn
+Grafite | Grafitt
+Cor de destaque | Uthevingsfarge
+Encerrar o MacFiles | Avslutt MacFiles
+Encerrar | Avslutt
+Mostrar como | Vis som
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Hold nede Ctrl og bruk musehjulet for å endre størrelsen i en hvilken som helst mappe. Under den minste ikonstørrelsen byttes det til Detaljer.
+Ordem | Sortering
+Sentido | Retning
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Vil du gruppere bare én mappe, bruker du sorteringsknappen øverst i mappens vindu.
+Animar os arquivos ao mover | Animer filer når de flyttes
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | En del som er slått av, holdes skjult: Klikk på navnet for å åpne den. Nylige forsvinner helt.
+Pastas fixadas | Festede mapper
+Nenhuma: use o botão direito em uma pasta para fixar | Ingen: Høyreklikk på en mappe for å feste den
+Abrir pastas e discos no MacFiles | Åpne mapper og stasjoner i MacFiles
+Trocar as janelas do Explorer | Erstatt Filutforsker-vinduer
+Trocar as janelas de Abrir e Salvar | Erstatt dialogboksene Åpne og Lagre
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Den første endrer registret for brukerkontoen din og gjenoppretter det når du slår av valget. Den andre håndterer Win+E og programmer som åpner Filutforsker. Papirkurven og Kontrollpanel åpnes fortsatt der.
+Programas que ficam com a janela do Windows | Programmer som beholder Windows-dialogboksen
+Nomes, separados por vírgula | Navn, atskilt med komma
+Exemplo: photoshop, winword. | Eksempel: photoshop, winword.
+Fixar pastas e programas no Dock | Behold mapper og programmer i Dock
+Conectado | Tilkoblet
+Não encontrado | Ikke funnet
+Precisa da versão {0} | Krever versjon {0}
+O MacBar está fechado | MacBar er lukket
+Não encontrada | Ikke funnet
+Escolher… | Velg…
+Onde está o MacBar? | Hvor er MacBar?
+Pasta do MacBar | MacBar-mappe
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Versjon {0} er installert. Oppdater under Innstillinger i MacBar, og åpne denne siden på nytt.
+Não há um MacBar.exe nessa pasta. | Det finnes ingen MacBar.exe i den mappen.
+Guias | Faner
+Reabrir a última fechada | Åpne sist lukkede på nytt
+Nova janela | Nytt vindu
+Ver | Visning
+Espiar o arquivo | Forhåndsvis filen
+Mudar o tamanho, até virar detalhes | Endre størrelsen, helt ned til Detaljer
+roda do mouse | musehjul
+Trocar a visualização | Bytt visning
+Ctrl+1 a Ctrl+5 | Ctrl+1 til Ctrl+5
+Digitar um caminho | Skriv inn en bane
+Arquivos | Filer
+Versão | Versjon
+Atualização | Oppdatering
+Atualizar sozinho | Oppdater automatisk
+Há a versão {0} | Versjon {0} er tilgjengelig
+Versão nova | Ny versjon
+Procurar | Søk
+Atualizar agora | Oppdater nå
+Baixando: {0}% | Laster ned: {0} %
+Você já tem a última | Du har den nyeste versjonen
+Sem conexão para procurar agora | Kan ikke søke nå: ingen tilkobling
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Søker på GitHub hver sjette time og oppdaterer når ingen MacFiles-vinduer er åpne.
+Pasta dos ajustes | Innstillingsmappe
+Este zip está danificado ou incompleto. | Denne zip-filen er skadet eller ufullstendig.
+O Windows não deixa abrir esta pasta. | Windows tillater ikke at denne mappen åpnes.
+Esta pasta não existe mais. | Mappen finnes ikke lenger.
+Não deu para abrir esta pasta. | Kunne ikke åpne mappen.
+A atualização publicada não tem a assinatura certa. | Den publiserte oppdateringen har ikke riktig signatur.
+O arquivo baixado não confere com o publicado. | Den nedlastede filen stemmer ikke overens med den publiserte.
+O pacote veio incompleto. | Pakken er ufullstendig.
+O arquivo é grande demais. | Filen er for stor.
+Este item não está mais no zip. | Elementet finnes ikke lenger i zip-filen.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Denne zip-filen er passordbeskyttet, og slike filer kan ikke MacFiles åpne ennå. Bruk «Åpne med…» for å velge et annet program.
+Baixando o .NET da Microsoft… | Laster ned .NET fra Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Den nedlastede .NET-filen er ikke signert av Microsoft og ble derfor ikke åpnet. Prøv på nytt.
+Instalando o .NET. O Windows vai pedir sua permissão… | Installerer .NET. Windows ber om tillatelse fra deg…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles trenger .NET 11, og installasjonen av det ble avbrutt.
+Não deu para instalar o .NET 11 (código {0}). | Kunne ikke installere .NET 11 (kode {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Ingen tilkobling for å laste ned .NET 11. Kontroller Internett-tilkoblingen og prøv på nytt.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles krever Windows 10 (2004) eller nyere.
+Fechando o MacFiles… | Lukker MacFiles…
+Copiando os arquivos… | Kopierer filer…
+Criando os atalhos… | Oppretter snarveier…
+Pronto | Ferdig
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows tillater ikke lagring i denne mappen. Gå tilbake og velg en av dine egne mapper.
+Este arquivo não traz o MacFiles dentro. | Denne filen inneholder ikke MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Pakken er skadet. Last ned installasjonsprogrammet på nytt.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles er fortsatt åpent. Avslutt det under Innstillinger i MacFiles, og prøv på nytt.
+O MacFiles não está mais nesta pasta. | MacFiles er ikke lenger i denne mappen.
+Tirando os atalhos… | Fjerner snarveier…
+Apagando os arquivos… | Sletter filer…
+Levando seus ajustes para a Lixeira… | Flytter innstillingene dine til papirkurven…
+Instalador do MacFiles | Installasjon av MacFiles
+Minimizar | Minimer
+Fechar janela | Lukk vindu
+Explorador de arquivos para Windows | Filbehandler for Windows
+Desinstalar | Avinstaller
+Instalar | Installer
+Idioma | Språk
+Local de instalação | Installasjonssted
+Adicionar atalho na área de trabalho | Legg til snarvei på skrivebordet
+Apagar os arquivos de configuração | Slett innstillingsfilene
+Seus ajustes vão para a Lixeira | Innstillingene dine flyttes til papirkurven
+Fechar | Lukk
+Versão {0} | Versjon {0}
+Desinstalador do MacFiles | Avinstallering av MacFiles
+O MacFiles não está instalado | MacFiles er ikke installert
+Desinstalar o MacFiles | Avinstaller MacFiles
+Como você quer instalar? | Hvordan vil du installere?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Appen og snarveiene fjernes fra datamaskinen. Filene dine forblir som de er.
+Escolha a pasta e os atalhos. | Velg mappe og snarveier.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles trenger .NET 11, som mangler på denne datamaskinen. Det lastes ned fra Microsoft (opptil 75 MB), og Windows ber om tillatelse fra deg.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles erstatter Filutforsker-vinduer og dialogboksene Åpne og Lagre. Du kan slå det av under Innstillinger i MacFiles.
+Desinstalando o MacFiles | Avinstallerer MacFiles
+Instalando o MacFiles | Installerer MacFiles
+Atualizando o MacFiles | Oppdaterer MacFiles
+Preparando… | Forbereder…
+Não deu certo | Noe gikk galt
+MacFiles desinstalado | MacFiles er avinstallert
+Tudo pronto! | Alt er klart!
+Valeu por ter usado. | Takk for at du brukte MacFiles.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles er installert og klart til bruk.
+Abrir o MacFiles | Åpne MacFiles
+Onde instalar o MacFiles | Hvor skal MacFiles installeres?
+Escolher | Velg
+Desenvolvido por | Utviklet av
+O idioma novo aparece quando o MacFiles reabrir. | Det nye språket vises når MacFiles åpnes på nytt.
+Reabrir agora | Åpne på nytt nå
+bytes KB MB GB TB | byte kB MB GB TB

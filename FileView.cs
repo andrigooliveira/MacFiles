@@ -139,12 +139,14 @@ public sealed class FileView : FrameworkElement
             var y = s.Y - GroupHead - _offset;
             if (y > ActualHeight) break;
             var title = Text(s.Title, Math.Max(40, ActualWidth - 140), fg, Strong, 13);
-            dc.DrawText(title, new(20, y + 12));
-            dc.DrawText(Text(s.Count.ToString("N0", Culture), 80, dim, size: 12), new(20 + title.Width + 9, y + 13));
+            Write(dc, title, new(20, y + 12));
+            Write(dc, Text(s.Count.ToString("N0", Culture), 80, dim, size: 12), new(20 + title.Width + 9, y + 13));
             var from = 20 + title.Width + 50;
             if (ActualWidth - 24 > from) dc.DrawRectangle(Theme.Of("LineBrush"), null, new(from, y + 21, ActualWidth - 24 - from, 1));
         }
     }
+
+    int Side(int way) => _focus < 0 ? 0 : _focus + (Lang.IsRtl ? -way : way);
 
     /// <summary>Uma linha acima ou abaixo, passando de um grupo ao outro na mesma coluna.</summary>
     int Beside(int i, int way)
@@ -291,9 +293,25 @@ public sealed class FileView : FrameworkElement
 
     // ---- Desenho ----
 
-    FormattedText Text(string s, double width, Brush brush, Typeface? face = null, double size = 12.5, int lines = 1, TextAlignment align = TextAlignment.Left) =>
-        new(s, Culture, FlowDirection.LeftToRight, face ?? Face, size, brush, null, TextFormattingMode.Ideal, _scale)
-        { MaxTextWidth = Math.Max(1, width), MaxLineCount = lines, Trimming = TextTrimming.CharacterEllipsis, TextAlignment = align };
+    static readonly NumberSubstitution AsWritten = new() { Substitution = NumberSubstitutionMethod.European };
+
+    FormattedText Text(string s, double width, Brush brush, Typeface? face = null, double size = 12.5, int lines = 1, TextAlignment align = TextAlignment.Left, bool name = false) =>
+        new(s, Culture, Lang.FlowOf(s), face ?? Face, size, brush, name ? AsWritten : null, TextFormattingMode.Ideal, _scale)
+        { MaxTextWidth = Math.Max(1, width), MaxLineCount = lines, Trimming = TextTrimming.CharacterEllipsis, TextAlignment = align != TextAlignment.Center && Lang.FlowOf(s) != Lang.Flow ? align == TextAlignment.Left ? TextAlignment.Right : TextAlignment.Left : align };
+
+    // Em arabe, hebraico e afins a lista inteira sai espelhada, como o resto da janela. So os textos e as imagens sao desvirados.
+    static void Upright(DrawingContext dc, double middle, Action draw)
+    {
+        if (Lang.IsRtl) dc.PushTransform(new ScaleTransform(-1, 1, middle, 0));
+        draw();
+        if (Lang.IsRtl) dc.Pop();
+    }
+
+    /// <summary>at e o canto da caixa do texto, nas duas direcoes.</summary>
+    static void Write(DrawingContext dc, FormattedText text, Point at) =>
+        Upright(dc, at.X + text.MaxTextWidth / 2, () => dc.DrawText(text, at));
+
+    static void Paint(DrawingContext dc, ImageSource image, Rect box) => Upright(dc, box.X + box.Width / 2, () => dc.DrawImage(image, box));
 
     protected override void OnRender(DrawingContext dc)
     {
@@ -337,17 +355,17 @@ public sealed class FileView : FrameworkElement
             else if (i == _hover) dc.DrawRoundedRectangle(hover, null, back, 10, 10);
             Faded(dc, e, () => DrawIcon(dc, e, box));
             var white = e.Selected && alive;
-            var label = white ? Text(e.Shown, c.Width - 12, Brushes.White, lines: 2, align: TextAlignment.Center) : Label(e, () => Text(e.Shown, c.Width - 12, fg, lines: 2, align: TextAlignment.Center));
+            var label = white ? Text(e.Shown, c.Width - 12, Brushes.White, lines: 2, align: TextAlignment.Center, name: true) : Label(e, () => Text(e.Shown, c.Width - 12, fg, lines: 2, align: TextAlignment.Center, name: true));
             var at = new Point(c.X + 6, box.Bottom + 8);
             if (e.Selected)
             {
                 var w = Math.Min(label.Width + 14, c.Width);
                 dc.DrawRoundedRectangle(alive ? accent : open, null, new(c.X + (c.Width - w) / 2, at.Y - 2, w, label.Height + 4), 6, 6);
             }
-            Faded(dc, e, () => dc.DrawText(label, at));
+            Faded(dc, e, () => Write(dc, label, at));
             if (!e.IsDrive) return;
             DrawUse(dc, e, new(c.X + 14, at.Y + label.Height + 7, c.Width - 28, 5), accent);
-            dc.DrawText(Text(Folder.UseText(e), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
+            Write(dc, Text(Folder.UseText(e), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
         }
     }
 
@@ -380,10 +398,10 @@ public sealed class FileView : FrameworkElement
             Faded(dc, e, () =>
             {
                 DrawIcon(dc, e, box);
-                dc.DrawText(white ? Text(e.Shown, width, Brushes.White) : Label(e, () => Text(e.Shown, width, fg)), new(x, top));
+                Write(dc, white ? Text(e.Shown, width, Brushes.White, name: true) : Label(e, () => Text(e.Shown, width, fg, name: true)), new(x, top));
             });
             if (Mode == ViewMode.Compact) return;
-            void Small(string text, double y, double at, double w) { if (text != "" && w > 0) dc.DrawText(Text(text, w, soft, size: 11.5), new(at, y)); }
+            void Small(string text, double y, double at, double w) { if (text != "" && w > 0) Write(dc, Text(text, w, soft, size: 11.5), new(at, y)); }
             var size = e.IsFolder ? "" : Folder.SizeText(e.Size);
             if (e.IsDrive)
             {
@@ -437,22 +455,22 @@ public sealed class FileView : FrameworkElement
             Faded(dc, e, () =>
             {
                 DrawIcon(dc, e, IconBox(c));
-                dc.DrawText(white ? Text(e.Shown, NameWidth, ink) : Label(e, () => Text(e.Shown, NameWidth, fg)), new(nameAt, y));
+                Write(dc, white ? Text(e.Shown, NameWidth, ink, name: true) : Label(e, () => Text(e.Shown, NameWidth, fg, name: true)), new(nameAt, y));
             });
-            if (ShowWhere && e.Where is { } where) dc.DrawText(Text(where, Math.Max(1, DateWidth + KindWidth - 10), soft, size: 12), new(dateAt, y));
+            if (ShowWhere && e.Where is { } where) Write(dc, Text(where, Math.Max(1, DateWidth + KindWidth - 10), soft, size: 12, name: true), new(dateAt, y));
             else
             {
                 if (e.IsDrive && DateWidth > 0) DrawUse(dc, e, new(dateAt, c.Y + Row / 2 - 3, DateWidth - 24, 6), white ? Brushes.White : accent);
-                if (DateWidth > 0 && !e.IsDrive) dc.DrawText(Text(Folder.DateText(e.Modified), DateWidth - 10, soft, size: 12), new(dateAt, y));
-                if (KindWidth > 0) dc.DrawText(Text(e.IsDrive ? Folder.UseText(e) : e.Kind, KindWidth - 4, soft, size: 12), new(kindAt, y));
+                if (DateWidth > 0 && !e.IsDrive) Write(dc, Text(Folder.DateText(e.Modified), DateWidth - 10, soft, size: 12), new(dateAt, y));
+                if (KindWidth > 0) Write(dc, Text(e.IsDrive ? Folder.UseText(e) : e.Kind, KindWidth - 4, soft, size: 12), new(kindAt, y));
             }
-            if (!e.IsFolder || e.IsDrive) dc.DrawText(Text(Folder.SizeText(e.Size), SizeWidth - 14, soft, size: 12, align: TextAlignment.Right), new(sizeAt, y));
+            if (!e.IsFolder || e.IsDrive) Write(dc, Text(Folder.SizeText(e.Size), SizeWidth - 14, soft, size: 12, align: TextAlignment.Right), new(sizeAt, y));
         }
         // O cabecalho, que tambem ordena.
         void Title(string text, SortBy by, double x, double w)
         {
             if (w <= 0) return;
-            dc.DrawText(Text(text + (Sort == by ? Descending ? "  ↓" : "  ↑" : ""), w - 10, Sort == by ? fg : dim, Sort == by ? Strong : Face, 11.5), new(x, 8));
+            Write(dc, Text(text + (Sort == by ? Descending ? "  ↓" : "  ↑" : ""), w - 10, Sort == by ? fg : dim, Sort == by ? Strong : Face, 11.5), new(x, 8));
         }
         Title(Tr("Nome"), SortBy.Name, nameAt - 24, NameWidth);
         Title(ShowWhere ? Tr("Local") : Disks ? Tr("Uso") : Tr("Modificado"), SortBy.Date, dateAt, DateWidth);
@@ -472,11 +490,11 @@ public sealed class FileView : FrameworkElement
     void DrawIcon(DrawingContext dc, Entry e, Rect box)
     {
         var (image, photo) = Pictures.Get(e, box.Width, _scale);
-        if (image is null) { dc.DrawImage(Icons.Get("document"), box); return; }
+        if (image is null) { Paint(dc, Icons.Get("document"), box); return; }
         double k = Math.Min(box.Width / image.Width, box.Height / image.Height), w = image.Width * k, h = image.Height * k;
         var r = new Rect(Math.Round((box.X + (box.Width - w) / 2) * _scale) / _scale, Math.Round((box.Y + (box.Height - h) / 2) * _scale) / _scale, w, h);
-        if (!photo || box.Width < 40) { dc.DrawImage(image, r); return; }
-        dc.DrawRoundedRectangle(new ImageBrush(image) { Stretch = Stretch.Fill }, null, r, 5, 5);
+        if (!photo || box.Width < 40) { Paint(dc, image, r); return; }
+        Upright(dc, r.X + r.Width / 2, () => dc.DrawRoundedRectangle(new ImageBrush(image) { Stretch = Stretch.Fill }, null, r, 5, 5));
     }
 
     // ---- Rolagem ----
@@ -634,7 +652,7 @@ public sealed class FileView : FrameworkElement
     internal string MotionForTrial => $"{_shifts.Count} deslizam, {_born.Count} surgem, {_ghosts.Count(g => g.Leaving)} somem, {_ghosts.Count(g => !g.Leaving)} saem da tela";
 
     /// <summary>O icone do item, em pontos da tela.</summary>
-    public Point OnScreen(Entry e) { var i = Array.IndexOf(_items, e); return PointToScreen(i < 0 ? new() : IconBox(Cell(i)).TopLeft); }
+    public Point OnScreen(Entry e) { var i = Array.IndexOf(_items, e); return PointToScreen(i < 0 ? new() : Lang.IsRtl ? IconBox(Cell(i)).TopRight : IconBox(Cell(i)).TopLeft); }
 
     // ---- Mouse ----
 
@@ -782,7 +800,7 @@ public sealed class FileView : FrameworkElement
         int? to = e.Key switch
         {
             Key.Down => _focus < 0 ? 0 : Beside(_focus, 1), Key.Up => _focus < 0 ? 0 : Beside(_focus, -1),
-            Key.Right when !Flat => _focus + 1, Key.Left when !Flat => _focus < 0 ? 0 : _focus - 1,
+            Key.Right when !Flat => Side(1), Key.Left when !Flat => Side(-1),
             Key.Home => 0, Key.End => _items.Length - 1, Key.PageDown => _focus + page, Key.PageUp => _focus - page, _ => null
         };
         if (to is not { } i || (Keyboard.Modifiers & ModifierKeys.Alt) != 0) return;

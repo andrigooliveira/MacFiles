@@ -96,8 +96,8 @@ sealed class Browser : Window
         side.SetResourceReference(Border.BackgroundProperty, "SidePane");
 
         // ---- Barra de cima ----
-        _backButton = Tool(Glyph("\uE76B", 12), Tr("Voltar"), () => _tab.Back());
-        _forwardButton = Tool(Glyph("\uE76C", 12), Tr("Avançar"), () => _tab.Forward());
+        _backButton = Tool(Glyph(Lang.IsRtl ? "\uE76C" : "\uE76B", 12), Tr("Voltar"), () => _tab.Back());
+        _forwardButton = Tool(Glyph(Lang.IsRtl ? "\uE76B" : "\uE76C", 12), Tr("Avançar"), () => _tab.Forward());
         _edit.Visibility = Visibility.Collapsed;
         var address = Pill(new Grid { Children = { _path, _edit } });
         address.ClipToBounds = true;
@@ -195,6 +195,8 @@ sealed class Browser : Window
         Grid.SetColumn(pane, 1);
         _root.Children.Add(side);
         _root.Children.Add(pane);
+        _root.FlowDirection = Lang.Flow;
+        foreach (var field in new[] { _edit, _find, _rename }) Lang.Follow(field);
         Content = _root;
 
         StateChanged += (_, _) => _root.Margin = WindowState == WindowState.Maximized ? new(7) : default;
@@ -324,12 +326,12 @@ sealed class Browser : Window
         (_grab, _pinHead, _slot) = (null, null, -1);
         _pinRows.Clear();
         _side.Children.Clear();
-        Section(Tr("Favoritos"), Places.Top());
-        Section(Tr("Galeria"), Places.Gallery());
-        Section(Tr("Fixados"), _pins, Tr("Arraste uma pasta para cá"));
-        if (_recent.Count > 0) Section(Tr("Recentes"), _recent);
-        if (_clouds.Count > 0) Section(Tr("Nuvem"), _clouds);
-        Section(Tr("Locais"), [new(Tr("Este computador"), Folder.Computer, "laptop"), .. _drives]);
+        Section("Favoritos", Tr("Favoritos"), Places.Top());
+        Section("Galeria", Tr("Galeria"), Places.Gallery());
+        Section("Fixados", Tr("Fixados"), _pins, Tr("Arraste uma pasta para cá"));
+        if (_recent.Count > 0) Section("Recentes", Tr("Recentes"), _recent);
+        if (_clouds.Count > 0) Section("Nuvem", Tr("Nuvem"), _clouds);
+        Section("Locais", Tr("Locais"), [new(Tr("Este computador"), Folder.Computer, "laptop"), .. _drives]);
         MarkSide();
         if (was is null) return;
         _side.UpdateLayout();
@@ -351,7 +353,7 @@ sealed class Browser : Window
         var pins = Settings.Current.Pins ??= [];
         var all = paths.All(IsPinned);
         foreach (var path in paths) if (all) pins.RemoveAll(p => p.Equals(path, StringComparison.OrdinalIgnoreCase)); else if (!IsPinned(path)) pins.Add(path);
-        if (!all) Settings.Current.Closed.Remove(Tr("Fixados")); // recolhida, pareceria que nada aconteceu
+        if (!all) Settings.Current.Closed.Remove("Fixados"); // recolhida, pareceria que nada aconteceu
         PinsChanged();
     }
 
@@ -450,7 +452,7 @@ sealed class Browser : Window
         slot -= pins.Take(slot).Count(Moving);
         pins.RemoveAll(Moving);
         pins.InsertRange(slot, paths);
-        Settings.Current.Closed.Remove(Tr("Fixados"));
+        Settings.Current.Closed.Remove("Fixados");
         PinsChanged();
     }
 
@@ -524,28 +526,29 @@ sealed class Browser : Window
         if (_picker is not null) Go(Path.GetDirectoryName(p.Path)!, p.Path); else ShellApi.Execute(p.Path, null, _handle);
     }
 
-    void Section(string title, List<Place> places, string hint = "")
+    /// <summary>key e o que fica gravado quando ela e recolhida: igual em todas as linguas.</summary>
+    void Section(string key, string title, List<Place> places, string hint = "")
     {
-        var closed = Settings.Current.Closed.Contains(title);
+        var closed = Settings.Current.Closed.Contains(key);
         var head = Dim(11);
         (head.Text, head.FontWeight) = (title, FontWeights.SemiBold);
         var arrow = Dim(8);
-        (arrow.Text, arrow.FontFamily, arrow.Margin, arrow.Visibility) = (closed ? "\uE76C" : "\uE70D", new("Segoe Fluent Icons"), new(0, 0, 6, 0), closed ? Visibility.Visible : Visibility.Hidden);
+        (arrow.Text, arrow.FontFamily, arrow.Margin, arrow.Visibility) = (closed ? Theme.Onward : "\uE70D", new("Segoe Fluent Icons"), new(0, 0, 6, 0), closed ? Visibility.Visible : Visibility.Hidden);
         DockPanel.SetDock(arrow, Dock.Right);
         var bar = new DockPanel { Margin = new(9, 10, 0, 4), Background = Brushes.Transparent, Children = { arrow, head } };
         WindowChrome.SetIsHitTestVisibleInChrome(bar, true);
         bar.MouseEnter += (_, _) => arrow.Visibility = Visibility.Visible;
         bar.MouseLeave += (_, _) => arrow.Visibility = closed ? Visibility.Visible : Visibility.Hidden;
-        bar.MouseLeftButtonUp += (_, _) => { if (!Settings.Current.Closed.Remove(title)) Settings.Current.Closed.Add(title); Settings.Current.Save(false); foreach (var w in All) w.DrawSide(true); };
-        bar.Uid = title;
-        var pinned = title == Tr("Fixados");
+        bar.MouseLeftButtonUp += (_, _) => { if (!Settings.Current.Closed.Remove(key)) Settings.Current.Closed.Add(key); Settings.Current.Save(false); foreach (var w in All) w.DrawSide(true); };
+        bar.Uid = key;
+        var pinned = key == "Fixados";
         if (pinned) _pinHead = bar;
         _side.Children.Add(bar);
         if (closed) return;
         if (places.Count == 0 && hint != "") { var h = Dim(11.5); (h.Text, h.Margin, h.TextWrapping) = (hint, new(9, 0, 6, 4), TextWrapping.Wrap); _side.Children.Add(h); }
         foreach (var p in places)
         {
-            var name = new TextBlock { Text = p.Name, TextTrimming = TextTrimming.CharacterEllipsis, VerticalAlignment = VerticalAlignment.Center, FontSize = 12.5 };
+            var name = Lang.Named(new TextBlock { Text = p.Name, TextTrimming = TextTrimming.CharacterEllipsis, VerticalAlignment = VerticalAlignment.Center, FontSize = 12.5 }, p.Name);
             var row = new DockPanel { Children = { p.Picture is { } own ? new Image { Source = own, Width = 17, Height = 17 } : Icon(p.Icon, 17), new StackPanel { Margin = new(8, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, Children = { name } } } };
             if (p.Used >= 0)
             {
@@ -702,6 +705,7 @@ sealed class Browser : Window
             close.Click += (_, _) => CloseTab(t);
             DockPanel.SetDock(close, Dock.Right);
             var name = new TextBlock { Text = t.Title, Margin = new(7, 0, 2, 0), VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis, FontSize = 12, FontWeight = here ? FontWeights.SemiBold : FontWeights.Normal };
+            Lang.Named(name, t.Title);
             var icon = t.Path == Folder.Computer ? "laptop" : t.Path.Length <= 3 ? "drive" : "winfolder";
             var b = new Border { CornerRadius = new(9), Height = 32, Width = width, Margin = new(0, 0, 4, 0), Padding = new(10, 0, 6, 0), AllowDrop = true, ToolTip = t.Path == Folder.Computer ? null : t.Path, Child = new DockPanel { Children = { Icon(icon, 15), close, name } } };
             WindowChrome.SetIsHitTestVisibleInChrome(b, true);
@@ -781,9 +785,10 @@ sealed class Browser : Window
         _path.Children.Clear();
         foreach (var p in parts)
         {
-            if (_path.Children.Count > 0) { var sep = Dim(9); (sep.Text, sep.FontFamily, sep.Margin) = ("\uE76C", new("Segoe Fluent Icons"), new(3, 1, 3, 0)); _path.Children.Add(sep); }
+            if (_path.Children.Count > 0) { var sep = Dim(9); (sep.Text, sep.FontFamily, sep.Margin) = (Theme.Onward, new("Segoe Fluent Icons"), new(3, 1, 3, 0)); _path.Children.Add(sep); }
             var last = p == _tab.Path;
             var t = new TextBlock { Text = p.Length <= 3 ? p.TrimEnd('\\') : Folder.TitleOf(p), FontWeight = last ? FontWeights.SemiBold : FontWeights.Normal, FontSize = 12.5, MaxWidth = 220, TextTrimming = TextTrimming.CharacterEllipsis };
+            Lang.Named(t, t.Text);
             var b = new Border { CornerRadius = new(6), Padding = new(5, 3, 5, 4), Child = t, Background = Brushes.Transparent, Cursor = Cursors.Arrow };
             b.MouseEnter += (_, _) => b.SetResourceReference(Border.BackgroundProperty, "HoverBrush");
             b.MouseLeave += (_, _) => b.Background = Brushes.Transparent;
@@ -962,6 +967,7 @@ sealed class Browser : Window
         _renaming = e;
         _rename.Text = e.Name;
         (_rename.Width, _rename.TextAlignment) = (Math.Min(r.Width, 420), v.Mode == ViewMode.Icons ? TextAlignment.Center : TextAlignment.Left);
+        Lang.Named(_rename, e.Name);
         Canvas.SetLeft(_rename, r.X);
         Canvas.SetTop(_rename, r.Y - 1);
         _rename.Visibility = Visibility.Visible;
@@ -1130,7 +1136,7 @@ sealed class Browser : Window
         }
         foreach (var ours in m.Items.OfType<MenuItem>().Where(i => Equals(i.Tag, "terminal") && shell.Items.Any(x => x.Text == (string)i.Header)).ToList()) m.Items.Remove(ours);
         // O "Abrir com" do Windows ja traz os programas: o nosso sai.
-        if (shell.Items.Any(x => x.Sub != 0 && x.Text.StartsWith(Tr("Abrir com"), StringComparison.CurrentCultureIgnoreCase)) && m.Items.OfType<MenuItem>().FirstOrDefault(i => Equals(i.Tag, "openas")) is { } old) m.Items.Remove(old);
+        if (shell.Items.Any(x => x.Sub != 0 && x.Text.StartsWith(ShellMenu.OpenWith, StringComparison.OrdinalIgnoreCase)) && m.Items.OfType<MenuItem>().FirstOrDefault(i => Equals(i.Tag, "openas")) is { } old) m.Items.Remove(old);
         for (var i = m.Items.Count - 1; i >= 0; i--)
             if (m.Items[i] is Separator && (i == 0 || i == m.Items.Count - 1 || m.Items[i - 1] is Separator)) m.Items.RemoveAt(i);
         // A escolha roda logo depois de o menu fechar.

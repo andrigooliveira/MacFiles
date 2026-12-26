@@ -1,0 +1,256 @@
+# Português | Ελληνικά
+Tamanho dos ícones | Μέγεθος εικονιδίων
+Voltar | Πίσω
+Avançar | Εμπρός
+Buscar | Αναζήτηση
+Visualização | Προβολή
+Ordenar e agrupar | Ταξινόμηση και ομαδοποίηση
+Nova pasta | Νέος φάκελος
+Nova guia | Νέα καρτέλα
+Ajustes | Ρυθμίσεις
+Favoritos | Αγαπημένα
+Galeria | Συλλογή
+Fixados | Καρφιτσωμένα
+Arraste uma pasta para cá | Σύρετε έναν φάκελο εδώ
+Recentes | Πρόσφατα
+Nuvem | Cloud
+Locais | Τοποθεσίες
+Este computador | Αυτός ο υπολογιστής
+Extrair tudo | Εξαγωγή όλων
+Abrir | Άνοιγμα
+Abrir em nova guia | Άνοιγμα σε νέα καρτέλα
+Mostrar na pasta | Εμφάνιση στον φάκελο
+Desafixar | Ξεκαρφίτσωμα
+Fixar na barra lateral | Καρφίτσωμα στην πλαϊνή γραμμή
+Mover para cima | Μετακίνηση προς τα επάνω
+Mover para baixo | Μετακίνηση προς τα κάτω
+Fechar guia | Κλείσιμο καρτέλας
+Duplicar guia | Διπλασιασμός καρτέλας
+Fechar as outras guias | Κλείσιμο άλλων καρτελών
+Nada encontrado | Δεν βρέθηκε τίποτα
+Pasta vazia | Αυτός ο φάκελος είναι κενός
+1 item | 1 στοιχείο
+{0} itens | {0} στοιχεία
+{0} de {1} selecionados | Επιλεγμένα: {0} από {1}
+procurando… | αναζήτηση…
+Ícones | Εικονίδια
+Detalhes | Λεπτομέρειες
+Compacta | Συμπαγής
+Lado a lado | Πλακίδια
+Conteúdo | Περιεχόμενο
+Ver como | Προβολή ως
+Ícones extragrandes | Πολύ μεγάλα εικονίδια
+Ícones grandes | Μεγάλα εικονίδια
+Ícones médios | Μεσαία εικονίδια
+Ícones pequenos | Μικρά εικονίδια
+Imagem colada | Επικολλημένη εικόνα
+Texto colado | Επικολλημένο κείμενο
+Extraindo {0}… | Εξαγωγή {0}…
+Extrair para | Εξαγωγή σε
+Extraindo… | Εξαγωγή…
+Vazio | Κενό
+Abrir com | Άνοιγμα με
+Ordenar por | Ταξινόμηση κατά
+Nome | Όνομα
+Data | Ημερομηνία
+Tipo | Τύπος
+Tamanho | Μέγεθος
+Crescente | Αύξουσα
+Decrescente | Φθίνουσα
+Agrupar por | Ομαδοποίηση κατά
+Nenhum | Καμία
+Agrupar esta pasta por | Ομαδοποίηση αυτού του φακέλου κατά
+Desafixar da barra lateral | Ξεκαρφίτσωμα από την πλαϊνή γραμμή
+Espiar | Προεπισκόπηση
+Espaço | Διάστημα
+Abrir com… | Άνοιγμα με…
+Manter no Dock | Διατήρηση στο Dock
+Recortar | Αποκοπή
+Copiar | Αντιγραφή
+Copiar caminho | Αντιγραφή ως διαδρομής
+Duplicar | Δημιουργία διπλότυπου
+Extrair para… | Εξαγωγή σε…
+Extrair aqui | Εξαγωγή εδώ
+Compactar | Συμπίεση
+Renomear | Μετονομασία
+Mover para a Lixeira | Μετακίνηση στον Κάδο Ανακύκλωσης
+Propriedades | Ιδιότητες
+Extrair tudo para… | Εξαγωγή όλων σε…
+Colar | Επικόλληση
+Esconder arquivos ocultos | Απόκρυψη κρυφών αρχείων
+Mostrar arquivos ocultos | Εμφάνιση κρυφών αρχείων
+Atualizar | Ανανέωση
+Manter esta pasta no Dock | Διατήρηση αυτού του φακέλου στο Dock
+Abrir no Terminal | Άνοιγμα στο Τερματικό
+Abrir no Explorer do Windows | Άνοιγμα στην Εξερεύνηση αρχείων
+Local | Θέση
+Uso | Χρήση
+Modificado | Ημερομηνία τροποποίησης
+Disco | Μονάδα δίσκου
+Pasta | Φάκελος αρχείων
+Disco removível | Αφαιρούμενος δίσκος
+Disco local | Τοπικός δίσκος
+Pastas | Φάκελοι
+No futuro | Στο μέλλον
+Hoje | Σήμερα
+Ontem | Χθες
+Nesta semana | Νωρίτερα αυτήν την εβδομάδα
+Semana passada | Την προηγούμενη εβδομάδα
+Neste mês | Νωρίτερα αυτόν τον μήνα
+Mês passado | Τον προηγούμενο μήνα
+Neste ano | Νωρίτερα φέτος
+Há mais tempo | Πριν από πολύ καιρό
+Enormes, de 1 GB ou mais | Τεράστια, 1 GB και άνω
+Muito grandes, de 128 MB a 1 GB | Πολύ μεγάλα, 128 MB έως 1 GB
+Grandes, de 16 a 128 MB | Μεγάλα, 16 έως 128 MB
+Médios, de 1 a 16 MB | Μεσαία, 1 έως 16 MB
+Pequenos, de 16 KB a 1 MB | Μικρά, 16 KB έως 1 MB
+Minúsculos, até 16 KB | Πολύ μικρά, έως 16 KB
+Vazios | Κενά
+{0} de {1} usados | Σε χρήση {0} από {1}
+Hoje, {0} | Σήμερα, {0}
+Ontem, {0} | Χθες, {0}
+Salvar | Αποθήκευση
+Selecionar pasta | Επιλογή φακέλου
+Cancelar | Άκυρο
+Usar a janela do Windows desta vez | Χρήση του παραθύρου των Windows αυτήν τη φορά
+{0} livres de {1} | {0} ελεύθερα από {1}
+Ajustes do MacFiles | Ρυθμίσεις MacFiles
+Geral | Γενικά
+Barra lateral | Πλαϊνή γραμμή
+No lugar do Explorer | Αντί της Εξερεύνησης
+Atalhos | Συντομεύσεις
+Sobre | Πληροφορίες
+Iniciar com o Windows | Εκκίνηση με τα Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Παραμένει έτοιμο στο παρασκήνιο, ώστε οι φάκελοι να ανοίγουν αμέσως.
+Aparência | Εμφάνιση
+Tema | Θέμα
+Automático | Αυτόματο
+Claro | Φωτεινό
+Escuro | Σκούρο
+Azul | Μπλε
+Roxo | Μοβ
+Rosa | Ροζ
+Vermelho | Κόκκινο
+Laranja | Πορτοκαλί
+Verde | Πράσινο
+Grafite | Γραφίτης
+Cor de destaque | Χρώμα έμφασης
+Encerrar o MacFiles | Τερματισμός του MacFiles
+Encerrar | Τερματισμός
+Mostrar como | Εμφάνιση ως
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Σε οποιονδήποτε φάκελο, το Ctrl και ο τροχός του ποντικιού αλλάζουν το μέγεθος. Μετά το μικρότερο εικονίδιο, εμφανίζονται οι λεπτομέρειες.
+Ordem | Ταξινόμηση
+Sentido | Σειρά
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Για να ομαδοποιήσετε μόνο έναν φάκελο, χρησιμοποιήστε το κουμπί ταξινόμησης στο επάνω μέρος του παραθύρου του.
+Animar os arquivos ao mover | Κίνηση των αρχείων κατά τη μετακίνηση
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Μια απενεργοποιημένη ενότητα μένει συμπτυγμένη: κάντε κλικ στο όνομά της για να ανοίξει. Τα Πρόσφατα εξαφανίζονται εντελώς.
+Pastas fixadas | Καρφιτσωμένοι φάκελοι
+Nenhuma: use o botão direito em uma pasta para fixar | Κανένας: κάντε δεξί κλικ σε έναν φάκελο για να τον καρφιτσώσετε
+Abrir pastas e discos no MacFiles | Άνοιγμα φακέλων και δίσκων στο MacFiles
+Trocar as janelas do Explorer | Αντικατάσταση των παραθύρων της Εξερεύνησης αρχείων
+Trocar as janelas de Abrir e Salvar | Αντικατάσταση των παραθύρων ανοίγματος και αποθήκευσης
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Η πρώτη επιλογή αλλάζει το μητρώο του χρήστη σας και το επαναφέρει όταν την απενεργοποιήσετε. Η δεύτερη αφορά το Win+E και τα προγράμματα που ανοίγουν την Εξερεύνηση αρχείων. Ο Κάδος Ανακύκλωσης και ο Πίνακας Ελέγχου συνεχίζουν να ανοίγουν εκεί.
+Programas que ficam com a janela do Windows | Προγράμματα που κρατούν το παράθυρο των Windows
+Nomes, separados por vírgula | Ονόματα, χωρισμένα με κόμμα
+Exemplo: photoshop, winword. | Παράδειγμα: photoshop, winword.
+Fixar pastas e programas no Dock | Καρφίτσωμα φακέλων και προγραμμάτων στο Dock
+Conectado | Συνδεδεμένο
+Não encontrado | Δεν βρέθηκε
+Precisa da versão {0} | Απαιτείται η έκδοση {0}
+O MacBar está fechado | Το MacBar είναι κλειστό
+Não encontrada | Δεν βρέθηκε
+Escolher… | Επιλογή…
+Onde está o MacBar? | Πού βρίσκεται το MacBar;
+Pasta do MacBar | Φάκελος του MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Είναι εγκατεστημένη η έκδοση {0}. Ενημερώστε την από τις Ρυθμίσεις του MacBar και ανοίξτε ξανά αυτήν τη σελίδα.
+Não há um MacBar.exe nessa pasta. | Δεν υπάρχει MacBar.exe σε αυτόν τον φάκελο.
+Guias | Καρτέλες
+Reabrir a última fechada | Άνοιγμα ξανά της τελευταίας κλειστής καρτέλας
+Nova janela | Νέο παράθυρο
+Ver | Προβολή
+Espiar o arquivo | Προεπισκόπηση του αρχείου
+Mudar o tamanho, até virar detalhes | Αλλαγή μεγέθους, έως τις λεπτομέρειες
+roda do mouse | τροχός ποντικιού
+Trocar a visualização | Αλλαγή προβολής
+Ctrl+1 a Ctrl+5 | Ctrl+1 έως Ctrl+5
+Digitar um caminho | Πληκτρολόγηση διαδρομής
+Arquivos | Αρχεία
+Versão | Έκδοση
+Atualização | Ενημέρωση
+Atualizar sozinho | Αυτόματη ενημέρωση
+Há a versão {0} | Διατίθεται η έκδοση {0}
+Versão nova | Νέα έκδοση
+Procurar | Έλεγχος
+Atualizar agora | Ενημέρωση τώρα
+Baixando: {0}% | Λήψη: {0}%
+Você já tem a última | Έχετε την πιο πρόσφατη έκδοση
+Sem conexão para procurar agora | Δεν είναι δυνατός ο έλεγχος τώρα: δεν υπάρχει σύνδεση
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Ελέγχει το GitHub κάθε έξι ώρες και ενημερώνεται όταν δεν είναι ανοιχτό κανένα παράθυρο του MacFiles.
+Pasta dos ajustes | Φάκελος ρυθμίσεων
+Este zip está danificado ou incompleto. | Αυτό το zip είναι κατεστραμμένο ή ελλιπές.
+O Windows não deixa abrir esta pasta. | Τα Windows δεν επιτρέπουν το άνοιγμα αυτού του φακέλου.
+Esta pasta não existe mais. | Αυτός ο φάκελος δεν υπάρχει πλέον.
+Não deu para abrir esta pasta. | Δεν ήταν δυνατό το άνοιγμα αυτού του φακέλου.
+A atualização publicada não tem a assinatura certa. | Η δημοσιευμένη ενημέρωση δεν έχει τη σωστή υπογραφή.
+O arquivo baixado não confere com o publicado. | Το αρχείο που λήφθηκε δεν ταιριάζει με το δημοσιευμένο.
+O pacote veio incompleto. | Το πακέτο είναι ελλιπές.
+O arquivo é grande demais. | Το αρχείο είναι πολύ μεγάλο.
+Este item não está mais no zip. | Αυτό το στοιχείο δεν υπάρχει πλέον στο zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Αυτό το zip προστατεύεται με κωδικό και το MacFiles δεν ανοίγει ακόμη τέτοια αρχεία. Χρησιμοποιήστε το «Άνοιγμα με…» για να επιλέξετε άλλο πρόγραμμα.
+Baixando o .NET da Microsoft… | Λήψη του .NET από τη Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Το .NET που λήφθηκε δεν έχει την υπογραφή της Microsoft, γι’ αυτό δεν ανοίχτηκε. Δοκιμάστε ξανά.
+Instalando o .NET. O Windows vai pedir sua permissão… | Εγκατάσταση του .NET. Τα Windows θα ζητήσουν την άδειά σας…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Το MacFiles χρειάζεται το .NET 11 για να ανοίξει, αλλά η εγκατάστασή του ακυρώθηκε.
+Não deu para instalar o .NET 11 (código {0}). | Δεν ήταν δυνατή η εγκατάσταση του .NET 11 (κωδικός {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Δεν υπάρχει σύνδεση για τη λήψη του .NET 11. Ελέγξτε τη σύνδεσή σας στο internet και δοκιμάστε ξανά.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Το MacFiles απαιτεί Windows 10 (2004) ή νεότερη έκδοση.
+Fechando o MacFiles… | Κλείσιμο του MacFiles…
+Copiando os arquivos… | Αντιγραφή αρχείων…
+Criando os atalhos… | Δημιουργία συντομεύσεων…
+Pronto | Τέλος
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Τα Windows δεν επιτρέπουν την εγγραφή σε αυτόν τον φάκελο. Πηγαίνετε πίσω και επιλέξτε έναν δικό σας φάκελο.
+Este arquivo não traz o MacFiles dentro. | Αυτό το αρχείο δεν περιέχει το MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Το πακέτο είναι κατεστραμμένο. Κατεβάστε ξανά το πρόγραμμα εγκατάστασης.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | Το MacFiles είναι ακόμη ανοιχτό. Τερματίστε το από τις Ρυθμίσεις του και δοκιμάστε ξανά.
+O MacFiles não está mais nesta pasta. | Το MacFiles δεν βρίσκεται πλέον σε αυτόν τον φάκελο.
+Tirando os atalhos… | Κατάργηση συντομεύσεων…
+Apagando os arquivos… | Διαγραφή αρχείων…
+Levando seus ajustes para a Lixeira… | Μετακίνηση των ρυθμίσεών σας στον Κάδο Ανακύκλωσης…
+Instalador do MacFiles | Εγκατάσταση του MacFiles
+Minimizar | Ελαχιστοποίηση
+Fechar janela | Κλείσιμο παραθύρου
+Explorador de arquivos para Windows | Εξερεύνηση αρχείων για Windows
+Desinstalar | Απεγκατάσταση
+Instalar | Εγκατάσταση
+Idioma | Γλώσσα
+Local de instalação | Θέση εγκατάστασης
+Adicionar atalho na área de trabalho | Προσθήκη συντόμευσης στην επιφάνεια εργασίας
+Apagar os arquivos de configuração | Διαγραφή των αρχείων ρυθμίσεων
+Seus ajustes vão para a Lixeira | Οι ρυθμίσεις σας θα μεταφερθούν στον Κάδο Ανακύκλωσης
+Fechar | Κλείσιμο
+Versão {0} | Έκδοση {0}
+Desinstalador do MacFiles | Απεγκατάσταση του MacFiles
+O MacFiles não está instalado | Το MacFiles δεν είναι εγκατεστημένο
+Desinstalar o MacFiles | Απεγκατάσταση του MacFiles
+Como você quer instalar? | Πώς θέλετε να γίνει η εγκατάσταση;
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Η εφαρμογή και οι συντομεύσεις της θα αφαιρεθούν από τον υπολογιστή. Τα αρχεία σας μένουν όπως είναι.
+Escolha a pasta e os atalhos. | Επιλέξτε τον φάκελο και τις συντομεύσεις.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Το MacFiles χρειάζεται το .NET 11, το οποίο λείπει από αυτόν τον υπολογιστή. Θα γίνει λήψη του από τη Microsoft (έως 75 MB) και τα Windows θα ζητήσουν την άδειά σας.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | Το MacFiles αντικαθιστά τα παράθυρα της Εξερεύνησης αρχείων, καθώς και τα παράθυρα ανοίγματος και αποθήκευσης. Μπορείτε να το απενεργοποιήσετε από τις Ρυθμίσεις του.
+Desinstalando o MacFiles | Γίνεται απεγκατάσταση του MacFiles
+Instalando o MacFiles | Γίνεται εγκατάσταση του MacFiles
+Atualizando o MacFiles | Γίνεται ενημέρωση του MacFiles
+Preparando… | Προετοιμασία…
+Não deu certo | Κάτι πήγε στραβά
+MacFiles desinstalado | Το MacFiles απεγκαταστάθηκε
+Tudo pronto! | Όλα έτοιμα!
+Valeu por ter usado. | Ευχαριστούμε που το χρησιμοποιήσατε.
+O MacFiles está instalado e pode ser aberto agora. | Το MacFiles εγκαταστάθηκε και είναι έτοιμο να ανοίξει.
+Abrir o MacFiles | Άνοιγμα του MacFiles
+Onde instalar o MacFiles | Πού θα εγκατασταθεί το MacFiles
+Escolher | Επιλογή
+Desenvolvido por | Ανάπτυξη:
+O idioma novo aparece quando o MacFiles reabrir. | Η νέα γλώσσα θα εμφανιστεί όταν ανοίξει ξανά το MacFiles.
+Reabrir agora | Άνοιγμα ξανά τώρα
+bytes KB MB GB TB | byte KB MB GB TB

@@ -1,0 +1,256 @@
+# Português | অসমীয়া
+Tamanho dos ícones | আইকনৰ আকাৰ
+Voltar | পিছলৈ
+Avançar | আগলৈ
+Buscar | সন্ধান কৰক
+Visualização | ভিউ
+Ordenar e agrupar | সজাওক আৰু গোট কৰক
+Nova pasta | নতুন ফ'ল্ডাৰ
+Nova guia | নতুন টেব
+Ajustes | ছেটিংছ
+Favoritos | প্ৰিয়
+Galeria | গেলেৰী
+Fixados | পিন কৰা
+Arraste uma pasta para cá | ইয়ালৈ এটা ফ'ল্ডাৰ টানি আনক
+Recentes | শেহতীয়া
+Nuvem | ক্লাউড
+Locais | স্থানসমূহ
+Este computador | এই PC
+Extrair tudo | সকলো এক্সট্ৰেক্ট কৰক
+Abrir | খোলক
+Abrir em nova guia | নতুন টেবত খোলক
+Mostrar na pasta | ফ'ল্ডাৰত দেখুৱাওক
+Desafixar | আনপিন কৰক
+Fixar na barra lateral | চাইডবাৰত পিন কৰক
+Mover para cima | ওপৰলৈ নিয়ক
+Mover para baixo | তললৈ নিয়ক
+Fechar guia | টেব বন্ধ কৰক
+Duplicar guia | টেবৰ প্ৰতিলিপি কৰক
+Fechar as outras guias | আন টেবসমূহ বন্ধ কৰক
+Nada encontrado | একো পোৱা নগ'ল
+Pasta vazia | এই ফ'ল্ডাৰটো খালী
+1 item | 1টা বস্তু
+{0} itens | {0}টা বস্তু
+{0} de {1} selecionados | {1}টাৰ ভিতৰত {0}টা বাছনি কৰা হৈছে
+procurando… | বিচাৰি থকা হৈছে…
+Ícones | আইকন
+Detalhes | সবিশেষ
+Compacta | কমপেক্ট
+Lado a lado | টাইল
+Conteúdo | সমল
+Ver como | যেনেকৈ চাব
+Ícones extragrandes | অতিৰিক্ত ডাঙৰ আইকন
+Ícones grandes | ডাঙৰ আইকন
+Ícones médios | মধ্যমীয়া আইকন
+Ícones pequenos | সৰু আইকন
+Imagem colada | পেষ্ট কৰা ছবি
+Texto colado | পেষ্ট কৰা পাঠ
+Extraindo {0}… | {0} এক্সট্ৰেক্ট কৰি থকা হৈছে…
+Extrair para | য'ত এক্সট্ৰেক্ট কৰিব
+Extraindo… | এক্সট্ৰেক্ট কৰি থকা হৈছে…
+Vazio | খালী
+Abrir com | ইয়াৰ সৈতে খোলক
+Ordenar por | ইয়াৰ দ্বাৰা সজাওক
+Nome | নাম
+Data | তাৰিখ
+Tipo | প্ৰকাৰ
+Tamanho | আকাৰ
+Crescente | ঊৰ্ধ্বক্ৰম
+Decrescente | অধঃক্ৰম
+Agrupar por | ইয়াৰ দ্বাৰা গোট কৰক
+Nenhum | একো নাই
+Agrupar esta pasta por | এই ফ'ল্ডাৰটো ইয়াৰ দ্বাৰা গোট কৰক
+Desafixar da barra lateral | চাইডবাৰৰ পৰা আনপিন কৰক
+Espiar | পূৰ্বলোকন
+Espaço | স্পেচ
+Abrir com… | ইয়াৰ সৈতে খোলক…
+Manter no Dock | Dockত ৰাখক
+Recortar | কাট কৰক
+Copiar | কপি কৰক
+Copiar caminho | পাথ হিচাপে কপি কৰক
+Duplicar | প্ৰতিলিপি কৰক
+Extrair para… | আন ফ'ল্ডাৰত এক্সট্ৰেক্ট কৰক…
+Extrair aqui | ইয়াতে এক্সট্ৰেক্ট কৰক
+Compactar | সংকুচিত কৰক
+Renomear | নতুন নাম দিয়ক
+Mover para a Lixeira | ৰিচাইকেল বিনলৈ নিয়ক
+Propriedades | বৈশিষ্ট্যসমূহ
+Extrair tudo para… | সকলো আন ফ'ল্ডাৰত এক্সট্ৰেক্ট কৰক…
+Colar | পেষ্ট কৰক
+Esconder arquivos ocultos | লুকাই থকা ফাইল নেদেখুৱাব
+Mostrar arquivos ocultos | লুকাই থকা ফাইল দেখুৱাওক
+Atualizar | ৰিফ্ৰেছ কৰক
+Manter esta pasta no Dock | এই ফ'ল্ডাৰটো Dockত ৰাখক
+Abrir no Terminal | টাৰ্মিনেলত খোলক
+Abrir no Explorer do Windows | ফাইল এক্সপ্ল'ৰাৰত খোলক
+Local | স্থান
+Uso | ব্যৱহাৰ
+Modificado | সলনি কৰা তাৰিখ
+Disco | ড্ৰাইভ
+Pasta | ফাইল ফ'ল্ডাৰ
+Disco removível | আঁতৰাব পৰা ডিস্ক
+Disco local | স্থানীয় ডিস্ক
+Pastas | ফ'ল্ডাৰ
+No futuro | ভৱিষ্যতে
+Hoje | আজি
+Ontem | কালি
+Nesta semana | এই সপ্তাহৰ আৰম্ভণিতে
+Semana passada | যোৱা সপ্তাহত
+Neste mês | এই মাহৰ আৰম্ভণিতে
+Mês passado | যোৱা মাহত
+Neste ano | এই বছৰৰ আৰম্ভণিতে
+Há mais tempo | বহু দিন আগতে
+Enormes, de 1 GB ou mais | বিশাল, 1 GB বা তাতকৈ অধিক
+Muito grandes, de 128 MB a 1 GB | অতি ডাঙৰ, 128 MBৰ পৰা 1 GB
+Grandes, de 16 a 128 MB | ডাঙৰ, 16ৰ পৰা 128 MB
+Médios, de 1 a 16 MB | মধ্যমীয়া, 1ৰ পৰা 16 MB
+Pequenos, de 16 KB a 1 MB | সৰু, 16 KBৰ পৰা 1 MB
+Minúsculos, até 16 KB | অতি সৰু, সৰ্বাধিক 16 KB
+Vazios | খালী
+{0} de {1} usados | {1}ৰ ভিতৰত {0} ব্যৱহৃত
+Hoje, {0} | আজি, {0}
+Ontem, {0} | কালি, {0}
+Salvar | ছেভ কৰক
+Selecionar pasta | ফ'ল্ডাৰ বাছনি কৰক
+Cancelar | বাতিল কৰক
+Usar a janela do Windows desta vez | এইবাৰ Windowsৰ উইণ্ড' ব্যৱহাৰ কৰক
+{0} livres de {1} | {1}ৰ ভিতৰত {0} খালী
+Ajustes do MacFiles | MacFiles ছেটিংছ
+Geral | সাধাৰণ
+Barra lateral | চাইডবাৰ
+No lugar do Explorer | এক্সপ্ল'ৰাৰৰ সলনি
+Atalhos | শ্বৰ্টকাট
+Sobre | বিষয়ে
+Iniciar com o Windows | Windowsৰ সৈতে আৰম্ভ কৰক
+Fica pronto em segundo plano, para as pastas abrirem na hora. | নেপথ্যত সাজু হৈ থাকে, যাতে ফ'ল্ডাৰ লগে লগে খোল খায়।
+Aparência | ৰূপ
+Tema | থীম
+Automático | অটো
+Claro | পাতল
+Escuro | গাঢ়
+Azul | নীলা
+Roxo | বেঙুনীয়া
+Rosa | গোলাপী
+Vermelho | ৰঙা
+Laranja | কমলা
+Verde | সেউজীয়া
+Grafite | গ্ৰেফাইট
+Cor de destaque | একচেণ্ট ৰং
+Encerrar o MacFiles | MacFilesৰ পৰা প্ৰস্থান কৰক
+Encerrar | প্ৰস্থান কৰক
+Mostrar como | যেনেকৈ দেখুৱাব
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | যিকোনো ফ'ল্ডাৰত Ctrl হেঁচি ধৰি মাউছৰ চকা ঘূৰালে আকাৰ সলনি হয়। আটাইতকৈ সৰু আইকনৰ পাছত সবিশেষ ভিউ আহে।
+Ordem | সজোৱা
+Sentido | ক্ৰম
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | কেৱল এটা ফ'ল্ডাৰ গোট কৰিবলৈ তাৰ উইণ্ড'ৰ ওপৰত থকা সজোৱা বুটামটো ব্যৱহাৰ কৰক।
+Animar os arquivos ao mover | ফাইল লৰচৰ হওঁতে এনিমেচন দেখুৱাওক
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | বন্ধ কৰা শাখা কোঁচ খাই থাকে: খুলিবলৈ তাৰ নামত ক্লিক কৰক। “শেহতীয়া” সম্পূৰ্ণৰূপে আঁতৰি যায়।
+Pastas fixadas | পিন কৰা ফ'ল্ডাৰ
+Nenhuma: use o botão direito em uma pasta para fixar | একো নাই: পিন কৰিবলৈ কোনো ফ'ল্ডাৰত ৰাইট-ক্লিক কৰক
+Abrir pastas e discos no MacFiles | ফ'ল্ডাৰ আৰু ড্ৰাইভ MacFilesত খোলক
+Trocar as janelas do Explorer | ফাইল এক্সপ্ল'ৰাৰৰ উইণ্ড'ৰ সলনি MacFiles
+Trocar as janelas de Abrir e Salvar | খোলা আৰু ছেভ কৰা উইণ্ড'ৰ সলনি MacFiles
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | প্ৰথমটোৱে আপোনাৰ ব্যৱহাৰকাৰীৰ ৰেজিষ্ট্ৰি সলনি কৰে আৰু বন্ধ কৰিলে আগৰ অৱস্থালৈ ঘূৰাই নিয়ে। দ্বিতীয়টোৱে Win+E আৰু ফাইল এক্সপ্ল'ৰাৰ খোলা প্ৰ'গ্ৰামবোৰ চম্ভালে। ৰিচাইকেল বিন আৰু কণ্ট্ৰ'ল পেনেল ফাইল এক্সপ্ল'ৰাৰতে খোল খাব।
+Programas que ficam com a janela do Windows | যিবোৰ প্ৰ'গ্ৰামত Windowsৰ উইণ্ড'ৱেই থাকিব
+Nomes, separados por vírgula | নাম, কমাৰে পৃথক কৰা
+Exemplo: photoshop, winword. | উদাহৰণ: photoshop, winword.
+Fixar pastas e programas no Dock | ফ'ল্ডাৰ আৰু প্ৰ'গ্ৰাম Dockত ৰাখক
+Conectado | সংযুক্ত
+Não encontrado | পোৱা নগ'ল
+Precisa da versão {0} | সংস্কৰণ {0} প্ৰয়োজন
+O MacBar está fechado | MacBar বন্ধ হৈ আছে
+Não encontrada | পোৱা নগ'ল
+Escolher… | বাছক…
+Onde está o MacBar? | MacBar ক'ত আছে?
+Pasta do MacBar | MacBar ফ'ল্ডাৰ
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | সংস্কৰণ {0} ইনষ্টল কৰা আছে। MacBarৰ ছেটিংছৰ পৰা আপডেট কৰি এই পৃষ্ঠাটো পুনৰ খোলক।
+Não há um MacBar.exe nessa pasta. | সেই ফ'ল্ডাৰত MacBar.exe নাই।
+Guias | টেব
+Reabrir a última fechada | শেষত বন্ধ কৰা টেব পুনৰ খোলক
+Nova janela | নতুন উইণ্ড'
+Ver | চোৱা
+Espiar o arquivo | ফাইলৰ পূৰ্বলোকন চাওক
+Mudar o tamanho, até virar detalhes | আকাৰ সলনি কৰক, সবিশেষ ভিউলৈকে
+roda do mouse | মাউছৰ চকা
+Trocar a visualização | ভিউ সলনি কৰক
+Ctrl+1 a Ctrl+5 | Ctrl+1ৰ পৰা Ctrl+5
+Digitar um caminho | পাথ টাইপ কৰক
+Arquivos | ফাইল
+Versão | সংস্কৰণ
+Atualização | আপডেট
+Atualizar sozinho | নিজে নিজে আপডেট হওক
+Há a versão {0} | সংস্কৰণ {0} উপলব্ধ
+Versão nova | নতুন সংস্কৰণ
+Procurar | চাওক
+Atualizar agora | এতিয়াই আপডেট কৰক
+Baixando: {0}% | ডাউনল'ড হৈ আছে: {0}%
+Você já tem a última | আপোনাৰ ওচৰত শেহতীয়া সংস্কৰণটোৱেই আছে
+Sem conexão para procurar agora | সংযোগ নাই, এতিয়া আপডেট বিচাৰিব নোৱাৰি
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | প্ৰতি ছয় ঘণ্টাত GitHubত বিচাৰে আৰু MacFilesৰ কোনো উইণ্ড' খোলা নাথাকিলে আপডেট কৰে।
+Pasta dos ajustes | ছেটিংছ ফ'ল্ডাৰ
+Este zip está danificado ou incompleto. | এই zip ফাইলটো ক্ষতিগ্ৰস্ত বা অসম্পূৰ্ণ।
+O Windows não deixa abrir esta pasta. | Windowsএ এই ফ'ল্ডাৰটো খুলিবলৈ দিয়া নাই।
+Esta pasta não existe mais. | এই ফ'ল্ডাৰটো আৰু নাই।
+Não deu para abrir esta pasta. | এই ফ'ল্ডাৰটো খুলিব পৰা নগ'ল।
+A atualização publicada não tem a assinatura certa. | প্ৰকাশিত আপডেটটোৰ স্বাক্ষৰ শুদ্ধ নহয়।
+O arquivo baixado não confere com o publicado. | ডাউনল'ড কৰা ফাইলটো প্ৰকাশিত ফাইলৰ সৈতে নিমিলে।
+O pacote veio incompleto. | পেকেজটো অসম্পূৰ্ণ।
+O arquivo é grande demais. | ফাইলটো বৰ ডাঙৰ।
+Este item não está mais no zip. | এই বস্তুটো আৰু zip ফাইলত নাই।
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | এই zip ফাইলত পাছৱৰ্ড আছে, আৰু MacFilesএ এতিয়াও এনে ফাইল খুলিব নোৱাৰে। আন প্ৰ'গ্ৰাম বাছিবলৈ “ইয়াৰ সৈতে খোলক…” ব্যৱহাৰ কৰক।
+Baixando o .NET da Microsoft… | Microsoftৰ পৰা .NET ডাউনল'ড হৈ আছে…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ডাউনল'ড কৰা .NET ফাইলত Microsoftৰ স্বাক্ষৰ নাই, সেয়ে খোলা নহ'ল। পুনৰ চেষ্টা কৰক।
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ইনষ্টল হৈ আছে। Windowsএ আপোনাৰ অনুমতি বিচাৰিব…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles চলাবলৈ .NET 11 প্ৰয়োজন, কিন্তু তাৰ ইনষ্টলেচন বাতিল কৰা হ'ল।
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ইনষ্টল কৰিব পৰা নগ'ল (ক'ড {0})।
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ডাউনল'ড কৰিবলৈ সংযোগ নাই। ইণ্টাৰনেট পৰীক্ষা কৰি পুনৰ চেষ্টা কৰক।
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFilesৰ বাবে Windows 10 (2004) বা তাৰ পাছৰ সংস্কৰণ প্ৰয়োজন।
+Fechando o MacFiles… | MacFiles বন্ধ হৈ আছে…
+Copiando os arquivos… | ফাইল কপি হৈ আছে…
+Criando os atalhos… | শ্বৰ্টকাট সৃষ্টি হৈ আছে…
+Pronto | সম্পূৰ্ণ হ'ল
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windowsএ এই ফ'ল্ডাৰত ছেভ কৰিবলৈ দিয়া নাই। পিছলৈ গৈ আপোনাৰ নিজৰ এটা ফ'ল্ডাৰ বাছক।
+Este arquivo não traz o MacFiles dentro. | এই ফাইলৰ ভিতৰত MacFiles নাই।
+O pacote está estragado. Baixe o instalador de novo. | পেকেজটো নষ্ট হৈছে। ইনষ্টলাৰটো পুনৰ ডাউনল'ড কৰক।
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles এতিয়াও খোলা আছে। ইয়াৰ ছেটিংছলৈ গৈ “প্ৰস্থান কৰক” বাছক, তাৰ পাছত পুনৰ চেষ্টা কৰক।
+O MacFiles não está mais nesta pasta. | MacFiles এই ফ'ল্ডাৰত আৰু নাই।
+Tirando os atalhos… | শ্বৰ্টকাট আঁতৰোৱা হৈছে…
+Apagando os arquivos… | ফাইল মচি থকা হৈছে…
+Levando seus ajustes para a Lixeira… | আপোনাৰ ছেটিংছ ৰিচাইকেল বিনলৈ নিয়া হৈছে…
+Instalador do MacFiles | MacFiles ইনষ্টলাৰ
+Minimizar | মিনিমাইজ কৰক
+Fechar janela | উইণ্ড' বন্ধ কৰক
+Explorador de arquivos para Windows | Windowsৰ বাবে ফাইল এক্সপ্ল'ৰাৰ
+Desinstalar | আনইনষ্টল কৰক
+Instalar | ইনষ্টল কৰক
+Idioma | ভাষা
+Local de instalação | ইনষ্টল কৰা স্থান
+Adicionar atalho na área de trabalho | ডেস্কটপত শ্বৰ্টকাট যোগ কৰক
+Apagar os arquivos de configuração | ছেটিংছ ফাইল মচক
+Seus ajustes vão para a Lixeira | আপোনাৰ ছেটিংছ ৰিচাইকেল বিনলৈ যাব
+Fechar | বন্ধ কৰক
+Versão {0} | সংস্কৰণ {0}
+Desinstalador do MacFiles | MacFiles আনইনষ্টলাৰ
+O MacFiles não está instalado | MacFiles ইনষ্টল কৰা নাই
+Desinstalar o MacFiles | MacFiles আনইনষ্টল কৰক
+Como você quer instalar? | কেনেকৈ ইনষ্টল কৰিব বিচাৰে?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | এপ আৰু ইয়াৰ শ্বৰ্টকাট এই কম্পিউটাৰৰ পৰা আঁতৰোৱা হ'ব। আপোনাৰ ফাইল যেনে আছে তেনেই থাকিব।
+Escolha a pasta e os atalhos. | ফ'ল্ডাৰ আৰু শ্বৰ্টকাট বাছক।
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFilesৰ বাবে .NET 11 প্ৰয়োজন, যিটো এই কম্পিউটাৰত নাই। ইয়াক Microsoftৰ পৰা ডাউনল'ড কৰা হ'ব (সৰ্বাধিক 75 MB), আৰু Windowsএ আপোনাৰ অনুমতি বিচাৰিব।
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | ফাইল এক্সপ্ল'ৰাৰ আৰু খোলা আৰু ছেভ কৰা উইণ্ড'ৰ সলনি MacFiles খোল খাব। ইয়াক MacFilesৰ ছেটিংছৰ পৰা বন্ধ কৰিব পাৰি।
+Desinstalando o MacFiles | MacFiles আনইনষ্টল হৈ আছে
+Instalando o MacFiles | MacFiles ইনষ্টল হৈ আছে
+Atualizando o MacFiles | MacFiles আপডেট হৈ আছে
+Preparando… | সাজু কৰি থকা হৈছে…
+Não deu certo | কামটো নহ'ল
+MacFiles desinstalado | MacFiles আনইনষ্টল কৰা হ'ল
+Tudo pronto! | সকলো সাজু!
+Valeu por ter usado. | ব্যৱহাৰ কৰাৰ বাবে ধন্যবাদ।
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ইনষ্টল হ'ল, এতিয়াই খুলিব পাৰে।
+Abrir o MacFiles | MacFiles খোলক
+Onde instalar o MacFiles | MacFiles ক'ত ইনষ্টল কৰিব
+Escolher | বাছক
+Desenvolvido por | বিকাশকৰ্তা:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles পুনৰ খুলিলে নতুন ভাষাটো দেখা যাব।
+Reabrir agora | এতিয়াই পুনৰ খোলক
+bytes KB MB GB TB | বাইট KB MB GB TB

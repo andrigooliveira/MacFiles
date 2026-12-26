@@ -1,0 +1,256 @@
+# Português | Runasimi
+Tamanho dos ícones | Unanchakunap sayaynin
+Voltar | Qhipaman
+Avançar | Ñawpaqman
+Buscar | Maskay
+Visualização | Qhaway
+Ordenar e agrupar | Ñiqichay, huñuy
+Nova pasta | Musuq wayaqa
+Nova guia | Musuq rapi
+Ajustes | Allichaykuna
+Favoritos | Munasqakuna
+Galeria | Galería
+Fixados | T'ipasqakuna
+Arraste uma pasta para cá | Wayaqata kayman aysamuy
+Recentes | Qayna kaqkuna
+Nuvem | Phuyu
+Locais | Maykuna
+Este computador | Kay PC
+Extrair tudo | Llapanta hurquy
+Abrir | Kichay
+Abrir em nova guia | Musuq rapipi kichay
+Mostrar na pasta | Wayaqapi rikuchiy
+Desafixar | T'ipasqata paskay
+Fixar na barra lateral | Waqta chirupi t'ipay
+Mover para cima | Wichayman kuyuchiy
+Mover para baixo | Urayman kuyuchiy
+Fechar guia | Rapita wisq'ay
+Duplicar guia | Rapita iskaychay
+Fechar as outras guias | Huk rapikunata wisq'ay
+Nada encontrado | Mana imapas tarisqachu
+Pasta vazia | Kay wayaqaqa ch'usaqmi
+1 item | 1 kaq
+{0} itens | {0} kaq
+{0} de {1} selecionados | Akllasqa: {0} / {1}
+procurando… | maskachkan…
+Ícones | Unanchakuna
+Detalhes | Sut'inchay
+Compacta | K'ichki
+Lado a lado | T'asra
+Conteúdo | Ukhunpi
+Ver como | Kay hina qhaway
+Ícones extragrandes | Aswan hatun unanchakuna
+Ícones grandes | Hatun unanchakuna
+Ícones médios | Chawpi unanchakuna
+Ícones pequenos | Huch'uy unanchakuna
+Imagem colada | K'askasqa rikch'ay
+Texto colado | K'askasqa qillqa
+Extraindo {0}… | {0} hurquchkan…
+Extrair para | Kayman hurquy
+Extraindo… | Hurquchkan…
+Vazio | Ch'usaq
+Abrir com | Kaywan kichay
+Ordenar por | Kayman hina ñiqichay
+Nome | Suti
+Data | P'unchaw
+Tipo | Laya
+Tamanho | Sayay
+Crescente | Wichayman
+Decrescente | Urayman
+Agrupar por | Kayman hina huñuy
+Nenhum | Mana
+Agrupar esta pasta por | Kay wayaqata kayman hina huñuy
+Desafixar da barra lateral | Waqta chirumanta paskay
+Espiar | Utqay qhaway
+Espaço | Espacio
+Abrir com… | Kaywan kichay…
+Manter no Dock | Dockpi hallch'ay
+Recortar | Kuchuy
+Copiar | Kikinchay
+Copiar caminho | Ñanta kikinchay
+Duplicar | Iskaychay
+Extrair para… | Kayman hurquy…
+Extrair aqui | Kaypi hurquy
+Compactar | K'ichkichay
+Renomear | Musuqmanta sutichay
+Mover para a Lixeira | Q'upa churanaman apay
+Propriedades | Kayninkuna
+Extrair tudo para… | Llapanta kayman hurquy…
+Colar | K'askachiy
+Esconder arquivos ocultos | Pakasqa willañiqikunata pakay
+Mostrar arquivos ocultos | Pakasqa willañiqikunata rikuchiy
+Atualizar | Kunanchay
+Manter esta pasta no Dock | Kay wayaqata Dockpi hallch'ay
+Abrir no Terminal | Terminalpi kichay
+Abrir no Explorer do Windows | Exploradorpi kichay
+Local | May
+Uso | Llamk'achisqa
+Modificado | Hukchasqa p'unchaw
+Disco | Disco
+Pasta | Wayaqa
+Disco removível | Hurquna disco
+Disco local | Kaypi disco
+Pastas | Wayaqakuna
+No futuro | Hamuq pacha
+Hoje | Kunan p'unchaw
+Ontem | Qayna p'unchaw
+Nesta semana | Kay simana
+Semana passada | Qayna simana
+Neste mês | Kay killa
+Mês passado | Qayna killa
+Neste ano | Kay wata
+Há mais tempo | Unay pacha
+Enormes, de 1 GB ou mais | Ancha hatuchaq, 1 GB utaq aswan
+Muito grandes, de 128 MB a 1 GB | Aswan hatun, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Hatun, 16 – 128 MB
+Médios, de 1 a 16 MB | Chawpi, 1 – 16 MB
+Pequenos, de 16 KB a 1 MB | Huch'uy, 16 KB – 1 MB
+Minúsculos, até 16 KB | Ancha huch'uy, 16 KB-kama
+Vazios | Ch'usaqkuna
+{0} de {1} usados | Llamk'achisqa: {0} / {1}
+Hoje, {0} | Kunan p'unchaw, {0}
+Ontem, {0} | Qayna p'unchaw, {0}
+Salvar | Waqaychay
+Selecionar pasta | Wayaqata akllay
+Cancelar | Hark'ay
+Usar a janela do Windows desta vez | Kay kutipi Windowspa wintananta llamk'achiy
+{0} livres de {1} | Qhisi: {0} / {1}
+Ajustes do MacFiles | MacFiles allichaykuna
+Geral | Llapanpaq
+Barra lateral | Waqta chiru
+No lugar do Explorer | Exploradorpa rantin
+Atalhos | Utqay ñankuna
+Sobre | Kaymanta
+Iniciar com o Windows | Windowswan kuska qallariy
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Qhipapi wakichisqa kachkan, wayaqakuna utqaylla kicharikunanpaq.
+Aparência | Rikch'aynin
+Tema | Llimphi laya
+Automático | Kikinmanta
+Claro | K'anchay
+Escuro | Tuta
+Azul | Anqas
+Roxo | Kulli
+Rosa | Panti
+Vermelho | Puka
+Laranja | Willapi
+Verde | Q'umir
+Grafite | Uqi
+Cor de destaque | Riqsichiq llimphi
+Encerrar o MacFiles | MacFilesmanta lluqsiy
+Encerrar | Lluqsiy
+Mostrar como | Kay hina rikuchiy
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Mayqin wayaqapipas, Ctrl, ratónpa ruedanpiwan sayayta hukchanku. Aswan huch'uy unanchamanta urayman, Sut'inchay qhawayman tukun.
+Ordem | Ñiqichay
+Sentido | Mayman
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Huk wayaqallata huñunaykipaq, wintananpa hawanpi ñiqichay ñit'inata llamk'achiy.
+Animar os arquivos ao mover | Willañiqikuna kuyuqtin kawsarichiy
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Wañuchisqa t'aqaqa wisq'asqa qhipan: sutinpi ñit'iy kichanaykipaq. Qayna kaqkuna t'aqaqa llapanpuni chinkan.
+Pastas fixadas | T'ipasqa wayaqakuna
+Nenhuma: use o botão direito em uma pasta para fixar | Mana kanchu: t'ipanaykipaq, wayaqapi paña ñit'inawan ñit'iy
+Abrir pastas e discos no MacFiles | Wayaqakunata, discokunatapas MacFilespi kichay
+Trocar as janelas do Explorer | Exploradorpa wintanankunata hukchay
+Trocar as janelas de Abrir e Salvar | Kichay, Waqaychay wintanakunata hukchay
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Ñawpaq kaqqa ruraqpa registronta hukchan, wañuchiqtiykitaq ñawpaq hina kutichin. Iskay ñiqin kaqqa Win+E nisqata, Exploradorta waqyaq programakunatapas qhawan. Q'upa churana, Panel de control ima Exploradorpi kicharikullankupuni.
+Programas que ficam com a janela do Windows | Windowspa wintananta hap'iq programakuna
+Nomes, separados por vírgula | Sutikuna, comawan t'aqasqa
+Exemplo: photoshop, winword. | Qhawarichiy: photoshop, winword.
+Fixar pastas e programas no Dock | Wayaqakunata, programakunatapas Dockpi hallch'ay
+Conectado | T'inkisqa
+Não encontrado | Mana tarisqachu
+Precisa da versão {0} | {0} versionta munan
+O MacBar está fechado | MacBarqa wisq'asqam kachkan
+Não encontrada | Mana tarisqachu
+Escolher… | Akllay…
+Onde está o MacBar? | Maypitaq MacBar kachkan?
+Pasta do MacBar | MacBarpa wayaqan
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} versionmi churasqa kachkan. MacBarpa Allichaykunanpi musuqyachiy, chaymanta kay p'anqata huktawan kichay.
+Não há um MacBar.exe nessa pasta. | Chay wayaqapiqa manam MacBar.exe kanchu.
+Guias | Rapikuna
+Reabrir a última fechada | Qhipa wisq'asqa rapita huktawan kichay
+Nova janela | Musuq wintana
+Ver | Qhaway
+Espiar o arquivo | Willañiqita utqay qhaway
+Mudar o tamanho, até virar detalhes | Sayayta hukchay, Sut'inchaykama
+roda do mouse | ratónpa ruedan
+Trocar a visualização | Qhawayta hukchay
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Ñanta qillqay
+Arquivos | Willañiqikuna
+Versão | Versión
+Atualização | Musuqyachiy
+Atualizar sozinho | Kikinmanta musuqyachiy
+Há a versão {0} | {0} versión kanña
+Versão nova | Musuq versión
+Procurar | Maskay
+Atualizar agora | Kunan musuqyachiy
+Baixando: {0}% | Uraykachichkan: {0}%
+Você já tem a última | Qhipa versionniyuqñam kanki
+Sem conexão para procurar agora | Mana t'inkiy kanchu kunan maskanapaq
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Sapa suqta hora GitHubpi maskan, mana ima MacFiles wintanapas kichasqa kaqtintaq musuqyachin.
+Pasta dos ajustes | Allichaykunap wayaqan
+Este zip está danificado ou incompleto. | Kay zipqa waqllisqam utaq mana hunt'asqachu.
+O Windows não deixa abrir esta pasta. | Windowsqa manam kay wayaqata kichayta saqinchu.
+Esta pasta não existe mais. | Kay wayaqaqa manañam kanchu.
+Não deu para abrir esta pasta. | Manam kay wayaqata kichayta atikurqanchu.
+A atualização publicada não tem a assinatura certa. | Lluqsimuq musuqyachiyqa manam chiqaq firmayuqchu.
+O arquivo baixado não confere com o publicado. | Uraykachisqa willañiqiqa manam lluqsimuqwan kaqllachu.
+O pacote veio incompleto. | Q'ipiqa manam hunt'asqachu.
+O arquivo é grande demais. | Willañiqiqa nishu hatunmi.
+Este item não está mais no zip. | Kay kaqqa manañam zippichu kachkan.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Kay zipqa yaykuna rimayniyuqmi, MacFilesqa manaraqmi chay hina zipkunata kichanchu. “Kaywan kichay…” nisqawan huk programata akllay.
+Baixando o .NET da Microsoft… | Microsoftmanta .NET uraykachichkan…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Uraykachisqa .NET manam Microsoftpa firmanyuqchu, chayrayku mana kichasqachu. Huktawan ruray.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET churachkan. Windowsqa saqillayniykita mañakusunki…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFilesqa .NET 11 nisqata munan kicharikunanpaq, churayninqa hark'asqam karqan.
+Não deu para instalar o .NET 11 (código {0}). | Manam .NET 11 churayta atikurqanchu (código {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Mana t'inkiy kanchu .NET 11 uraykachinapaq. Internetta qhaway, huktawan ruray.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFilesqa Windows 10 (2004) utaq aswan musuqta munan.
+Fechando o MacFiles… | MacFilesta wisq'achkan…
+Copiando os arquivos… | Willañiqikunata kikinchachkan…
+Criando os atalhos… | Utqay ñankunata kamachkan…
+Pronto | Tukusqa
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windowsqa manam kay wayaqapi waqaychayta saqinchu. Qhipaman kutiy, qampa wayaqaykita akllay.
+Este arquivo não traz o MacFiles dentro. | Kay willañiqi ukhupiqa manam MacFiles kanchu.
+O pacote está estragado. Baixe o instalador de novo. | Q'ipiqa waqllisqam. Churaqta huktawan uraykachiy.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFilesqa kichasqaraqmi. Allichaykunanpi Lluqsiy nisqata ñit'iy, huktawan ruray.
+O MacFiles não está mais nesta pasta. | MacFilesqa manañam kay wayaqapichu kachkan.
+Tirando os atalhos… | Utqay ñankunata qichuchkan…
+Apagando os arquivos… | Willañiqikunata pichachkan…
+Levando seus ajustes para a Lixeira… | Allichayniykikunata Q'upa churanaman apachkan…
+Instalador do MacFiles | MacFiles churaq
+Minimizar | Huch'uyyachiy
+Fechar janela | K'irita wisq'ay
+Explorador de arquivos para Windows | Windowspaq willañiqi qhawana
+Desinstalar | Qulluchiy
+Instalar | Churay
+Idioma | Simi
+Local de instalação | Maypi churay
+Adicionar atalho na área de trabalho | Escritoriopi utqay ñanta yapay
+Apagar os arquivos de configuração | Allichay willañiqikunata pichay
+Seus ajustes vão para a Lixeira | Allichayniykikuna Q'upa churanaman rinqa
+Fechar | Wisq'ay
+Versão {0} | Versión {0}
+Desinstalador do MacFiles | MacFiles qulluchiq
+O MacFiles não está instalado | MacFilesqa manam churasqachu
+Desinstalar o MacFiles | MacFilesta qulluchiy
+Como você quer instalar? | Imaynatam churayta munanki?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | MacFiles, utqay ñanninkunapas antañiqiqmanta lluqsinqa. Willañiqiykikunaqa kasqan hinallam qhipanqa.
+Escolha a pasta e os atalhos. | Wayaqata, utqay ñankunatapas akllay.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFilesqa .NET 11 nisqata munan, kay antañiqiqpiqa manam kanchu. Microsoftmantam uraykachikunqa (75 MB-kama), Windowstaq saqillayniykita mañakusunki.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFilesqa Exploradorpa wintanankunata, Kichay, Waqaychay wintanakunatapas hukchan. Allichaykunanpim wañuchiyta atinki.
+Desinstalando o MacFiles | MacFilesta qulluchichkan
+Instalando o MacFiles | MacFilesta churachkan
+Atualizando o MacFiles | MacFilesta musuqyachichkan
+Preparando… | Wakichichkan…
+Não deu certo | Manam allinchu lluqsirqan
+MacFiles desinstalado | MacFilesqa qulluchisqaña
+Tudo pronto! | Llapanpas wakichisqaña!
+Valeu por ter usado. | Añay llamk'achisqaykimanta.
+O MacFiles está instalado e pode ser aberto agora. | MacFilesqa churasqañam, kunanmi kichayta atinki.
+Abrir o MacFiles | MacFilesta kichay
+Onde instalar o MacFiles | Maypi MacFilesta churay
+Escolher | Akllay
+Desenvolvido por | Ruraqnin:
+O idioma novo aparece quando o MacFiles reabrir. | Musuq simiqa MacFiles huktawan kicharikuqtinmi rikurinqa.
+Reabrir agora | Kunan huktawan kichay
+bytes KB MB GB TB | bytes KB MB GB TB

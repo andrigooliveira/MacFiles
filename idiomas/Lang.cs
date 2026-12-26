@@ -5,6 +5,7 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Windows;
 using System.Windows.Automation;
@@ -16,16 +17,43 @@ using System.Windows.Markup;
 namespace MacFiles;
 
 /// <summary>
-/// Idioma do app e do instalador. No codigo os textos ficam em portugues; idiomas\textos.txt tem as traducoes, e so a coluna em
-/// uso vai para a memoria. A escolha fica em .macfiles\idioma.txt, que os dois leem.
+/// Idioma do app e do instalador: o do Windows, a menos que a pessoa escolha outro. No codigo os textos ficam em portugues; cada
+/// idiomas\\codigo.txt tem uma traducao, e so a que esta em uso vai para a memoria.
 /// </summary>
 public static class Lang
 {
-    /// <summary>Na ordem das colunas de textos.txt. O codigo e tambem o nome da bandeira.</summary>
+    /// <summary>As linguas em que o Windows 11 tem telas. Code e o nome do arquivo; Culture da as datas e os numeros quando o Windows esta em outra.</summary>
     public static readonly (string Code, string Name, string Culture)[] All =
     [
-        ("pt", "Português", "pt-BR"), // as outras entram com as traducoes: en-US, es-ES, fr-FR, zh-CN, ja-JP, ru-RU
+        ("af", "Afrikaans", "af-ZA"), ("az", "Azərbaycan", "az-Latn-AZ"), ("bs", "Bosanski", "bs-Latn-BA"), ("ca", "Català", "ca-ES"),
+        ("ca-valencia", "Valencià", "ca-ES-valencia"), ("cs", "Čeština", "cs-CZ"), ("cy", "Cymraeg", "cy-GB"), ("da", "Dansk", "da-DK"),
+        ("de", "Deutsch", "de-DE"), ("et", "Eesti", "et-EE"), ("en-GB", "English (UK)", "en-GB"), ("en", "English (US)", "en-US"),
+        ("es", "Español (España)", "es-ES"), ("es-MX", "Español (México)", "es-MX"), ("eu", "Euskara", "eu-ES"), ("fil", "Filipino", "fil-PH"),
+        ("fr-CA", "Français (Canada)", "fr-CA"), ("fr", "Français (France)", "fr-FR"), ("ga", "Gaeilge", "ga-IE"), ("gd", "Gàidhlig", "gd-GB"),
+        ("gl", "Galego", "gl-ES"), ("hr", "Hrvatski", "hr-HR"), ("id", "Indonesia", "id-ID"), ("is", "Íslenska", "is-IS"),
+        ("it", "Italiano", "it-IT"), ("lv", "Latviešu", "lv-LV"), ("lb", "Lëtzebuergesch", "lb-LU"), ("lt", "Lietuvių", "lt-LT"),
+        ("hu", "Magyar", "hu-HU"), ("mt", "Malti", "mt-MT"), ("mi", "Māori", "mi-NZ"), ("ms", "Melayu", "ms-MY"),
+        ("nl", "Nederlands", "nl-NL"), ("nb", "Norsk bokmål", "nb-NO"), ("nn", "Norsk nynorsk", "nn-NO"), ("uz", "O‘zbek", "uz-Latn-UZ"),
+        ("pl", "Polski", "pl-PL"), ("pt", "Português (Brasil)", "pt-BR"), ("pt-PT", "Português (Portugal)", "pt-PT"), ("ro", "Română", "ro-RO"),
+        ("quz", "Runasimi", "quz-PE"), ("sq", "Shqip", "sq-AL"), ("sk", "Slovenčina", "sk-SK"), ("sl", "Slovenščina", "sl-SI"),
+        ("sr-Latn", "Srpski", "sr-Latn-RS"), ("fi", "Suomi", "fi-FI"), ("sv", "Svenska", "sv-SE"), ("vi", "Tiếng Việt", "vi-VN"),
+        ("tr", "Türkçe", "tr-TR"), ("el", "Ελληνικά", "el-GR"), ("be", "Беларуская", "be-BY"), ("bg", "Български", "bg-BG"),
+        ("kk", "Қазақ тілі", "kk-KZ"), ("mk", "Македонски", "mk-MK"), ("ru", "Русский", "ru-RU"), ("sr-Cyrl-BA", "Српски (БиХ)", "sr-Cyrl-BA"),
+        ("sr-Cyrl", "Српски (Србија)", "sr-Cyrl-RS"), ("tt", "Татар", "tt-RU"), ("uk", "Українська", "uk-UA"), ("ka", "ქართული", "ka-GE"),
+        ("hy", "Հայերեն", "hy-AM"), ("he", "עברית", "he-IL"), ("ug", "ئۇيغۇرچە", "ug-CN"), ("ur", "اردو", "ur-PK"),
+        ("ar", "العربية", "ar-SA"), ("fa", "فارسی", "fa-IR"), ("am", "አማርኛ", "am-ET"), ("kok", "कोंकणी", "kok-IN"),
+        ("ne", "नेपाली", "ne-NP"), ("mr", "मराठी", "mr-IN"), ("hi", "हिन्दी", "hi-IN"), ("as", "অসমীয়া", "as-IN"),
+        ("bn", "বাংলা", "bn-IN"), ("pa", "ਪੰਜਾਬੀ", "pa-IN"), ("gu", "ગુજરાતી", "gu-IN"), ("or", "ଓଡ଼ିଆ", "or-IN"),
+        ("ta", "தமிழ்", "ta-IN"), ("te", "తెలుగు", "te-IN"), ("kn", "ಕನ್ನಡ", "kn-IN"), ("ml", "മലയാളം", "ml-IN"),
+        ("th", "ไทย", "th-TH"), ("lo", "ລາວ", "lo-LA"), ("km", "ខ្មែរ", "km-KH"), ("chr", "ᏣᎳᎩ", "chr-Cher-US"),
+        ("ko", "한국어", "ko-KR"), ("ja", "日本語", "ja-JP"), ("zh-Hans", "简体中文", "zh-CN"), ("zh-Hant", "繁體中文", "zh-TW"),
     ];
+
+    /// <summary>Estas so trazem os textos que mudam; os outros vem da lingua de base.</summary>
+    static string? BaseOf(string code) => code switch
+    {
+        "pt-PT" => "pt", "en-GB" => "en", "es-MX" => "es", "fr-CA" => "fr", "ca-valencia" => "ca", "sr-Cyrl-BA" => "sr-Cyrl", _ => null
+    };
 
     static readonly CultureInfo Region = CultureInfo.CurrentCulture; // a do Windows, antes de o app mudar a dele
     static Dictionary<string, string> _texts = new();
@@ -35,12 +63,18 @@ public static class Lang
         ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".macfiles");
 
     public static string Code { get; private set; } = "pt";
+    /// <summary>A lingua que a pessoa escolheu; null para seguir o Windows.</summary>
+    public static string? Choice { get; private set; }
     /// <summary>Para datas e numeros.</summary>
     public static CultureInfo Culture { get; private set; } = new("pt-BR");
-    static string FilePath => Path.Combine(Folder, "idioma.txt");
+    /// <summary>Nao e o idioma.txt: ate a 0.3.0 o instalador gravava "pt" nele para todo mundo, sem perguntar.</summary>
+    static string FilePath => Path.Combine(Folder, "lingua.txt");
 
-    /// <summary>Usa a escolha gravada ou, sem ela, a lingua do Windows.</summary>
-    public static void Start() => Use(Saved() ?? OfWindows());
+    public static void Start()
+    {
+        Choice = Saved();
+        Use(Choice ?? OfWindows());
+    }
 
     static string? Saved()
     {
@@ -48,44 +82,123 @@ public static class Lang
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { return null; }
     }
 
-    /// <summary>Uma lingua fora da lista vira ingles.</summary>
-    static string OfWindows()
+    public static string NameOf(string code) => All.First(l => l.Code == code).Name;
+
+    // ---- A lingua do Windows ----
+
+    [DllImport("kernel32", CharSet = CharSet.Unicode)] static extern bool GetUserPreferredUILanguages(uint flags, out uint count, [Out] char[]? names, ref uint size);
+
+    /// <summary>A lingua das telas do Windows, e nao a do pais. Quando o app nao tem a primeira, vale a proxima que a pessoa tambem usa.</summary>
+    public static string OfWindows()
     {
-        var code = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
-        return All.Any(l => l.Code == code) ? code : All.Any(l => l.Code == "en") ? "en" : "pt";
+        var size = 0u;
+        const uint byName = 8;
+        if (GetUserPreferredUILanguages(byName, out _, null, ref size) && size > 0)
+        {
+            var names = new char[size];
+            if (GetUserPreferredUILanguages(byName, out _, names, ref size)) return Pick(new string(names).Split(new[] { '\0' }, StringSplitOptions.RemoveEmptyEntries));
+        }
+        return Pick(new[] { CultureInfo.CurrentUICulture.Name });
     }
+
+    /// <summary>A primeira que o app tem. Sem nenhuma, ingles.</summary>
+    public static string Pick(IEnumerable<string> names) => names.Select(Match).FirstOrDefault(c => c is not null) ?? "en";
+
+    /// <summary>"de-AT" vira "de". Onde ha mais de uma escrita ou variante, o resto do nome decide.</summary>
+    static string? Match(string name)
+    {
+        var parts = name.Split('-');
+        bool Has(params string[] any) => parts.Skip(1).Any(p => any.Contains(p, StringComparer.OrdinalIgnoreCase));
+        switch (parts[0].ToLowerInvariant())
+        {
+            case "zh": return Has("Hant", "TW", "HK", "MO") && !Has("Hans") ? "zh-Hant" : "zh-Hans";
+            case "sr": return !Has("Cyrl") ? "sr-Latn" : Has("BA") ? "sr-Cyrl-BA" : "sr-Cyrl";
+            case "pt": return parts.Length == 1 || Has("BR") ? "pt" : "pt-PT";
+            case "en": return Has("GB", "AU", "NZ", "IE", "IN", "ZA") ? "en-GB" : "en";
+            case "es": return parts.Length == 1 || Has("ES") ? "es" : "es-MX"; // a America toda
+            case "fr": return Has("CA") ? "fr-CA" : "fr";
+            case "ca": return Has("valencia") ? "ca-valencia" : "ca";
+            case "no": return "nb";
+        }
+        return All.Select(l => l.Code).FirstOrDefault(c => c.Equals(parts[0], StringComparison.OrdinalIgnoreCase));
+    }
+
+    // ---- Da direita para a esquerda ----
+
+    public static bool IsRtl => Code is "ar" or "he" or "fa" or "ur" or "ug";
+    public static FlowDirection Flow => IsRtl ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
+
+    /// <summary>A direcao de um texto e a da primeira letra dele.</summary>
+    public static FlowDirection FlowOf(string text)
+    {
+        foreach (var c in text)
+        {
+            if (c is >= '\u0590' and < '\u0900' or >= '\uFB1D' and < '\uFEFD') return FlowDirection.RightToLeft;
+            if (char.IsLetter(c)) return FlowDirection.LeftToRight;
+        }
+        return Flow;
+    }
+
+    /// <summary>Um nome de arquivo no meio de uma tela da direita para a esquerda segue a direcao dele: "1. Fotos" nao pode virar "Fotos .1".</summary>
+    public static T Named<T>(T e, string name) where T : FrameworkElement
+    {
+        if (!IsRtl) return e;
+        e.FlowDirection = FlowOf(name);
+        System.Windows.Media.NumberSubstitution.SetSubstitution(e, System.Windows.Media.NumberSubstitutionMethod.European); // o nome com os algarismos que ele tem
+        // Continua encostado no lado em que a tela comeca.
+        var at = e.FlowDirection == FlowDirection.LeftToRight ? TextAlignment.Right : TextAlignment.Left;
+        if (e is TextBlock t && t.TextAlignment != TextAlignment.Center) t.TextAlignment = at;
+        if (e is System.Windows.Controls.TextBox { TextAlignment: not TextAlignment.Center } box) box.TextAlignment = at;
+        return e;
+    }
+
+    /// <summary>O campo muda de direcao conforme o que se digita.</summary>
+    public static void Follow(System.Windows.Controls.TextBox box)
+    {
+        if (!IsRtl) return;
+        Named(box, box.Text);
+        box.TextChanged += (_, _) => Named(box, box.Text);
+    }
+
+    // ---- Troca ----
 
     public static void Use(string code)
     {
-        var column = Array.FindIndex(All, l => l.Code == code);
         Code = code;
-        _texts = column == 0 ? new() : Read(column);
+        _texts = new();
+        if (BaseOf(code) is { } from && from != "pt") Read(from);
+        if (code != "pt") Read(code);
         // Quem ja usa o Windows nesta lingua fica com os formatos do proprio pais.
-        Culture = Region.TwoLetterISOLanguageName == code && !Region.IsNeutralCulture ? Region : new(All[column].Culture);
+        Culture = !Region.IsNeutralCulture && Match(Region.Name) is { } here && (BaseOf(here) ?? here) == (BaseOf(code) ?? code) ? Region : Plain(All.First(l => l.Code == code).Culture);
         CultureInfo.DefaultThreadCurrentCulture = CultureInfo.CurrentCulture = Culture;
     }
 
-    public static void Save()
+    /// <summary>Quem escolhe arabe, persa ou tailandes em um Windows de outro pais segue vendo o ano que o Windows mostra.</summary>
+    static CultureInfo Plain(string name)
     {
+        var culture = (CultureInfo)new CultureInfo(name).Clone();
+        if (culture.Calendar is not GregorianCalendar && culture.OptionalCalendars.OfType<GregorianCalendar>().FirstOrDefault() is { } common) culture.DateTimeFormat.Calendar = common;
+        culture.DateTimeFormat.ShortDatePattern = System.Text.RegularExpressions.Regex.Replace(culture.DateTimeFormat.ShortDatePattern, @"\s*g+", ""); // sem a era
+        return culture;
+    }
+
+    /// <summary>Grava a escolha, que vale na proxima vez que o app abrir. null volta a seguir o Windows.</summary>
+    public static void Choose(string? code)
+    {
+        Choice = code;
+        if (code is null) { File.Delete(FilePath); return; }
         Directory.CreateDirectory(Folder);
-        File.WriteAllText(FilePath, Code);
+        File.WriteAllText(FilePath, code);
     }
 
-    static Dictionary<string, string> Read(int column)
+    static void Read(string code)
     {
-        var texts = new Dictionary<string, string>();
-        foreach (var cells in Lines()) texts[cells[0]] = cells[column];
-        return texts;
-    }
-
-    /// <summary>Cada texto, com as colunas na ordem de All.</summary>
-    public static IEnumerable<string[]> Lines()
-    {
-        using var file = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("textos.txt")!, Encoding.UTF8);
+        using var file = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(code + ".txt")!, Encoding.UTF8);
         while (file.ReadLine() is { } line)
         {
             if (line == "" || line[0] == '#') continue;
-            yield return line.Split(new[] { " | " }, StringSplitOptions.None);
+            var cut = line.IndexOf(" | ", StringComparison.Ordinal);
+            _texts[line.Substring(0, cut)] = line.Substring(cut + 3);
         }
     }
 
@@ -107,6 +220,7 @@ public static class Lang
     {
         if (Code == "pt") return;
         root.Language = XmlLanguage.GetLanguage(Culture.IetfLanguageTag);
+        if (IsRtl && root is Window { Content: FrameworkElement all }) all.FlowDirection = Flow;
         Visit(root);
     }
 

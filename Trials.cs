@@ -74,7 +74,7 @@ static class Trials
         {
             var r = new Rect(root.RenderSize);
             dc.DrawRectangle(new SolidColorBrush(Theme.IsLight ? Color.FromRgb(0xD8, 0xDC, 0xE6) : Color.FromRgb(0x30, 0x32, 0x3C)), null, r);
-            dc.DrawRectangle(new VisualBrush(root) { Stretch = Stretch.None, AlignmentX = AlignmentX.Left, AlignmentY = AlignmentY.Top }, null, r);
+            dc.DrawRectangle(new VisualBrush(root) { Stretch = Stretch.None, ViewboxUnits = BrushMappingMode.Absolute, Viewbox = r }, null, r);
         }
         var b = new RenderTargetBitmap((int)(root.ActualWidth * k), (int)(root.ActualHeight * k), 96 * k, 96 * k, PixelFormats.Pbgra32);
         b.Render(v);
@@ -139,6 +139,45 @@ static class Trials
                     Say($"{name}: submenu aberto com {sub.Items.Count} itens: {string.Join(", ", sub.Items.OfType<System.Windows.Controls.MenuItem>().Take(4).Select(x => x.Header is System.Windows.Controls.TextBlock t ? t.Text : x.Header))}");
                     m.IsOpen = false;
                     w.Close();
+                    break;
+                }
+                case "textos": // textos <pasta>: o que ficou em portugues ou nao coube, na lingua em uso
+                {
+                    var path = steps[++i];
+                    var bad = 0;
+                    void Read(DependencyObject root, string where)
+                    {
+                        for (var k = 0; k < VisualTreeHelper.GetChildrenCount(root); k++) Read(VisualTreeHelper.GetChild(root, k), where);
+                        if (root is not System.Windows.Controls.TextBlock { IsVisible: true } t || t.Text.Length < 2 || Path.GetExtension(t.Text) is { Length: > 1 and < 6 } end && !end.Contains(' ') || t.FontFamily.Source.StartsWith("Segoe Fluent")) return;
+                        if (Lang.Code != "pt" && Tr(t.Text) != t.Text) { bad++; Say($"FALHA {where}: em portugues: {t.Text}"); }
+                        var free = new System.Windows.Controls.TextBlock { Text = t.Text, FontFamily = t.FontFamily, FontSize = t.FontSize, FontWeight = t.FontWeight };
+                        free.Measure(new(double.PositiveInfinity, double.PositiveInfinity));
+                        var slot = System.Windows.Controls.Primitives.LayoutInformation.GetLayoutClip(t);
+                        var over = false; // o corte pode ser de quem esta em volta
+                        for (var up = VisualTreeHelper.GetParent(t) as FrameworkElement; up is not null and not System.Windows.Controls.ScrollViewer and not Window; up = VisualTreeHelper.GetParent(up) as FrameworkElement)
+                        {
+                            var at = t.TransformToAncestor(up).TransformBounds(new Rect(t.RenderSize));
+                            over |= at.Left < -1 || at.Right > up.ActualWidth + 1;
+                        }
+                        if (over || slot is not null || t.TextWrapping == TextWrapping.NoWrap && free.DesiredSize.Width > t.ActualWidth + 1) { bad++; Say($"FALHA {where}: nao coube: {t.Text}"); }
+                    }
+                    var w = Open(path);
+                    await Quiet(700);
+                    Read(w, "janela");
+                    Photo(w, "janela-" + Lang.Code);
+                    foreach (var on in new[] { null, w.Current.View.Items.FirstOrDefault(e => !e.IsFolder), w.Current.View.Items.FirstOrDefault(e => e.IsFolder) })
+                        foreach (var x in w.MenuFor(on).Items.OfType<System.Windows.Controls.MenuItem>().SelectMany(m => m.Items.OfType<System.Windows.Controls.MenuItem>().Prepend(m)))
+                            if (Lang.Code != "pt" && x.Header is string h && Tr(h) != h) { bad++; Say($"FALHA menu: em portugues: {h}"); }
+                    w.Close();
+                    var s = new SettingsWindow { Left = -9000, Top = -9000, WindowStartupLocation = WindowStartupLocation.Manual, ShowActivated = false, ShowInTaskbar = false };
+                    s.Show();
+                    for (var k = 0; k < s.Count; k++) { s.Show(k); await Quiet(120); Read(s, "ajustes " + k); Photo(s, $"ajustes-{k}-{Lang.Code}"); }
+                    var kept = Lang.Choice;
+                    Lang.Choose(Lang.Code == "ja" ? "en" : "ja"); // o aviso de reabrir
+                    s.Show(0); await Quiet(120); Read(s, "troca"); Photo(s, "troca-" + Lang.Code);
+                    Lang.Choose(kept);
+                    s.Close();
+                    Say($"{(bad == 0 ? "ok    " : "FALHA ")}{Lang.Code}: {bad} textos a rever; data {Folder.DateText(DateTime.Today.AddDays(-9).AddHours(15))}, tamanho {Folder.SizeText(1536000)}, menu do Windows \"{ShellMenu.OpenWith}\"");
                     break;
                 }
                 case "ajustes":

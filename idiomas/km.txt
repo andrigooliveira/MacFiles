@@ -1,0 +1,256 @@
+# Português | ខ្មែរ
+Tamanho dos ícones | ទំហំរូបតំណាង
+Voltar | ថយក្រោយ
+Avançar | ទៅមុខ
+Buscar | ស្វែងរក
+Visualização | ទិដ្ឋភាព
+Ordenar e agrupar | តម្រៀប និងដាក់ជាក្រុម
+Nova pasta | ថតថ្មី
+Nova guia | ផ្ទាំងថ្មី
+Ajustes | ការកំណត់
+Favoritos | សំណព្វ
+Galeria | វិចិត្រសាល
+Fixados | បានខ្ទាស់
+Arraste uma pasta para cá | អូសថតមកទីនេះ
+Recentes | ថ្មីៗ
+Nuvem | ពពក
+Locais | ទីតាំង
+Este computador | កុំព្យូទ័រនេះ
+Extrair tudo | ស្រង់ចេញទាំងអស់
+Abrir | បើក
+Abrir em nova guia | បើកក្នុងផ្ទាំងថ្មី
+Mostrar na pasta | បង្ហាញក្នុងថត
+Desafixar | ដកខ្ទាស់
+Fixar na barra lateral | ខ្ទាស់ទៅរបារចំហៀង
+Mover para cima | ផ្លាស់ទីឡើងលើ
+Mover para baixo | ផ្លាស់ទីចុះក្រោម
+Fechar guia | បិទផ្ទាំង
+Duplicar guia | ចម្លងផ្ទាំងស្ទួន
+Fechar as outras guias | បិទផ្ទាំងផ្សេងទៀត
+Nada encontrado | រកមិនឃើញអ្វីទេ
+Pasta vazia | ថតនេះទទេ
+1 item | 1 ធាតុ
+{0} itens | {0} ធាតុ
+{0} de {1} selecionados | បានជ្រើស {0} ក្នុងចំណោម {1}
+procurando… | កំពុងស្វែងរក…
+Ícones | រូបតំណាង
+Detalhes | លម្អិត
+Compacta | បង្រួម
+Lado a lado | ក្រឡា
+Conteúdo | មាតិកា
+Ver como | មើលជា
+Ícones extragrandes | រូបតំណាងធំបំផុត
+Ícones grandes | រូបតំណាងធំ
+Ícones médios | រូបតំណាងមធ្យម
+Ícones pequenos | រូបតំណាងតូច
+Imagem colada | រូបភាពដែលបានបិទភ្ជាប់
+Texto colado | អត្ថបទដែលបានបិទភ្ជាប់
+Extraindo {0}… | កំពុងស្រង់ {0}…
+Extrair para | ស្រង់ចេញទៅ
+Extraindo… | កំពុងស្រង់ចេញ…
+Vazio | ទទេ
+Abrir com | បើកជាមួយ
+Ordenar por | តម្រៀបតាម
+Nome | ឈ្មោះ
+Data | កាលបរិច្ឆេទ
+Tipo | ប្រភេទ
+Tamanho | ទំហំ
+Crescente | លំដាប់ឡើង
+Decrescente | លំដាប់ចុះ
+Agrupar por | ដាក់ជាក្រុមតាម
+Nenhum | គ្មាន
+Agrupar esta pasta por | ដាក់ថតនេះជាក្រុមតាម
+Desafixar da barra lateral | ដកខ្ទាស់ពីរបារចំហៀង
+Espiar | មើលជាមុន
+Espaço | Space
+Abrir com… | បើកជាមួយ…
+Manter no Dock | រក្សាទុកក្នុង Dock
+Recortar | កាត់
+Copiar | ចម្លង
+Copiar caminho | ចម្លងជាផ្លូវ
+Duplicar | ចម្លងស្ទួន
+Extrair para… | ស្រង់ចេញទៅ…
+Extrair aqui | ស្រង់ចេញនៅទីនេះ
+Compactar | បង្ហាប់
+Renomear | ប្ដូរឈ្មោះ
+Mover para a Lixeira | ផ្លាស់ទីទៅធុងសំរាម
+Propriedades | លក្ខណសម្បត្តិ
+Extrair tudo para… | ស្រង់ចេញទាំងអស់ទៅ…
+Colar | បិទភ្ជាប់
+Esconder arquivos ocultos | លាក់ឯកសារដែលបានលាក់
+Mostrar arquivos ocultos | បង្ហាញឯកសារដែលបានលាក់
+Atualizar | ផ្ទុកឡើងវិញ
+Manter esta pasta no Dock | រក្សាទុកថតនេះក្នុង Dock
+Abrir no Terminal | បើកក្នុងធើមីណល
+Abrir no Explorer do Windows | បើកក្នុងកម្មវិធីរុករកឯកសារ
+Local | ទីតាំង
+Uso | ការប្រើប្រាស់
+Modificado | កាលបរិច្ឆេទកែប្រែ
+Disco | ដ្រាយ
+Pasta | ថតឯកសារ
+Disco removível | ថាសចល័ត
+Disco local | ថាសក្នុងម៉ាស៊ីន
+Pastas | ថត
+No futuro | នៅពេលអនាគត
+Hoje | ថ្ងៃនេះ
+Ontem | ម្សិលមិញ
+Nesta semana | ដើមសប្ដាហ៍នេះ
+Semana passada | សប្ដាហ៍មុន
+Neste mês | ដើមខែនេះ
+Mês passado | ខែមុន
+Neste ano | ដើមឆ្នាំនេះ
+Há mais tempo | យូរមកហើយ
+Enormes, de 1 GB ou mais | ធំសម្បើម, ចាប់ពី 1 GB ឡើងទៅ
+Muito grandes, de 128 MB a 1 GB | ធំណាស់, ពី 128 MB ដល់ 1 GB
+Grandes, de 16 a 128 MB | ធំ, ពី 16 ដល់ 128 MB
+Médios, de 1 a 16 MB | មធ្យម, ពី 1 ដល់ 16 MB
+Pequenos, de 16 KB a 1 MB | តូច, ពី 16 KB ដល់ 1 MB
+Minúsculos, até 16 KB | តូចបំផុត, រហូតដល់ 16 KB
+Vazios | ទទេ
+{0} de {1} usados | បានប្រើ {0} ក្នុងចំណោម {1}
+Hoje, {0} | ថ្ងៃនេះ, {0}
+Ontem, {0} | ម្សិលមិញ, {0}
+Salvar | រក្សាទុក
+Selecionar pasta | ជ្រើសរើសថត
+Cancelar | បោះបង់
+Usar a janela do Windows desta vez | ប្រើវិនដូរបស់ Windows ម្ដងនេះ
+{0} livres de {1} | នៅទំនេរ {0} ក្នុងចំណោម {1}
+Ajustes do MacFiles | ការកំណត់ MacFiles
+Geral | ទូទៅ
+Barra lateral | របារចំហៀង
+No lugar do Explorer | ជំនួសកម្មវិធីរុករក
+Atalhos | ផ្លូវកាត់
+Sobre | អំពី
+Iniciar com o Windows | ចាប់ផ្ដើមជាមួយ Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ត្រៀមរួចជាស្រេច​នៅផ្ទៃខាងក្រោយ ដើម្បីឱ្យ​ថត​បើកបាន​ភ្លាមៗ។
+Aparência | រូបរាង
+Tema | រចនាប័ទ្ម
+Automático | ស្វ័យប្រវត្តិ
+Claro | ភ្លឺ
+Escuro | ងងឹត
+Azul | ខៀវ
+Roxo | ស្វាយ
+Rosa | ផ្កាឈូក
+Vermelho | ក្រហម
+Laranja | ទឹកក្រូច
+Verde | បៃតង
+Grafite | ប្រផេះ
+Cor de destaque | ពណ៌រំលេច
+Encerrar o MacFiles | ចាកចេញពី MacFiles
+Encerrar | ចាកចេញ
+Mostrar como | បង្ហាញជា
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | នៅក្នុង​ថត​ណាមួយ ចុច Ctrl ឱ្យជាប់ ហើយ​បង្វិល​កង់កណ្ដុរ ដើម្បី​ប្ដូរ​ទំហំ។ បើ​តូចជាង​រូបតំណាង​តូចបំផុត វានឹង​ប្ដូរទៅ​ទិដ្ឋភាព​លម្អិត។
+Ordem | ការតម្រៀប
+Sentido | ទិស
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ដើម្បី​ដាក់ជាក្រុម​តែ​ថតមួយ សូមប្រើ​ប៊ូតុង​តម្រៀប​នៅខាងលើ​វិនដូ​របស់​ថតនោះ។
+Animar os arquivos ao mover | បង្ហាញចលនាពេលឯកសារផ្លាស់ទី
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ផ្នែក​ដែលបានបិទ​នឹង​បង្រួម៖ ចុចលើ​ឈ្មោះ​របស់វា​ដើម្បីបើក។ ផ្នែក​ថ្មីៗ​នឹង​បាត់ទាំងស្រុង។
+Pastas fixadas | ថតដែលបានខ្ទាស់
+Nenhuma: use o botão direito em uma pasta para fixar | គ្មាន៖ ចុចកណ្ដុរស្ដាំ​លើថត​ដើម្បីខ្ទាស់
+Abrir pastas e discos no MacFiles | បើកថត និងដ្រាយក្នុង MacFiles
+Trocar as janelas do Explorer | ជំនួសវិនដូរបស់កម្មវិធីរុករកឯកសារ
+Trocar as janelas de Abrir e Salvar | ជំនួសវិនដូបើក និងរក្សាទុក
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ជម្រើសទីមួយ​កែប្រែ Registry នៃ​គណនី​អ្នកប្រើ​របស់អ្នក ហើយ​ត្រឡប់ទៅ​ដើមវិញ​ពេលអ្នកបិទវា។ ជម្រើសទីពីរ​គ្រប់គ្រង Win+E និង​កម្មវិធី​ដែលបើក​កម្មវិធីរុករកឯកសារ។ ធុងសំរាម និង​ផ្ទាំងបញ្ជា​នៅតែ​បើក​ក្នុង​កម្មវិធីរុករកឯកសារ​ដដែល។
+Programas que ficam com a janela do Windows | កម្មវិធីដែលនៅប្រើវិនដូរបស់ Windows
+Nomes, separados por vírgula | ឈ្មោះ បំបែកដោយសញ្ញាក្បៀស
+Exemplo: photoshop, winword. | ឧទាហរណ៍៖ photoshop, winword។
+Fixar pastas e programas no Dock | រក្សាទុកថត និងកម្មវិធីក្នុង Dock
+Conectado | បានភ្ជាប់
+Não encontrado | រកមិនឃើញ
+Precisa da versão {0} | ត្រូវការកំណែ {0}
+O MacBar está fechado | MacBar បានបិទ
+Não encontrada | រកមិនឃើញ
+Escolher… | ជ្រើសរើស…
+Onde está o MacBar? | MacBar នៅឯណា?
+Pasta do MacBar | ថត MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | កំណែ {0} ត្រូវបាន​ដំឡើង។ សូម​ធ្វើបច្ចុប្បន្នភាព​ក្នុង​ការកំណត់ MacBar រួច​បើក​ទំព័រនេះ​ម្ដងទៀត។
+Não há um MacBar.exe nessa pasta. | គ្មាន MacBar.exe ក្នុងថតនោះទេ។
+Guias | ផ្ទាំង
+Reabrir a última fechada | បើកផ្ទាំងដែលទើបបិទឡើងវិញ
+Nova janela | វិនដូថ្មី
+Ver | ទិដ្ឋភាព
+Espiar o arquivo | មើលឯកសារជាមុន
+Mudar o tamanho, até virar detalhes | ប្ដូរទំហំ រហូតដល់ទិដ្ឋភាពលម្អិត
+roda do mouse | កង់កណ្ដុរ
+Trocar a visualização | ប្ដូរទិដ្ឋភាព
+Ctrl+1 a Ctrl+5 | Ctrl+1 ដល់ Ctrl+5
+Digitar um caminho | វាយបញ្ចូលផ្លូវ
+Arquivos | ឯកសារ
+Versão | កំណែ
+Atualização | បច្ចុប្បន្នភាព
+Atualizar sozinho | ធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ
+Há a versão {0} | មានកំណែ {0}
+Versão nova | កំណែថ្មី
+Procurar | ពិនិត្យ
+Atualizar agora | ធ្វើបច្ចុប្បន្នភាពឥឡូវនេះ
+Baixando: {0}% | កំពុងទាញយក៖ {0}%
+Você já tem a última | អ្នកមានកំណែចុងក្រោយហើយ
+Sem conexão para procurar agora | មិនអាច​ពិនិត្យ​ឥឡូវនេះ​បានទេ៖ គ្មាន​អ៊ីនធឺណិត
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ពិនិត្យ​ក្នុង GitHub រៀងរាល់​ប្រាំមួយម៉ោង ហើយ​ធ្វើបច្ចុប្បន្នភាព​នៅពេល​គ្មាន​វិនដូ MacFiles ណាមួយ​កំពុងបើក។
+Pasta dos ajustes | ថតការកំណត់
+Este zip está danificado ou incompleto. | ឯកសារ zip នេះ​ខូច ឬ​មិនពេញលេញ។
+O Windows não deixa abrir esta pasta. | Windows មិន​អនុញ្ញាត​ឱ្យបើក​ថតនេះទេ។
+Esta pasta não existe mais. | ថតនេះ​លែងមាន​ទៀតហើយ។
+Não deu para abrir esta pasta. | មិនអាច​បើក​ថតនេះ​បានទេ។
+A atualização publicada não tem a assinatura certa. | បច្ចុប្បន្នភាព​ដែលបាន​ផ្សព្វផ្សាយ​មិនមាន​ហត្ថលេខា​ត្រឹមត្រូវទេ។
+O arquivo baixado não confere com o publicado. | ឯកសារ​ដែលបានទាញយក​មិនត្រូវគ្នា​នឹង​ឯកសារ​ដែលបាន​ផ្សព្វផ្សាយទេ។
+O pacote veio incompleto. | កញ្ចប់នេះមិនពេញលេញទេ។
+O arquivo é grande demais. | ឯកសារនេះធំពេក។
+Este item não está mais no zip. | ធាតុនេះ​លែងមាន​ក្នុង zip ទៀតហើយ។
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ឯកសារ zip នេះ​មាន​ពាក្យសម្ងាត់ ហើយ MacFiles មិនទាន់អាច​បើក zip ដែលមាន​ពាក្យសម្ងាត់​បានទេ។ សូមប្រើ «បើកជាមួយ…» ដើម្បី​ជ្រើសរើស​កម្មវិធី​ផ្សេង។
+Baixando o .NET da Microsoft… | កំពុងទាញយក .NET ពី Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ឯកសារ .NET ដែលបានទាញយក​គ្មាន​ហត្ថលេខា​របស់ Microsoft ទេ ដូច្នេះ​វា​មិនត្រូវបាន​បើកទេ។ សូម​ព្យាយាម​ម្ដងទៀត។
+Instalando o .NET. O Windows vai pedir sua permissão… | កំពុងដំឡើង .NET។ Windows នឹង​សុំ​ការអនុញ្ញាត​ពីអ្នក…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ត្រូវការ .NET 11 ដើម្បីបើក ប៉ុន្តែ​ការដំឡើង​វា​ត្រូវបាន​បោះបង់។
+Não deu para instalar o .NET 11 (código {0}). | មិនអាច​ដំឡើង .NET 11 បានទេ (កូដ {0})។
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | គ្មាន​អ៊ីនធឺណិត​ដើម្បី​ទាញយក .NET 11 ទេ។ សូម​ពិនិត្យ​អ៊ីនធឺណិត រួច​ព្យាយាម​ម្ដងទៀត។
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ត្រូវការ Windows 10 (2004) ឬ​កំណែ​ថ្មីជាងនេះ។
+Fechando o MacFiles… | កំពុងបិទ MacFiles…
+Copiando os arquivos… | កំពុងចម្លងឯកសារ…
+Criando os atalhos… | កំពុងបង្កើតផ្លូវកាត់…
+Pronto | រួចរាល់
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows មិន​អនុញ្ញាត​ឱ្យរក្សាទុក​ក្នុង​ថតនេះទេ។ សូម​ថយក្រោយ ហើយ​ជ្រើសរើស​ថត​ផ្ទាល់ខ្លួន​របស់អ្នក។
+Este arquivo não traz o MacFiles dentro. | ឯកសារនេះ​មិនមាន MacFiles នៅខាងក្នុងទេ។
+O pacote está estragado. Baixe o instalador de novo. | កញ្ចប់នេះ​ខូច។ សូម​ទាញយក​កម្មវិធីដំឡើង​ម្ដងទៀត។
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles នៅតែ​បើក។ សូម​ជ្រើស «ចាកចេញ» ក្នុង​ការកំណត់​របស់វា រួច​ព្យាយាម​ម្ដងទៀត។
+O MacFiles não está mais nesta pasta. | MacFiles លែងនៅ​ក្នុង​ថតនេះ​ទៀតហើយ។
+Tirando os atalhos… | កំពុងដកផ្លូវកាត់ចេញ…
+Apagando os arquivos… | កំពុងលុបឯកសារ…
+Levando seus ajustes para a Lixeira… | កំពុង​ផ្លាស់ទី​ការកំណត់​របស់អ្នក​ទៅ​ធុងសំរាម…
+Instalador do MacFiles | កម្មវិធីដំឡើង MacFiles
+Minimizar | បង្រួមអប្បបរមា
+Fechar janela | បិទវិនដូ
+Explorador de arquivos para Windows | កម្មវិធីរុករកឯកសារសម្រាប់ Windows
+Desinstalar | លុបការដំឡើង
+Instalar | ដំឡើង
+Idioma | ភាសា
+Local de instalação | ទីតាំងដំឡើង
+Adicionar atalho na área de trabalho | បន្ថែមផ្លូវកាត់លើផ្ទៃតុ
+Apagar os arquivos de configuração | លុបឯកសារការកំណត់
+Seus ajustes vão para a Lixeira | ការកំណត់របស់អ្នកនឹងទៅធុងសំរាម
+Fechar | បិទ
+Versão {0} | កំណែ {0}
+Desinstalador do MacFiles | កម្មវិធីលុបការដំឡើង MacFiles
+O MacFiles não está instalado | MacFiles មិនត្រូវបានដំឡើងទេ
+Desinstalar o MacFiles | លុបការដំឡើង MacFiles
+Como você quer instalar? | តើអ្នកចង់ដំឡើងដោយរបៀបណា?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | កម្មវិធី និង​ផ្លូវកាត់​របស់វា​នឹងត្រូវ​ដកចេញពី​កុំព្យូទ័រ។ ឯកសារ​របស់អ្នក​នៅដដែល។
+Escolha a pasta e os atalhos. | ជ្រើសរើសថត និងផ្លូវកាត់។
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ត្រូវការ .NET 11 ដែល​មិនទាន់មាន​ក្នុង​កុំព្យូទ័រនេះ។ វានឹង​ត្រូវបាន​ទាញយកពី Microsoft (រហូតដល់ 75 MB) ហើយ Windows នឹង​សុំ​ការអនុញ្ញាត​ពីអ្នក។
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ជំនួស​វិនដូ​របស់​កម្មវិធីរុករកឯកសារ និង​វិនដូ​បើក និង​រក្សាទុក។ អ្នកអាច​បិទ​មុខងារនេះ​ក្នុង​ការកំណត់​របស់វា។
+Desinstalando o MacFiles | កំពុងលុបការដំឡើង MacFiles
+Instalando o MacFiles | កំពុងដំឡើង MacFiles
+Atualizando o MacFiles | កំពុងធ្វើបច្ចុប្បន្នភាព MacFiles
+Preparando… | កំពុងរៀបចំ…
+Não deu certo | មានបញ្ហាកើតឡើង
+MacFiles desinstalado | បានលុបការដំឡើង MacFiles
+Tudo pronto! | រួចរាល់ហើយ!
+Valeu por ter usado. | អរគុណដែលបានប្រើ។
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ត្រូវបាន​ដំឡើង ហើយ​អាច​បើកបាន​ឥឡូវនេះ។
+Abrir o MacFiles | បើក MacFiles
+Onde instalar o MacFiles | កន្លែងដំឡើង MacFiles
+Escolher | ជ្រើសរើស
+Desenvolvido por | បង្កើតដោយ
+O idioma novo aparece quando o MacFiles reabrir. | ភាសាថ្មី​នឹង​បង្ហាញ​នៅពេល MacFiles បើក​ឡើងវិញ។
+Reabrir agora | បើកឡើងវិញឥឡូវនេះ
+bytes KB MB GB TB | បៃ KB MB GB TB

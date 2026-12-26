@@ -1,0 +1,256 @@
+# Português | తెలుగు
+Tamanho dos ícones | చిహ్నాల పరిమాణం
+Voltar | వెనుకకు
+Avançar | ముందుకు
+Buscar | వెతకండి
+Visualização | వీక్షణ
+Ordenar e agrupar | క్రమీకరించి, సమూహపరచండి
+Nova pasta | కొత్త ఫోల్డర్
+Nova guia | కొత్త ట్యాబ్
+Ajustes | సెట్టింగ్‌లు
+Favoritos | ఇష్టమైనవి
+Galeria | గ్యాలరీ
+Fixados | పిన్ చేసినవి
+Arraste uma pasta para cá | ఫోల్డర్‌ను ఇక్కడికి లాగండి
+Recentes | ఇటీవలివి
+Nuvem | క్లౌడ్
+Locais | స్థానాలు
+Este computador | ఈ PC
+Extrair tudo | అన్నీ ఎక్స్‌ట్రాక్ట్ చేయండి
+Abrir | తెరవండి
+Abrir em nova guia | కొత్త ట్యాబ్‌లో తెరవండి
+Mostrar na pasta | ఫోల్డర్‌లో చూపండి
+Desafixar | అన్‌పిన్ చేయండి
+Fixar na barra lateral | సైడ్‌బార్‌కు పిన్ చేయండి
+Mover para cima | పైకి తరలించండి
+Mover para baixo | కిందికి తరలించండి
+Fechar guia | ట్యాబ్‌ను మూసివేయండి
+Duplicar guia | ట్యాబ్‌ను నకిలీ చేయండి
+Fechar as outras guias | ఇతర ట్యాబ్‌లను మూసివేయండి
+Nada encontrado | ఏమీ కనుగొనబడలేదు
+Pasta vazia | ఈ ఫోల్డర్ ఖాళీగా ఉంది
+1 item | 1 అంశం
+{0} itens | {0} అంశాలు
+{0} de {1} selecionados | {1}లో {0} ఎంచుకోబడ్డాయి
+procurando… | వెతుకుతోంది…
+Ícones | చిహ్నాలు
+Detalhes | వివరాలు
+Compacta | కాంపాక్ట్
+Lado a lado | టైల్స్
+Conteúdo | కంటెంట్
+Ver como | ఇలా చూడండి
+Ícones extragrandes | అతి పెద్ద చిహ్నాలు
+Ícones grandes | పెద్ద చిహ్నాలు
+Ícones médios | మధ్యస్థ చిహ్నాలు
+Ícones pequenos | చిన్న చిహ్నాలు
+Imagem colada | అతికించిన చిత్రం
+Texto colado | అతికించిన వచనం
+Extraindo {0}… | {0}ను ఎక్స్‌ట్రాక్ట్ చేస్తోంది…
+Extrair para | ఎక్కడికి ఎక్స్‌ట్రాక్ట్ చేయాలి
+Extraindo… | ఎక్స్‌ట్రాక్ట్ చేస్తోంది…
+Vazio | ఖాళీ
+Abrir com | దీనితో తెరవండి
+Ordenar por | దీని ప్రకారం క్రమీకరించండి
+Nome | పేరు
+Data | తేదీ
+Tipo | రకం
+Tamanho | పరిమాణం
+Crescente | ఆరోహణ
+Decrescente | అవరోహణ
+Agrupar por | దీని ప్రకారం సమూహపరచండి
+Nenhum | ఏదీ లేదు
+Agrupar esta pasta por | ఈ ఫోల్డర్‌ను దీని ప్రకారం సమూహపరచండి
+Desafixar da barra lateral | సైడ్‌బార్ నుండి అన్‌పిన్ చేయండి
+Espiar | ప్రివ్యూ
+Espaço | స్పేస్
+Abrir com… | దీనితో తెరవండి…
+Manter no Dock | Dockలో ఉంచండి
+Recortar | కత్తిరించండి
+Copiar | కాపీ చేయండి
+Copiar caminho | పాత్‌గా కాపీ చేయండి
+Duplicar | నకిలీ చేయండి
+Extrair para… | వేరే చోటికి ఎక్స్‌ట్రాక్ట్ చేయండి…
+Extrair aqui | ఇక్కడే ఎక్స్‌ట్రాక్ట్ చేయండి
+Compactar | కుదించండి
+Renomear | పేరు మార్చండి
+Mover para a Lixeira | రీసైకిల్ బిన్‌కు తరలించండి
+Propriedades | లక్షణాలు
+Extrair tudo para… | అన్నీ వేరే చోటికి ఎక్స్‌ట్రాక్ట్ చేయండి…
+Colar | అతికించండి
+Esconder arquivos ocultos | దాచిన ఫైల్‌లను చూపవద్దు
+Mostrar arquivos ocultos | దాచిన ఫైల్‌లను చూపండి
+Atualizar | రిఫ్రెష్ చేయండి
+Manter esta pasta no Dock | ఈ ఫోల్డర్‌ను Dockలో ఉంచండి
+Abrir no Terminal | టెర్మినల్‌లో తెరవండి
+Abrir no Explorer do Windows | ఫైల్ ఎక్స్‌ప్లోరర్‌లో తెరవండి
+Local | స్థానం
+Uso | వినియోగం
+Modificado | సవరించిన తేదీ
+Disco | డ్రైవ్
+Pasta | ఫైల్ ఫోల్డర్
+Disco removível | తీసివేయదగిన డిస్క్
+Disco local | స్థానిక డిస్క్
+Pastas | ఫోల్డర్‌లు
+No futuro | భవిష్యత్తులో
+Hoje | ఈ రోజు
+Ontem | నిన్న
+Nesta semana | ఈ వారం ప్రారంభంలో
+Semana passada | గత వారం
+Neste mês | ఈ నెల ప్రారంభంలో
+Mês passado | గత నెల
+Neste ano | ఈ సంవత్సరం ప్రారంభంలో
+Há mais tempo | చాలా కాలం క్రితం
+Enormes, de 1 GB ou mais | భారీ, 1 GB లేదా అంతకంటే ఎక్కువ
+Muito grandes, de 128 MB a 1 GB | చాలా పెద్దవి, 128 MB నుండి 1 GB
+Grandes, de 16 a 128 MB | పెద్దవి, 16 నుండి 128 MB
+Médios, de 1 a 16 MB | మధ్యస్థం, 1 నుండి 16 MB
+Pequenos, de 16 KB a 1 MB | చిన్నవి, 16 KB నుండి 1 MB
+Minúsculos, até 16 KB | అతి చిన్నవి, 16 KB వరకు
+Vazios | ఖాళీ
+{0} de {1} usados | {1}లో {0} ఉపయోగించబడింది
+Hoje, {0} | ఈ రోజు, {0}
+Ontem, {0} | నిన్న, {0}
+Salvar | సేవ్ చేయండి
+Selecionar pasta | ఫోల్డర్‌ను ఎంచుకోండి
+Cancelar | రద్దు చేయండి
+Usar a janela do Windows desta vez | ఈసారి Windows విండోను ఉపయోగించండి
+{0} livres de {1} | {1}లో {0} ఖాళీగా ఉంది
+Ajustes do MacFiles | MacFiles సెట్టింగ్‌లు
+Geral | సాధారణం
+Barra lateral | సైడ్‌బార్
+No lugar do Explorer | ఎక్స్‌ప్లోరర్‌కు బదులు
+Atalhos | షార్ట్‌కట్‌లు
+Sobre | పరిచయం
+Iniciar com o Windows | Windowsతో పాటు ప్రారంభించండి
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ఫోల్డర్‌లు వెంటనే తెరుచుకునేలా నేపథ్యంలో సిద్ధంగా ఉంటుంది.
+Aparência | రూపం
+Tema | థీమ్
+Automático | ఆటో
+Claro | లేత
+Escuro | ముదురు
+Azul | నీలం
+Roxo | ఊదా
+Rosa | గులాబీ
+Vermelho | ఎరుపు
+Laranja | నారింజ
+Verde | ఆకుపచ్చ
+Grafite | గ్రాఫైట్
+Cor de destaque | యాక్సెంట్ రంగు
+Encerrar o MacFiles | MacFiles నుండి నిష్క్రమించండి
+Encerrar | నిష్క్రమించండి
+Mostrar como | ఇలా చూపండి
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ఏ ఫోల్డర్‌లోనైనా Ctrl నొక్కి ఉంచి మౌస్ చక్రం తిప్పితే పరిమాణం మారుతుంది. అతి చిన్న చిహ్నం తర్వాత వివరాల వీక్షణ వస్తుంది.
+Ordem | క్రమీకరణ
+Sentido | దిశ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ఒక్క ఫోల్డర్‌నే సమూహపరచడానికి, దాని విండో పైభాగంలోని క్రమీకరణ బటన్‌ను ఉపయోగించండి.
+Animar os arquivos ao mover | ఫైల్‌లు కదిలేటప్పుడు యానిమేషన్ చూపండి
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ఆఫ్ చేసిన విభాగం కుదించబడి ఉంటుంది: తెరవడానికి దాని పేరుపై క్లిక్ చేయండి. “ఇటీవలివి” పూర్తిగా కనిపించకుండా పోతుంది.
+Pastas fixadas | పిన్ చేసిన ఫోల్డర్‌లు
+Nenhuma: use o botão direito em uma pasta para fixar | ఏవీ లేవు: పిన్ చేయడానికి ఫోల్డర్‌పై కుడి-క్లిక్ చేయండి
+Abrir pastas e discos no MacFiles | ఫోల్డర్‌లు, డ్రైవ్‌లను MacFilesలో తెరవండి
+Trocar as janelas do Explorer | ఫైల్ ఎక్స్‌ప్లోరర్ విండోలకు బదులు MacFiles
+Trocar as janelas de Abrir e Salvar | తెరిచే, సేవ్ చేసే విండోలకు బదులు MacFiles
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | మొదటిది మీ వినియోగదారు రిజిస్ట్రీని మారుస్తుంది, ఆఫ్ చేస్తే తిరిగి మునుపటిలా చేస్తుంది. రెండవది Win+Eని, ఫైల్ ఎక్స్‌ప్లోరర్‌ను తెరిచే ప్రోగ్రామ్‌లను చూసుకుంటుంది. రీసైకిల్ బిన్, కంట్రోల్ ప్యానెల్ ఫైల్ ఎక్స్‌ప్లోరర్‌లోనే తెరుచుకుంటాయి.
+Programas que ficam com a janela do Windows | Windows విండోనే ఉపయోగించే ప్రోగ్రామ్‌లు
+Nomes, separados por vírgula | పేర్లు, కామాలతో వేరు చేయండి
+Exemplo: photoshop, winword. | ఉదాహరణ: photoshop, winword.
+Fixar pastas e programas no Dock | ఫోల్డర్‌లు, ప్రోగ్రామ్‌లను Dockలో ఉంచండి
+Conectado | కనెక్ట్ అయింది
+Não encontrado | కనుగొనబడలేదు
+Precisa da versão {0} | వెర్షన్ {0} అవసరం
+O MacBar está fechado | MacBar మూసివేయబడి ఉంది
+Não encontrada | కనుగొనబడలేదు
+Escolher… | ఎంచుకోండి…
+Onde está o MacBar? | MacBar ఎక్కడ ఉంది?
+Pasta do MacBar | MacBar ఫోల్డర్
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | వెర్షన్ {0} ఇన్‌స్టాల్ అయి ఉంది. MacBar సెట్టింగ్‌లలో అప్‌డేట్ చేసి, ఈ పేజీని మళ్లీ తెరవండి.
+Não há um MacBar.exe nessa pasta. | ఆ ఫోల్డర్‌లో MacBar.exe లేదు.
+Guias | ట్యాబ్‌లు
+Reabrir a última fechada | చివరిగా మూసిన ట్యాబ్‌ను మళ్లీ తెరవండి
+Nova janela | కొత్త విండో
+Ver | చూడటం
+Espiar o arquivo | ఫైల్ ప్రివ్యూ చూడండి
+Mudar o tamanho, até virar detalhes | పరిమాణం మార్చండి, వివరాల వీక్షణ వరకు
+roda do mouse | మౌస్ చక్రం
+Trocar a visualização | వీక్షణను మార్చండి
+Ctrl+1 a Ctrl+5 | Ctrl+1 నుండి Ctrl+5
+Digitar um caminho | పాత్‌ను టైప్ చేయండి
+Arquivos | ఫైల్‌లు
+Versão | వెర్షన్
+Atualização | అప్‌డేట్
+Atualizar sozinho | ఆటోమేటిక్‌గా అప్‌డేట్ చేయండి
+Há a versão {0} | వెర్షన్ {0} అందుబాటులో ఉంది
+Versão nova | కొత్త వెర్షన్
+Procurar | తనిఖీ
+Atualizar agora | ఇప్పుడే అప్‌డేట్ చేయండి
+Baixando: {0}% | డౌన్‌లోడ్ అవుతోంది: {0}%
+Você já tem a última | మీ వద్ద తాజా వెర్షన్ ఉంది
+Sem conexão para procurar agora | కనెక్షన్ లేదు, ఇప్పుడు తనిఖీ చేయడం కుదరదు
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ప్రతి ఆరు గంటలకు GitHubలో తనిఖీ చేస్తుంది, MacFiles విండోలేవీ తెరిచి లేనప్పుడు అప్‌డేట్ చేస్తుంది.
+Pasta dos ajustes | సెట్టింగ్‌ల ఫోల్డర్
+Este zip está danificado ou incompleto. | ఈ zip ఫైల్ పాడైంది లేదా అసంపూర్ణంగా ఉంది.
+O Windows não deixa abrir esta pasta. | ఈ ఫోల్డర్‌ను తెరవడానికి Windows అనుమతించడం లేదు.
+Esta pasta não existe mais. | ఈ ఫోల్డర్ ఇప్పుడు లేదు.
+Não deu para abrir esta pasta. | ఈ ఫోల్డర్‌ను తెరవడం సాధ్యపడలేదు.
+A atualização publicada não tem a assinatura certa. | ప్రచురించిన అప్‌డేట్‌లో సరైన సంతకం లేదు.
+O arquivo baixado não confere com o publicado. | డౌన్‌లోడ్ చేసిన ఫైల్ ప్రచురించిన ఫైల్‌తో సరిపోలడం లేదు.
+O pacote veio incompleto. | ప్యాకేజీ అసంపూర్ణంగా ఉంది.
+O arquivo é grande demais. | ఫైల్ చాలా పెద్దదిగా ఉంది.
+Este item não está mais no zip. | ఈ అంశం ఇప్పుడు zip ఫైల్‌లో లేదు.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ఈ zip ఫైల్‌కు పాస్‌వర్డ్ ఉంది, MacFiles ప్రస్తుతం అలాంటి ఫైల్‌లను తెరవలేకపోతోంది. వేరే ప్రోగ్రామ్‌ను ఎంచుకోవడానికి “దీనితో తెరవండి…” ఉపయోగించండి.
+Baixando o .NET da Microsoft… | Microsoft నుండి .NET డౌన్‌లోడ్ అవుతోంది…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | డౌన్‌లోడ్ చేసిన .NET ఫైల్‌లో Microsoft సంతకం లేదు, కాబట్టి దాన్ని తెరవలేదు. మళ్లీ ప్రయత్నించండి.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ఇన్‌స్టాల్ అవుతోంది. Windows మీ అనుమతిని అడుగుతుంది…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles తెరవడానికి .NET 11 అవసరం, కానీ దాని ఇన్‌స్టాలేషన్ రద్దు చేయబడింది.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11ను ఇన్‌స్టాల్ చేయడం సాధ్యపడలేదు (కోడ్ {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11ను డౌన్‌లోడ్ చేయడానికి కనెక్షన్ లేదు. ఇంటర్నెట్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFilesకు Windows 10 (2004) లేదా తర్వాతి వెర్షన్ అవసరం.
+Fechando o MacFiles… | MacFilesను మూసివేస్తోంది…
+Copiando os arquivos… | ఫైల్‌లను కాపీ చేస్తోంది…
+Criando os atalhos… | షార్ట్‌కట్‌లను సృష్టిస్తోంది…
+Pronto | పూర్తయింది
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | ఈ ఫోల్డర్‌లో సేవ్ చేయడానికి Windows అనుమతించడం లేదు. వెనుకకు వెళ్లి మీ సొంత ఫోల్డర్‌ను ఎంచుకోండి.
+Este arquivo não traz o MacFiles dentro. | ఈ ఫైల్‌లో MacFiles లేదు.
+O pacote está estragado. Baixe o instalador de novo. | ప్యాకేజీ పాడైంది. ఇన్‌స్టాలర్‌ను మళ్లీ డౌన్‌లోడ్ చేయండి.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ఇంకా తెరిచి ఉంది. దాని సెట్టింగ్‌లకు వెళ్లి “నిష్క్రమించండి” ఎంచుకుని, మళ్లీ ప్రయత్నించండి.
+O MacFiles não está mais nesta pasta. | MacFiles ఇప్పుడు ఈ ఫోల్డర్‌లో లేదు.
+Tirando os atalhos… | షార్ట్‌కట్‌లను తీసివేస్తోంది…
+Apagando os arquivos… | ఫైల్‌లను తొలగిస్తోంది…
+Levando seus ajustes para a Lixeira… | మీ సెట్టింగ్‌లను రీసైకిల్ బిన్‌కు తరలిస్తోంది…
+Instalador do MacFiles | MacFiles ఇన్‌స్టాలర్
+Minimizar | కనిష్ఠీకరించండి
+Fechar janela | విండోను మూసివేయండి
+Explorador de arquivos para Windows | Windows కోసం ఫైల్ ఎక్స్‌ప్లోరర్
+Desinstalar | అన్‌ఇన్‌స్టాల్ చేయండి
+Instalar | ఇన్‌స్టాల్ చేయండి
+Idioma | భాష
+Local de instalação | ఇన్‌స్టాల్ స్థానం
+Adicionar atalho na área de trabalho | డెస్క్‌టాప్‌కు షార్ట్‌కట్ జోడించండి
+Apagar os arquivos de configuração | సెట్టింగ్‌ల ఫైల్‌లను తొలగించండి
+Seus ajustes vão para a Lixeira | మీ సెట్టింగ్‌లు రీసైకిల్ బిన్‌కు వెళ్తాయి
+Fechar | మూసివేయండి
+Versão {0} | వెర్షన్ {0}
+Desinstalador do MacFiles | MacFiles అన్‌ఇన్‌స్టాలర్
+O MacFiles não está instalado | MacFiles ఇన్‌స్టాల్ చేసి లేదు
+Desinstalar o MacFiles | MacFilesను అన్‌ఇన్‌స్టాల్ చేయండి
+Como você quer instalar? | మీరు ఎలా ఇన్‌స్టాల్ చేయాలనుకుంటున్నారు?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | యాప్, దాని షార్ట్‌కట్‌లు ఈ కంప్యూటర్ నుండి తీసివేయబడతాయి. మీ ఫైల్‌లు ఉన్నవి ఉన్నట్లే ఉంటాయి.
+Escolha a pasta e os atalhos. | ఫోల్డర్‌ను, షార్ట్‌కట్‌లను ఎంచుకోండి.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFilesకు .NET 11 అవసరం, అది ఈ కంప్యూటర్‌లో లేదు. దాన్ని Microsoft నుండి డౌన్‌లోడ్ చేస్తుంది (75 MB వరకు), Windows మీ అనుమతిని అడుగుతుంది.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | ఫైల్ ఎక్స్‌ప్లోరర్ విండోలకు, తెరిచే మరియు సేవ్ చేసే విండోలకు బదులుగా MacFiles తెరుచుకుంటుంది. దీన్ని MacFiles సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు.
+Desinstalando o MacFiles | MacFiles అన్‌ఇన్‌స్టాల్ అవుతోంది
+Instalando o MacFiles | MacFiles ఇన్‌స్టాల్ అవుతోంది
+Atualizando o MacFiles | MacFiles అప్‌డేట్ అవుతోంది
+Preparando… | సిద్ధం చేస్తోంది…
+Não deu certo | ఏదో పొరపాటు జరిగింది
+MacFiles desinstalado | MacFiles అన్‌ఇన్‌స్టాల్ అయింది
+Tudo pronto! | అంతా సిద్ధం!
+Valeu por ter usado. | ఉపయోగించినందుకు ధన్యవాదాలు.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ఇన్‌స్టాల్ అయింది, ఇప్పుడే తెరవవచ్చు.
+Abrir o MacFiles | MacFilesను తెరవండి
+Onde instalar o MacFiles | MacFilesను ఎక్కడ ఇన్‌స్టాల్ చేయాలి
+Escolher | ఎంచుకోండి
+Desenvolvido por | డెవలపర్:
+O idioma novo aparece quando o MacFiles reabrir. | MacFilesను మళ్లీ తెరిచినప్పుడు కొత్త భాష కనిపిస్తుంది.
+Reabrir agora | ఇప్పుడే మళ్లీ తెరవండి
+bytes KB MB GB TB | బైట్‌లు KB MB GB TB

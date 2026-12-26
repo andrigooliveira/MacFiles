@@ -1,0 +1,256 @@
+# Português | Srpski (latinica)
+Tamanho dos ícones | Veličina ikona
+Voltar | Nazad
+Avançar | Napred
+Buscar | Pretraži
+Visualização | Prikaz
+Ordenar e agrupar | Sortiraj i grupiši
+Nova pasta | Nova fascikla
+Nova guia | Nova kartica
+Ajustes | Postavke
+Favoritos | Omiljeno
+Galeria | Galerija
+Fixados | Zakačeno
+Arraste uma pasta para cá | Prevucite fasciklu ovde
+Recentes | Nedavno
+Nuvem | Oblak
+Locais | Lokacije
+Este computador | Ovaj računar
+Extrair tudo | Izdvoj sve
+Abrir | Otvori
+Abrir em nova guia | Otvori na novoj kartici
+Mostrar na pasta | Prikaži u fascikli
+Desafixar | Otkači
+Fixar na barra lateral | Zakači na bočnu traku
+Mover para cima | Pomeri nagore
+Mover para baixo | Pomeri nadole
+Fechar guia | Zatvori karticu
+Duplicar guia | Dupliraj karticu
+Fechar as outras guias | Zatvori ostale kartice
+Nada encontrado | Ništa nije pronađeno
+Pasta vazia | Ova fascikla je prazna
+1 item | 1 stavka
+{0} itens | Stavke: {0}
+{0} de {1} selecionados | Izabrano: {0} od {1}
+procurando… | pretraživanje…
+Ícones | Ikone
+Detalhes | Detalji
+Compacta | Kompaktno
+Lado a lado | Pločice
+Conteúdo | Sadržaj
+Ver como | Prikaži kao
+Ícones extragrandes | Izuzetno velike ikone
+Ícones grandes | Velike ikone
+Ícones médios | Srednje ikone
+Ícones pequenos | Male ikone
+Imagem colada | Nalepljena slika
+Texto colado | Nalepljeni tekst
+Extraindo {0}… | Izdvajanje: {0}…
+Extrair para | Izdvoj u
+Extraindo… | Izdvajanje…
+Vazio | Prazno
+Abrir com | Otvori pomoću
+Ordenar por | Sortiraj po
+Nome | Ime
+Data | Datum
+Tipo | Tip
+Tamanho | Veličina
+Crescente | Rastuće
+Decrescente | Opadajuće
+Agrupar por | Grupiši po
+Nenhum | Ništa
+Agrupar esta pasta por | Grupiši ovu fasciklu po
+Desafixar da barra lateral | Otkači sa bočne trake
+Espiar | Brzi pregled
+Espaço | Razmaknica
+Abrir com… | Otvori pomoću…
+Manter no Dock | Zadrži u Docku
+Recortar | Iseci
+Copiar | Kopiraj
+Copiar caminho | Kopiraj kao putanju
+Duplicar | Dupliraj
+Extrair para… | Izdvoj u…
+Extrair aqui | Izdvoj ovde
+Compactar | Komprimuj
+Renomear | Preimenuj
+Mover para a Lixeira | Premesti u korpu za otpatke
+Propriedades | Svojstva
+Extrair tudo para… | Izdvoj sve u…
+Colar | Nalepi
+Esconder arquivos ocultos | Ne prikazuj skrivene datoteke
+Mostrar arquivos ocultos | Prikaži skrivene datoteke
+Atualizar | Osveži
+Manter esta pasta no Dock | Zadrži ovu fasciklu u Docku
+Abrir no Terminal | Otvori u terminalu
+Abrir no Explorer do Windows | Otvori u Istraživaču datoteka
+Local | Lokacija
+Uso | Zauzeće
+Modificado | Datum izmene
+Disco | Disk
+Pasta | Fascikla sa datotekama
+Disco removível | Prenosivi disk
+Disco local | Lokalni disk
+Pastas | Fascikle
+No futuro | U budućnosti
+Hoje | Danas
+Ontem | Juče
+Nesta semana | Ranije ove nedelje
+Semana passada | Prošle nedelje
+Neste mês | Ranije ovog meseca
+Mês passado | Prošlog meseca
+Neste ano | Ranije ove godine
+Há mais tempo | Davno
+Enormes, de 1 GB ou mais | Ogromne, 1 GB ili više
+Muito grandes, de 128 MB a 1 GB | Veoma velike, od 128 MB do 1 GB
+Grandes, de 16 a 128 MB | Velike, od 16 do 128 MB
+Médios, de 1 a 16 MB | Srednje, od 1 do 16 MB
+Pequenos, de 16 KB a 1 MB | Male, od 16 KB do 1 MB
+Minúsculos, até 16 KB | Sićušne, do 16 KB
+Vazios | Prazne
+{0} de {1} usados | Zauzeto {0} od {1}
+Hoje, {0} | Danas, {0}
+Ontem, {0} | Juče, {0}
+Salvar | Sačuvaj
+Selecionar pasta | Izaberi fasciklu
+Cancelar | Otkaži
+Usar a janela do Windows desta vez | Ovog puta koristi Windows prozor
+{0} livres de {1} | Slobodno {0} od {1}
+Ajustes do MacFiles | Postavke za MacFiles
+Geral | Opšte
+Barra lateral | Bočna traka
+No lugar do Explorer | Umesto Istraživača
+Atalhos | Prečice
+Sobre | O aplikaciji
+Iniciar com o Windows | Pokreni uz Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Ostaje spreman u pozadini da bi se fascikle odmah otvarale.
+Aparência | Izgled
+Tema | Tema
+Automático | Auto
+Claro | Svetla
+Escuro | Tamna
+Azul | Plava
+Roxo | Ljubičasta
+Rosa | Roze
+Vermelho | Crvena
+Laranja | Narandžasta
+Verde | Zelena
+Grafite | Grafitna
+Cor de destaque | Boja isticanja
+Encerrar o MacFiles | Zatvori MacFiles
+Encerrar | Zatvori
+Mostrar como | Prikaži kao
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | U svakoj fascikli možete da menjate veličinu tasterom Ctrl i točkićem miša. Ispod najmanje veličine ikona prikazuju se detalji.
+Ordem | Sortiranje
+Sentido | Smer
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Da biste grupisali samo jednu fasciklu, koristite dugme za sortiranje u vrhu njenog prozora.
+Animar os arquivos ao mover | Animiraj premeštanje datoteka
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Isključeni odeljak ostaje skupljen: kliknite na njegovo ime da biste ga otvorili. Odeljak „Nedavno“ potpuno nestaje.
+Pastas fixadas | Zakačene fascikle
+Nenhuma: use o botão direito em uma pasta para fixar | Nema ih. Fasciklu možete da zakačite desnim klikom
+Abrir pastas e discos no MacFiles | Otvaraj fascikle i diskove u aplikaciji MacFiles
+Trocar as janelas do Explorer | Zameni prozore Istraživača datoteka
+Trocar as janelas de Abrir e Salvar | Zameni prozore „Otvori“ i „Sačuvaj“
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Prva opcija menja registrator vašeg korisničkog naloga i vraća ga na staro kad je isključite. Druga se stara o prečici Win+E i programima koji otvaraju Istraživač datoteka. Korpa za otpatke i Kontrolna tabla se i dalje otvaraju u njemu.
+Programas que ficam com a janela do Windows | Programi koji zadržavaju Windows prozor
+Nomes, separados por vírgula | Imena razdvojena zarezima
+Exemplo: photoshop, winword. | Primer: photoshop, winword.
+Fixar pastas e programas no Dock | Zadrži fascikle i programe u Docku
+Conectado | Povezano
+Não encontrado | Nije pronađen
+Precisa da versão {0} | Potrebna je verzija {0}
+O MacBar está fechado | MacBar nije pokrenut
+Não encontrada | Nije pronađena
+Escolher… | Izaberi…
+Onde está o MacBar? | Gde je MacBar?
+Pasta do MacBar | Fascikla aplikacije MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Instalirana je verzija {0}. Ažurirajte MacBar u njegovim Postavkama i ponovo otvorite ovu stranicu.
+Não há um MacBar.exe nessa pasta. | U toj fascikli nema datoteke MacBar.exe.
+Guias | Kartice
+Reabrir a última fechada | Ponovo otvori poslednju zatvorenu
+Nova janela | Novi prozor
+Ver | Prikaz
+Espiar o arquivo | Brzi pregled datoteke
+Mudar o tamanho, até virar detalhes | Promeni veličinu, sve do detalja
+roda do mouse | točkić miša
+Trocar a visualização | Promeni prikaz
+Ctrl+1 a Ctrl+5 | Ctrl+1 do Ctrl+5
+Digitar um caminho | Unesi putanju
+Arquivos | Datoteke
+Versão | Verzija
+Atualização | Ažuriranje
+Atualizar sozinho | Ažuriraj automatski
+Há a versão {0} | Dostupna je verzija {0}
+Versão nova | Nova verzija
+Procurar | Proveri
+Atualizar agora | Ažuriraj odmah
+Baixando: {0}% | Preuzimanje: {0}%
+Você já tem a última | Imate najnoviju verziju
+Sem conexão para procurar agora | Provera trenutno nije moguća, nema veze
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Svakih šest sati proverava GitHub i ažurira se kad nijedan prozor aplikacije MacFiles nije otvoren.
+Pasta dos ajustes | Fascikla sa postavkama
+Este zip está danificado ou incompleto. | Ova ZIP datoteka je oštećena ili nepotpuna.
+O Windows não deixa abrir esta pasta. | Windows ne dozvoljava otvaranje ove fascikle.
+Esta pasta não existe mais. | Ova fascikla više ne postoji.
+Não deu para abrir esta pasta. | Otvaranje ove fascikle nije uspelo.
+A atualização publicada não tem a assinatura certa. | Objavljeno ažuriranje nema ispravan potpis.
+O arquivo baixado não confere com o publicado. | Preuzeta datoteka se ne podudara sa objavljenom.
+O pacote veio incompleto. | Paket je nepotpun.
+O arquivo é grande demais. | Datoteka je prevelika.
+Este item não está mais no zip. | Ta stavka više nije u ZIP datoteci.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Ova ZIP datoteka je zaštićena lozinkom, a MacFiles još ne može da otvori takve. Izaberite drugi program pomoću komande „Otvori pomoću…“.
+Baixando o .NET da Microsoft… | Preuzimanje .NET-a od Microsofta…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Preuzeta .NET datoteka nema Microsoftov potpis, pa nije pokrenuta. Probajte ponovo.
+Instalando o .NET. O Windows vai pedir sua permissão… | Instaliranje .NET-a. Windows će zatražiti vašu dozvolu…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Za pokretanje aplikacije MacFiles potreban je .NET 11, ali je njegova instalacija otkazana.
+Não deu para instalar o .NET 11 (código {0}). | Instaliranje .NET-a 11 nije uspelo (kôd {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nema veze za preuzimanje .NET-a 11. Proverite internet i probajte ponovo.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles zahteva Windows 10 (2004) ili noviji.
+Fechando o MacFiles… | Zatvaranje aplikacije MacFiles…
+Copiando os arquivos… | Kopiranje datoteka…
+Criando os atalhos… | Pravljenje prečica…
+Pronto | Gotovo
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ne dozvoljava upisivanje u ovu fasciklu. Vratite se i izaberite neku od svojih fascikli.
+Este arquivo não traz o MacFiles dentro. | Ova datoteka ne sadrži MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paket je oštećen. Ponovo preuzmite instalacioni program.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles je još otvoren. Zatvorite ga u njegovim Postavkama i probajte ponovo.
+O MacFiles não está mais nesta pasta. | MacFiles više nije u ovoj fascikli.
+Tirando os atalhos… | Uklanjanje prečica…
+Apagando os arquivos… | Brisanje datoteka…
+Levando seus ajustes para a Lixeira… | Premeštanje postavki u korpu za otpatke…
+Instalador do MacFiles | Instalacija aplikacije MacFiles
+Minimizar | Umanji
+Fechar janela | Zatvori prozor
+Explorador de arquivos para Windows | Upravljač datotekama za Windows
+Desinstalar | Deinstaliraj
+Instalar | Instaliraj
+Idioma | Jezik
+Local de instalação | Lokacija instalacije
+Adicionar atalho na área de trabalho | Dodaj prečicu na radnu površinu
+Apagar os arquivos de configuração | Izbriši datoteke sa postavkama
+Seus ajustes vão para a Lixeira | Vaše postavke idu u korpu za otpatke
+Fechar | Zatvori
+Versão {0} | Verzija {0}
+Desinstalador do MacFiles | Deinstalacija aplikacije MacFiles
+O MacFiles não está instalado | MacFiles nije instaliran
+Desinstalar o MacFiles | Deinstaliraj MacFiles
+Como você quer instalar? | Kako želite da instalirate aplikaciju?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikacija i njene prečice biće uklonjene sa računara. Vaše datoteke ostaju kakve jesu.
+Escolha a pasta e os atalhos. | Izaberite fasciklu i prečice.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Aplikaciji MacFiles je potreban .NET 11, kojeg nema na ovom računaru. Biće preuzet od Microsofta (do 75 MB), a Windows će zatražiti vašu dozvolu.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles zamenjuje prozore Istraživača datoteka i prozore „Otvori“ i „Sačuvaj“. To možete da isključite u njegovim Postavkama.
+Desinstalando o MacFiles | Deinstaliranje aplikacije MacFiles
+Instalando o MacFiles | Instaliranje aplikacije MacFiles
+Atualizando o MacFiles | Ažuriranje aplikacije MacFiles
+Preparando… | Priprema…
+Não deu certo | Nešto nije uspelo
+MacFiles desinstalado | MacFiles je deinstaliran
+Tudo pronto! | Sve je spremno!
+Valeu por ter usado. | Hvala što ste ga koristili.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles je instaliran i možete odmah da ga otvorite.
+Abrir o MacFiles | Otvori MacFiles
+Onde instalar o MacFiles | Gde instalirati MacFiles
+Escolher | Izaberi
+Desenvolvido por | Autor:
+O idioma novo aparece quando o MacFiles reabrir. | Novi jezik će se prikazati kad se MacFiles ponovo otvori.
+Reabrir agora | Ponovo otvori
+bytes KB MB GB TB | bajtova KB MB GB TB

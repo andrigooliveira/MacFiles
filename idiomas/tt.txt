@@ -1,0 +1,256 @@
+# Português | Татар
+Tamanho dos ícones | Билгечекләр зурлыгы
+Voltar | Артка
+Avançar | Алга
+Buscar | Эзләү
+Visualização | Күренеш
+Ordenar e agrupar | Тәртипләү һәм төркемләү
+Nova pasta | Яңа папка
+Nova guia | Яңа кыстыргыч
+Ajustes | Көйләүләр
+Favoritos | Сайланганнар
+Galeria | Галерея
+Fixados | Беркетелгәннәр
+Arraste uma pasta para cá | Папканы монда тартып китерегез
+Recentes | Соңгылар
+Nuvem | Болыт
+Locais | Урыннар
+Este computador | Бу компьютер
+Extrair tudo | Барысын да чыгару
+Abrir | Ачу
+Abrir em nova guia | Яңа кыстыргычта ачу
+Mostrar na pasta | Папкада күрсәтү
+Desafixar | Ычкындыру
+Fixar na barra lateral | Ян панельгә беркетү
+Mover para cima | Өскә күчерү
+Mover para baixo | Аска күчерү
+Fechar guia | Кыстыргычны ябу
+Duplicar guia | Кыстыргычны кабатлау
+Fechar as outras guias | Башка кыстыргычларны ябу
+Nada encontrado | Бернәрсә дә табылмады
+Pasta vazia | Папка буш
+1 item | 1 элемент
+{0} itens | {0} элемент
+{0} de {1} selecionados | Сайланган: {0}/{1}
+procurando… | эзләнә…
+Ícones | Билгечекләр
+Detalhes | Тулырак
+Compacta | Тыгыз
+Lado a lado | Плиткалар
+Conteúdo | Эчтәлек
+Ver como | Күрсәтү рәвеше
+Ícones extragrandes | Бик зур билгечекләр
+Ícones grandes | Зур билгечекләр
+Ícones médios | Уртача билгечекләр
+Ícones pequenos | Кечкенә билгечекләр
+Imagem colada | Куелган рәсем
+Texto colado | Куелган текст
+Extraindo {0}… | Чыгарыла: {0}…
+Extrair para | Чыгару урыны
+Extraindo… | Чыгарыла…
+Vazio | Буш
+Abrir com | Моның белән ачу
+Ordenar por | Тәртипләү нигезе
+Nome | Исем
+Data | Дата
+Tipo | Төр
+Tamanho | Зурлык
+Crescente | Үсү тәртибендә
+Decrescente | Кимү тәртибендә
+Agrupar por | Төркемләү нигезе
+Nenhum | Юк
+Agrupar esta pasta por | Бу папканы төркемләү нигезе
+Desafixar da barra lateral | Ян панельдән ычкындыру
+Espiar | Тиз карау
+Espaço | Буш ара
+Abrir com… | Моның белән ачу…
+Manter no Dock | Dock панелендә калдыру
+Recortar | Кисеп алу
+Copiar | Күчермә алу
+Copiar caminho | Юл буларак күчермә алу
+Duplicar | Кабатлау
+Extrair para… | Башка урынга чыгару…
+Extrair aqui | Монда чыгару
+Compactar | Кысу
+Renomear | Исемен үзгәртү
+Mover para a Lixeira | Чүп савытына күчерү
+Propriedades | Үзлекләр
+Extrair tudo para… | Барысын да башка урынга чыгару…
+Colar | Кую
+Esconder arquivos ocultos | Яшерен файлларны яшерү
+Mostrar arquivos ocultos | Яшерен файлларны күрсәтү
+Atualizar | Яңарту
+Manter esta pasta no Dock | Бу папканы Dock панелендә калдыру
+Abrir no Terminal | Терминалда ачу
+Abrir no Explorer do Windows | Windows Проводнигында ачу
+Local | Урнашу
+Uso | Кулланылган
+Modificado | Үзгәртү датасы
+Disco | Диск
+Pasta | Папка
+Disco removível | Алмаш диск
+Disco local | Җирле диск
+Pastas | Папкалар
+No futuro | Киләчәктә
+Hoje | Бүген
+Ontem | Кичә
+Nesta semana | Бу атна башында
+Semana passada | Узган атнада
+Neste mês | Бу ай башында
+Mês passado | Узган айда
+Neste ano | Бу ел башында
+Há mais tempo | Күптән
+Enormes, de 1 GB ou mais | Гаять зур, 1 ГБ һәм күбрәк
+Muito grandes, de 128 MB a 1 GB | Бик зур, 128 МБ – 1 ГБ
+Grandes, de 16 a 128 MB | Зур, 16–128 МБ
+Médios, de 1 a 16 MB | Уртача, 1–16 МБ
+Pequenos, de 16 KB a 1 MB | Кечкенә, 16 КБ – 1 МБ
+Minúsculos, até 16 KB | Бик кечкенә, 16 КБ-ка кадәр
+Vazios | Буш файллар
+{0} de {1} usados | {1} эченнән {0} кулланылган
+Hoje, {0} | Бүген, {0}
+Ontem, {0} | Кичә, {0}
+Salvar | Саклау
+Selecionar pasta | Папканы сайлау
+Cancelar | Баш тарту
+Usar a janela do Windows desta vez | Бу юлы Windows тәрәзәсен куллану
+{0} livres de {1} | {1} эченнән {0} буш
+Ajustes do MacFiles | MacFiles көйләүләре
+Geral | Гомуми
+Barra lateral | Ян панель
+No lugar do Explorer | Проводник урынына
+Atalhos | Төймәләр тезмәсе
+Sobre | Программа турында
+Iniciar com o Windows | Windows белән бергә җибәрү
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Папкалар шунда ук ачылсын өчен, фонда әзер тора.
+Aparência | Бизәлеш
+Tema | Тема
+Automático | Авто
+Claro | Якты
+Escuro | Караңгы
+Azul | Зәңгәр
+Roxo | Шәмәхә
+Rosa | Алсу
+Vermelho | Кызыл
+Laranja | Кызгылт сары
+Verde | Яшел
+Grafite | Графит
+Cor de destaque | Аерып күрсәтү төсе
+Encerrar o MacFiles | MacFiles эшен тәмамлау
+Encerrar | Тәмамлау
+Mostrar como | Күрсәтү рәвеше
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Теләсә кайсы папкада Ctrl төймәсенә басып, тычкан тәгәрмәче белән зурлыкны үзгәртеп була. Иң кечкенә билгечектән соң «Тулырак» күренеше ачыла.
+Ordem | Тәртипләү
+Sentido | Юнәлеш
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Бер папканы гына төркемләү өчен, аның тәрәзәсе өстендәге тәртипләү төймәсен кулланыгыз.
+Animar os arquivos ao mover | Файллар күчешен анимацияләү
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Сүндерелгән бүлек төрелгән килеш кала: ачу өчен аның исеменә басыгыз. «Соңгылар» бүлеге бөтенләй югала.
+Pastas fixadas | Беркетелгән папкалар
+Nenhuma: use o botão direito em uma pasta para fixar | Юк. Беркетү өчен папкага тычканның уң төймәсе белән басыгыз
+Abrir pastas e discos no MacFiles | Папкаларны һәм дискларны MacFiles эчендә ачу
+Trocar as janelas do Explorer | Проводник тәрәзәләрен алыштыру
+Trocar as janelas de Abrir e Salvar | Ачу һәм саклау тәрәзәләрен алыштыру
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Беренче көйләү кулланучы реестрын үзгәртә, ә сүндергәндә барысын да элеккечә кайтара. Икенчесе Win+E төймәләре һәм Проводникны чакыра торган программалар өчен. Чүп савыты һәм Идарә панеле элеккечә Проводникта ачыла.
+Programas que ficam com a janela do Windows | Windows тәрәзәсе кала торган программалар
+Nomes, separados por vírgula | Өтер белән аерылган исемнәр
+Exemplo: photoshop, winword. | Мисал: photoshop, winword.
+Fixar pastas e programas no Dock | Папкаларны һәм программаларны Dock панеленә беркетү
+Conectado | Тоташкан
+Não encontrado | Табылмады
+Precisa da versão {0} | {0} версиясе кирәк
+O MacBar está fechado | MacBar ябык
+Não encontrada | Табылмады
+Escolher… | Сайлау…
+Onde está o MacBar? | MacBar кайда урнашкан?
+Pasta do MacBar | MacBar папкасы
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} версиясе урнаштырылган. MacBar программасын аның көйләүләрендә яңартыгыз һәм бу битне яңадан ачыгыз.
+Não há um MacBar.exe nessa pasta. | Бу папкада MacBar.exe юк.
+Guias | Кыстыргычлар
+Reabrir a última fechada | Соңгы ябылганын яңадан ачу
+Nova janela | Яңа тәрәзә
+Ver | Күренеш
+Espiar o arquivo | Файлны тиз карау
+Mudar o tamanho, até virar detalhes | Зурлыкны «Тулырак» күренешенә кадәр үзгәртү
+roda do mouse | тычкан тәгәрмәче
+Trocar a visualização | Күренешне алыштыру
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Юлны кертү
+Arquivos | Файллар
+Versão | Версия
+Atualização | Яңарту
+Atualizar sozinho | Автоматик яңарту
+Há a versão {0} | {0} версиясе бар
+Versão nova | Яңа версия
+Procurar | Тикшерү
+Atualizar agora | Хәзер яңарту
+Baixando: {0}% | Йөкләнә: {0}%
+Você já tem a última | Сездә иң соңгы версия
+Sem conexão para procurar agora | Тоташу юк, тикшереп булмады
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | GitHub сайтын алты сәгать саен тикшерә һәм MacFiles тәрәзәләре ябык вакытта яңартыла.
+Pasta dos ajustes | Көйләүләр папкасы
+Este zip está danificado ou incompleto. | Бу ZIP файлы бозылган яки тулы түгел.
+O Windows não deixa abrir esta pasta. | Windows бу папканы ачарга рөхсәт итми.
+Esta pasta não existe mais. | Бу папка инде юк.
+Não deu para abrir esta pasta. | Бу папканы ачып булмады.
+A atualização publicada não tem a assinatura certa. | Басылган яңартуның имзасы дөрес түгел.
+O arquivo baixado não confere com o publicado. | Йөкләнгән файл басылган файлга туры килми.
+O pacote veio incompleto. | Пакет тулы түгел.
+O arquivo é grande demais. | Файл артык зур.
+Este item não está mais no zip. | Бу элемент ZIP файлында инде юк.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Бу ZIP файлы серсүз белән сакланган, ә MacFiles андый файлларны әлегә ачмый. «Моның белән ачу…» аша башка программа сайлагыз.
+Baixando o .NET da Microsoft… | .NET Microsoft сайтыннан йөкләнә…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Йөкләнгән .NET файлында Microsoft имзасы юк, шуңа күрә ул ачылмады. Яңадан тырышып карагыз.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET урнаштырыла. Windows рөхсәтегезне сораячак…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ачылсын өчен .NET 11 кирәк, ләкин аны урнаштыру туктатылды.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 урнаштырып булмады (код: {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 йөкләү өчен тоташу юк. Интернетны тикшерегез һәм яңадан тырышып карагыз.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles өчен Windows 10 (2004) яки яңарак версия кирәк.
+Fechando o MacFiles… | MacFiles ябыла…
+Copiando os arquivos… | Файлларның күчермәсе алына…
+Criando os atalhos… | Ярлыклар ясала…
+Pronto | Әзер
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows бу папкага язарга рөхсәт итми. Артка кайтыгыз һәм үз папкагызны сайлагыз.
+Este arquivo não traz o MacFiles dentro. | Бу файлда MacFiles юк.
+O pacote está estragado. Baixe o instalador de novo. | Пакет бозылган. Урнаштыргычны яңадан йөкләгез.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles әле ачык. Аның көйләүләрендә эшен тәмамлагыз һәм яңадан тырышып карагыз.
+O MacFiles não está mais nesta pasta. | MacFiles бу папкада инде юк.
+Tirando os atalhos… | Ярлыклар бетерелә…
+Apagando os arquivos… | Файллар бетерелә…
+Levando seus ajustes para a Lixeira… | Көйләүләр чүп савытына күчерелә…
+Instalador do MacFiles | MacFiles урнаштыргычы
+Minimizar | Төрү
+Fechar janela | Тәрәзәне ябу
+Explorador de arquivos para Windows | Windows өчен файл менеджеры
+Desinstalar | Бетерү
+Instalar | Урнаштыру
+Idioma | Тел
+Local de instalação | Урнаштыру урыны
+Adicionar atalho na área de trabalho | Эш өстәленә ярлык өстәү
+Apagar os arquivos de configuração | Көйләү файлларын бетерү
+Seus ajustes vão para a Lixeira | Көйләүләр чүп савытына күчереләчәк
+Fechar | Ябу
+Versão {0} | Версия {0}
+Desinstalador do MacFiles | MacFiles бетергече
+O MacFiles não está instalado | MacFiles урнаштырылмаган
+Desinstalar o MacFiles | MacFiles программасын бетерү
+Como você quer instalar? | Ничек урнаштырырга телисез?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Программа һәм аның ярлыклары компьютердан бетереләчәк. Файлларыгыз үзгәрешсез кала.
+Escolha a pasta e os atalhos. | Папканы һәм ярлыкларны сайлагыз.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles өчен .NET 11 кирәк, ә ул бу компьютерда юк. Ул Microsoft сайтыннан йөкләнәчәк (75 МБ-ка кадәр), һәм Windows рөхсәтегезне сораячак.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles Проводник тәрәзәләрен, шулай ук ачу һәм саклау тәрәзәләрен алыштыра. Моны аның көйләүләрендә сүндереп була.
+Desinstalando o MacFiles | MacFiles бетерелә
+Instalando o MacFiles | MacFiles урнаштырыла
+Atualizando o MacFiles | MacFiles яңартыла
+Preparando… | Әзерләнә…
+Não deu certo | Килеп чыкмады
+MacFiles desinstalado | MacFiles бетерелде
+Tudo pronto! | Барысы да әзер!
+Valeu por ter usado. | Кулланганыгыз өчен рәхмәт.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles урнаштырылды, аны хәзер ачып була.
+Abrir o MacFiles | MacFiles программасын ачу
+Onde instalar o MacFiles | MacFiles кая урнаштырыла
+Escolher | Сайлау
+Desenvolvido por | Төзүче:
+O idioma novo aparece quando o MacFiles reabrir. | Яңа тел MacFiles яңадан ачылгач күренәчәк.
+Reabrir agora | Хәзер яңадан ачу
+bytes KB MB GB TB | байт КБ МБ ГБ ТБ

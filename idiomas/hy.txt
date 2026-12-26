@@ -1,0 +1,256 @@
+# Português | Հայերեն
+Tamanho dos ícones | Պատկերակների չափը
+Voltar | Հետ
+Avançar | Առաջ
+Buscar | Որոնել
+Visualização | Տեսք
+Ordenar e agrupar | Տեսակավորել և խմբավորել
+Nova pasta | Նոր պանակ
+Nova guia | Նոր ներդիր
+Ajustes | Կարգավորումներ
+Favoritos | Ընտրյալներ
+Galeria | Պատկերասրահ
+Fixados | Ամրացված
+Arraste uma pasta para cá | Քաշեք պանակը այստեղ
+Recentes | Վերջինները
+Nuvem | Ամպ
+Locais | Տեղադրություններ
+Este computador | Այս ԱՀ-ն
+Extrair tudo | Արտահանել բոլորը
+Abrir | Բացել
+Abrir em nova guia | Բացել նոր ներդիրում
+Mostrar na pasta | Ցուցադրել պանակում
+Desafixar | Ապամրացնել
+Fixar na barra lateral | Ամրացնել կողագոտում
+Mover para cima | Տեղափոխել վեր
+Mover para baixo | Տեղափոխել վար
+Fechar guia | Փակել ներդիրը
+Duplicar guia | Կրկնօրինակել ներդիրը
+Fechar as outras guias | Փակել մյուս ներդիրները
+Nada encontrado | Ոչինչ չի գտնվել
+Pasta vazia | Այս պանակը դատարկ է
+1 item | 1 տարր
+{0} itens | {0} տարր
+{0} de {1} selecionados | Ընտրված է՝ {0} / {1}
+procurando… | որոնում…
+Ícones | Պատկերակներ
+Detalhes | Մանրամասն
+Compacta | Սեղմ
+Lado a lado | Սալիկներ
+Conteúdo | Պարունակություն
+Ver como | Դիտել որպես
+Ícones extragrandes | Շատ մեծ պատկերակներ
+Ícones grandes | Մեծ պատկերակներ
+Ícones médios | Միջին պատկերակներ
+Ícones pequenos | Փոքր պատկերակներ
+Imagem colada | Կպցված նկար
+Texto colado | Կպցված գրվածք
+Extraindo {0}… | Արտահանվում է {0}…
+Extrair para | Արտահանել դեպի
+Extraindo… | Արտահանում…
+Vazio | Դատարկ
+Abrir com | Բացել հետևյալով
+Ordenar por | Տեսակավորել ըստ
+Nome | Անուն
+Data | Ամսաթիվ
+Tipo | Տեսակ
+Tamanho | Չափ
+Crescente | Աճող
+Decrescente | Նվազող
+Agrupar por | Խմբավորել ըստ
+Nenhum | Ոչ մի
+Agrupar esta pasta por | Խմբավորել այս պանակը ըստ
+Desafixar da barra lateral | Ապամրացնել կողագոտուց
+Espiar | Նախադիտել
+Espaço | Space
+Abrir com… | Բացել հետևյալով…
+Manter no Dock | Պահել Dock-ում
+Recortar | Կտրել
+Copiar | Պատճենել
+Copiar caminho | Պատճենել որպես ուղի
+Duplicar | Կրկնօրինակել
+Extrair para… | Արտահանել դեպի…
+Extrair aqui | Արտահանել այստեղ
+Compactar | Սեղմել
+Renomear | Վերանվանել
+Mover para a Lixeira | Տեղափոխել Աղբարկղ
+Propriedades | Հատկություններ
+Extrair tudo para… | Արտահանել բոլորը դեպի…
+Colar | Կպցնել
+Esconder arquivos ocultos | Չցուցադրել թաքնված նիշքերը
+Mostrar arquivos ocultos | Ցուցադրել թաքնված նիշքերը
+Atualizar | Թարմացնել
+Manter esta pasta no Dock | Պահել այս պանակը Dock-ում
+Abrir no Terminal | Բացել Terminal-ում
+Abrir no Explorer do Windows | Բացել Նիշքերի զննիչում
+Local | Տեղադրություն
+Uso | Օգտագործում
+Modificado | Փոփոխման ամսաթիվ
+Disco | Սկավառակ
+Pasta | Նիշքերի պանակ
+Disco removível | Շարժական սկավառակ
+Disco local | Տեղային սկավառակ
+Pastas | Պանակներ
+No futuro | Ապագայում
+Hoje | Այսօր
+Ontem | Երեկ
+Nesta semana | Այս շաբաթ ավելի վաղ
+Semana passada | Անցյալ շաբաթ
+Neste mês | Այս ամիս ավելի վաղ
+Mês passado | Անցյալ ամիս
+Neste ano | Այս տարի ավելի վաղ
+Há mais tempo | Վաղուց
+Enormes, de 1 GB ou mais | Հսկայական՝ 1 ԳԲ և ավելի
+Muito grandes, de 128 MB a 1 GB | Շատ մեծ՝ 128 ՄԲ – 1 ԳԲ
+Grandes, de 16 a 128 MB | Մեծ՝ 16–128 ՄԲ
+Médios, de 1 a 16 MB | Միջին՝ 1–16 ՄԲ
+Pequenos, de 16 KB a 1 MB | Փոքր՝ 16 ԿԲ – 1 ՄԲ
+Minúsculos, até 16 KB | Շատ փոքր՝ մինչև 16 ԿԲ
+Vazios | Դատարկ
+{0} de {1} usados | Օգտագործված է՝ {0} / {1}
+Hoje, {0} | Այսօր, {0}
+Ontem, {0} | Երեկ, {0}
+Salvar | Պահել
+Selecionar pasta | Ընտրել պանակը
+Cancelar | Չեղարկել
+Usar a janela do Windows desta vez | Այս անգամ օգտագործել Windows-ի պատուհանը
+{0} livres de {1} | Ազատ է՝ {0} / {1}
+Ajustes do MacFiles | MacFiles-ի կարգավորումներ
+Geral | Ընդհանուր
+Barra lateral | Կողագոտի
+No lugar do Explorer | Զննիչի փոխարեն
+Atalhos | Դյուրանցումներ
+Sobre | Ծրագրի մասին
+Iniciar com o Windows | Մեկնարկել Windows-ի հետ
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Պատրաստ է մնում հետնաշերտում, որպեսզի պանակներն անմիջապես բացվեն։
+Aparência | Արտաքին տեսք
+Tema | Ոճ
+Automático | Ինքնաշխատ
+Claro | Բաց
+Escuro | Մուգ
+Azul | Կապույտ
+Roxo | Մանուշակագույն
+Rosa | Վարդագույն
+Vermelho | Կարմիր
+Laranja | Նարնջագույն
+Verde | Կանաչ
+Grafite | Գրաֆիտ
+Cor de destaque | Շեշտադրման գույն
+Encerrar o MacFiles | Դուրս գալ MacFiles-ից
+Encerrar | Դուրս գալ
+Mostrar como | Ցուցադրել որպես
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Ցանկացած պանակում սեղմած պահեք Ctrl-ը և պտտեք մկնիկի անիվը՝ չափը փոխելու համար։ Ամենափոքր պատկերակից հետո տեսքը դառնում է մանրամասն։
+Ordem | Տեսակավորում
+Sentido | Ուղղություն
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Միայն մեկ պանակ խմբավորելու համար օգտագործեք տեսակավորման կոճակը նրա պատուհանի վերևում։
+Animar os arquivos ao mover | Շարժապատկեր՝ նիշքերը տեղափոխելիս
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Անջատված բաժինը մնում է ծալված. բացելու համար սեղմեք անվանը։ «Վերջինները» բաժինն ամբողջովին անհետանում է։
+Pastas fixadas | Ամրացված պանակներ
+Nenhuma: use o botão direito em uma pasta para fixar | Չկան. ամրացնելու համար աջ սեղմեք պանակին
+Abrir pastas e discos no MacFiles | Բացել պանակներն ու սկավառակները MacFiles-ում
+Trocar as janelas do Explorer | Փոխարինել Նիշքերի զննիչի պատուհանները
+Trocar as janelas de Abrir e Salvar | Փոխարինել «Բացել» և «Պահել» պատուհանները
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Առաջինը փոխում է ձեր օգտահաշվի գրանցամատյանը և անջատելիս վերականգնում նախկին վիճակը։ Երկրորդը վերաբերում է Win+E-ին և այն ծրագրերին, որոնք բացում են Նիշքերի զննիչը։ Աղբարկղը և Կառավարման վահանակը շարունակում են բացվել զննիչում։
+Programas que ficam com a janela do Windows | Ծրագրեր, որոնք պահում են Windows-ի պատուհանը
+Nomes, separados por vírgula | Անուններ՝ ստորակետով բաժանված
+Exemplo: photoshop, winword. | Օրինակ՝ photoshop, winword։
+Fixar pastas e programas no Dock | Պահել պանակներն ու ծրագրերը Dock-ում
+Conectado | Կապակցված է
+Não encontrado | Չի գտնվել
+Precisa da versão {0} | Պահանջվում է {0} տարբերակը
+O MacBar está fechado | MacBar-ը փակ է
+Não encontrada | Չի գտնվել
+Escolher… | Ընտրել…
+Onde está o MacBar? | Որտե՞ղ է MacBar-ը
+Pasta do MacBar | MacBar-ի պանակը
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Տեղակայված է {0} տարբերակը։ Թարմացրեք այն MacBar-ի կարգավորումներում և նորից բացեք այս էջը։
+Não há um MacBar.exe nessa pasta. | Այդ պանակում MacBar.exe չկա։
+Guias | Ներդիրներ
+Reabrir a última fechada | Վերաբացել վերջին փակված ներդիրը
+Nova janela | Նոր պատուհան
+Ver | Տեսք
+Espiar o arquivo | Նախադիտել նիշքը
+Mudar o tamanho, até virar detalhes | Փոխել չափը՝ մինչև մանրամասն տեսք
+roda do mouse | մկնիկի անիվ
+Trocar a visualização | Փոխել տեսքը
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Մուտքագրել ուղի
+Arquivos | Նիշքեր
+Versão | Տարբերակ
+Atualização | Թարմացումներ
+Atualizar sozinho | Թարմացնել ինքնաշխատ կերպով
+Há a versão {0} | Հասանելի է {0} տարբերակը
+Versão nova | Նոր տարբերակ
+Procurar | Ստուգել
+Atualizar agora | Թարմացնել հիմա
+Baixando: {0}% | Ներբեռնում՝ {0}%
+Você já tem a última | Դուք ունեք վերջին տարբերակը
+Sem conexão para procurar agora | Հիմա հնարավոր չէ ստուգել. կապ չկա
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Ստուգում է GitHub-ում վեց ժամը մեկ և թարմացնում, երբ MacFiles-ի ոչ մի պատուհան բաց չէ։
+Pasta dos ajustes | Կարգավորումների պանակը
+Este zip está danificado ou incompleto. | Այս zip-ը վնասված է կամ թերի։
+O Windows não deixa abrir esta pasta. | Windows-ը թույլ չի տալիս բացել այս պանակը։
+Esta pasta não existe mais. | Այս պանակն այլևս գոյություն չունի։
+Não deu para abrir esta pasta. | Չհաջողվեց բացել այս պանակը։
+A atualização publicada não tem a assinatura certa. | Հրապարակված թարմացումը չունի ճիշտ ստորագրություն։
+O arquivo baixado não confere com o publicado. | Ներբեռնված նիշքը չի համընկնում հրապարակվածի հետ։
+O pacote veio incompleto. | Փաթեթը թերի է։
+O arquivo é grande demais. | Նիշքը չափազանց մեծ է։
+Este item não está mais no zip. | Այս տարրն այլևս zip-ում չէ։
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Այս zip-ը պաշտպանված է գաղտնաբառով, և MacFiles-ը դեռ չի բացում այդպիսի zip-եր։ Օգտագործեք «Բացել հետևյալով…»՝ այլ ծրագիր ընտրելու համար։
+Baixando o .NET da Microsoft… | .NET-ը ներբեռնվում է Microsoft-ից…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Ներբեռնված .NET-ը չունի Microsoft-ի ստորագրությունը, ուստի չի բացվել։ Փորձեք կրկին։
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET-ը տեղակայվում է։ Windows-ը կխնդրի ձեր թույլտվությունը…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles-ին անհրաժեշտ է .NET 11, իսկ դրա տեղակայումը չեղարկվել է։
+Não deu para instalar o .NET 11 (código {0}). | Չհաջողվեց տեղակայել .NET 11-ը (կոդ՝ {0})։
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11-ը ներբեռնելու համար կապ չկա։ Ստուգեք համացանցային կապը և փորձեք կրկին։
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-ին անհրաժեշտ է Windows 10 (2004) կամ ավելի նոր տարբերակ։
+Fechando o MacFiles… | MacFiles-ը փակվում է…
+Copiando os arquivos… | Նիշքերը պատճենվում են…
+Criando os atalhos… | Դյուրանցումները ստեղծվում են…
+Pronto | Պատրաստ է
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows-ը թույլ չի տալիս պահել այս պանակում։ Վերադարձեք և ընտրեք ձեր պանակներից մեկը։
+Este arquivo não traz o MacFiles dentro. | Այս նիշքը չի պարունակում MacFiles-ը։
+O pacote está estragado. Baixe o instalador de novo. | Փաթեթը վնասված է։ Նորից ներբեռնեք տեղակայիչը։
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles-ը դեռ բաց է։ Դուրս եկեք դրանից կարգավորումների միջոցով և փորձեք կրկին։
+O MacFiles não está mais nesta pasta. | MacFiles-ն այլևս այս պանակում չէ։
+Tirando os atalhos… | Դյուրանցումները հեռացվում են…
+Apagando os arquivos… | Նիշքերը ջնջվում են…
+Levando seus ajustes para a Lixeira… | Ձեր կարգավորումները տեղափոխվում են Աղբարկղ…
+Instalador do MacFiles | MacFiles-ի տեղակայիչ
+Minimizar | Ծալել
+Fechar janela | Փակել պատուհանը
+Explorador de arquivos para Windows | Նիշքերի զննիչ Windows-ի համար
+Desinstalar | Ապատեղակայել
+Instalar | Տեղակայել
+Idioma | Լեզու
+Local de instalação | Տեղակայման վայրը
+Adicionar atalho na área de trabalho | Ավելացնել դյուրանցում աշխատասեղանին
+Apagar os arquivos de configuração | Ջնջել կարգավորումների նիշքերը
+Seus ajustes vão para a Lixeira | Ձեր կարգավորումները կտեղափոխվեն Աղբարկղ
+Fechar | Փակել
+Versão {0} | Տարբերակ {0}
+Desinstalador do MacFiles | MacFiles-ի ապատեղակայիչ
+O MacFiles não está instalado | MacFiles-ը տեղակայված չէ
+Desinstalar o MacFiles | Ապատեղակայել MacFiles-ը
+Como você quer instalar? | Ինչպե՞ս եք ուզում տեղակայել
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Հավելվածն ու դրա դյուրանցումները կհեռացվեն համակարգչից։ Ձեր նիշքերը կմնան անփոփոխ։
+Escolha a pasta e os atalhos. | Ընտրեք պանակը և դյուրանցումները։
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-ին անհրաժեշտ է .NET 11, որը չկա այս համակարգչում։ Այն կներբեռնվի Microsoft-ից (մինչև 75 ՄԲ), և Windows-ը կխնդրի ձեր թույլտվությունը։
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles-ը փոխարինում է Նիշքերի զննիչի, ինչպես նաև «Բացել» և «Պահել» պատուհանները։ Սա կարելի է անջատել դրա կարգավորումներում։
+Desinstalando o MacFiles | MacFiles-ն ապատեղակայվում է
+Instalando o MacFiles | MacFiles-ը տեղակայվում է
+Atualizando o MacFiles | MacFiles-ը թարմացվում է
+Preparando… | Նախապատրաստում…
+Não deu certo | Չհաջողվեց
+MacFiles desinstalado | MacFiles-ն ապատեղակայված է
+Tudo pronto! | Ամեն ինչ պատրաստ է
+Valeu por ter usado. | Շնորհակալություն օգտվելու համար։
+O MacFiles está instalado e pode ser aberto agora. | MacFiles-ը տեղակայված է, և այն կարելի է բացել հիմա։
+Abrir o MacFiles | Բացել MacFiles-ը
+Onde instalar o MacFiles | Որտեղ տեղակայել MacFiles-ը
+Escolher | Ընտրել
+Desenvolvido por | Մշակող՝
+O idioma novo aparece quando o MacFiles reabrir. | Նոր լեզուն կհայտնվի MacFiles-ը վերաբացելուց հետո։
+Reabrir agora | Վերաբացել հիմա
+bytes KB MB GB TB | բայթ ԿԲ ՄԲ ԳԲ ՏԲ

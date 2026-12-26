@@ -1,0 +1,256 @@
+# Português | ລາວ
+Tamanho dos ícones | ຂະໜາດໄອຄອນ
+Voltar | ກັບຄືນ
+Avançar | ໄປໜ້າ
+Buscar | ຊອກຫາ
+Visualização | ມຸມມອງ
+Ordenar e agrupar | ຈັດຮຽງ ແລະ ຈັດກຸ່ມ
+Nova pasta | ໂຟລເດີໃໝ່
+Nova guia | ແຖບໃໝ່
+Ajustes | ການຕັ້ງຄ່າ
+Favoritos | ລາຍການທີ່ມັກ
+Galeria | ຄັງຮູບ
+Fixados | ປັກໝຸດໄວ້
+Arraste uma pasta para cá | ລາກໂຟລເດີມາທີ່ນີ້
+Recentes | ຫຼ້າສຸດ
+Nuvem | ຄລາວ
+Locais | ທີ່ຕັ້ງ
+Este computador | PC ນີ້
+Extrair tudo | ແຕກໄຟລ໌ທັງໝົດ
+Abrir | ເປີດ
+Abrir em nova guia | ເປີດໃນແຖບໃໝ່
+Mostrar na pasta | ສະແດງໃນໂຟລເດີ
+Desafixar | ຖອນໝຸດ
+Fixar na barra lateral | ປັກໝຸດໃສ່ແຖບດ້ານຂ້າງ
+Mover para cima | ຍ້າຍຂຶ້ນ
+Mover para baixo | ຍ້າຍລົງ
+Fechar guia | ປິດແຖບ
+Duplicar guia | ຊໍ້າແຖບ
+Fechar as outras guias | ປິດແຖບອື່ນ
+Nada encontrado | ບໍ່ພົບຫຍັງ
+Pasta vazia | ໂຟລເດີນີ້ຫວ່າງເປົ່າ
+1 item | 1 ລາຍການ
+{0} itens | {0} ລາຍການ
+{0} de {1} selecionados | ເລືອກແລ້ວ {0} ຈາກ {1}
+procurando… | ກຳລັງຊອກຫາ…
+Ícones | ໄອຄອນ
+Detalhes | ລາຍລະອຽດ
+Compacta | ກະທັດຮັດ
+Lado a lado | ໄທລ໌
+Conteúdo | ເນື້ອໃນ
+Ver como | ເບິ່ງເປັນ
+Ícones extragrandes | ໄອຄອນໃຫຍ່ພິເສດ
+Ícones grandes | ໄອຄອນໃຫຍ່
+Ícones médios | ໄອຄອນກາງ
+Ícones pequenos | ໄອຄອນນ້ອຍ
+Imagem colada | ຮູບພາບທີ່ວາງໃສ່
+Texto colado | ຂໍ້ຄວາມທີ່ວາງໃສ່
+Extraindo {0}… | ກຳລັງແຕກໄຟລ໌ {0}…
+Extrair para | ແຕກໄຟລ໌ໄປທີ່
+Extraindo… | ກຳລັງແຕກໄຟລ໌…
+Vazio | ຫວ່າງເປົ່າ
+Abrir com | ເປີດດ້ວຍ
+Ordenar por | ຈັດຮຽງຕາມ
+Nome | ຊື່
+Data | ວັນທີ
+Tipo | ປະເພດ
+Tamanho | ຂະໜາດ
+Crescente | ນ້ອຍຫາໃຫຍ່
+Decrescente | ໃຫຍ່ຫານ້ອຍ
+Agrupar por | ຈັດກຸ່ມຕາມ
+Nenhum | ບໍ່ມີ
+Agrupar esta pasta por | ຈັດກຸ່ມໂຟລເດີນີ້ຕາມ
+Desafixar da barra lateral | ຖອນໝຸດຈາກແຖບດ້ານຂ້າງ
+Espiar | ເບິ່ງຕົວຢ່າງ
+Espaço | Space
+Abrir com… | ເປີດດ້ວຍ…
+Manter no Dock | ເກັບໄວ້ໃນ Dock
+Recortar | ຕັດ
+Copiar | ສຳເນົາ
+Copiar caminho | ສຳເນົາເປັນເສັ້ນທາງ
+Duplicar | ເຮັດຊໍ້າ
+Extrair para… | ແຕກໄຟລ໌ໄປທີ່…
+Extrair aqui | ແຕກໄຟລ໌ໄວ້ທີ່ນີ້
+Compactar | ບີບອັດ
+Renomear | ປ່ຽນຊື່
+Mover para a Lixeira | ຍ້າຍໄປຖັງຂີ້ເຫຍື້ອ
+Propriedades | ຄຸນລັກສະນະ
+Extrair tudo para… | ແຕກໄຟລ໌ທັງໝົດໄປທີ່…
+Colar | ວາງໃສ່
+Esconder arquivos ocultos | ເຊື່ອງໄຟລ໌ທີ່ເຊື່ອງໄວ້
+Mostrar arquivos ocultos | ສະແດງໄຟລ໌ທີ່ເຊື່ອງໄວ້
+Atualizar | ໂຫຼດຄືນໃໝ່
+Manter esta pasta no Dock | ເກັບໂຟລເດີນີ້ໄວ້ໃນ Dock
+Abrir no Terminal | ເປີດໃນ Terminal
+Abrir no Explorer do Windows | ເປີດໃນ File Explorer
+Local | ທີ່ຕັ້ງ
+Uso | ການໃຊ້ງານ
+Modificado | ວັນທີແກ້ໄຂ
+Disco | ໄດຣ໌
+Pasta | ໂຟລເດີໄຟລ໌
+Disco removível | ດິສຄ໌ຖອດໄດ້
+Disco local | ດິສຄ໌ໃນເຄື່ອງ
+Pastas | ໂຟລເດີ
+No futuro | ໃນອະນາຄົດ
+Hoje | ມື້ນີ້
+Ontem | ມື້ວານນີ້
+Nesta semana | ກ່ອນໜ້ານີ້ໃນອາທິດນີ້
+Semana passada | ອາທິດແລ້ວ
+Neste mês | ກ່ອນໜ້ານີ້ໃນເດືອນນີ້
+Mês passado | ເດືອນແລ້ວ
+Neste ano | ກ່ອນໜ້ານີ້ໃນປີນີ້
+Há mais tempo | ດົນນານມາແລ້ວ
+Enormes, de 1 GB ou mais | ມະຫຶມາ, 1 GB ຂຶ້ນໄປ
+Muito grandes, de 128 MB a 1 GB | ໃຫຍ່ຫຼາຍ, 128 MB ຫາ 1 GB
+Grandes, de 16 a 128 MB | ໃຫຍ່, 16 ຫາ 128 MB
+Médios, de 1 a 16 MB | ກາງ, 1 ຫາ 16 MB
+Pequenos, de 16 KB a 1 MB | ນ້ອຍ, 16 KB ຫາ 1 MB
+Minúsculos, até 16 KB | ນ້ອຍຫຼາຍ, ບໍ່ເກີນ 16 KB
+Vazios | ຫວ່າງເປົ່າ
+{0} de {1} usados | ໃຊ້ໄປ {0} ຈາກ {1}
+Hoje, {0} | ມື້ນີ້, {0}
+Ontem, {0} | ມື້ວານນີ້, {0}
+Salvar | ບັນທຶກ
+Selecionar pasta | ເລືອກໂຟລເດີ
+Cancelar | ຍົກເລີກ
+Usar a janela do Windows desta vez | ໃຊ້ໜ້າຕ່າງຂອງ Windows ເທື່ອນີ້
+{0} livres de {1} | ຫວ່າງ {0} ຈາກ {1}
+Ajustes do MacFiles | ການຕັ້ງຄ່າ MacFiles
+Geral | ທົ່ວໄປ
+Barra lateral | ແຖບດ້ານຂ້າງ
+No lugar do Explorer | ແທນ File Explorer
+Atalhos | ທາງລັດ
+Sobre | ກ່ຽວກັບ
+Iniciar com o Windows | ເລີ່ມພ້ອມກັບ Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ກຽມພ້ອມຢູ່ໃນພື້ນຫຼັງ ເພື່ອໃຫ້ໂຟລເດີເປີດໄດ້ທັນທີ.
+Aparência | ຮູບລັກສະນະ
+Tema | ຮູບແບບສີ
+Automático | ອັດຕະໂນມັດ
+Claro | ແຈ້ງ
+Escuro | ມືດ
+Azul | ສີຟ້າ
+Roxo | ສີມ່ວງ
+Rosa | ສີບົວ
+Vermelho | ສີແດງ
+Laranja | ສີສົ້ມ
+Verde | ສີຂຽວ
+Grafite | ສີແກຣໄຟ
+Cor de destaque | ສີເນັ້ນ
+Encerrar o MacFiles | ອອກຈາກ MacFiles
+Encerrar | ອອກ
+Mostrar como | ສະແດງເປັນ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ໃນທຸກໂຟລເດີ, ກົດ Ctrl ຄ້າງໄວ້ແລ້ວໝຸນລໍ້ເມົ້າເພື່ອປ່ຽນຂະໜາດ. ເມື່ອນ້ອຍກວ່າໄອຄອນນ້ອຍສຸດ, ມັນຈະປ່ຽນເປັນລາຍລະອຽດ.
+Ordem | ການຈັດຮຽງ
+Sentido | ທິດທາງ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ເພື່ອຈັດກຸ່ມໂຟລເດີດຽວ, ໃຫ້ໃຊ້ປຸ່ມຈັດຮຽງຢູ່ດ້ານເທິງຂອງໜ້າຕ່າງໂຟລເດີນັ້ນ.
+Animar os arquivos ao mover | ສະແດງພາບເຄື່ອນໄຫວເມື່ອຍ້າຍໄຟລ໌
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ສ່ວນທີ່ປິດໄວ້ຈະຖືກຫຍໍ້ລົງ: ຄລິກຊື່ຂອງມັນເພື່ອເປີດ. ສ່ວນ “ຫຼ້າສຸດ” ຈະຫາຍໄປທັງໝົດ.
+Pastas fixadas | ໂຟລເດີທີ່ປັກໝຸດໄວ້
+Nenhuma: use o botão direito em uma pasta para fixar | ບໍ່ມີ: ຄລິກຂວາໃສ່ໂຟລເດີເພື່ອປັກໝຸດ
+Abrir pastas e discos no MacFiles | ເປີດໂຟລເດີ ແລະ ໄດຣ໌ໃນ MacFiles
+Trocar as janelas do Explorer | ແທນໜ້າຕ່າງ File Explorer
+Trocar as janelas de Abrir e Salvar | ແທນໜ້າຕ່າງເປີດ ແລະ ບັນທຶກ
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ຕົວເລືອກທຳອິດຈະປ່ຽນ registry ຂອງບັນຊີຜູ້ໃຊ້ຂອງທ່ານ ແລະ ກັບຄືນເປັນຄືເກົ່າເມື່ອທ່ານປິດມັນ. ຕົວເລືອກທີສອງຈະຈັດການ Win+E ແລະ ໂປຣແກຣມທີ່ເອີ້ນໃຊ້ File Explorer. ຖັງຂີ້ເຫຍື້ອ ແລະ ແຜງຄວບຄຸມຍັງເປີດໃນ File Explorer ຄືເກົ່າ.
+Programas que ficam com a janela do Windows | ໂປຣແກຣມທີ່ຍັງໃຊ້ໜ້າຕ່າງຂອງ Windows
+Nomes, separados por vírgula | ຊື່ໂປຣແກຣມ, ຂັ້ນດ້ວຍເຄື່ອງໝາຍຈຸດ (,)
+Exemplo: photoshop, winword. | ຕົວຢ່າງ: photoshop, winword.
+Fixar pastas e programas no Dock | ເກັບໂຟລເດີ ແລະ ໂປຣແກຣມໄວ້ໃນ Dock
+Conectado | ເຊື່ອມຕໍ່ແລ້ວ
+Não encontrado | ບໍ່ພົບ
+Precisa da versão {0} | ຕ້ອງໃຊ້ເວີຊັນ {0}
+O MacBar está fechado | MacBar ປິດຢູ່
+Não encontrada | ບໍ່ພົບ
+Escolher… | ເລືອກ…
+Onde está o MacBar? | MacBar ຢູ່ໃສ?
+Pasta do MacBar | ໂຟລເດີ MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ຕິດຕັ້ງເວີຊັນ {0} ຢູ່. ອັບເດດໃນການຕັ້ງຄ່າຂອງ MacBar ແລ້ວເປີດໜ້ານີ້ຄືນໃໝ່.
+Não há um MacBar.exe nessa pasta. | ບໍ່ມີ MacBar.exe ໃນໂຟລເດີນັ້ນ.
+Guias | ແຖບ
+Reabrir a última fechada | ເປີດແຖບທີ່ປິດຫຼ້າສຸດຄືນໃໝ່
+Nova janela | ໜ້າຕ່າງໃໝ່
+Ver | ມຸມມອງ
+Espiar o arquivo | ເບິ່ງຕົວຢ່າງໄຟລ໌
+Mudar o tamanho, até virar detalhes | ປ່ຽນຂະໜາດ ຈົນເປັນລາຍລະອຽດ
+roda do mouse | ລໍ້ເມົ້າ
+Trocar a visualização | ປ່ຽນມຸມມອງ
+Ctrl+1 a Ctrl+5 | Ctrl+1 ຫາ Ctrl+5
+Digitar um caminho | ພິມເສັ້ນທາງ
+Arquivos | ໄຟລ໌
+Versão | ເວີຊັນ
+Atualização | ການອັບເດດ
+Atualizar sozinho | ອັບເດດອັດຕະໂນມັດ
+Há a versão {0} | ມີເວີຊັນ {0} ແລ້ວ
+Versão nova | ເວີຊັນໃໝ່
+Procurar | ກວດຫາ
+Atualizar agora | ອັບເດດດຽວນີ້
+Baixando: {0}% | ກຳລັງດາວໂຫຼດ: {0}%
+Você já tem a última | ທ່ານໃຊ້ເວີຊັນຫຼ້າສຸດຢູ່ແລ້ວ
+Sem conexão para procurar agora | ກວດຫາບໍ່ໄດ້ຕອນນີ້: ບໍ່ມີການເຊື່ອມຕໍ່
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ກວດຫາໃນ GitHub ທຸກຫົກຊົ່ວໂມງ ແລະ ອັບເດດເມື່ອບໍ່ມີໜ້າຕ່າງ MacFiles ເປີດຢູ່.
+Pasta dos ajustes | ໂຟລເດີການຕັ້ງຄ່າ
+Este zip está danificado ou incompleto. | ໄຟລ໌ zip ນີ້ເສຍຫາຍ ຫຼື ບໍ່ຄົບຖ້ວນ.
+O Windows não deixa abrir esta pasta. | Windows ບໍ່ອະນຸຍາດໃຫ້ເປີດໂຟລເດີນີ້.
+Esta pasta não existe mais. | ໂຟລເດີນີ້ບໍ່ມີແລ້ວ.
+Não deu para abrir esta pasta. | ເປີດໂຟລເດີນີ້ບໍ່ໄດ້.
+A atualização publicada não tem a assinatura certa. | ການອັບເດດທີ່ເຜີຍແຜ່ມີລາຍເຊັນບໍ່ຖືກຕ້ອງ.
+O arquivo baixado não confere com o publicado. | ໄຟລ໌ທີ່ດາວໂຫຼດບໍ່ກົງກັບໄຟລ໌ທີ່ເຜີຍແຜ່.
+O pacote veio incompleto. | ແພັກເກດບໍ່ຄົບຖ້ວນ.
+O arquivo é grande demais. | ໄຟລ໌ໃຫຍ່ເກີນໄປ.
+Este item não está mais no zip. | ລາຍການນີ້ບໍ່ມີໃນໄຟລ໌ zip ແລ້ວ.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ໄຟລ໌ zip ນີ້ມີລະຫັດຜ່ານ ແລະ MacFiles ຍັງເປີດໄຟລ໌ zip ທີ່ມີລະຫັດຜ່ານບໍ່ໄດ້. ໃຊ້ “ເປີດດ້ວຍ…” ເພື່ອເລືອກໂປຣແກຣມອື່ນ.
+Baixando o .NET da Microsoft… | ກຳລັງດາວໂຫຼດ .NET ຈາກ Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ໄຟລ໌ .NET ທີ່ດາວໂຫຼດບໍ່ມີລາຍເຊັນຂອງ Microsoft ຈຶ່ງບໍ່ໄດ້ເປີດ. ກະລຸນາລອງໃໝ່.
+Instalando o .NET. O Windows vai pedir sua permissão… | ກຳລັງຕິດຕັ້ງ .NET. Windows ຈະຂໍອະນຸຍາດຈາກທ່ານ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ຕ້ອງໃຊ້ .NET 11 ເພື່ອເປີດ, ແຕ່ການຕິດຕັ້ງຖືກຍົກເລີກ.
+Não deu para instalar o .NET 11 (código {0}). | ຕິດຕັ້ງ .NET 11 ບໍ່ໄດ້ (ລະຫັດ {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | ບໍ່ມີການເຊື່ອມຕໍ່ເພື່ອດາວໂຫຼດ .NET 11. ກວດເບິ່ງອິນເຕີເນັດ ແລ້ວລອງໃໝ່.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ຕ້ອງໃຊ້ Windows 10 (2004) ຫຼື ໃໝ່ກວ່າ.
+Fechando o MacFiles… | ກຳລັງປິດ MacFiles…
+Copiando os arquivos… | ກຳລັງສຳເນົາໄຟລ໌…
+Criando os atalhos… | ກຳລັງສ້າງທາງລັດ…
+Pronto | ສຳເລັດ
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ບໍ່ອະນຸຍາດໃຫ້ບັນທຶກໃສ່ໂຟລເດີນີ້. ກັບຄືນໄປເລືອກໂຟລເດີຂອງທ່ານເອງ.
+Este arquivo não traz o MacFiles dentro. | ບໍ່ມີ MacFiles ຢູ່ໃນໄຟລ໌ນີ້.
+O pacote está estragado. Baixe o instalador de novo. | ແພັກເກດເສຍຫາຍ. ກະລຸນາດາວໂຫຼດຕົວຕິດຕັ້ງໃໝ່.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ຍັງເປີດຢູ່. ອອກຈາກມັນໃນການຕັ້ງຄ່າຂອງ MacFiles ແລ້ວລອງໃໝ່.
+O MacFiles não está mais nesta pasta. | MacFiles ບໍ່ຢູ່ໃນໂຟລເດີນີ້ແລ້ວ.
+Tirando os atalhos… | ກຳລັງເອົາທາງລັດອອກ…
+Apagando os arquivos… | ກຳລັງລຶບໄຟລ໌…
+Levando seus ajustes para a Lixeira… | ກຳລັງຍ້າຍການຕັ້ງຄ່າຂອງທ່ານໄປຖັງຂີ້ເຫຍື້ອ…
+Instalador do MacFiles | ຕົວຕິດຕັ້ງ MacFiles
+Minimizar | ຫຍໍ້ລົງ
+Fechar janela | ປິດໜ້າຕ່າງ
+Explorador de arquivos para Windows | ຕົວຈັດການໄຟລ໌ສຳລັບ Windows
+Desinstalar | ຖອນການຕິດຕັ້ງ
+Instalar | ຕິດຕັ້ງ
+Idioma | ພາສາ
+Local de instalação | ທີ່ຕັ້ງການຕິດຕັ້ງ
+Adicionar atalho na área de trabalho | ເພີ່ມທາງລັດໃສ່ເດັສທັອບ
+Apagar os arquivos de configuração | ລຶບໄຟລ໌ການຕັ້ງຄ່າ
+Seus ajustes vão para a Lixeira | ການຕັ້ງຄ່າຂອງທ່ານຈະຍ້າຍໄປຖັງຂີ້ເຫຍື້ອ
+Fechar | ປິດ
+Versão {0} | ເວີຊັນ {0}
+Desinstalador do MacFiles | ຕົວຖອນການຕິດຕັ້ງ MacFiles
+O MacFiles não está instalado | ບໍ່ໄດ້ຕິດຕັ້ງ MacFiles ໄວ້
+Desinstalar o MacFiles | ຖອນການຕິດຕັ້ງ MacFiles
+Como você quer instalar? | ທ່ານຕ້ອງການຕິດຕັ້ງແນວໃດ?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ແອັບ ແລະ ທາງລັດຂອງມັນຈະຖືກເອົາອອກຈາກຄອມພິວເຕີ. ໄຟລ໌ຂອງທ່ານຈະຍັງຢູ່ຄືເກົ່າ.
+Escolha a pasta e os atalhos. | ເລືອກໂຟລເດີ ແລະ ທາງລັດ.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ຕ້ອງໃຊ້ .NET 11 ເຊິ່ງບໍ່ມີໃນຄອມພິວເຕີນີ້. ມັນຈະຖືກດາວໂຫຼດຈາກ Microsoft (ບໍ່ເກີນ 75 MB) ແລະ Windows ຈະຂໍອະນຸຍາດຈາກທ່ານ.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ຈະແທນໜ້າຕ່າງ File Explorer ແລະ ໜ້າຕ່າງເປີດ ແລະ ບັນທຶກ. ທ່ານປິດໄດ້ໃນການຕັ້ງຄ່າຂອງ MacFiles.
+Desinstalando o MacFiles | ກຳລັງຖອນການຕິດຕັ້ງ MacFiles
+Instalando o MacFiles | ກຳລັງຕິດຕັ້ງ MacFiles
+Atualizando o MacFiles | ກຳລັງອັບເດດ MacFiles
+Preparando… | ກຳລັງກະກຽມ…
+Não deu certo | ເກີດຂໍ້ຜິດພາດ
+MacFiles desinstalado | ຖອນການຕິດຕັ້ງ MacFiles ແລ້ວ
+Tudo pronto! | ຮຽບຮ້ອຍແລ້ວ!
+Valeu por ter usado. | ຂອບໃຈທີ່ໃຊ້.
+O MacFiles está instalado e pode ser aberto agora. | ຕິດຕັ້ງ MacFiles ແລ້ວ ແລະ ພ້ອມເປີດໃຊ້.
+Abrir o MacFiles | ເປີດ MacFiles
+Onde instalar o MacFiles | ຕິດຕັ້ງ MacFiles ໄວ້ໃສ
+Escolher | ເລືອກ
+Desenvolvido por | ພັດທະນາໂດຍ
+O idioma novo aparece quando o MacFiles reabrir. | ພາສາໃໝ່ຈະສະແດງເມື່ອເປີດ MacFiles ຄືນໃໝ່.
+Reabrir agora | ເປີດຄືນໃໝ່ດຽວນີ້
+bytes KB MB GB TB | ໄບຕ໌ KB MB GB TB

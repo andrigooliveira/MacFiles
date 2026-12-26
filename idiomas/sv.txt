@@ -1,0 +1,256 @@
+# Português | Svenska
+Tamanho dos ícones | Ikonstorlek
+Voltar | Bakåt
+Avançar | Framåt
+Buscar | Sök
+Visualização | Visa
+Ordenar e agrupar | Sortera och gruppera
+Nova pasta | Ny mapp
+Nova guia | Ny flik
+Ajustes | Inställningar
+Favoritos | Favoriter
+Galeria | Galleri
+Fixados | Fästa
+Arraste uma pasta para cá | Dra en mapp hit
+Recentes | Senaste
+Nuvem | Moln
+Locais | Platser
+Este computador | Den här datorn
+Extrair tudo | Extrahera alla
+Abrir | Öppna
+Abrir em nova guia | Öppna i ny flik
+Mostrar na pasta | Visa i mapp
+Desafixar | Lossa
+Fixar na barra lateral | Fäst i sidofältet
+Mover para cima | Flytta upp
+Mover para baixo | Flytta ned
+Fechar guia | Stäng flik
+Duplicar guia | Duplicera flik
+Fechar as outras guias | Stäng andra flikar
+Nada encontrado | Inget hittades
+Pasta vazia | Mappen är tom
+1 item | 1 objekt
+{0} itens | {0} objekt
+{0} de {1} selecionados | {0} av {1} markerade
+procurando… | söker…
+Ícones | Ikoner
+Detalhes | Information
+Compacta | Kompakt
+Lado a lado | Paneler
+Conteúdo | Innehåll
+Ver como | Visa som
+Ícones extragrandes | Extra stora ikoner
+Ícones grandes | Stora ikoner
+Ícones médios | Medelstora ikoner
+Ícones pequenos | Små ikoner
+Imagem colada | Inklistrad bild
+Texto colado | Inklistrad text
+Extraindo {0}… | Extraherar {0}…
+Extrair para | Extrahera till
+Extraindo… | Extraherar…
+Vazio | Tom
+Abrir com | Öppna med
+Ordenar por | Sortera efter
+Nome | Namn
+Data | Datum
+Tipo | Typ
+Tamanho | Storlek
+Crescente | Stigande
+Decrescente | Fallande
+Agrupar por | Gruppera efter
+Nenhum | Ingen
+Agrupar esta pasta por | Gruppera den här mappen efter
+Desafixar da barra lateral | Lossa från sidofältet
+Espiar | Förhandsgranska
+Espaço | Blanksteg
+Abrir com… | Öppna med…
+Manter no Dock | Behåll i Dock
+Recortar | Klipp ut
+Copiar | Kopiera
+Copiar caminho | Kopiera som sökväg
+Duplicar | Duplicera
+Extrair para… | Extrahera till…
+Extrair aqui | Extrahera här
+Compactar | Komprimera
+Renomear | Byt namn
+Mover para a Lixeira | Flytta till Papperskorgen
+Propriedades | Egenskaper
+Extrair tudo para… | Extrahera alla till…
+Colar | Klistra in
+Esconder arquivos ocultos | Dölj dolda filer
+Mostrar arquivos ocultos | Visa dolda filer
+Atualizar | Uppdatera
+Manter esta pasta no Dock | Behåll den här mappen i Dock
+Abrir no Terminal | Öppna i Terminal
+Abrir no Explorer do Windows | Öppna i Utforskaren
+Local | Plats
+Uso | Användning
+Modificado | Senast ändrad
+Disco | Enhet
+Pasta | Filmapp
+Disco removível | Flyttbar disk
+Disco local | Lokal disk
+Pastas | Mappar
+No futuro | I framtiden
+Hoje | Idag
+Ontem | Igår
+Nesta semana | Tidigare i veckan
+Semana passada | Förra veckan
+Neste mês | Tidigare i månaden
+Mês passado | Förra månaden
+Neste ano | Tidigare i år
+Há mais tempo | För länge sedan
+Enormes, de 1 GB ou mais | Enorma (1 GB eller mer)
+Muito grandes, de 128 MB a 1 GB | Mycket stora (128 MB–1 GB)
+Grandes, de 16 a 128 MB | Stora (16–128 MB)
+Médios, de 1 a 16 MB | Medelstora (1–16 MB)
+Pequenos, de 16 KB a 1 MB | Små (16 kB–1 MB)
+Minúsculos, até 16 KB | Mycket små (upp till 16 kB)
+Vazios | Tomma
+{0} de {1} usados | {0} av {1} används
+Hoje, {0} | Idag {0}
+Ontem, {0} | Igår {0}
+Salvar | Spara
+Selecionar pasta | Välj mapp
+Cancelar | Avbryt
+Usar a janela do Windows desta vez | Använd Windows dialogruta den här gången
+{0} livres de {1} | {0} ledigt av {1}
+Ajustes do MacFiles | Inställningar för MacFiles
+Geral | Allmänt
+Barra lateral | Sidofält
+No lugar do Explorer | Ersätt Utforskaren
+Atalhos | Genvägar
+Sobre | Om
+Iniciar com o Windows | Starta med Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Ligger redo i bakgrunden så att mappar öppnas direkt.
+Aparência | Utseende
+Tema | Tema
+Automático | Auto
+Claro | Ljust
+Escuro | Mörkt
+Azul | Blå
+Roxo | Lila
+Rosa | Rosa
+Vermelho | Röd
+Laranja | Orange
+Verde | Grön
+Grafite | Grafit
+Cor de destaque | Accentfärg
+Encerrar o MacFiles | Avsluta MacFiles
+Encerrar | Avsluta
+Mostrar como | Visa som
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Håll ned Ctrl och vrid på mushjulet för att ändra storleken i valfri mapp. Under den minsta ikonstorleken växlar vyn till Information.
+Ordem | Sortering
+Sentido | Riktning
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Om du bara vill gruppera en enda mapp använder du sorteringsknappen högst upp i mappens fönster.
+Animar os arquivos ao mover | Animera filer när de flyttas
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Ett avsnitt som är avstängt hålls dolt: klicka på namnet för att öppna det. Senaste försvinner helt.
+Pastas fixadas | Fästa mappar
+Nenhuma: use o botão direito em uma pasta para fixar | Inga: högerklicka på en mapp för att fästa den
+Abrir pastas e discos no MacFiles | Öppna mappar och enheter i MacFiles
+Trocar as janelas do Explorer | Ersätt Utforskarens fönster
+Trocar as janelas de Abrir e Salvar | Ersätt dialogrutorna Öppna och Spara
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Det första alternativet ändrar registret för ditt användarkonto och återställer det när du stänger av. Det andra hanterar Win+E och program som öppnar Utforskaren. Papperskorgen och Kontrollpanelen öppnas fortfarande där.
+Programas que ficam com a janela do Windows | Program som behåller Windows dialogruta
+Nomes, separados por vírgula | Namn, avgränsade med kommatecken
+Exemplo: photoshop, winword. | Exempel: photoshop, winword.
+Fixar pastas e programas no Dock | Behåll mappar och program i Dock
+Conectado | Ansluten
+Não encontrado | Hittades inte
+Precisa da versão {0} | Kräver version {0}
+O MacBar está fechado | MacBar är stängt
+Não encontrada | Hittades inte
+Escolher… | Välj…
+Onde está o MacBar? | Var finns MacBar?
+Pasta do MacBar | MacBar-mapp
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Version {0} är installerad. Uppdatera under Inställningar i MacBar och öppna den här sidan igen.
+Não há um MacBar.exe nessa pasta. | Det finns ingen MacBar.exe i den mappen.
+Guias | Flikar
+Reabrir a última fechada | Öppna senast stängda igen
+Nova janela | Nytt fönster
+Ver | Visa
+Espiar o arquivo | Förhandsgranska filen
+Mudar o tamanho, até virar detalhes | Ändra storleken, ända ned till Information
+roda do mouse | mushjul
+Trocar a visualização | Byt vy
+Ctrl+1 a Ctrl+5 | Ctrl+1 till Ctrl+5
+Digitar um caminho | Skriv en sökväg
+Arquivos | Filer
+Versão | Version
+Atualização | Uppdatering
+Atualizar sozinho | Uppdatera automatiskt
+Há a versão {0} | Version {0} finns tillgänglig
+Versão nova | Ny version
+Procurar | Sök
+Atualizar agora | Uppdatera nu
+Baixando: {0}% | Laddar ned: {0} %
+Você já tem a última | Du har den senaste versionen
+Sem conexão para procurar agora | Det går inte att söka just nu: ingen anslutning
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Söker på GitHub var sjätte timme och uppdaterar när inga MacFiles-fönster är öppna.
+Pasta dos ajustes | Inställningsmapp
+Este zip está danificado ou incompleto. | Zip-filen är skadad eller ofullständig.
+O Windows não deixa abrir esta pasta. | Windows tillåter inte att den här mappen öppnas.
+Esta pasta não existe mais. | Mappen finns inte längre.
+Não deu para abrir esta pasta. | Det gick inte att öppna mappen.
+A atualização publicada não tem a assinatura certa. | Den publicerade uppdateringen har inte rätt signatur.
+O arquivo baixado não confere com o publicado. | Den nedladdade filen stämmer inte överens med den publicerade.
+O pacote veio incompleto. | Paketet är ofullständigt.
+O arquivo é grande demais. | Filen är för stor.
+Este item não está mais no zip. | Objektet finns inte längre i zip-filen.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Zip-filen är lösenordsskyddad, och sådana filer kan MacFiles inte öppna ännu. Använd ”Öppna med…” för att välja ett annat program.
+Baixando o .NET da Microsoft… | Laddar ned .NET från Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Den nedladdade .NET-filen är inte signerad av Microsoft och öppnades därför inte. Försök igen.
+Instalando o .NET. O Windows vai pedir sua permissão… | Installerar .NET. Windows kommer att be om din tillåtelse…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles behöver .NET 11, och installationen av det avbröts.
+Não deu para instalar o .NET 11 (código {0}). | Det gick inte att installera .NET 11 (kod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Ingen anslutning för att ladda ned .NET 11. Kontrollera internetanslutningen och försök igen.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles kräver Windows 10 (2004) eller senare.
+Fechando o MacFiles… | Stänger MacFiles…
+Copiando os arquivos… | Kopierar filer…
+Criando os atalhos… | Skapar genvägar…
+Pronto | Klart
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows tillåter inte att något sparas i den här mappen. Gå tillbaka och välj en av dina egna mappar.
+Este arquivo não traz o MacFiles dentro. | Den här filen innehåller inte MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paketet är skadat. Ladda ned installationsprogrammet igen.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles är fortfarande öppet. Avsluta det under Inställningar i MacFiles och försök igen.
+O MacFiles não está mais nesta pasta. | MacFiles finns inte längre i den här mappen.
+Tirando os atalhos… | Tar bort genvägar…
+Apagando os arquivos… | Tar bort filer…
+Levando seus ajustes para a Lixeira… | Flyttar dina inställningar till Papperskorgen…
+Instalador do MacFiles | Installation av MacFiles
+Minimizar | Minimera
+Fechar janela | Stäng fönster
+Explorador de arquivos para Windows | Filhanterare för Windows
+Desinstalar | Avinstallera
+Instalar | Installera
+Idioma | Språk
+Local de instalação | Installationsplats
+Adicionar atalho na área de trabalho | Lägg till en genväg på skrivbordet
+Apagar os arquivos de configuração | Ta bort inställningsfilerna
+Seus ajustes vão para a Lixeira | Dina inställningar hamnar i Papperskorgen
+Fechar | Stäng
+Versão {0} | Version {0}
+Desinstalador do MacFiles | Avinstallation av MacFiles
+O MacFiles não está instalado | MacFiles är inte installerat
+Desinstalar o MacFiles | Avinstallera MacFiles
+Como você quer instalar? | Hur vill du installera?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Appen och dess genvägar tas bort från datorn. Dina filer lämnas som de är.
+Escolha a pasta e os atalhos. | Välj mapp och genvägar.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles behöver .NET 11, som saknas på den här datorn. Det laddas ned från Microsoft (upp till 75 MB), och Windows kommer att be om din tillåtelse.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ersätter Utforskarens fönster och dialogrutorna Öppna och Spara. Du kan stänga av det under Inställningar i MacFiles.
+Desinstalando o MacFiles | Avinstallerar MacFiles
+Instalando o MacFiles | Installerar MacFiles
+Atualizando o MacFiles | Uppdaterar MacFiles
+Preparando… | Förbereder…
+Não deu certo | Något gick fel
+MacFiles desinstalado | MacFiles har avinstallerats
+Tudo pronto! | Allt är klart!
+Valeu por ter usado. | Tack för att du använde MacFiles.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles är installerat och redo att öppnas.
+Abrir o MacFiles | Öppna MacFiles
+Onde instalar o MacFiles | Var ska MacFiles installeras?
+Escolher | Välj
+Desenvolvido por | Utvecklat av
+O idioma novo aparece quando o MacFiles reabrir. | Det nya språket visas när MacFiles öppnas igen.
+Reabrir agora | Öppna igen nu
+bytes KB MB GB TB | byte kB MB GB TB

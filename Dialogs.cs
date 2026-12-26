@@ -22,6 +22,8 @@ sealed class Dialogs : IDisposable
     readonly Ev _seen;
     readonly nint[] _hooks;
     readonly Dictionary<nint, Browser?> _taken = [];
+    /// <summary>As que devem continuar transparentes.</summary>
+    readonly HashSet<nint> _hidden = [];
     readonly Dispatcher _ui = Dispatcher.CurrentDispatcher;
     /// <summary>Em teste, so estes programas.</summary>
     public string? Only { get; init; }
@@ -54,8 +56,23 @@ sealed class Dialogs : IDisposable
         if (Only is not null ? program != Only : Settings.Current.KeepDialogs.Contains(program, StringComparer.OrdinalIgnoreCase)) return;
         if (!Native.Fade(dialog, true)) return; // programa de administrador: fica a do Windows
         _taken[dialog] = null;
+        Guard(dialog);
         Take(dialog);
     }
+
+    /// <summary>O programa, o Windows ou outro app pode refazer o estilo da janela depois de escondida, e ela apareceria junto da nossa.</summary>
+    async void Guard(nint dialog)
+    {
+        _hidden.Add(dialog);
+        for (var i = 0; _hidden.Contains(dialog) && Native.IsWindow(dialog); i++)
+        {
+            if (!Native.IsFaded(dialog)) { Native.Fade(dialog, true); Note?.Invoke("a do Windows voltou a aparecer: escondida de novo"); }
+            await Task.Delay(i < 100 ? 15 : 60); // quase sempre e no comeco
+        }
+        _hidden.Remove(dialog);
+    }
+
+    void Unhide(nint dialog) { _hidden.Remove(dialog); if (Native.IsWindow(dialog)) Native.Fade(dialog, false); }
 
     sealed record Facts(Pick Kind, nint Name, nint Types, string Title, string Ok, string Text, string Start, List<(string, string[])> Filters, int Index);
 
@@ -66,11 +83,11 @@ sealed class Dialogs : IDisposable
         try { facts = await Task.Run(() => Read(dialog)); }
         catch (Exception e) { Note?.Invoke("leitura: " + e.Message); }
         if (!Native.IsWindow(dialog)) { _taken.Remove(dialog); return; }
-        if (facts is null) { Native.Fade(dialog, false); Note?.Invoke("fica a do Windows"); return; } // tem algo que nao sabemos mostrar
+        if (facts is null) { Unhide(dialog); Note?.Invoke("fica a do Windows"); return; } // tem algo que nao sabemos mostrar
 
         Browser? window = null;
         var sent = false;
-        void Reveal() { sent = true; Native.Fade(dialog, false); _taken.Remove(dialog); window!.Close(); Native.Front(dialog); }
+        void Reveal() { sent = true; Unhide(dialog); _taken.Remove(dialog); window!.Close(); Native.Front(dialog); }
         var picker = new Picker
         {
             Kind = facts.Kind, Name = facts.Text, Ok = facts.Ok, Filters = facts.Filters, Index = facts.Index,
@@ -109,7 +126,7 @@ sealed class Dialogs : IDisposable
         window.ShowInTaskbar = false;
         if (facts.Title != "") window.Title = facts.Title;
         Place(window, dialog);
-        window.Closed += (_, _) => { if (!sent && Native.IsWindow(dialog)) { Native.PostMessageW(dialog, 0x111, 2, 0);             _taken.Remove(dialog); Later(dialog); } };
+        window.Closed += (_, _) => { if (!sent && Native.IsWindow(dialog)) { Native.PostMessageW(dialog, 0x111, 2, 0); _taken.Remove(dialog); Later(dialog); } };
         window.Closed += (_, _) => _ui.BeginInvoke(DispatcherPriority.ApplicationIdle, Browser.Prepare);
         _taken[dialog] = window;
         window.Show();
@@ -121,7 +138,7 @@ sealed class Dialogs : IDisposable
     }
 
     /// <summary>Se o programa nao aceitou cancelar, a janela dele nao pode ficar escondida.</summary>
-    async void Later(nint dialog) { await Task.Delay(1200); if (Native.IsWindow(dialog) && Native.IsFaded(dialog)) Native.Fade(dialog, false); }
+    async void Later(nint dialog) { await Task.Delay(1200); if (!_taken.ContainsKey(dialog)) Unhide(dialog); }
 
     static void Place(Window w, nint dialog)
     {
@@ -202,6 +219,6 @@ sealed class Dialogs : IDisposable
         catch (Exception e) when (e is ElementNotAvailableException or COMException or InvalidOperationException or TimeoutException) { return false; }
     }
 
-    void Release() { foreach (var h in _taken.Keys.ToList()) if (Native.IsWindow(h)) Native.Fade(h, false); }
+    void Release() { foreach (var h in _taken.Keys.Union(_hidden).ToList()) Unhide(h); }
     public void Dispose() { foreach (var h in _hooks) UnhookWinEvent(h); Release(); }
 }

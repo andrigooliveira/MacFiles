@@ -1,0 +1,256 @@
+# Português | Filipino
+Tamanho dos ícones | Laki ng icon
+Voltar | Bumalik
+Avançar | Sumulong
+Buscar | Maghanap
+Visualização | View
+Ordenar e agrupar | Ayusin at igrupo
+Nova pasta | Bagong folder
+Nova guia | Bagong tab
+Ajustes | Mga Setting
+Favoritos | Mga Paborito
+Galeria | Gallery
+Fixados | Mga Naka-pin
+Arraste uma pasta para cá | Mag-drag ng folder dito
+Recentes | Kamakailan
+Nuvem | Cloud
+Locais | Mga Lokasyon
+Este computador | Ang PC na ito
+Extrair tudo | I-extract lahat
+Abrir | Buksan
+Abrir em nova guia | Buksan sa bagong tab
+Mostrar na pasta | Ipakita sa folder
+Desafixar | I-unpin
+Fixar na barra lateral | I-pin sa sidebar
+Mover para cima | Ilipat pataas
+Mover para baixo | Ilipat pababa
+Fechar guia | Isara ang tab
+Duplicar guia | I-duplicate ang tab
+Fechar as outras guias | Isara ang ibang tab
+Nada encontrado | Walang nahanap
+Pasta vazia | Walang laman ang folder
+1 item | 1 item
+{0} itens | {0} item
+{0} de {1} selecionados | {0} sa {1} ang napili
+procurando… | naghahanap…
+Ícones | Mga Icon
+Detalhes | Detalye
+Compacta | Compact
+Lado a lado | Mga Tile
+Conteúdo | Nilalaman
+Ver como | Tingnan bilang
+Ícones extragrandes | Napakalaking icon
+Ícones grandes | Malalaking icon
+Ícones médios | Katamtamang icon
+Ícones pequenos | Maliliit na icon
+Imagem colada | Na-paste na larawan
+Texto colado | Na-paste na text
+Extraindo {0}… | Ine-extract ang {0}…
+Extrair para | I-extract sa
+Extraindo… | Nag-e-extract…
+Vazio | Walang laman
+Abrir com | Buksan gamit ang
+Ordenar por | Ayusin ayon sa
+Nome | Pangalan
+Data | Petsa
+Tipo | Uri
+Tamanho | Laki
+Crescente | Pataas
+Decrescente | Pababa
+Agrupar por | Igrupo ayon sa
+Nenhum | Wala
+Agrupar esta pasta por | Igrupo ang folder na ito ayon sa
+Desafixar da barra lateral | I-unpin sa sidebar
+Espiar | Silipin
+Espaço | Space
+Abrir com… | Buksan gamit ang…
+Manter no Dock | Panatilihin sa Dock
+Recortar | I-cut
+Copiar | Kopyahin
+Copiar caminho | Kopyahin ang path
+Duplicar | I-duplicate
+Extrair para… | I-extract sa…
+Extrair aqui | I-extract dito
+Compactar | I-compress
+Renomear | Palitan ang pangalan
+Mover para a Lixeira | Ilipat sa Recycle Bin
+Propriedades | Mga Katangian
+Extrair tudo para… | I-extract lahat sa…
+Colar | I-paste
+Esconder arquivos ocultos | Itago ang mga nakatagong file
+Mostrar arquivos ocultos | Ipakita ang mga nakatagong file
+Atualizar | I-refresh
+Manter esta pasta no Dock | Panatilihin ang folder na ito sa Dock
+Abrir no Terminal | Buksan sa Terminal
+Abrir no Explorer do Windows | Buksan sa File Explorer
+Local | Lokasyon
+Uso | Paggamit
+Modificado | Petsa ng pagbago
+Disco | Drive
+Pasta | File folder
+Disco removível | Naaalis na Disk
+Disco local | Lokal na Disk
+Pastas | Mga Folder
+No futuro | Sa hinaharap
+Hoje | Ngayong araw
+Ontem | Kahapon
+Nesta semana | Ngayong linggo
+Semana passada | Nakaraang linggo
+Neste mês | Ngayong buwan
+Mês passado | Nakaraang buwan
+Neste ano | Ngayong taon
+Há mais tempo | Matagal na
+Enormes, de 1 GB ou mais | Dambuhala, 1 GB o higit pa
+Muito grandes, de 128 MB a 1 GB | Napakalaki, 128 MB hanggang 1 GB
+Grandes, de 16 a 128 MB | Malaki, 16 hanggang 128 MB
+Médios, de 1 a 16 MB | Katamtaman, 1 hanggang 16 MB
+Pequenos, de 16 KB a 1 MB | Maliit, 16 KB hanggang 1 MB
+Minúsculos, até 16 KB | Napakaliit, hanggang 16 KB
+Vazios | Walang laman
+{0} de {1} usados | {0} sa {1} ang nagamit
+Hoje, {0} | Ngayong araw, {0}
+Ontem, {0} | Kahapon, {0}
+Salvar | I-save
+Selecionar pasta | Pumili ng folder
+Cancelar | Kanselahin
+Usar a janela do Windows desta vez | Gamitin ang window ng Windows ngayon
+{0} livres de {1} | {0} ang libre sa {1}
+Ajustes do MacFiles | Mga Setting ng MacFiles
+Geral | Pangkalahatan
+Barra lateral | Sidebar
+No lugar do Explorer | Kapalit ng Explorer
+Atalhos | Mga Shortcut
+Sobre | Tungkol dito
+Iniciar com o Windows | Simulan kasabay ng Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Nakahanda sa background para agad bumukas ang mga folder.
+Aparência | Hitsura
+Tema | Tema
+Automático | Auto
+Claro | Maliwanag
+Escuro | Madilim
+Azul | Asul
+Roxo | Lila
+Rosa | Pink
+Vermelho | Pula
+Laranja | Orange
+Verde | Berde
+Grafite | Graphite
+Cor de destaque | Kulay ng accent
+Encerrar o MacFiles | Mag-quit sa MacFiles
+Encerrar | Mag-quit
+Mostrar como | Ipakita bilang
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Sa anumang folder, gamitin ang Ctrl at ang gulong ng mouse para baguhin ang laki. Paglampas sa pinakamaliit na icon, lilipat ito sa detalye.
+Ordem | Pagkakaayos
+Sentido | Direksyon
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Para igrupo ang isang folder lang, gamitin ang button ng pag-aayos sa itaas ng window nito.
+Animar os arquivos ao mover | I-animate ang mga file kapag gumagalaw
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Nananatiling naka-collapse ang seksyong naka-off: i-click ang pangalan nito para buksan. Ang Kamakailan ay tuluyang mawawala.
+Pastas fixadas | Mga naka-pin na folder
+Nenhuma: use o botão direito em uma pasta para fixar | Wala: i-right-click ang isang folder para i-pin ito
+Abrir pastas e discos no MacFiles | Buksan ang mga folder at drive sa MacFiles
+Trocar as janelas do Explorer | Palitan ang mga window ng File Explorer
+Trocar as janelas de Abrir e Salvar | Palitan ang mga window ng Buksan at I-save
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Binabago ng una ang registry ng iyong user account at ibinabalik ito sa dati kapag in-off mo. Ang ikalawa ang bahala sa Win+E at sa mga program na nagbubukas ng File Explorer. Doon pa rin magbubukas ang Recycle Bin at Control Panel.
+Programas que ficam com a janela do Windows | Mga program na mananatili sa window ng Windows
+Nomes, separados por vírgula | Mga pangalan, pinaghihiwalay ng kuwit
+Exemplo: photoshop, winword. | Halimbawa: photoshop, winword.
+Fixar pastas e programas no Dock | Panatilihin ang mga folder at program sa Dock
+Conectado | Nakakonekta
+Não encontrado | Hindi nahanap
+Precisa da versão {0} | Kailangan ang bersyon {0}
+O MacBar está fechado | Nakasara ang MacBar
+Não encontrada | Hindi nahanap
+Escolher… | Pumili…
+Onde está o MacBar? | Nasaan ang MacBar?
+Pasta do MacBar | Folder ng MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Naka-install ang bersyon {0}. I-update ito sa Mga Setting ng MacBar, saka buksang muli ang page na ito.
+Não há um MacBar.exe nessa pasta. | Walang MacBar.exe sa folder na iyon.
+Guias | Mga Tab
+Reabrir a última fechada | Buksang muli ang huling isinara
+Nova janela | Bagong window
+Ver | View
+Espiar o arquivo | Silipin ang file
+Mudar o tamanho, até virar detalhes | Baguhin ang laki, hanggang maging detalye
+roda do mouse | gulong ng mouse
+Trocar a visualização | Palitan ang view
+Ctrl+1 a Ctrl+5 | Ctrl+1 hanggang Ctrl+5
+Digitar um caminho | Mag-type ng path
+Arquivos | Mga File
+Versão | Bersyon
+Atualização | Update
+Atualizar sozinho | Awtomatikong mag-update
+Há a versão {0} | Available ang bersyon {0}
+Versão nova | Bagong bersyon
+Procurar | Mag-check
+Atualizar agora | Mag-update ngayon
+Baixando: {0}% | Dina-download: {0}%
+Você já tem a última | Nasa iyo na ang pinakabago
+Sem conexão para procurar agora | Hindi makapag-check ngayon: walang koneksyon
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Nagche-check sa GitHub tuwing anim na oras at nag-a-update kapag walang nakabukas na window ng MacFiles.
+Pasta dos ajustes | Folder ng mga setting
+Este zip está danificado ou incompleto. | Sira o hindi kumpleto ang zip na ito.
+O Windows não deixa abrir esta pasta. | Hindi pinapayagan ng Windows na buksan ang folder na ito.
+Esta pasta não existe mais. | Wala na ang folder na ito.
+Não deu para abrir esta pasta. | Hindi mabuksan ang folder na ito.
+A atualização publicada não tem a assinatura certa. | Hindi tama ang signature ng inilabas na update.
+O arquivo baixado não confere com o publicado. | Hindi tugma ang na-download na file sa inilabas na file.
+O pacote veio incompleto. | Hindi kumpleto ang package.
+O arquivo é grande demais. | Masyadong malaki ang file.
+Este item não está mais no zip. | Wala na sa zip ang item na ito.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | May password ang zip na ito, at hindi pa nakakapagbukas ang MacFiles ng ganitong zip. Gamitin ang “Buksan gamit ang…” para pumili ng ibang program.
+Baixando o .NET da Microsoft… | Dina-download ang .NET mula sa Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Walang signature ng Microsoft ang na-download na .NET, kaya hindi ito binuksan. Subukang muli.
+Instalando o .NET. O Windows vai pedir sua permissão… | Ini-install ang .NET. Hihingin ng Windows ang pahintulot mo…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Kailangan ng MacFiles ang .NET 11 para bumukas, pero kinansela ang pag-install nito.
+Não deu para instalar o .NET 11 (código {0}). | Hindi ma-install ang .NET 11 (code {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Walang koneksyon para i-download ang .NET 11. Tingnan ang iyong internet at subukang muli.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Kailangan ng MacFiles ang Windows 10 (2004) o mas bago.
+Fechando o MacFiles… | Isinasara ang MacFiles…
+Copiando os arquivos… | Kinokopya ang mga file…
+Criando os atalhos… | Ginagawa ang mga shortcut…
+Pronto | Tapos na
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Hindi pinapayagan ng Windows na mag-save sa folder na ito. Bumalik at pumili ng sarili mong folder.
+Este arquivo não traz o MacFiles dentro. | Walang MacFiles sa loob ng file na ito.
+O pacote está estragado. Baixe o instalador de novo. | Sira ang package. I-download muli ang installer.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | Nakabukas pa ang MacFiles. Mag-quit sa Mga Setting nito at subukang muli.
+O MacFiles não está mais nesta pasta. | Wala na sa folder na ito ang MacFiles.
+Tirando os atalhos… | Inaalis ang mga shortcut…
+Apagando os arquivos… | Binubura ang mga file…
+Levando seus ajustes para a Lixeira… | Inililipat ang iyong mga setting sa Recycle Bin…
+Instalador do MacFiles | Installer ng MacFiles
+Minimizar | I-minimize
+Fechar janela | Isara ang window
+Explorador de arquivos para Windows | File explorer para sa Windows
+Desinstalar | I-uninstall
+Instalar | I-install
+Idioma | Wika
+Local de instalação | Lokasyon ng pag-install
+Adicionar atalho na área de trabalho | Magdagdag ng shortcut sa desktop
+Apagar os arquivos de configuração | Burahin ang mga file ng setting
+Seus ajustes vão para a Lixeira | Mapupunta sa Recycle Bin ang iyong mga setting
+Fechar | Isara
+Versão {0} | Bersyon {0}
+Desinstalador do MacFiles | Uninstaller ng MacFiles
+O MacFiles não está instalado | Hindi naka-install ang MacFiles
+Desinstalar o MacFiles | I-uninstall ang MacFiles
+Como você quer instalar? | Paano mo gustong mag-install?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aalisin sa computer ang app at ang mga shortcut nito. Hindi magagalaw ang iyong mga file.
+Escolha a pasta e os atalhos. | Piliin ang folder at mga shortcut.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Kailangan ng MacFiles ang .NET 11, na wala pa sa computer na ito. Ida-download ito mula sa Microsoft (hanggang 75 MB), at hihingin ng Windows ang pahintulot mo.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | Pinapalitan ng MacFiles ang mga window ng File Explorer at ang mga window ng Buksan at I-save. Puwede mo itong i-off sa Mga Setting nito.
+Desinstalando o MacFiles | Ina-uninstall ang MacFiles
+Instalando o MacFiles | Ini-install ang MacFiles
+Atualizando o MacFiles | Ina-update ang MacFiles
+Preparando… | Naghahanda…
+Não deu certo | Nagkaproblema
+MacFiles desinstalado | Na-uninstall na ang MacFiles
+Tudo pronto! | Handa na ang lahat!
+Valeu por ter usado. | Salamat sa paggamit.
+O MacFiles está instalado e pode ser aberto agora. | Naka-install na ang MacFiles at puwede nang buksan.
+Abrir o MacFiles | Buksan ang MacFiles
+Onde instalar o MacFiles | Saan i-install ang MacFiles
+Escolher | Piliin
+Desenvolvido por | Ginawa ni
+O idioma novo aparece quando o MacFiles reabrir. | Lalabas ang bagong wika kapag binuksang muli ang MacFiles.
+Reabrir agora | Buksang muli ngayon
+bytes KB MB GB TB | bytes KB MB GB TB

@@ -1,0 +1,256 @@
+# Português | Afrikaans
+Tamanho dos ícones | Ikoongrootte
+Voltar | Terug
+Avançar | Vorentoe
+Buscar | Soek
+Visualização | Aansig
+Ordenar e agrupar | Sorteer en groepeer
+Nova pasta | Nuwe omslag
+Nova guia | Nuwe oortjie
+Ajustes | Instellings
+Favoritos | Gunstelinge
+Galeria | Galery
+Fixados | Vasgespeld
+Arraste uma pasta para cá | Sleep ’n omslag hierheen
+Recentes | Onlangs
+Nuvem | Wolk
+Locais | Liggings
+Este computador | Hierdie rekenaar
+Extrair tudo | Pak alles uit
+Abrir | Maak oop
+Abrir em nova guia | Maak oop in nuwe oortjie
+Mostrar na pasta | Wys in omslag
+Desafixar | Ontspeld
+Fixar na barra lateral | Speld aan sybalk vas
+Mover para cima | Skuif op
+Mover para baixo | Skuif af
+Fechar guia | Sluit oortjie
+Duplicar guia | Dupliseer oortjie
+Fechar as outras guias | Sluit ander oortjies
+Nada encontrado | Niks gevind nie
+Pasta vazia | Hierdie omslag is leeg
+1 item | 1 item
+{0} itens | {0} items
+{0} de {1} selecionados | {0} van {1} gekies
+procurando… | soek tans…
+Ícones | Ikone
+Detalhes | Details
+Compacta | Kompak
+Lado a lado | Teëls
+Conteúdo | Inhoud
+Ver como | Wys as
+Ícones extragrandes | Ekstra groot ikone
+Ícones grandes | Groot ikone
+Ícones médios | Medium ikone
+Ícones pequenos | Klein ikone
+Imagem colada | Geplakte prent
+Texto colado | Geplakte teks
+Extraindo {0}… | Pak tans {0} uit…
+Extrair para | Pak uit na
+Extraindo… | Pak tans uit…
+Vazio | Leeg
+Abrir com | Maak oop met
+Ordenar por | Sorteer volgens
+Nome | Naam
+Data | Datum
+Tipo | Tipe
+Tamanho | Grootte
+Crescente | Stygend
+Decrescente | Dalend
+Agrupar por | Groepeer volgens
+Nenhum | Geen
+Agrupar esta pasta por | Groepeer hierdie omslag volgens
+Desafixar da barra lateral | Ontspeld van sybalk
+Espiar | Voorskou
+Espaço | Spasie
+Abrir com… | Maak oop met…
+Manter no Dock | Hou in Dock
+Recortar | Knip
+Copiar | Kopieer
+Copiar caminho | Kopieer roete
+Duplicar | Dupliseer
+Extrair para… | Pak uit na…
+Extrair aqui | Pak hier uit
+Compactar | Pers saam
+Renomear | Hernoem
+Mover para a Lixeira | Skuif na Herwinbak
+Propriedades | Eienskappe
+Extrair tudo para… | Pak alles uit na…
+Colar | Plak
+Esconder arquivos ocultos | Versteek verborge lêers
+Mostrar arquivos ocultos | Wys verborge lêers
+Atualizar | Verfris
+Manter esta pasta no Dock | Hou hierdie omslag in Dock
+Abrir no Terminal | Maak oop in Terminaal
+Abrir no Explorer do Windows | Maak oop in Lêerverkenner
+Local | Ligging
+Uso | Gebruik
+Modificado | Datum gewysig
+Disco | Aandrywer
+Pasta | Lêeromslag
+Disco removível | Verwyderbare skyf
+Disco local | Plaaslike skyf
+Pastas | Omslae
+No futuro | In die toekoms
+Hoje | Vandag
+Ontem | Gister
+Nesta semana | Vroeër vandeesweek
+Semana passada | Verlede week
+Neste mês | Vroeër vandeesmaand
+Mês passado | Verlede maand
+Neste ano | Vroeër vanjaar
+Há mais tempo | Lank gelede
+Enormes, de 1 GB ou mais | Reusagtig, 1 GB of meer
+Muito grandes, de 128 MB a 1 GB | Baie groot, 128 MB tot 1 GB
+Grandes, de 16 a 128 MB | Groot, 16 tot 128 MB
+Médios, de 1 a 16 MB | Medium, 1 tot 16 MB
+Pequenos, de 16 KB a 1 MB | Klein, 16 KB tot 1 MB
+Minúsculos, até 16 KB | Piepklein, tot 16 KB
+Vazios | Leeg
+{0} de {1} usados | {0} van {1} gebruik
+Hoje, {0} | Vandag, {0}
+Ontem, {0} | Gister, {0}
+Salvar | Stoor
+Selecionar pasta | Kies omslag
+Cancelar | Kanselleer
+Usar a janela do Windows desta vez | Gebruik hierdie keer die Windows-venster
+{0} livres de {1} | {0} beskikbaar van {1}
+Ajustes do MacFiles | MacFiles-instellings
+Geral | Algemeen
+Barra lateral | Sybalk
+No lugar do Explorer | Vervang Verkenner
+Atalhos | Kortpaaie
+Sobre | Oor
+Iniciar com o Windows | Begin saam met Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Bly gereed in die agtergrond sodat omslae dadelik oopmaak.
+Aparência | Voorkoms
+Tema | Tema
+Automático | Outo
+Claro | Lig
+Escuro | Donker
+Azul | Blou
+Roxo | Pers
+Rosa | Pienk
+Vermelho | Rooi
+Laranja | Oranje
+Verde | Groen
+Grafite | Grafiet
+Cor de destaque | Aksentkleur
+Encerrar o MacFiles | Verlaat MacFiles
+Encerrar | Verlaat
+Mostrar como | Vertoon as
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | In enige omslag kan jy die grootte met Ctrl en die muiswiel verander. Kleiner as die kleinste ikoon word dit details.
+Ordem | Sortering
+Sentido | Rigting
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Om net een omslag te groepeer, gebruik die sorteerknoppie bo in sy venster.
+Animar os arquivos ao mover | Animeer lêers wanneer hulle skuif
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ’n Afdeling wat af is, bly toegevou: klik op sy naam om dit oop te maak. Onlangs verdwyn heeltemal.
+Pastas fixadas | Vasgespelde omslae
+Nenhuma: use o botão direito em uma pasta para fixar | Geen: regsklik op ’n omslag om dit vas te speld
+Abrir pastas e discos no MacFiles | Maak omslae en aandrywers in MacFiles oop
+Trocar as janelas do Explorer | Vervang Lêerverkenner se vensters
+Trocar as janelas de Abrir e Salvar | Vervang die Maak oop- en Stoor-vensters
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Die eerste opsie verander die register vir jou gebruikersrekening en herstel dit wanneer jy dit afskakel. Die tweede hanteer Win+E en programme wat Lêerverkenner oopmaak. Herwinbak en Kontrolepaneel maak steeds daar oop.
+Programas que ficam com a janela do Windows | Programme wat die Windows-venster behou
+Nomes, separados por vírgula | Name, met kommas geskei
+Exemplo: photoshop, winword. | Voorbeeld: photoshop, winword.
+Fixar pastas e programas no Dock | Hou omslae en programme in Dock
+Conectado | Gekoppel
+Não encontrado | Nie gevind nie
+Precisa da versão {0} | Vereis weergawe {0}
+O MacBar está fechado | MacBar is toe
+Não encontrada | Nie gevind nie
+Escolher… | Kies…
+Onde está o MacBar? | Waar is MacBar?
+Pasta do MacBar | MacBar-omslag
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Weergawe {0} is geïnstalleer. Werk dit in MacBar se instellings by en maak hierdie bladsy weer oop.
+Não há um MacBar.exe nessa pasta. | Daar is geen MacBar.exe in daardie omslag nie.
+Guias | Oortjies
+Reabrir a última fechada | Heropen laaste geslote oortjie
+Nova janela | Nuwe venster
+Ver | Aansig
+Espiar o arquivo | Voorskou die lêer
+Mudar o tamanho, até virar detalhes | Verander die grootte, tot by details
+roda do mouse | muiswiel
+Trocar a visualização | Verander die aansig
+Ctrl+1 a Ctrl+5 | Ctrl+1 tot Ctrl+5
+Digitar um caminho | Tik ’n roete
+Arquivos | Lêers
+Versão | Weergawe
+Atualização | Bywerking
+Atualizar sozinho | Werk outomaties by
+Há a versão {0} | Weergawe {0} is beskikbaar
+Versão nova | Nuwe weergawe
+Procurar | Kyk
+Atualizar agora | Werk nou by
+Baixando: {0}% | Laai tans af: {0}%
+Você já tem a última | Jy het reeds die nuutste weergawe
+Sem conexão para procurar agora | Kan nie nou kyk nie: geen verbinding
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Kyk elke ses uur op GitHub en werk by wanneer geen MacFiles-venster oop is nie.
+Pasta dos ajustes | Instellingsomslag
+Este zip está danificado ou incompleto. | Hierdie zip-lêer is beskadig of onvolledig.
+O Windows não deixa abrir esta pasta. | Windows laat nie toe dat hierdie omslag oopgemaak word nie.
+Esta pasta não existe mais. | Hierdie omslag bestaan nie meer nie.
+Não deu para abrir esta pasta. | Kon nie hierdie omslag oopmaak nie.
+A atualização publicada não tem a assinatura certa. | Die gepubliseerde bywerking het nie die regte handtekening nie.
+O arquivo baixado não confere com o publicado. | Die afgelaaide lêer stem nie ooreen met die gepubliseerde een nie.
+O pacote veio incompleto. | Die pakket is onvolledig.
+O arquivo é grande demais. | Die lêer is te groot.
+Este item não está mais no zip. | Hierdie item is nie meer in die zip-lêer nie.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Hierdie zip-lêer het ’n wagwoord, en MacFiles kan nog nie sulke lêers oopmaak nie. Gebruik “Maak oop met…” om ’n ander program te kies.
+Baixando o .NET da Microsoft… | Laai tans .NET van Microsoft af…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Die afgelaaide .NET-lêer het nie Microsoft se handtekening nie en is dus nie oopgemaak nie. Probeer weer.
+Instalando o .NET. O Windows vai pedir sua permissão… | Installeer tans .NET. Windows sal jou toestemming vra…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles het .NET 11 nodig om oop te maak, en die installering daarvan is gekanselleer.
+Não deu para instalar o .NET 11 (código {0}). | Kon nie .NET 11 installeer nie (kode {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Geen verbinding om .NET 11 af te laai nie. Gaan jou internetverbinding na en probeer weer.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles vereis Windows 10 (2004) of nuwer.
+Fechando o MacFiles… | Sluit tans MacFiles…
+Copiando os arquivos… | Kopieer tans lêers…
+Criando os atalhos… | Skep tans kortpaaie…
+Pronto | Klaar
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows laat nie toe dat in hierdie omslag gestoor word nie. Gaan terug en kies een van jou eie omslae.
+Este arquivo não traz o MacFiles dentro. | Hierdie lêer bevat nie MacFiles nie.
+O pacote está estragado. Baixe o instalador de novo. | Die pakket is beskadig. Laai die installeerder weer af.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles is nog oop. Kies Verlaat in sy instellings en probeer weer.
+O MacFiles não está mais nesta pasta. | MacFiles is nie meer in hierdie omslag nie.
+Tirando os atalhos… | Verwyder tans kortpaaie…
+Apagando os arquivos… | Vee tans lêers uit…
+Levando seus ajustes para a Lixeira… | Skuif tans jou instellings na die Herwinbak…
+Instalador do MacFiles | MacFiles-installeerder
+Minimizar | Minimeer
+Fechar janela | Sluit venster
+Explorador de arquivos para Windows | Lêerverkenner vir Windows
+Desinstalar | Deïnstalleer
+Instalar | Installeer
+Idioma | Taal
+Local de instalação | Installeerligging
+Adicionar atalho na área de trabalho | Voeg kortpad op werkskerm by
+Apagar os arquivos de configuração | Vee instellingslêers uit
+Seus ajustes vão para a Lixeira | Jou instellings gaan na die Herwinbak
+Fechar | Sluit
+Versão {0} | Weergawe {0}
+Desinstalador do MacFiles | MacFiles-deïnstalleerder
+O MacFiles não está instalado | MacFiles is nie geïnstalleer nie
+Desinstalar o MacFiles | Deïnstalleer MacFiles
+Como você quer instalar? | Hoe wil jy installeer?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Die toep en sy kortpaaie word van die rekenaar verwyder. Jou lêers bly soos hulle is.
+Escolha a pasta e os atalhos. | Kies die omslag en kortpaaie.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles het .NET 11 nodig, wat nie op hierdie rekenaar is nie. Dit sal van Microsoft afgelaai word (tot 75 MB), en Windows sal jou toestemming vra.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles vervang Lêerverkenner se vensters en die Maak oop- en Stoor-vensters. Jy kan dit in sy instellings afskakel.
+Desinstalando o MacFiles | Deïnstalleer tans MacFiles
+Instalando o MacFiles | Installeer tans MacFiles
+Atualizando o MacFiles | Werk tans MacFiles by
+Preparando… | Berei tans voor…
+Não deu certo | Iets het skeefgeloop
+MacFiles desinstalado | MacFiles is gedeïnstalleer
+Tudo pronto! | Alles is reg!
+Valeu por ter usado. | Dankie dat jy dit gebruik het.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles is geïnstalleer en kan nou oopgemaak word.
+Abrir o MacFiles | Maak MacFiles oop
+Onde instalar o MacFiles | Waar om MacFiles te installeer
+Escolher | Kies
+Desenvolvido por | Ontwikkel deur
+O idioma novo aparece quando o MacFiles reabrir. | Die nuwe taal verskyn wanneer MacFiles weer oopmaak.
+Reabrir agora | Heropen nou
+bytes KB MB GB TB | grepe KB MB GB TB

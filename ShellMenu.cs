@@ -1,4 +1,5 @@
 using System.Runtime.InteropServices;
+using System.Text.RegularExpressions;
 using System.Windows.Media;
 using System.Windows.Threading;
 
@@ -125,6 +126,24 @@ sealed class ShellMenu
         return m;
     }
 
+    [DllImport("kernel32", CharSet = CharSet.Unicode)] static extern nint LoadLibraryExW(string file, nint zero, uint flags);
+    [DllImport("user32", CharSet = CharSet.Unicode)] static extern unsafe int LoadStringW(nint module, uint id, char* text, int most);
+    static string? _openWith;
+    /// <summary>Como o Windows escreve "Abrir com", na lingua dele, que pode nao ser a do app.</summary>
+    public static unsafe string OpenWith
+    {
+        get
+        {
+            if (_openWith is not null) return _openWith;
+            var text = stackalloc char[200];
+            var length = LoadStringW(LoadLibraryExW("shell32.dll", 0, 0x800 | 0x2), 5377, text, 200);
+            return _openWith = length > 0 ? Clean(new(text, 0, length)).TrimEnd('.', '…', ' ') : Tr("Abrir com");
+        }
+    }
+
+    /// <summary>Tira a letra de atalho. Em chines, japones e coreano ela vem entre parenteses: "開く(&O)".</summary>
+    static string Clean(string text) => Regex.Replace(text, @"\s?\(&\w\)", "").Replace("&&", "\u0001").Replace("&", "").Replace('\u0001', '&').Trim();
+
     unsafe List<Item> Read(nint menu, bool verbs)
     {
         const int most = 512;
@@ -136,7 +155,7 @@ sealed class ShellMenu
             var info = new MENUITEMINFO { Size = sizeof(MENUITEMINFO), Mask = 0x1 | 0x2 | 0x4 | 0x40 | 0x80 | 0x100, Text = text, Length = most };
             if (!GetMenuItemInfoW(menu, (uint)i, true, ref info)) continue;
             if ((info.Type & 0x800) != 0) { if (list.Count > 0 && !list[^1].IsLine) list.Add(new("", 0, "", null, false, false, 0, i)); continue; }
-            var name = new string(text).Split('\t')[0].Replace("&&", "\u0001").Replace("&", "").Replace('\u0001', '&').Trim();
+            var name = Clean(new string(text).Split('\t')[0]);
             if (name == "") continue; // desenhado pelo proprio programa, sem texto
             ImageSource? icon = null;
             if (info.Bitmap is > 11 or < -1) icon = ShellApi.Convert(info.Bitmap);

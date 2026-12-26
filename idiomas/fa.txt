@@ -1,0 +1,256 @@
+# Português | فارسی
+Tamanho dos ícones | اندازه نمادها
+Voltar | بازگشت
+Avançar | جلو
+Buscar | جستجو
+Visualização | نما
+Ordenar e agrupar | مرتب‌سازی و گروه‌بندی
+Nova pasta | پوشه جدید
+Nova guia | زبانه جدید
+Ajustes | تنظیمات
+Favoritos | موارد دلخواه
+Galeria | گالری
+Fixados | سنجاق‌شده‌ها
+Arraste uma pasta para cá | پوشه‌ای را به اینجا بکشید
+Recentes | موارد اخیر
+Nuvem | فضای ابری
+Locais | مکان‌ها
+Este computador | این رایانه
+Extrair tudo | استخراج همه
+Abrir | باز کردن
+Abrir em nova guia | باز کردن در زبانه جدید
+Mostrar na pasta | نمایش در پوشه
+Desafixar | برداشتن سنجاق
+Fixar na barra lateral | سنجاق کردن به نوار کناری
+Mover para cima | انتقال به بالا
+Mover para baixo | انتقال به پایین
+Fechar guia | بستن زبانه
+Duplicar guia | تکثیر زبانه
+Fechar as outras guias | بستن زبانه‌های دیگر
+Nada encontrado | چیزی پیدا نشد
+Pasta vazia | این پوشه خالی است
+1 item | 1 مورد
+{0} itens | {0} مورد
+{0} de {1} selecionados | {0} از {1} انتخاب شده
+procurando… | در حال جستجو…
+Ícones | نمادها
+Detalhes | جزئیات
+Compacta | فشرده
+Lado a lado | کاشی‌ها
+Conteúdo | محتوا
+Ver como | نمایش به صورت
+Ícones extragrandes | نمادهای خیلی بزرگ
+Ícones grandes | نمادهای بزرگ
+Ícones médios | نمادهای متوسط
+Ícones pequenos | نمادهای کوچک
+Imagem colada | تصویر جای‌گذاری‌شده
+Texto colado | متن جای‌گذاری‌شده
+Extraindo {0}… | در حال استخراج {0}…
+Extrair para | استخراج در
+Extraindo… | در حال استخراج…
+Vazio | خالی
+Abrir com | باز کردن با
+Ordenar por | مرتب‌سازی بر اساس
+Nome | نام
+Data | تاریخ
+Tipo | نوع
+Tamanho | اندازه
+Crescente | صعودی
+Decrescente | نزولی
+Agrupar por | گروه‌بندی بر اساس
+Nenhum | هیچ‌کدام
+Agrupar esta pasta por | گروه‌بندی این پوشه بر اساس
+Desafixar da barra lateral | برداشتن سنجاق از نوار کناری
+Espiar | پیش‌نمایش
+Espaço | فاصله
+Abrir com… | باز کردن با…
+Manter no Dock | نگه داشتن در Dock
+Recortar | برش
+Copiar | کپی
+Copiar caminho | کپی به‌عنوان مسیر
+Duplicar | تکثیر
+Extrair para… | استخراج در…
+Extrair aqui | استخراج در اینجا
+Compactar | فشرده‌سازی
+Renomear | تغییر نام
+Mover para a Lixeira | انتقال به سطل بازیافت
+Propriedades | ویژگی‌ها
+Extrair tudo para… | استخراج همه در…
+Colar | جای‌گذاری
+Esconder arquivos ocultos | پنهان کردن فایل‌های مخفی
+Mostrar arquivos ocultos | نمایش فایل‌های مخفی
+Atualizar | تازه‌سازی
+Manter esta pasta no Dock | نگه داشتن این پوشه در Dock
+Abrir no Terminal | باز کردن در پایانه
+Abrir no Explorer do Windows | باز کردن در کاوشگر فایل
+Local | مکان
+Uso | مصرف
+Modificado | تاریخ تغییر
+Disco | درایو
+Pasta | پوشه فایل
+Disco removível | دیسک جداشدنی
+Disco local | دیسک محلی
+Pastas | پوشه‌ها
+No futuro | در آینده
+Hoje | امروز
+Ontem | دیروز
+Nesta semana | اوایل این هفته
+Semana passada | هفته گذشته
+Neste mês | اوایل این ماه
+Mês passado | ماه گذشته
+Neste ano | اوایل امسال
+Há mais tempo | مدت‌ها پیش
+Enormes, de 1 GB ou mais | عظیم، 1 گیگابایت یا بیشتر
+Muito grandes, de 128 MB a 1 GB | خیلی بزرگ، 128 مگابایت تا 1 گیگابایت
+Grandes, de 16 a 128 MB | بزرگ، 16 تا 128 مگابایت
+Médios, de 1 a 16 MB | متوسط، 1 تا 16 مگابایت
+Pequenos, de 16 KB a 1 MB | کوچک، 16 کیلوبایت تا 1 مگابایت
+Minúsculos, até 16 KB | خیلی کوچک، تا 16 کیلوبایت
+Vazios | خالی
+{0} de {1} usados | {0} از {1} استفاده شده
+Hoje, {0} | امروز، {0}
+Ontem, {0} | دیروز، {0}
+Salvar | ذخیره
+Selecionar pasta | انتخاب پوشه
+Cancelar | لغو
+Usar a janela do Windows desta vez | این بار از پنجره Windows استفاده شود
+{0} livres de {1} | {0} آزاد از {1}
+Ajustes do MacFiles | تنظیمات MacFiles
+Geral | عمومی
+Barra lateral | نوار کناری
+No lugar do Explorer | به جای کاوشگر فایل
+Atalhos | میانبرها
+Sobre | درباره
+Iniciar com o Windows | شروع با Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | در پس‌زمینه آماده می‌ماند تا پوشه‌ها فوراً باز شوند.
+Aparência | ظاهر
+Tema | طرح زمینه
+Automático | خودکار
+Claro | روشن
+Escuro | تیره
+Azul | آبی
+Roxo | بنفش
+Rosa | صورتی
+Vermelho | قرمز
+Laranja | نارنجی
+Verde | سبز
+Grafite | خاکستری
+Cor de destaque | رنگ تأکیدی
+Encerrar o MacFiles | خروج از MacFiles
+Encerrar | خروج
+Mostrar como | نمایش به صورت
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | در هر پوشه‌ای، Ctrl و چرخ ماوس اندازه را تغییر می‌دهند. پس از کوچک‌ترین نماد، نما به جزئیات تغییر می‌کند.
+Ordem | مرتب‌سازی
+Sentido | جهت
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | برای گروه‌بندی فقط یک پوشه، از دکمه مرتب‌سازی در بالای پنجره آن استفاده کنید.
+Animar os arquivos ao mover | جابه‌جایی فایل‌ها با پویانمایی
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | بخش خاموش جمع‌شده می‌ماند: برای باز کردن، روی نام آن کلیک کنید. «موارد اخیر» کاملاً ناپدید می‌شود.
+Pastas fixadas | پوشه‌های سنجاق‌شده
+Nenhuma: use o botão direito em uma pasta para fixar | هیچ: برای سنجاق کردن، روی یک پوشه کلیک راست کنید
+Abrir pastas e discos no MacFiles | باز کردن پوشه‌ها و درایوها در MacFiles
+Trocar as janelas do Explorer | جایگزینی پنجره‌های کاوشگر فایل
+Trocar as janelas de Abrir e Salvar | جایگزینی پنجره‌های باز کردن و ذخیره
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | گزینه اول رجیستری کاربر شما را تغییر می‌دهد و با خاموش کردن آن، همه چیز به حالت قبل برمی‌گردد. گزینه دوم Win+E و برنامه‌هایی را که کاوشگر فایل را باز می‌کنند پوشش می‌دهد. سطل بازیافت و صفحه کنترل همچنان در کاوشگر باز می‌شوند.
+Programas que ficam com a janela do Windows | برنامه‌هایی که پنجره Windows را نگه می‌دارند
+Nomes, separados por vírgula | نام‌ها، جداشده با کاما
+Exemplo: photoshop, winword. | مثال: photoshop, winword.
+Fixar pastas e programas no Dock | سنجاق کردن پوشه‌ها و برنامه‌ها به Dock
+Conectado | متصل
+Não encontrado | پیدا نشد
+Precisa da versão {0} | به نسخه {0} نیاز دارد
+O MacBar está fechado | MacBar بسته است
+Não encontrada | پیدا نشد
+Escolher… | انتخاب…
+Onde está o MacBar? | MacBar کجاست؟
+Pasta do MacBar | پوشه MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | نسخه {0} نصب است. آن را از تنظیمات MacBar به‌روزرسانی کنید و این صفحه را دوباره باز کنید.
+Não há um MacBar.exe nessa pasta. | فایل MacBar.exe در این پوشه نیست.
+Guias | زبانه‌ها
+Reabrir a última fechada | باز کردن دوباره آخرین زبانه بسته‌شده
+Nova janela | پنجره جدید
+Ver | نما
+Espiar o arquivo | پیش‌نمایش فایل
+Mudar o tamanho, até virar detalhes | تغییر اندازه، تا رسیدن به جزئیات
+roda do mouse | چرخ ماوس
+Trocar a visualização | تغییر نما
+Ctrl+1 a Ctrl+5 | Ctrl+1 تا Ctrl+5
+Digitar um caminho | تایپ مسیر
+Arquivos | فایل‌ها
+Versão | نسخه
+Atualização | به‌روزرسانی
+Atualizar sozinho | به‌روزرسانی خودکار
+Há a versão {0} | نسخه {0} موجود است
+Versão nova | نسخه جدید
+Procurar | بررسی
+Atualizar agora | اکنون به‌روزرسانی شود
+Baixando: {0}% | در حال دانلود: {0}%
+Você já tem a última | آخرین نسخه را دارید
+Sem conexão para procurar agora | اکنون بررسی ممکن نیست: اتصال برقرار نیست
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | هر شش ساعت GitHub را بررسی می‌کند و وقتی هیچ پنجره‌ای از MacFiles باز نیست، به‌روزرسانی می‌شود.
+Pasta dos ajustes | پوشه تنظیمات
+Este zip está danificado ou incompleto. | این فایل zip خراب یا ناقص است.
+O Windows não deixa abrir esta pasta. | Windows اجازه باز کردن این پوشه را نمی‌دهد.
+Esta pasta não existe mais. | این پوشه دیگر وجود ندارد.
+Não deu para abrir esta pasta. | این پوشه باز نشد.
+A atualização publicada não tem a assinatura certa. | به‌روزرسانی منتشرشده امضای درستی ندارد.
+O arquivo baixado não confere com o publicado. | فایل دانلودشده با فایل منتشرشده یکسان نیست.
+O pacote veio incompleto. | بسته ناقص است.
+O arquivo é grande demais. | فایل بیش از حد بزرگ است.
+Este item não está mais no zip. | این مورد دیگر در فایل zip نیست.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | این فایل zip رمز عبور دارد و MacFiles هنوز فایل‌های رمزدار را باز نمی‌کند. برای انتخاب برنامه‌ای دیگر، از «باز کردن با…» استفاده کنید.
+Baixando o .NET da Microsoft… | در حال دانلود .NET از Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | فایل .NET دانلودشده امضای Microsoft را ندارد و به همین دلیل باز نشد. دوباره امتحان کنید.
+Instalando o .NET. O Windows vai pedir sua permissão… | در حال نصب .NET. سیستم Windows از شما اجازه خواهد خواست…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles برای اجرا به .NET 11 نیاز دارد و نصب آن لغو شد.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 نصب نشد (کد {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | برای دانلود .NET 11 اتصال برقرار نیست. اینترنت را بررسی کنید و دوباره امتحان کنید.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles به Windows 10 (2004) یا جدیدتر نیاز دارد.
+Fechando o MacFiles… | در حال بستن MacFiles…
+Copiando os arquivos… | در حال کپی فایل‌ها…
+Criando os atalhos… | در حال ایجاد میانبرها…
+Pronto | انجام شد
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows اجازه ذخیره در این پوشه را نمی‌دهد. برگردید و یکی از پوشه‌های خودتان را انتخاب کنید.
+Este arquivo não traz o MacFiles dentro. | این فایل حاوی MacFiles نیست.
+O pacote está estragado. Baixe o instalador de novo. | بسته خراب است. نصب‌کننده را دوباره دانلود کنید.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles هنوز باز است. در تنظیمات آن «خروج» را بزنید و دوباره امتحان کنید.
+O MacFiles não está mais nesta pasta. | MacFiles دیگر در این پوشه نیست.
+Tirando os atalhos… | در حال حذف میانبرها…
+Apagando os arquivos… | در حال حذف فایل‌ها…
+Levando seus ajustes para a Lixeira… | در حال انتقال تنظیمات شما به سطل بازیافت…
+Instalador do MacFiles | نصب‌کننده MacFiles
+Minimizar | کوچک کردن
+Fechar janela | بستن پنجره
+Explorador de arquivos para Windows | کاوشگر فایل برای Windows
+Desinstalar | لغو نصب
+Instalar | نصب
+Idioma | زبان
+Local de instalação | محل نصب
+Adicionar atalho na área de trabalho | افزودن میانبر به دسک‌تاپ
+Apagar os arquivos de configuração | حذف فایل‌های تنظیمات
+Seus ajustes vão para a Lixeira | تنظیمات شما به سطل بازیافت می‌رود
+Fechar | بستن
+Versão {0} | نسخه {0}
+Desinstalador do MacFiles | لغو نصب MacFiles
+O MacFiles não está instalado | MacFiles نصب نیست
+Desinstalar o MacFiles | لغو نصب MacFiles
+Como você quer instalar? | چگونه می‌خواهید نصب کنید؟
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | برنامه و میانبرهای آن از رایانه حذف می‌شوند. فایل‌های شما دست‌نخورده می‌مانند.
+Escolha a pasta e os atalhos. | پوشه و میانبرها را انتخاب کنید.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles به .NET 11 نیاز دارد که در این رایانه نیست. این برنامه از Microsoft دانلود می‌شود (تا 75 مگابایت) و Windows از شما اجازه خواهد خواست.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles جایگزین پنجره‌های کاوشگر فایل و پنجره‌های باز کردن و ذخیره می‌شود. می‌توانید این گزینه را در تنظیمات آن خاموش کنید.
+Desinstalando o MacFiles | در حال لغو نصب MacFiles
+Instalando o MacFiles | در حال نصب MacFiles
+Atualizando o MacFiles | در حال به‌روزرسانی MacFiles
+Preparando… | در حال آماده‌سازی…
+Não deu certo | مشکلی پیش آمد
+MacFiles desinstalado | MacFiles از رایانه حذف شد
+Tudo pronto! | همه چیز آماده است!
+Valeu por ter usado. | ممنون که از آن استفاده کردید.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles نصب شد و اکنون می‌توانید آن را باز کنید.
+Abrir o MacFiles | باز کردن MacFiles
+Onde instalar o MacFiles | محل نصب MacFiles
+Escolher | انتخاب
+Desenvolvido por | ساخته
+O idioma novo aparece quando o MacFiles reabrir. | زبان جدید پس از باز شدن دوباره MacFiles نمایش داده می‌شود.
+Reabrir agora | اکنون دوباره باز شود
+bytes KB MB GB TB | بایت کیلوبایت مگابایت گیگابایت ترابایت

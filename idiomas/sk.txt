@@ -1,0 +1,256 @@
+# Português | Slovenčina
+Tamanho dos ícones | Veľkosť ikon
+Voltar | Späť
+Avançar | Dopredu
+Buscar | Hľadať
+Visualização | Zobrazenie
+Ordenar e agrupar | Zoradiť a zoskupiť
+Nova pasta | Nový priečinok
+Nova guia | Nová karta
+Ajustes | Nastavenia
+Favoritos | Obľúbené
+Galeria | Galéria
+Fixados | Pripnuté
+Arraste uma pasta para cá | Presuňte sem priečinok
+Recentes | Nedávne
+Nuvem | Cloud
+Locais | Umiestnenia
+Este computador | Tento počítač
+Extrair tudo | Extrahovať všetko
+Abrir | Otvoriť
+Abrir em nova guia | Otvoriť na novej karte
+Mostrar na pasta | Zobraziť v priečinku
+Desafixar | Zrušiť pripnutie
+Fixar na barra lateral | Pripnúť na bočný panel
+Mover para cima | Posunúť nahor
+Mover para baixo | Posunúť nadol
+Fechar guia | Zavrieť kartu
+Duplicar guia | Duplikovať kartu
+Fechar as outras guias | Zavrieť ostatné karty
+Nada encontrado | Nič sa nenašlo
+Pasta vazia | Tento priečinok je prázdny
+1 item | 1 položka
+{0} itens | Položky: {0}
+{0} de {1} selecionados | Vybraté: {0} z {1}
+procurando… | hľadá sa…
+Ícones | Ikony
+Detalhes | Podrobnosti
+Compacta | Kompaktné
+Lado a lado | Dlaždice
+Conteúdo | Obsah
+Ver como | Zobraziť ako
+Ícones extragrandes | Mimoriadne veľké ikony
+Ícones grandes | Veľké ikony
+Ícones médios | Stredné ikony
+Ícones pequenos | Malé ikony
+Imagem colada | Prilepený obrázok
+Texto colado | Prilepený text
+Extraindo {0}… | Extrahuje sa {0}…
+Extrair para | Extrahovať do
+Extraindo… | Extrahuje sa…
+Vazio | Prázdne
+Abrir com | Otvoriť v programe
+Ordenar por | Zoradiť podľa
+Nome | Názov
+Data | Dátum
+Tipo | Typ
+Tamanho | Veľkosť
+Crescente | Vzostupne
+Decrescente | Zostupne
+Agrupar por | Zoskupiť podľa
+Nenhum | Žiadne
+Agrupar esta pasta por | Zoskupiť tento priečinok podľa
+Desafixar da barra lateral | Zrušiť pripnutie na bočnom paneli
+Espiar | Rýchly náhľad
+Espaço | Medzerník
+Abrir com… | Otvoriť v programe…
+Manter no Dock | Ponechať v Docku
+Recortar | Vystrihnúť
+Copiar | Kopírovať
+Copiar caminho | Kopírovať ako cestu
+Duplicar | Duplikovať
+Extrair para… | Extrahovať do…
+Extrair aqui | Extrahovať sem
+Compactar | Komprimovať
+Renomear | Premenovať
+Mover para a Lixeira | Presunúť do Koša
+Propriedades | Vlastnosti
+Extrair tudo para… | Extrahovať všetko do…
+Colar | Prilepiť
+Esconder arquivos ocultos | Nezobrazovať skryté súbory
+Mostrar arquivos ocultos | Zobraziť skryté súbory
+Atualizar | Obnoviť
+Manter esta pasta no Dock | Ponechať tento priečinok v Docku
+Abrir no Terminal | Otvoriť v službe Terminal
+Abrir no Explorer do Windows | Otvoriť v Prieskumníkovi
+Local | Umiestnenie
+Uso | Využitie
+Modificado | Dátum úpravy
+Disco | Disk
+Pasta | Priečinok súborov
+Disco removível | Vymeniteľný disk
+Disco local | Lokálny disk
+Pastas | Priečinky
+No futuro | V budúcnosti
+Hoje | Dnes
+Ontem | Včera
+Nesta semana | Skôr tento týždeň
+Semana passada | Minulý týždeň
+Neste mês | Skôr tento mesiac
+Mês passado | Minulý mesiac
+Neste ano | Skôr tento rok
+Há mais tempo | Veľmi dávno
+Enormes, de 1 GB ou mais | Obrovské, 1 GB a viac
+Muito grandes, de 128 MB a 1 GB | Veľmi veľké, 128 MB až 1 GB
+Grandes, de 16 a 128 MB | Veľké, 16 až 128 MB
+Médios, de 1 a 16 MB | Stredné, 1 až 16 MB
+Pequenos, de 16 KB a 1 MB | Malé, 16 KB až 1 MB
+Minúsculos, até 16 KB | Drobné, do 16 KB
+Vazios | Prázdne
+{0} de {1} usados | Využité {0} z {1}
+Hoje, {0} | Dnes, {0}
+Ontem, {0} | Včera, {0}
+Salvar | Uložiť
+Selecionar pasta | Vybrať priečinok
+Cancelar | Zrušiť
+Usar a janela do Windows desta vez | Tentoraz použiť okno systému Windows
+{0} livres de {1} | Voľné miesto: {0} z {1}
+Ajustes do MacFiles | Nastavenia MacFiles
+Geral | Všeobecné
+Barra lateral | Bočný panel
+No lugar do Explorer | Namiesto Prieskumníka
+Atalhos | Klávesové skratky
+Sobre | Informácie
+Iniciar com o Windows | Spúšťať so systémom Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Zostáva pripravený na pozadí, takže sa priečinky otvárajú okamžite.
+Aparência | Vzhľad
+Tema | Motív
+Automático | Auto
+Claro | Svetlý
+Escuro | Tmavý
+Azul | Modrá
+Roxo | Fialová
+Rosa | Ružová
+Vermelho | Červená
+Laranja | Oranžová
+Verde | Zelená
+Grafite | Grafitová
+Cor de destaque | Farba zvýraznenia
+Encerrar o MacFiles | Ukončiť MacFiles
+Encerrar | Ukončiť
+Mostrar como | Zobraziť ako
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | V každom priečinku môžete veľkosť meniť kolieskom myši so stlačeným klávesom Ctrl. Pod najmenšou veľkosťou ikon sa zobrazia podrobnosti.
+Ordem | Zoradenie
+Sentido | Smer
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Ak chcete zoskupiť iba jeden priečinok, použite tlačidlo zoradenia v hornej časti jeho okna.
+Animar os arquivos ao mover | Animovať presúvanie súborov
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Vypnutá sekcia zostane zbalená, otvoríte ju kliknutím na názov. Sekcia Nedávne zmizne úplne.
+Pastas fixadas | Pripnuté priečinky
+Nenhuma: use o botão direito em uma pasta para fixar | Žiadne. Priečinok pripnete kliknutím pravým tlačidlom
+Abrir pastas e discos no MacFiles | Otvárať priečinky a disky v MacFiles
+Trocar as janelas do Explorer | Nahradiť okná Prieskumníka
+Trocar as janelas de Abrir e Salvar | Nahradiť okná Otvoriť a Uložiť
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Prvá možnosť zmení databázu Registry vášho používateľského konta a po vypnutí ju vráti do pôvodného stavu. Druhá sa stará o Win+E a programy, ktoré otvárajú Prieskumníka. Kôš a Ovládací panel sa v ňom otvárajú naďalej.
+Programas que ficam com a janela do Windows | Programy, ktorým zostane okno systému Windows
+Nomes, separados por vírgula | Názvy oddelené čiarkami
+Exemplo: photoshop, winword. | Príklad: photoshop, winword.
+Fixar pastas e programas no Dock | Pripínať priečinky a programy do Docku
+Conectado | Pripojené
+Não encontrado | Nenašiel sa
+Precisa da versão {0} | Vyžaduje verziu {0}
+O MacBar está fechado | MacBar nie je spustený
+Não encontrada | Nenašiel sa
+Escolher… | Vybrať…
+Onde está o MacBar? | Kde je MacBar?
+Pasta do MacBar | Priečinok MacBaru
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Nainštalovaná je verzia {0}. Aktualizujte MacBar v jeho Nastaveniach a potom túto stránku znova otvorte.
+Não há um MacBar.exe nessa pasta. | V tomto priečinku nie je MacBar.exe.
+Guias | Karty
+Reabrir a última fechada | Znova otvoriť naposledy zavretú
+Nova janela | Nové okno
+Ver | Zobrazenie
+Espiar o arquivo | Rýchly náhľad súboru
+Mudar o tamanho, até virar detalhes | Zmeniť veľkosť, až po podrobnosti
+roda do mouse | koliesko myši
+Trocar a visualização | Prepnúť zobrazenie
+Ctrl+1 a Ctrl+5 | Ctrl+1 až Ctrl+5
+Digitar um caminho | Zadať cestu
+Arquivos | Súbory
+Versão | Verzia
+Atualização | Aktualizácia
+Atualizar sozinho | Aktualizovať automaticky
+Há a versão {0} | K dispozícii je verzia {0}
+Versão nova | Nová verzia
+Procurar | Vyhľadať
+Atualizar agora | Aktualizovať teraz
+Baixando: {0}% | Sťahuje sa: {0} %
+Você já tem a última | Máte najnovšiu verziu
+Sem conexão para procurar agora | Teraz sa nedá vyhľadať, chýba pripojenie
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Každých šesť hodín skontroluje GitHub a aktualizuje sa, keď nie je otvorené žiadne okno MacFiles.
+Pasta dos ajustes | Priečinok s nastaveniami
+Este zip está danificado ou incompleto. | Tento súbor ZIP je poškodený alebo neúplný.
+O Windows não deixa abrir esta pasta. | Windows nedovoľuje otvoriť tento priečinok.
+Esta pasta não existe mais. | Tento priečinok už neexistuje.
+Não deu para abrir esta pasta. | Tento priečinok sa nepodarilo otvoriť.
+A atualização publicada não tem a assinatura certa. | Zverejnená aktualizácia nemá správny podpis.
+O arquivo baixado não confere com o publicado. | Stiahnutý súbor sa nezhoduje so zverejneným.
+O pacote veio incompleto. | Balík je neúplný.
+O arquivo é grande demais. | Súbor je príliš veľký.
+Este item não está mais no zip. | Táto položka už v súbore ZIP nie je.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Tento súbor ZIP je chránený heslom a také MacFiles zatiaľ nevie otvoriť. Pomocou príkazu „Otvoriť v programe…“ vyberte iný program.
+Baixando o .NET da Microsoft… | Sťahuje sa .NET od Microsoftu…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Stiahnutý súbor .NET nemá podpis Microsoftu, preto sa nespustil. Skúste to znova.
+Instalando o .NET. O Windows vai pedir sua permissão… | Inštaluje sa .NET. Windows vás požiada o povolenie…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles potrebuje na spustenie .NET 11, ale jeho inštalácia bola zrušená.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 sa nepodarilo nainštalovať (kód {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 sa nedá stiahnuť, chýba pripojenie. Skontrolujte internet a skúste to znova.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles vyžaduje Windows 10 (2004) alebo novší.
+Fechando o MacFiles… | Zatvára sa MacFiles…
+Copiando os arquivos… | Kopírujú sa súbory…
+Criando os atalhos… | Vytvárajú sa odkazy…
+Pronto | Hotovo
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows nedovoľuje ukladať do tohto priečinka. Vráťte sa a vyberte niektorý zo svojich priečinkov.
+Este arquivo não traz o MacFiles dentro. | Tento súbor neobsahuje MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Balík je poškodený. Stiahnite inštalátor znova.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles je stále spustený. Ukončite ho v jeho Nastaveniach a skúste to znova.
+O MacFiles não está mais nesta pasta. | MacFiles už v tomto priečinku nie je.
+Tirando os atalhos… | Odstraňujú sa odkazy…
+Apagando os arquivos… | Odstraňujú sa súbory…
+Levando seus ajustes para a Lixeira… | Nastavenia sa presúvajú do Koša…
+Instalador do MacFiles | Inštalátor MacFiles
+Minimizar | Minimalizovať
+Fechar janela | Zavrieť okno
+Explorador de arquivos para Windows | Správca súborov pre Windows
+Desinstalar | Odinštalovať
+Instalar | Inštalovať
+Idioma | Jazyk
+Local de instalação | Umiestnenie inštalácie
+Adicionar atalho na área de trabalho | Pridať odkaz na pracovnú plochu
+Apagar os arquivos de configuração | Odstrániť súbory nastavení
+Seus ajustes vão para a Lixeira | Vaše nastavenia sa presunú do Koša
+Fechar | Zavrieť
+Versão {0} | Verzia {0}
+Desinstalador do MacFiles | Odinštalátor MacFiles
+O MacFiles não está instalado | MacFiles nie je nainštalovaný
+Desinstalar o MacFiles | Odinštalovať MacFiles
+Como você quer instalar? | Ako chcete aplikáciu nainštalovať?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikácia a jej odkazy sa z počítača odstránia. Vaše súbory zostanú bez zmeny.
+Escolha a pasta e os atalhos. | Vyberte priečinok a odkazy.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles potrebuje .NET 11, ktorý v tomto počítači chýba. Stiahne sa od Microsoftu (do 75 MB) a Windows vás požiada o povolenie.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles nahradí okná Prieskumníka a okná Otvoriť a Uložiť. Vypnúť to môžete v jeho Nastaveniach.
+Desinstalando o MacFiles | Odinštalovanie MacFiles
+Instalando o MacFiles | Inštalácia MacFiles
+Atualizando o MacFiles | Aktualizácia MacFiles
+Preparando… | Pripravuje sa…
+Não deu certo | Niečo sa nepodarilo
+MacFiles desinstalado | MacFiles je odinštalovaný
+Tudo pronto! | Všetko je pripravené!
+Valeu por ter usado. | Ďakujeme, že ste ho používali.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles je nainštalovaný a môžete ho hneď otvoriť.
+Abrir o MacFiles | Otvoriť MacFiles
+Onde instalar o MacFiles | Kam nainštalovať MacFiles
+Escolher | Vybrať
+Desenvolvido por | Autor:
+O idioma novo aparece quando o MacFiles reabrir. | Nový jazyk sa zobrazí po opätovnom otvorení MacFiles.
+Reabrir agora | Znova otvoriť
+bytes KB MB GB TB | bajtov KB MB GB TB

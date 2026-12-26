@@ -1,0 +1,38 @@
+# Português | Српски (ћирилица, Босна и Херцеговина)
+Arraste uma pasta para cá | Превуците фасциклу овдје
+Mover para cima | Помјери нагоре
+Mover para baixo | Помјери надоље
+Imagem colada | Налијепљена слика
+Texto colado | Налијепљени текст
+Recortar | Исијеци
+Extrair aqui | Издвој овдје
+Mover para a Lixeira | Премјести у корпу за отпатке
+Colar | Налијепи
+Atualizar | Освјежи
+Modificado | Датум измјене
+Nesta semana | Раније ове седмице
+Semana passada | Прошле седмице
+No lugar do Explorer | Умјесто Истраживача
+Claro | Свијетла
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | У свакој фасцикли величина се мијења точкићем миша уз притиснут Ctrl. Испод најмање иконе прелази се на детаље.
+Sentido | Редослијед
+Animar os arquivos ao mover | Анимирај датотеке при премјештању
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Искључен одјељак остаје скупљен: кликните на његово име да бисте га отворили. Одјељак „Недавно“ потпуно нестаје.
+Trocar as janelas do Explorer | Замијени прозоре Истраживача датотека
+Trocar as janelas de Abrir e Salvar | Замијени прозоре за отварање и чување
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Прва опција мијења регистратор за ваш кориснички налог и враћа све како је било када је искључите. Друга се односи на Win+E и програме који позивају Истраживач датотека. Корпа за отпатке и Контролна табла и даље се отварају у њему.
+Exemplo: photoshop, winword. | Примјер: photoshop, winword.
+Onde está o MacBar? | Гдје је MacBar?
+Reabrir a última fechada | Поново отвори посљедњу затворену
+Mudar o tamanho, até virar detalhes | Промијени величину, све до детаља
+Trocar a visualização | Промијени приказ
+Procurar | Провјери
+Sem conexão para procurar agora | Провјера није могућа: нема везе
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Провјерава GitHub сваких шест сати и ажурира се када ниједан MacFiles прозор није отворен.
+Não deu para abrir esta pasta. | Отварање ове фасцикле није успјело.
+Não deu para instalar o .NET 11 (código {0}). | Инсталирање .NET-а 11 није успјело (кôд {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Нема везе за преузимање .NET-а 11. Провјерите интернет и покушајте поново.
+Levando seus ajustes para a Lixeira… | Премјештање подешавања у корпу за отпатке…
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles замјењује прозоре Истраживача датотека и прозоре за отварање и чување. То можете да искључите у његовим подешавањима.
+Não deu certo | Није успјело
+Onde instalar o MacFiles | Гдје инсталирати MacFiles

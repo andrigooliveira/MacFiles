@@ -205,7 +205,7 @@ public static class Folder
 
     public static string SizeText(long bytes)
     {
-        string[] units = ["bytes", "KB", "MB", "GB", "TB"];
+        var units = Tr("bytes KB MB GB TB").Split(' ');
         double n = bytes;
         var u = 0;
         while (n >= 1000 && u < 4) { n /= 1024; u++; }

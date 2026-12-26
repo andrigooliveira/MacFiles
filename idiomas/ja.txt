@@ -1,0 +1,256 @@
+# Português | 日本語
+Tamanho dos ícones | アイコンのサイズ
+Voltar | 戻る
+Avançar | 進む
+Buscar | 検索
+Visualização | 表示
+Ordenar e agrupar | 並べ替えとグループ化
+Nova pasta | 新しいフォルダー
+Nova guia | 新しいタブ
+Ajustes | 設定
+Favoritos | お気に入り
+Galeria | ギャラリー
+Fixados | ピン留め
+Arraste uma pasta para cá | ここにフォルダーをドラッグ
+Recentes | 最近使用した項目
+Nuvem | クラウド
+Locais | 場所
+Este computador | PC
+Extrair tudo | すべて展開
+Abrir | 開く
+Abrir em nova guia | 新しいタブで開く
+Mostrar na pasta | フォルダーで表示
+Desafixar | ピン留めを外す
+Fixar na barra lateral | サイドバーにピン留めする
+Mover para cima | 上へ移動
+Mover para baixo | 下へ移動
+Fechar guia | タブを閉じる
+Duplicar guia | タブを複製する
+Fechar as outras guias | 他のタブを閉じる
+Nada encontrado | 見つかりませんでした
+Pasta vazia | このフォルダーは空です
+1 item | 1個の項目
+{0} itens | {0}個の項目
+{0} de {1} selecionados | {1}個中{0}個を選択
+procurando… | 検索中…
+Ícones | アイコン
+Detalhes | 詳細
+Compacta | コンパクト
+Lado a lado | 並べて表示
+Conteúdo | コンテンツ
+Ver como | 表示方法
+Ícones extragrandes | 特大アイコン
+Ícones grandes | 大アイコン
+Ícones médios | 中アイコン
+Ícones pequenos | 小アイコン
+Imagem colada | 貼り付けた画像
+Texto colado | 貼り付けたテキスト
+Extraindo {0}… | {0}を展開中…
+Extrair para | 展開先
+Extraindo… | 展開中…
+Vazio | なし
+Abrir com | プログラムから開く
+Ordenar por | 並べ替え
+Nome | 名前
+Data | 日付
+Tipo | 種類
+Tamanho | サイズ
+Crescente | 昇順
+Decrescente | 降順
+Agrupar por | グループ化
+Nenhum | なし
+Agrupar esta pasta por | このフォルダーのグループ化
+Desafixar da barra lateral | サイドバーからピン留めを外す
+Espiar | プレビュー
+Espaço | スペース
+Abrir com… | プログラムから開く…
+Manter no Dock | Dockに追加
+Recortar | 切り取り
+Copiar | コピー
+Copiar caminho | パスのコピー
+Duplicar | 複製
+Extrair para… | 展開先を選択…
+Extrair aqui | ここに展開
+Compactar | 圧縮
+Renomear | 名前の変更
+Mover para a Lixeira | ごみ箱に移動
+Propriedades | プロパティ
+Extrair tudo para… | すべて展開…
+Colar | 貼り付け
+Esconder arquivos ocultos | 隠しファイルを非表示
+Mostrar arquivos ocultos | 隠しファイルを表示
+Atualizar | 最新の情報に更新
+Manter esta pasta no Dock | このフォルダーをDockに追加
+Abrir no Terminal | ターミナルで開く
+Abrir no Explorer do Windows | エクスプローラーで開く
+Local | 場所
+Uso | 使用率
+Modificado | 更新日時
+Disco | ドライブ
+Pasta | ファイル フォルダー
+Disco removível | リムーバブル ディスク
+Disco local | ローカル ディスク
+Pastas | フォルダー
+No futuro | 今後の日付
+Hoje | 今日
+Ontem | 昨日
+Nesta semana | 今週に入って (昨日は含めない)
+Semana passada | 先週
+Neste mês | 今月に入って (先週は含めない)
+Mês passado | 先月
+Neste ano | 今年に入って (先月は含めない)
+Há mais tempo | かなり前
+Enormes, de 1 GB ou mais | 巨大 (1 GB以上)
+Muito grandes, de 128 MB a 1 GB | 特大 (128 MB～1 GB)
+Grandes, de 16 a 128 MB | 大 (16～128 MB)
+Médios, de 1 a 16 MB | 中 (1～16 MB)
+Pequenos, de 16 KB a 1 MB | 小 (16 KB～1 MB)
+Minúsculos, até 16 KB | 極小 (16 KB以下)
+Vazios | 空 (0 KB)
+{0} de {1} usados | {1}中{0}を使用
+Hoje, {0} | 今日 {0}
+Ontem, {0} | 昨日 {0}
+Salvar | 保存
+Selecionar pasta | フォルダーの選択
+Cancelar | キャンセル
+Usar a janela do Windows desta vez | 今回はWindowsの画面を使う
+{0} livres de {1} | 空き領域 {0}/{1}
+Ajustes do MacFiles | MacFilesの設定
+Geral | 全般
+Barra lateral | サイドバー
+No lugar do Explorer | エクスプローラーの置き換え
+Atalhos | ショートカット
+Sobre | バージョン情報
+Iniciar com o Windows | Windowsの起動時に開始
+Fica pronto em segundo plano, para as pastas abrirem na hora. | バックグラウンドで待機し、フォルダーをすぐに開けるようにします。
+Aparência | 外観
+Tema | テーマ
+Automático | 自動
+Claro | ライト
+Escuro | ダーク
+Azul | ブルー
+Roxo | パープル
+Rosa | ピンク
+Vermelho | レッド
+Laranja | オレンジ
+Verde | グリーン
+Grafite | グラファイト
+Cor de destaque | アクセント カラー
+Encerrar o MacFiles | MacFilesを終了
+Encerrar | 終了
+Mostrar como | 表示方法
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | どのフォルダーでも、Ctrlキーを押しながらマウス ホイールを回すとサイズを変更できます。最小のアイコンより小さくすると詳細表示になります。
+Ordem | 並べ替え
+Sentido | 順序
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | 1つのフォルダーだけをグループ化するには、そのウィンドウの上部にある並べ替えボタンを使います。
+Animar os arquivos ao mover | ファイルの移動をアニメーションで表示
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | オフにしたセクションは折りたたまれ、名前をクリックすると開きます。「最近使用した項目」は完全に非表示になります。
+Pastas fixadas | ピン留めしたフォルダー
+Nenhuma: use o botão direito em uma pasta para fixar | なし。フォルダーを右クリックするとピン留めできます
+Abrir pastas e discos no MacFiles | フォルダーとドライブをMacFilesで開く
+Trocar as janelas do Explorer | エクスプローラーのウィンドウを置き換える
+Trocar as janelas de Abrir e Salvar | 「開く」「保存」の画面を置き換える
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | 1つ目は現在のユーザーのレジストリを変更し、オフにすると元に戻ります。2つ目はWin+Eと、エクスプローラーを呼び出すアプリに対応します。ごみ箱とコントロール パネルは、これまでどおりエクスプローラーで開きます。
+Programas que ficam com a janela do Windows | Windowsの画面を使い続けるアプリ
+Nomes, separados por vírgula | アプリ名をカンマ区切りで入力
+Exemplo: photoshop, winword. | 例: photoshop, winword
+Fixar pastas e programas no Dock | フォルダーやアプリをDockに追加
+Conectado | 接続済み
+Não encontrado | 見つかりません
+Precisa da versão {0} | バージョン{0}が必要です
+O MacBar está fechado | MacBarが起動していません
+Não encontrada | 見つかりません
+Escolher… | 選択…
+Onde está o MacBar? | MacBarの場所を選択
+Pasta do MacBar | MacBarのフォルダー
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | バージョン{0}がインストールされています。MacBarの設定から更新し、このページを開き直してください。
+Não há um MacBar.exe nessa pasta. | このフォルダーにMacBar.exeはありません。
+Guias | タブ
+Reabrir a última fechada | 最後に閉じたタブを開く
+Nova janela | 新しいウィンドウ
+Ver | 表示
+Espiar o arquivo | ファイルをプレビュー
+Mudar o tamanho, até virar detalhes | サイズを変更 (最小の先は詳細表示)
+roda do mouse | マウス ホイール
+Trocar a visualização | 表示方法を切り替え
+Ctrl+1 a Ctrl+5 | Ctrl+1～Ctrl+5
+Digitar um caminho | パスを入力
+Arquivos | ファイル
+Versão | バージョン
+Atualização | 更新
+Atualizar sozinho | 自動的に更新
+Há a versão {0} | バージョン{0}があります
+Versão nova | 新しいバージョン
+Procurar | 確認
+Atualizar agora | 今すぐ更新
+Baixando: {0}% | ダウンロード中: {0}%
+Você já tem a última | 最新バージョンです
+Sem conexão para procurar agora | オフラインのため確認できません
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | 6時間ごとにGitHubで確認し、MacFilesのウィンドウが開いていないときに更新します。
+Pasta dos ajustes | 設定フォルダー
+Este zip está danificado ou incompleto. | このzipは破損しているか、不完全です。
+O Windows não deixa abrir esta pasta. | Windowsによって、このフォルダーへのアクセスが拒否されました。
+Esta pasta não existe mais. | このフォルダーはもう存在しません。
+Não deu para abrir esta pasta. | このフォルダーを開けませんでした。
+A atualização publicada não tem a assinatura certa. | 公開されている更新プログラムの署名が正しくありません。
+O arquivo baixado não confere com o publicado. | ダウンロードしたファイルが、公開されているものと一致しません。
+O pacote veio incompleto. | パッケージが不完全です。
+O arquivo é grande demais. | ファイルが大きすぎます。
+Este item não está mais no zip. | この項目はもうzip内にありません。
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | このzipはパスワードで保護されています。MacFilesはパスワード付きzipにまだ対応していません。「プログラムから開く…」で別のアプリを選んでください。
+Baixando o .NET da Microsoft… | Microsoftから.NETをダウンロード中…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ダウンロードした.NETにMicrosoftの署名がないため、実行を中止しました。もう一度お試しください。
+Instalando o .NET. O Windows vai pedir sua permissão… | .NETをインストール中です。Windowsから許可を求められます…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFilesの起動には.NET 11が必要ですが、インストールがキャンセルされました。
+Não deu para instalar o .NET 11 (código {0}). | .NET 11をインストールできませんでした (コード {0})。
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | 接続がないため、.NET 11をダウンロードできません。インターネット接続を確認して、もう一度お試しください。
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFilesにはWindows 10 (2004) 以降が必要です。
+Fechando o MacFiles… | MacFilesを終了中…
+Copiando os arquivos… | ファイルをコピー中…
+Criando os atalhos… | ショートカットを作成中…
+Pronto | 完了
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windowsによって、このフォルダーへの書き込みが拒否されました。戻って、自分のフォルダーを選んでください。
+Este arquivo não traz o MacFiles dentro. | このファイルにはMacFilesが含まれていません。
+O pacote está estragado. Baixe o instalador de novo. | パッケージが破損しています。インストーラーをダウンロードし直してください。
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFilesがまだ起動しています。MacFilesの設定で終了してから、もう一度お試しください。
+O MacFiles não está mais nesta pasta. | MacFilesはもうこのフォルダーにありません。
+Tirando os atalhos… | ショートカットを削除中…
+Apagando os arquivos… | ファイルを削除中…
+Levando seus ajustes para a Lixeira… | 設定をごみ箱に移動中…
+Instalador do MacFiles | MacFilesインストーラー
+Minimizar | 最小化
+Fechar janela | ウィンドウを閉じる
+Explorador de arquivos para Windows | Windows用ファイル マネージャー
+Desinstalar | アンインストール
+Instalar | インストール
+Idioma | 言語
+Local de instalação | インストール先
+Adicionar atalho na área de trabalho | デスクトップにショートカットを追加
+Apagar os arquivos de configuração | 設定ファイルを削除
+Seus ajustes vão para a Lixeira | 設定はごみ箱に移動されます
+Fechar | 閉じる
+Versão {0} | バージョン {0}
+Desinstalador do MacFiles | MacFilesアンインストーラー
+O MacFiles não está instalado | MacFilesはインストールされていません
+Desinstalar o MacFiles | MacFilesをアンインストール
+Como você quer instalar? | インストール方法を選択
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | アプリとショートカットをこのPCから削除します。ファイルはそのまま残ります。
+Escolha a pasta e os atalhos. | フォルダーとショートカットを選んでください。
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFilesに必要な.NET 11が、このPCにはありません。Microsoftからダウンロードし (最大75 MB)、Windowsから許可を求められます。
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFilesは、エクスプローラーのウィンドウと「開く」「保存」の画面を置き換えます。MacFilesの設定でオフにできます。
+Desinstalando o MacFiles | MacFilesをアンインストール中
+Instalando o MacFiles | MacFilesをインストール中
+Atualizando o MacFiles | MacFilesを更新中
+Preparando… | 準備中…
+Não deu certo | 完了できませんでした
+MacFiles desinstalado | MacFilesをアンインストールしました
+Tudo pronto! | 準備ができました
+Valeu por ter usado. | ご利用ありがとうございました。
+O MacFiles está instalado e pode ser aberto agora. | MacFilesがインストールされました。すぐに使えます。
+Abrir o MacFiles | MacFilesを開く
+Onde instalar o MacFiles | MacFilesのインストール先
+Escolher | 選択
+Desenvolvido por | 開発者:
+O idioma novo aparece quando o MacFiles reabrir. | 新しい言語は、MacFilesを開き直すと反映されます。
+Reabrir agora | 今すぐ開き直す
+bytes KB MB GB TB | bytes KB MB GB TB

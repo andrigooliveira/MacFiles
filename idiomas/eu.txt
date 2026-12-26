@@ -1,0 +1,256 @@
+# Português | Euskara
+Tamanho dos ícones | Ikonoen tamaina
+Voltar | Atzera
+Avançar | Aurrera
+Buscar | Bilatu
+Visualização | Ikuspegia
+Ordenar e agrupar | Ordenatu eta taldekatu
+Nova pasta | Karpeta berria
+Nova guia | Fitxa berria
+Ajustes | Ezarpenak
+Favoritos | Gogokoak
+Galeria | Galeria
+Fixados | Ainguratuta
+Arraste uma pasta para cá | Arrastatu karpeta bat hona
+Recentes | Azkenak
+Nuvem | Hodeia
+Locais | Kokalekuak
+Este computador | PC hau
+Extrair tudo | Erauzi dena
+Abrir | Ireki
+Abrir em nova guia | Ireki fitxa berri batean
+Mostrar na pasta | Erakutsi karpetan
+Desafixar | Kendu aingura
+Fixar na barra lateral | Ainguratu alboko barran
+Mover para cima | Eraman gora
+Mover para baixo | Eraman behera
+Fechar guia | Itxi fitxa
+Duplicar guia | Bikoiztu fitxa
+Fechar as outras guias | Itxi beste fitxak
+Nada encontrado | Ez da ezer aurkitu
+Pasta vazia | Karpeta hau hutsik dago
+1 item | Elementu 1
+{0} itens | {0} elementu
+{0} de {1} selecionados | {0}/{1} hautatuta
+procurando… | bilatzen…
+Ícones | Ikonoak
+Detalhes | Xehetasunak
+Compacta | Trinkoa
+Lado a lado | Lauzak
+Conteúdo | Edukia
+Ver como | Ikusi honela
+Ícones extragrandes | Ikono oso handiak
+Ícones grandes | Ikono handiak
+Ícones médios | Ikono ertainak
+Ícones pequenos | Ikono txikiak
+Imagem colada | Itsatsitako irudia
+Texto colado | Itsatsitako testua
+Extraindo {0}… | {0} erauzten…
+Extrair para | Erauzi karpeta batean
+Extraindo… | Erauzten…
+Vazio | Hutsik
+Abrir com | Ireki honekin
+Ordenar por | Ordenatu honen arabera
+Nome | Izena
+Data | Data
+Tipo | Mota
+Tamanho | Tamaina
+Crescente | Gorantz
+Decrescente | Beherantz
+Agrupar por | Taldekatu honen arabera
+Nenhum | Bat ere ez
+Agrupar esta pasta por | Taldekatu karpeta hau honen arabera
+Desafixar da barra lateral | Kendu aingura alboko barratik
+Espiar | Aurrebista
+Espaço | Zuriunea
+Abrir com… | Ireki honekin…
+Manter no Dock | Mantendu Dock-ean
+Recortar | Ebaki
+Copiar | Kopiatu
+Copiar caminho | Kopiatu bide-izen gisa
+Duplicar | Bikoiztu
+Extrair para… | Erauzi karpeta batean…
+Extrair aqui | Erauzi hemen
+Compactar | Konprimitu
+Renomear | Aldatu izena
+Mover para a Lixeira | Eraman zakarrontzira
+Propriedades | Propietateak
+Extrair tudo para… | Erauzi dena karpeta batean…
+Colar | Itsatsi
+Esconder arquivos ocultos | Ezkutatu ezkutuko fitxategiak
+Mostrar arquivos ocultos | Erakutsi ezkutuko fitxategiak
+Atualizar | Freskatu
+Manter esta pasta no Dock | Mantendu karpeta hau Dock-ean
+Abrir no Terminal | Ireki terminalean
+Abrir no Explorer do Windows | Ireki Fitxategi-arakatzailean
+Local | Kokalekua
+Uso | Erabilera
+Modificado | Aldatze-data
+Disco | Unitatea
+Pasta | Fitxategi-karpeta
+Disco removível | Disko aldagarria
+Disco local | Disko lokala
+Pastas | Karpetak
+No futuro | Etorkizunean
+Hoje | Gaur
+Ontem | Atzo
+Nesta semana | Aste honen hasieran
+Semana passada | Joan den astean
+Neste mês | Hilabete honen hasieran
+Mês passado | Joan den hilean
+Neste ano | Urte honen hasieran
+Há mais tempo | Aspaldi
+Enormes, de 1 GB ou mais | Erraldoiak, 1 GB edo gehiago
+Muito grandes, de 128 MB a 1 GB | Oso handiak, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Handiak, 16 – 128 MB
+Médios, de 1 a 16 MB | Ertainak, 1 – 16 MB
+Pequenos, de 16 KB a 1 MB | Txikiak, 16 KB – 1 MB
+Minúsculos, até 16 KB | Oso txikiak, gehienez 16 KB
+Vazios | Hutsak
+{0} de {1} usados | {0} / {1} erabilita
+Hoje, {0} | Gaur, {0}
+Ontem, {0} | Atzo, {0}
+Salvar | Gorde
+Selecionar pasta | Hautatu karpeta
+Cancelar | Utzi
+Usar a janela do Windows desta vez | Erabili Windows-en leihoa oraingoan
+{0} livres de {1} | {0} / {1} libre
+Ajustes do MacFiles | MacFiles-en ezarpenak
+Geral | Orokorra
+Barra lateral | Alboko barra
+No lugar do Explorer | Arakatzailearen ordez
+Atalhos | Lasterbideak
+Sobre | Honi buruz
+Iniciar com o Windows | Abiarazi Windows-ekin
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Atzeko planoan prest egoten da, karpetak berehala ireki daitezen.
+Aparência | Itxura
+Tema | Gaia
+Automático | Auto
+Claro | Argia
+Escuro | Iluna
+Azul | Urdina
+Roxo | Morea
+Rosa | Arrosa
+Vermelho | Gorria
+Laranja | Laranja
+Verde | Berdea
+Grafite | Grafitoa
+Cor de destaque | Nabarmentze-kolorea
+Encerrar o MacFiles | Irten MacFiles-etik
+Encerrar | Irten
+Mostrar como | Erakutsi honela
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Edozein karpetatan, Ctrl teklak eta saguaren gurpilak tamaina aldatzen dute. Ikono txikienaren azpitik, xehetasunak agertzen dira.
+Ordem | Ordena
+Sentido | Noranzkoa
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Karpeta bakarra taldekatzeko, erabili haren leihoaren goialdeko ordenatzeko botoia.
+Animar os arquivos ao mover | Animatu fitxategiak mugitzean
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Desaktibatutako atalak tolestuta geratzen dira: egin klik izenean irekitzeko. Azkenak atala erabat desagertzen da.
+Pastas fixadas | Ainguratutako karpetak
+Nenhuma: use o botão direito em uma pasta para fixar | Bat ere ez: egin klik karpeta batean eskuineko botoiarekin ainguratzeko
+Abrir pastas e discos no MacFiles | Ireki karpetak eta unitateak MacFiles-en
+Trocar as janelas do Explorer | Ordeztu Arakatzailearen leihoak
+Trocar as janelas de Abrir e Salvar | Ordeztu Ireki eta Gorde leihoak
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Lehenengo aukerak zure erabiltzailearen erregistroa aldatzen du, eta lehen bezala uzten du desaktibatzean. Bigarrena Win+E laster-teklaz eta Arakatzailea irekitzen duten programez arduratzen da. Zakarrontzia eta Kontrol-panela Arakatzailean irekitzen dira oraindik.
+Programas que ficam com a janela do Windows | Windows-en leihoa mantentzen duten programak
+Nomes, separados por vírgula | Izenak, komaz bereizita
+Exemplo: photoshop, winword. | Adibidea: photoshop, winword.
+Fixar pastas e programas no Dock | Mantendu karpetak eta programak Dock-ean
+Conectado | Konektatuta
+Não encontrado | Ez da aurkitu
+Precisa da versão {0} | {0} bertsioa behar du
+O MacBar está fechado | MacBar itxita dago
+Não encontrada | Ez da aurkitu
+Escolher… | Aukeratu…
+Onde está o MacBar? | Non dago MacBar?
+Pasta do MacBar | MacBar-en karpeta
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} bertsioa dago instalatuta. Eguneratu MacBar-en ezarpenetan, eta ireki berriro orri hau.
+Não há um MacBar.exe nessa pasta. | Karpeta horretan ez dago MacBar.exe fitxategirik.
+Guias | Fitxak
+Reabrir a última fechada | Ireki berriro itxitako azkena
+Nova janela | Leiho berria
+Ver | Ikuspegia
+Espiar o arquivo | Fitxategiaren aurrebista
+Mudar o tamanho, até virar detalhes | Aldatu tamaina, xehetasunetara iritsi arte
+roda do mouse | saguaren gurpila
+Trocar a visualização | Aldatu ikuspegia
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Idatzi bide-izen bat
+Arquivos | Fitxategiak
+Versão | Bertsioa
+Atualização | Eguneratzeak
+Atualizar sozinho | Eguneratu automatikoki
+Há a versão {0} | {0} bertsioa eskuragarri dago
+Versão nova | Bertsio berria
+Procurar | Bilatu
+Atualizar agora | Eguneratu orain
+Baixando: {0}% | Deskargatzen: % {0}
+Você já tem a última | Azken bertsioa daukazu
+Sem conexão para procurar agora | Ez dago konexiorik orain bilatzeko
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | GitHub-en bilatzen du sei orduan behin, eta MacFiles-en leihorik irekita ez dagoenean eguneratzen da.
+Pasta dos ajustes | Ezarpenen karpeta
+Este zip está danificado ou incompleto. | Zip hau hondatuta edo osatu gabe dago.
+O Windows não deixa abrir esta pasta. | Windows-ek ez du uzten karpeta hau irekitzen.
+Esta pasta não existe mais. | Karpeta hau ez da existitzen jada.
+Não deu para abrir esta pasta. | Ezin izan da karpeta hau ireki.
+A atualização publicada não tem a assinatura certa. | Argitaratutako eguneratzeak ez du sinadura zuzena.
+O arquivo baixado não confere com o publicado. | Deskargatutako fitxategia ez dator bat argitaratutakoarekin.
+O pacote veio incompleto. | Paketea osatu gabe dago.
+O arquivo é grande demais. | Fitxategia handiegia da.
+Este item não está mais no zip. | Elementu hau ez dago jada zip fitxategian.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Zip honek pasahitza du, eta MacFiles-ek oraindik ezin ditu pasahitzadun zip fitxategiak ireki. Erabili “Ireki honekin…” beste programa bat aukeratzeko.
+Baixando o .NET da Microsoft… | .NET deskargatzen Microsoft-etik…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Deskargatutako .NET fitxategiak ez du Microsoft-en sinadura; beraz, ez da ireki. Saiatu berriro.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET instalatzen. Windows-ek baimena eskatuko dizu…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles-ek .NET 11 behar du irekitzeko, eta haren instalazioa bertan behera utzi da.
+Não deu para instalar o .NET 11 (código {0}). | Ezin izan da .NET 11 instalatu (kodea: {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Ez dago konexiorik .NET 11 deskargatzeko. Egiaztatu Interneteko konexioa eta saiatu berriro.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-ek Windows 10 (2004) edo berriagoa behar du.
+Fechando o MacFiles… | MacFiles ixten…
+Copiando os arquivos… | Fitxategiak kopiatzen…
+Criando os atalhos… | Lasterbideak sortzen…
+Pronto | Eginda
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows-ek ez du uzten karpeta honetan gordetzen. Egin atzera eta aukeratu zeure karpeta bat.
+Este arquivo não traz o MacFiles dentro. | Fitxategi honek ez dauka MacFiles barruan.
+O pacote está estragado. Baixe o instalador de novo. | Paketea hondatuta dago. Deskargatu berriro instalatzailea.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles irekita dago oraindik. Sakatu “Irten” haren ezarpenetan eta saiatu berriro.
+O MacFiles não está mais nesta pasta. | MacFiles ez dago jada karpeta honetan.
+Tirando os atalhos… | Lasterbideak kentzen…
+Apagando os arquivos… | Fitxategiak ezabatzen…
+Levando seus ajustes para a Lixeira… | Zure ezarpenak zakarrontzira eramaten…
+Instalador do MacFiles | MacFiles-en instalatzailea
+Minimizar | Ikonotu
+Fechar janela | Itxi leihoa
+Explorador de arquivos para Windows | Windows-erako fitxategi-arakatzailea
+Desinstalar | Desinstalatu
+Instalar | Instalatu
+Idioma | Hizkuntza
+Local de instalação | Instalazioaren kokalekua
+Adicionar atalho na área de trabalho | Gehitu lasterbide bat mahaigainean
+Apagar os arquivos de configuração | Ezabatu ezarpenen fitxategiak
+Seus ajustes vão para a Lixeira | Zure ezarpenak zakarrontzira joango dira
+Fechar | Itxi
+Versão {0} | {0} bertsioa
+Desinstalador do MacFiles | MacFiles-en desinstalatzailea
+O MacFiles não está instalado | MacFiles ez dago instalatuta
+Desinstalar o MacFiles | Desinstalatu MacFiles
+Como você quer instalar? | Nola instalatu nahi duzu?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikazioa eta haren lasterbideak PCtik kenduko dira. Zure fitxategiak dauden bezala geratuko dira.
+Escolha a pasta e os atalhos. | Aukeratu karpeta eta lasterbideak.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-ek .NET 11 behar du, eta PC honetan falta da. Microsoft-etik deskargatuko da (gehienez 75 MB), eta Windows-ek baimena eskatuko dizu.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles-ek Arakatzailearen leihoak eta Ireki eta Gorde leihoak ordezten ditu. Haren ezarpenetan desaktiba dezakezu.
+Desinstalando o MacFiles | MacFiles desinstalatzen
+Instalando o MacFiles | MacFiles instalatzen
+Atualizando o MacFiles | MacFiles eguneratzen
+Preparando… | Prestatzen…
+Não deu certo | Arazoren bat izan da
+MacFiles desinstalado | MacFiles desinstalatu da
+Tudo pronto! | Dena prest!
+Valeu por ter usado. | Eskerrik asko erabiltzeagatik.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles instalatuta dago, eta ireki dezakezu orain.
+Abrir o MacFiles | Ireki MacFiles
+Onde instalar o MacFiles | Non instalatu MacFiles
+Escolher | Aukeratu
+Desenvolvido por | Garatzailea:
+O idioma novo aparece quando o MacFiles reabrir. | Hizkuntza berria MacFiles berriro irekitzean agertuko da.
+Reabrir agora | Ireki berriro orain
+bytes KB MB GB TB | byte KB MB GB TB

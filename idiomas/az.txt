@@ -1,0 +1,256 @@
+# Português | Azərbaycanca
+Tamanho dos ícones | Nişanların ölçüsü
+Voltar | Geri
+Avançar | İrəli
+Buscar | Axtar
+Visualização | Görünüş
+Ordenar e agrupar | Çeşidlə və qruplaşdır
+Nova pasta | Yeni qovluq
+Nova guia | Yeni vərəq
+Ajustes | Parametrlər
+Favoritos | Sevimlilər
+Galeria | Qalereya
+Fixados | Sancaqlananlar
+Arraste uma pasta para cá | Bura bir qovluq sürükləyin
+Recentes | Son istifadə edilənlər
+Nuvem | Bulud
+Locais | Məkanlar
+Este computador | Bu kompüter
+Extrair tudo | Hamısını çıxar
+Abrir | Aç
+Abrir em nova guia | Yeni vərəqdə aç
+Mostrar na pasta | Qovluqda göstər
+Desafixar | Sancağı götür
+Fixar na barra lateral | Yan panelə sancaqla
+Mover para cima | Yuxarı apar
+Mover para baixo | Aşağı apar
+Fechar guia | Vərəqi bağla
+Duplicar guia | Vərəqin dublikatını yarat
+Fechar as outras guias | Digər vərəqləri bağla
+Nada encontrado | Heç nə tapılmadı
+Pasta vazia | Qovluq boşdur
+1 item | 1 element
+{0} itens | {0} element
+{0} de {1} selecionados | Seçilib: {0} / {1}
+procurando… | axtarılır…
+Ícones | Nişanlar
+Detalhes | Təfərrüatlar
+Compacta | Yığcam
+Lado a lado | Mozaika
+Conteúdo | Məzmun
+Ver como | Görünüş növü
+Ícones extragrandes | Çox böyük nişanlar
+Ícones grandes | Böyük nişanlar
+Ícones médios | Orta nişanlar
+Ícones pequenos | Kiçik nişanlar
+Imagem colada | Yapışdırılmış şəkil
+Texto colado | Yapışdırılmış mətn
+Extraindo {0}… | {0} çıxarılır…
+Extrair para | Çıxarılacaq qovluq
+Extraindo… | Çıxarılır…
+Vazio | Boş
+Abrir com | Bununla aç
+Ordenar por | Çeşidlə
+Nome | Ad
+Data | Tarix
+Tipo | Tip
+Tamanho | Ölçü
+Crescente | Artan
+Decrescente | Azalan
+Agrupar por | Qruplaşdır
+Nenhum | Yoxdur
+Agrupar esta pasta por | Bu qovluğu qruplaşdır
+Desafixar da barra lateral | Yan paneldən götür
+Espiar | Tez bax
+Espaço | Boşluq
+Abrir com… | Bununla aç…
+Manter no Dock | Dock-da saxla
+Recortar | Kəs
+Copiar | Kopyala
+Copiar caminho | Yolu kopyala
+Duplicar | Dublikatını yarat
+Extrair para… | Qovluğa çıxar…
+Extrair aqui | Bura çıxar
+Compactar | Sıxışdır
+Renomear | Adını dəyiş
+Mover para a Lixeira | Zibil qutusuna at
+Propriedades | Xüsusiyyətlər
+Extrair tudo para… | Hamısını qovluğa çıxar…
+Colar | Yapışdır
+Esconder arquivos ocultos | Gizli faylları gizlət
+Mostrar arquivos ocultos | Gizli faylları göstər
+Atualizar | Təzələ
+Manter esta pasta no Dock | Bu qovluğu Dock-da saxla
+Abrir no Terminal | Terminalda açın
+Abrir no Explorer do Windows | Fayl Bələdçisində aç
+Local | Məkan
+Uso | İstifadə
+Modificado | Dəyişdirilmə tarixi
+Disco | Disk
+Pasta | Fayl qovluğu
+Disco removível | Çıxarılan disk
+Disco local | Lokal disk
+Pastas | Qovluqlar
+No futuro | Gələcəkdə
+Hoje | Bu gün
+Ontem | Dünən
+Nesta semana | Bu həftə
+Semana passada | Keçən həftə
+Neste mês | Bu ay
+Mês passado | Keçən ay
+Neste ano | Bu il
+Há mais tempo | Çoxdan
+Enormes, de 1 GB ou mais | Nəhəng, 1 GB və daha çox
+Muito grandes, de 128 MB a 1 GB | Çox böyük, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Böyük, 16–128 MB
+Médios, de 1 a 16 MB | Orta, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Kiçik, 16 KB – 1 MB
+Minúsculos, até 16 KB | Çox kiçik, ən çoxu 16 KB
+Vazios | Boş
+{0} de {1} usados | İstifadə olunub: {0} / {1}
+Hoje, {0} | Bu gün, {0}
+Ontem, {0} | Dünən, {0}
+Salvar | Saxla
+Selecionar pasta | Qovluq seç
+Cancelar | İmtina
+Usar a janela do Windows desta vez | Bu dəfə Windows pəncərəsindən istifadə et
+{0} livres de {1} | Boşdur: {0} / {1}
+Ajustes do MacFiles | MacFiles parametrləri
+Geral | Ümumi
+Barra lateral | Yan panel
+No lugar do Explorer | Bələdçinin əvəzinə
+Atalhos | Qısayollar
+Sobre | Haqqında
+Iniciar com o Windows | Windows ilə birlikdə başlat
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Qovluqlar dərhal açılsın deyə arxa fonda hazır gözləyir.
+Aparência | Xarici görünüş
+Tema | Mövzu
+Automático | Avto
+Claro | Açıq
+Escuro | Tünd
+Azul | Mavi
+Roxo | Bənövşəyi
+Rosa | Çəhrayı
+Vermelho | Qırmızı
+Laranja | Narıncı
+Verde | Yaşıl
+Grafite | Qrafit
+Cor de destaque | Vurğu rəngi
+Encerrar o MacFiles | MacFiles-dan çıx
+Encerrar | Çıx
+Mostrar como | Göstərmə növü
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | İstənilən qovluqda ölçünü Ctrl və siçan çarxı ilə dəyişə bilərsiniz. Ən kiçik nişandan sonra təfərrüatlara keçir.
+Ordem | Çeşidləmə
+Sentido | İstiqamət
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Yalnız bir qovluğu qruplaşdırmaq üçün onun pəncərəsinin yuxarısındakı çeşidləmə düyməsindən istifadə edin.
+Animar os arquivos ao mover | Fayllar yerini dəyişəndə animasiya göstər
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Söndürülmüş bölmə yığılmış qalır: açmaq üçün adına klikləyin. “Son istifadə edilənlər” isə tamamilə gizlənir.
+Pastas fixadas | Sancaqlanmış qovluqlar
+Nenhuma: use o botão direito em uma pasta para fixar | Yoxdur: sancaqlamaq üçün qovluğa sağ klikləyin
+Abrir pastas e discos no MacFiles | Qovluq və diskləri MacFiles-da aç
+Trocar as janelas do Explorer | Fayl Bələdçisi pəncərələrini əvəz et
+Trocar as janelas de Abrir e Salvar | “Aç” və “Saxla” pəncərələrini əvəz et
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Birinci seçim istifadəçi hesabınızın reyestrini dəyişir və söndürəndə əvvəlki vəziyyətinə qaytarır. İkincisi Win+E qısayolunu və Fayl Bələdçisini çağıran proqramları idarə edir. Zibil qutusu və İdarəetmə Paneli yenə Fayl Bələdçisində açılır.
+Programas que ficam com a janela do Windows | Windows pəncərəsini saxlayan proqramlar
+Nomes, separados por vírgula | Vergüllə ayrılmış adlar
+Exemplo: photoshop, winword. | Məsələn: photoshop, winword.
+Fixar pastas e programas no Dock | Qovluq və proqramları Dock-da saxla
+Conectado | Qoşulub
+Não encontrado | Tapılmadı
+Precisa da versão {0} | Tələb olunan versiya: {0}
+O MacBar está fechado | MacBar bağlıdır
+Não encontrada | Tapılmadı
+Escolher… | Seç…
+Onde está o MacBar? | MacBar haradadır?
+Pasta do MacBar | MacBar qovluğu
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} versiyası quraşdırılıb. Onu MacBar parametrlərindən yeniləyin və bu səhifəni yenidən açın.
+Não há um MacBar.exe nessa pasta. | Bu qovluqda MacBar.exe yoxdur.
+Guias | Vərəqlər
+Reabrir a última fechada | Son bağlananı yenidən aç
+Nova janela | Yeni pəncərə
+Ver | Görünüş
+Espiar o arquivo | Fayla tez bax
+Mudar o tamanho, até virar detalhes | Ölçünü dəyiş, sonda təfərrüatlara keç
+roda do mouse | siçan çarxı
+Trocar a visualização | Görünüşü dəyiş
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Yolu yaz
+Arquivos | Fayllar
+Versão | Versiya
+Atualização | Yeniləmə
+Atualizar sozinho | Avtomatik yenilə
+Há a versão {0} | {0} versiyası mövcuddur
+Versão nova | Yeni versiya
+Procurar | Yoxla
+Atualizar agora | İndi yenilə
+Baixando: {0}% | Endirilir: {0}%
+Você já tem a última | Ən son versiyadan istifadə edirsiniz
+Sem conexão para procurar agora | İndi yoxlamaq olmur: bağlantı yoxdur
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Hər altı saatdan bir GitHub-ı yoxlayır və açıq MacFiles pəncərəsi olmayanda yenilənir.
+Pasta dos ajustes | Parametrlər qovluğu
+Este zip está danificado ou incompleto. | Bu zip faylı zədələnib və ya natamamdır.
+O Windows não deixa abrir esta pasta. | Windows bu qovluğu açmağa icazə vermir.
+Esta pasta não existe mais. | Bu qovluq artıq mövcud deyil.
+Não deu para abrir esta pasta. | Bu qovluğu açmaq mümkün olmadı.
+A atualização publicada não tem a assinatura certa. | Dərc edilmiş yeniləmənin imzası düzgün deyil.
+O arquivo baixado não confere com o publicado. | Endirilən fayl dərc edilənlə uyğun gəlmir.
+O pacote veio incompleto. | Paket natamamdır.
+O arquivo é grande demais. | Fayl həddindən artıq böyükdür.
+Este item não está mais no zip. | Bu element artıq zip faylında yoxdur.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Bu zip faylı parolla qorunur, MacFiles isə hələ belə faylları aça bilmir. Başqa proqram seçmək üçün “Bununla aç…” əmrindən istifadə edin.
+Baixando o .NET da Microsoft… | .NET Microsoft-dan endirilir…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Endirilən .NET faylında Microsoft imzası yoxdur, ona görə açılmadı. Yenidən cəhd edin.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET quraşdırılır. Windows sizdən icazə istəyəcək…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles-ın açılması üçün .NET 11 lazımdır, lakin onun quraşdırılması ləğv edildi.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 quraşdırıla bilmədi (kod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11-i endirmək üçün bağlantı yoxdur. İnterneti yoxlayın və yenidən cəhd edin.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles üçün Windows 10 (2004) və ya daha yeni versiya lazımdır.
+Fechando o MacFiles… | MacFiles bağlanır…
+Copiando os arquivos… | Fayllar kopyalanır…
+Criando os atalhos… | Qısayollar yaradılır…
+Pronto | Hazırdır
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows bu qovluğa yazmağa icazə vermir. Geri qayıdın və özünüzə aid bir qovluq seçin.
+Este arquivo não traz o MacFiles dentro. | Bu faylın içində MacFiles yoxdur.
+O pacote está estragado. Baixe o instalador de novo. | Paket zədələnib. Quraşdırıcını yenidən endirin.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles hələ açıqdır. Onun parametrlərində “Çıx” düyməsini basın və yenidən cəhd edin.
+O MacFiles não está mais nesta pasta. | MacFiles artıq bu qovluqda deyil.
+Tirando os atalhos… | Qısayollar silinir…
+Apagando os arquivos… | Fayllar silinir…
+Levando seus ajustes para a Lixeira… | Parametrləriniz Zibil qutusuna atılır…
+Instalador do MacFiles | MacFiles quraşdırıcısı
+Minimizar | Kiçilt
+Fechar janela | Pəncərəni bağla
+Explorador de arquivos para Windows | Windows üçün fayl bələdçisi
+Desinstalar | Sil
+Instalar | Quraşdır
+Idioma | Dil
+Local de instalação | Quraşdırma yeri
+Adicionar atalho na área de trabalho | İş masasına qısayol əlavə et
+Apagar os arquivos de configuração | Parametr fayllarını sil
+Seus ajustes vão para a Lixeira | Parametrləriniz Zibil qutusuna atılacaq
+Fechar | Bağla
+Versão {0} | Versiya {0}
+Desinstalador do MacFiles | MacFiles-ın silinməsi
+O MacFiles não está instalado | MacFiles quraşdırılmayıb
+Desinstalar o MacFiles | MacFiles-ı sil
+Como você quer instalar? | Necə quraşdırmaq istəyirsiniz?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Tətbiq və onun qısayolları kompüterdən silinəcək. Fayllarınız olduğu kimi qalacaq.
+Escolha a pasta e os atalhos. | Qovluğu və qısayolları seçin.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles üçün .NET 11 lazımdır, bu kompüterdə isə o yoxdur. O, Microsoft-dan endiriləcək (ən çoxu 75 MB) və Windows sizdən icazə istəyəcək.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles Fayl Bələdçisi pəncərələrini, eləcə də “Aç” və “Saxla” pəncərələrini əvəz edir. Bunu onun parametrlərində söndürə bilərsiniz.
+Desinstalando o MacFiles | MacFiles silinir
+Instalando o MacFiles | MacFiles quraşdırılır
+Atualizando o MacFiles | MacFiles yenilənir
+Preparando… | Hazırlanır…
+Não deu certo | Alınmadı
+MacFiles desinstalado | MacFiles silindi
+Tudo pronto! | Hər şey hazırdır!
+Valeu por ter usado. | İstifadə etdiyiniz üçün təşəkkürlər.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles quraşdırıldı, indi aça bilərsiniz.
+Abrir o MacFiles | MacFiles-ı aç
+Onde instalar o MacFiles | MacFiles harada quraşdırılsın
+Escolher | Seç
+Desenvolvido por | Tərtibatçı:
+O idioma novo aparece quando o MacFiles reabrir. | Yeni dil MacFiles yenidən açılanda görünəcək.
+Reabrir agora | İndi yenidən aç
+bytes KB MB GB TB | bayt KB MB GB TB

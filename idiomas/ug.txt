@@ -1,0 +1,256 @@
+# Português | ئۇيغۇرچە
+Tamanho dos ícones | سىنبەلگە چوڭلۇقى
+Voltar | قايتىش
+Avançar | ئالدىغا
+Buscar | ئىزدەش
+Visualização | كۆرۈنۈش
+Ordenar e agrupar | تەرتىپلەش ۋە گۇرۇپپىلاش
+Nova pasta | يېڭى قىسقۇچ
+Nova guia | يېڭى بەتكۈچ
+Ajustes | تەڭشەك
+Favoritos | يىغقۇچ
+Galeria | رەسىمدان
+Fixados | مىخلانغانلار
+Arraste uma pasta para cá | قىسقۇچنى بۇ يەرگە سۆرەڭ
+Recentes | يېقىنقىلار
+Nuvem | بۇلۇت
+Locais | ئورۇنلار
+Este computador | بۇ كومپيۇتېر
+Extrair tudo | ھەممىنى يېيىش
+Abrir | ئېچىش
+Abrir em nova guia | يېڭى بەتكۈچتە ئېچىش
+Mostrar na pasta | قىسقۇچتا كۆرسىتىش
+Desafixar | مىخنى ئېلىۋېتىش
+Fixar na barra lateral | يانبالداققا مىخلاش
+Mover para cima | ئۈستىگە يۆتكەش
+Mover para baixo | ئاستىغا يۆتكەش
+Fechar guia | بەتكۈچنى تاقاش
+Duplicar guia | بەتكۈچنى كۆپەيتىش
+Fechar as outras guias | باشقا بەتكۈچلەرنى تاقاش
+Nada encontrado | ھېچنېمە تېپىلمىدى
+Pasta vazia | بۇ قىسقۇچ بوش
+1 item | 1 تۈر
+{0} itens | {0} تۈر
+{0} de {1} selecionados | {1} تۈردىن {0} تاللاندى
+procurando… | ئىزدەۋاتىدۇ…
+Ícones | سىنبەلگە
+Detalhes | تەپسىلات
+Compacta | ئىخچام
+Lado a lado | كاھىش
+Conteúdo | مەزمۇن
+Ver como | كۆرۈش شەكلى
+Ícones extragrandes | ئالاھىدە چوڭ سىنبەلگە
+Ícones grandes | چوڭ سىنبەلگە
+Ícones médios | ئوتتۇراھال سىنبەلگە
+Ícones pequenos | كىچىك سىنبەلگە
+Imagem colada | چاپلانغان رەسىم
+Texto colado | چاپلانغان تېكىست
+Extraindo {0}… | {0} نى يېيىۋاتىدۇ…
+Extrair para | يېيىش ئورنى
+Extraindo… | يېيىۋاتىدۇ…
+Vazio | بوش
+Abrir com | ئېچىش ئۇسۇلى
+Ordenar por | تەرتىپلەش ئۇسۇلى
+Nome | نامى
+Data | چېسلا
+Tipo | تىپى
+Tamanho | چوڭلۇقى
+Crescente | ئۆسكۈچى
+Decrescente | كېمەيگۈچى
+Agrupar por | گۇرۇپپىلاش ئۇسۇلى
+Nenhum | يوق
+Agrupar esta pasta por | بۇ قىسقۇچنى گۇرۇپپىلاش ئۇسۇلى
+Desafixar da barra lateral | يانبالداقتىن مىخنى ئېلىۋېتىش
+Espiar | ئالدىن كۆرۈش
+Espaço | بوشلۇق
+Abrir com… | ئېچىش ئۇسۇلى…
+Manter no Dock | Dock تا ساقلاش
+Recortar | كېسىش
+Copiar | كۆچۈرۈش
+Copiar caminho | يولىنى كۆچۈرۈش
+Duplicar | كۆپەيتىش
+Extrair para… | باشقا ئورۇنغا يېيىش…
+Extrair aqui | بۇ يەرگە يېيىش
+Compactar | پىرېسلاش
+Renomear | نام ئۆزگەرتىش
+Mover para a Lixeira | ئەخلەتخانىغا يۆتكەش
+Propriedades | خاسلىقلار
+Extrair tudo para… | ھەممىنى باشقا ئورۇنغا يېيىش…
+Colar | چاپلاش
+Esconder arquivos ocultos | يوشۇرۇن ھۆججەتلەرنى يوشۇرۇش
+Mostrar arquivos ocultos | يوشۇرۇن ھۆججەتلەرنى كۆرسىتىش
+Atualizar | قايتا يۈكلەش
+Manter esta pasta no Dock | بۇ قىسقۇچنى Dock تا ساقلاش
+Abrir no Terminal | تېرمىنالدا ئېچىش
+Abrir no Explorer do Windows | ھۆججەت باشقۇرغۇچتا ئېچىش
+Local | ئورنى
+Uso | ئىشلىتىلىشى
+Modificado | ئۆزگەرتكەن چېسلا
+Disco | دىسكا
+Pasta | ھۆججەت قىسقۇچ
+Disco removível | يۆتكىلىشچان دىسكا
+Disco local | يەرلىك دىسكا
+Pastas | قىسقۇچلار
+No futuro | كەلگۈسىدە
+Hoje | بۈگۈن
+Ontem | تۈنۈگۈن
+Nesta semana | مۇشۇ ھەپتىنىڭ بېشىدا
+Semana passada | ئۆتكەن ھەپتە
+Neste mês | مۇشۇ ئاينىڭ بېشىدا
+Mês passado | ئۆتكەن ئاي
+Neste ano | مۇشۇ يىلنىڭ بېشىدا
+Há mais tempo | خېلى بۇرۇن
+Enormes, de 1 GB ou mais | غايەت چوڭ، 1 GB ياكى ئۇنىڭدىن چوڭ
+Muito grandes, de 128 MB a 1 GB | ناھايىتى چوڭ، 128 MB دىن 1 GB غىچە
+Grandes, de 16 a 128 MB | چوڭ، 16 دىن 128 MB غىچە
+Médios, de 1 a 16 MB | ئوتتۇراھال، 1 دىن 16 MB غىچە
+Pequenos, de 16 KB a 1 MB | كىچىك، 16 KB دىن 1 MB غىچە
+Minúsculos, até 16 KB | ناھايىتى كىچىك، 16 KB غىچە
+Vazios | بوش
+{0} de {1} usados | ئىشلىتىلگىنى: {0} / {1}
+Hoje, {0} | بۈگۈن، {0}
+Ontem, {0} | تۈنۈگۈن، {0}
+Salvar | ساقلاش
+Selecionar pasta | قىسقۇچ تاللاش
+Cancelar | بىكار قىلىش
+Usar a janela do Windows desta vez | بۇ قېتىم Windows كۆزنىكىنى ئىشلىتىش
+{0} livres de {1} | بوش: {0} / {1}
+Ajustes do MacFiles | MacFiles تەڭشىكى
+Geral | ئادەتتىكى
+Barra lateral | يانبالداق
+No lugar do Explorer | باشقۇرغۇچنىڭ ئورنىدا
+Atalhos | تېزلەتمىلەر
+Sobre | ھەققىدە
+Iniciar com o Windows | Windows بىلەن بىللە قوزغىتىش
+Fica pronto em segundo plano, para as pastas abrirem na hora. | قىسقۇچلار دەرھال ئېچىلىشى ئۈچۈن ئارقا سۇپىدا تەييار تۇرىدۇ.
+Aparência | تاشقى كۆرۈنۈش
+Tema | ئۇسلۇب
+Automático | ئاپتوماتىك
+Claro | ئاچ
+Escuro | تۇتۇق
+Azul | كۆك
+Roxo | بىنەپشە
+Rosa | ھالرەڭ
+Vermelho | قىزىل
+Laranja | ئاپېلسىن رەڭ
+Verde | يېشىل
+Grafite | كۈلرەڭ
+Cor de destaque | گەۋدىلەندۈرۈش رەڭگى
+Encerrar o MacFiles | MacFiles تىن چېكىنىش
+Encerrar | چېكىنىش
+Mostrar como | كۆرسىتىش شەكلى
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ھەر قانداق قىسقۇچتا Ctrl نى بېسىپ تۇرۇپ چاشقىنەك چاقىنى ئايلاندۇرسىڭىز، چوڭلۇقى ئۆزگىرىدۇ. ئەڭ كىچىك سىنبەلگىدىن كېيىن تەپسىلاتقا ئالمىشىدۇ.
+Ordem | تەرتىپ
+Sentido | يۆنىلىش
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | پەقەت بىر قىسقۇچنىلا گۇرۇپپىلاش ئۈچۈن، ئۇنىڭ كۆزنىكىنىڭ ئۈستىدىكى تەرتىپلەش كۇنۇپكىسىنى ئىشلىتىڭ.
+Animar os arquivos ao mover | ھۆججەتلەر يۆتكەلگەندە جانلاندۇرۇم كۆرسىتىش
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | تاقالغان بۆلەك يىغىلغان ھالەتتە تۇرىدۇ: ئېچىش ئۈچۈن نامىنى چېكىڭ. «يېقىنقىلار» پۈتۈنلەي يوقىلىدۇ.
+Pastas fixadas | مىخلانغان قىسقۇچلار
+Nenhuma: use o botão direito em uma pasta para fixar | يوق: مىخلاش ئۈچۈن قىسقۇچنى ئوڭ چېكىڭ
+Abrir pastas e discos no MacFiles | قىسقۇچ ۋە دىسكىلارنى MacFiles تا ئېچىش
+Trocar as janelas do Explorer | ھۆججەت باشقۇرغۇچ كۆزنەكلىرىنى ئالماشتۇرۇش
+Trocar as janelas de Abrir e Salvar | ئېچىش ۋە ساقلاش كۆزنەكلىرىنى ئالماشتۇرۇش
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | بىرىنچىسى ئىشلەتكۈچى ھېساباتىڭىزنىڭ تىزىملاش جەدۋىلىنى ئۆزگەرتىدۇ، تاقىسىڭىز ئەسلىگە قايتىدۇ. ئىككىنچىسى Win+E نى ۋە ھۆججەت باشقۇرغۇچنى ئاچىدىغان پروگراممىلارنى بىر تەرەپ قىلىدۇ. ئەخلەتخانا ۋە كونترول تاختىسى يەنىلا ھۆججەت باشقۇرغۇچتا ئېچىلىدۇ.
+Programas que ficam com a janela do Windows | Windows كۆزنىكىنى ئىشلىتىدىغان پروگراممىلار
+Nomes, separados por vírgula | ناملار، پەش بىلەن ئايرىلىدۇ
+Exemplo: photoshop, winword. | مەسىلەن: photoshop, winword.
+Fixar pastas e programas no Dock | قىسقۇچ ۋە پروگراممىلارنى Dock قا مىخلاش
+Conectado | ئۇلاندى
+Não encontrado | تېپىلمىدى
+Precisa da versão {0} | {0} نەشرى كېرەك
+O MacBar está fechado | MacBar تاقاق
+Não encontrada | تېپىلمىدى
+Escolher… | تاللاش…
+Onde está o MacBar? | MacBar قەيەردە؟
+Pasta do MacBar | MacBar قىسقۇچى
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} نەشرى قاچىلانغان. MacBar تەڭشىكىدىن يېڭىلاپ، بۇ بەتنى قايتا ئېچىڭ.
+Não há um MacBar.exe nessa pasta. | بۇ قىسقۇچتا MacBar.exe يوق.
+Guias | بەتكۈچلەر
+Reabrir a última fechada | ئاخىرقى تاقالغان بەتكۈچنى قايتا ئېچىش
+Nova janela | يېڭى كۆزنەك
+Ver | كۆرۈنۈش
+Espiar o arquivo | ھۆججەتنى ئالدىن كۆرۈش
+Mudar o tamanho, até virar detalhes | چوڭلۇقىنى تەپسىلاتقىچە ئۆزگەرتىش
+roda do mouse | چاشقىنەك چاقى
+Trocar a visualização | كۆرۈنۈشنى ئالماشتۇرۇش
+Ctrl+1 a Ctrl+5 | Ctrl+1 دىن Ctrl+5 كىچە
+Digitar um caminho | يول كىرگۈزۈش
+Arquivos | ھۆججەتلەر
+Versão | نەشرى
+Atualização | يېڭىلانما
+Atualizar sozinho | ئاپتوماتىك يېڭىلاش
+Há a versão {0} | {0} نەشرى چىقتى
+Versão nova | يېڭى نەشرى
+Procurar | تەكشۈرۈش
+Atualizar agora | ھازىر يېڭىلاش
+Baixando: {0}% | چۈشۈرۈۋاتىدۇ: {0}%
+Você já tem a última | سىزدىكىسى ئەڭ يېڭى نەشرى
+Sem conexão para procurar agora | ھازىر تەكشۈرگىلى بولمىدى: تور ئۇلانمىغان
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ھەر ئالتە سائەتتە GitHub نى تەكشۈرىدۇ ۋە MacFiles نىڭ ھېچقانداق كۆزنىكى ئوچۇق بولمىغاندا يېڭىلايدۇ.
+Pasta dos ajustes | تەڭشەك قىسقۇچى
+Este zip está danificado ou incompleto. | بۇ zip ھۆججىتى بۇزۇلغان ياكى تولۇق ئەمەس.
+O Windows não deixa abrir esta pasta. | Windows بۇ قىسقۇچنى ئېچىشقا رۇخسەت قىلمايدۇ.
+Esta pasta não existe mais. | بۇ قىسقۇچ ئەمدى مەۋجۇت ئەمەس.
+Não deu para abrir esta pasta. | بۇ قىسقۇچنى ئاچقىلى بولمىدى.
+A atualização publicada não tem a assinatura certa. | ئېلان قىلىنغان يېڭىلانمىنىڭ ئىمزاسى توغرا ئەمەس.
+O arquivo baixado não confere com o publicado. | چۈشۈرۈلگەن ھۆججەت ئېلان قىلىنغىنىغا ماس كەلمەيدۇ.
+O pacote veio incompleto. | بوغچا تولۇق ئەمەس.
+O arquivo é grande demais. | ھۆججەت بەك چوڭ.
+Este item não está mais no zip. | بۇ تۈر ئەمدى zip ھۆججىتىدە يوق.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | بۇ zip ھۆججىتى پارول بىلەن قوغدالغان، MacFiles بۇنداق ھۆججەتلەرنى تېخى ئاچالمايدۇ. باشقا پروگرامما تاللاش ئۈچۈن «ئېچىش ئۇسۇلى…» نى ئىشلىتىڭ.
+Baixando o .NET da Microsoft… | Microsoft تىن .NET نى چۈشۈرۈۋاتىدۇ…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | چۈشۈرۈلگەن .NET تە Microsoft نىڭ ئىمزاسى يوق، شۇڭا ئېچىلمىدى. قايتا سىناڭ.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET نى قاچىلاۋاتىدۇ. Windows سىزدىن ئىجازەت سورايدۇ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles نىڭ ئېچىلىشى ئۈچۈن .NET 11 كېرەك، ئەمما ئۇنى قاچىلاش بىكار قىلىندى.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 نى قاچىلىغىلى بولمىدى (كودى {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 نى چۈشۈرۈشكە تور ئۇلانمىغان. ئىنتېرنېتنى تەكشۈرۈپ قايتا سىناڭ.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ئۈچۈن Windows 10 (2004) ياكى ئۇنىڭدىن يېڭى نەشرى كېرەك.
+Fechando o MacFiles… | MacFiles نى تاقاۋاتىدۇ…
+Copiando os arquivos… | ھۆججەتلەرنى كۆچۈرۈۋاتىدۇ…
+Criando os atalhos… | تېزلەتمىلەرنى قۇرۇۋاتىدۇ…
+Pronto | تامام
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows بۇ قىسقۇچقا ساقلاشقا رۇخسەت قىلمايدۇ. قايتىپ، ئۆزىڭىزنىڭ بىر قىسقۇچىنى تاللاڭ.
+Este arquivo não traz o MacFiles dentro. | بۇ ھۆججەتنىڭ ئىچىدە MacFiles يوق.
+O pacote está estragado. Baixe o instalador de novo. | بوغچا بۇزۇلغان. قاچىلىغۇچنى قايتا چۈشۈرۈڭ.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles تېخى ئوچۇق. ئۇنىڭ تەڭشىكىدە «چېكىنىش» نى چېكىپ، قايتا سىناڭ.
+O MacFiles não está mais nesta pasta. | MacFiles ئەمدى بۇ قىسقۇچتا يوق.
+Tirando os atalhos… | تېزلەتمىلەرنى چىقىرىۋېتىۋاتىدۇ…
+Apagando os arquivos… | ھۆججەتلەرنى ئۆچۈرۈۋاتىدۇ…
+Levando seus ajustes para a Lixeira… | تەڭشەكلىرىڭىزنى ئەخلەتخانىغا يۆتكەۋاتىدۇ…
+Instalador do MacFiles | MacFiles قاچىلىغۇچ
+Minimizar | كىچىكلىتىش
+Fechar janela | كۆزنەكنى تاقاش
+Explorador de arquivos para Windows | Windows ئۈچۈن ھۆججەت باشقۇرغۇچ
+Desinstalar | ئۆچۈرۈۋېتىش
+Instalar | قاچىلاش
+Idioma | تىل
+Local de instalação | قاچىلاش ئورنى
+Adicionar atalho na área de trabalho | ئۈستەليۈزىگە تېزلەتمە قوشۇش
+Apagar os arquivos de configuração | تەڭشەك ھۆججەتلىرىنى ئۆچۈرۈش
+Seus ajustes vão para a Lixeira | تەڭشەكلىرىڭىز ئەخلەتخانىغا يۆتكىلىدۇ
+Fechar | تاقاش
+Versão {0} | {0} نەشرى
+Desinstalador do MacFiles | MacFiles ئۆچۈرۈۋەتكۈچ
+O MacFiles não está instalado | MacFiles قاچىلانمىغان
+Desinstalar o MacFiles | MacFiles نى ئۆچۈرۈۋېتىش
+Como você quer instalar? | قانداق قاچىلايسىز؟
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ئەپ ۋە ئۇنىڭ تېزلەتمىلىرى كومپيۇتېردىن چىقىرىۋېتىلىدۇ. ھۆججەتلىرىڭىز ئۆز پېتى قالىدۇ.
+Escolha a pasta e os atalhos. | قىسقۇچ ۋە تېزلەتمىلەرنى تاللاڭ.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ئۈچۈن .NET 11 كېرەك، ئەمما ئۇ بۇ كومپيۇتېردا يوق. ئۇ Microsoft تىن چۈشۈرۈلىدۇ (ئەڭ كۆپ 75 MB)، ھەمدە Windows سىزدىن ئىجازەت سورايدۇ.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ھۆججەت باشقۇرغۇچ كۆزنەكلىرىنىڭ ۋە ئېچىش، ساقلاش كۆزنەكلىرىنىڭ ئورنىنى ئالىدۇ. بۇنى ئۇنىڭ تەڭشىكىدە تاقىيالايسىز.
+Desinstalando o MacFiles | MacFiles نى ئۆچۈرۈۋېتىۋاتىدۇ
+Instalando o MacFiles | MacFiles نى قاچىلاۋاتىدۇ
+Atualizando o MacFiles | MacFiles نى يېڭىلاۋاتىدۇ
+Preparando… | تەييارلاۋاتىدۇ…
+Não deu certo | خاتالىق كۆرۈلدى
+MacFiles desinstalado | MacFiles ئۆچۈرۈۋېتىلدى
+Tudo pronto! | ھەممىسى تەييار!
+Valeu por ter usado. | ئىشلەتكىنىڭىزگە رەھمەت.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles قاچىلاندى، ئەمدى ئاچسىڭىز بولىدۇ.
+Abrir o MacFiles | MacFiles نى ئېچىش
+Onde instalar o MacFiles | MacFiles نى قەيەرگە قاچىلاش
+Escolher | تاللاش
+Desenvolvido por | ئىجادكارى:
+O idioma novo aparece quando o MacFiles reabrir. | يېڭى تىل MacFiles قايتا ئېچىلغاندا كۆرۈنىدۇ.
+Reabrir agora | ھازىر قايتا ئېچىش
+bytes KB MB GB TB | بايت KB MB GB TB

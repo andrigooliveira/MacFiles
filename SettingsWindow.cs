@@ -27,18 +27,18 @@ sealed class SettingsWindow : Window
 
     internal SettingsWindow()
     {
-        (Title, Width, Height, ResizeMode, WindowStartupLocation) = (Tr("Ajustes do MacFiles"), 780, 620, ResizeMode.CanMinimize, WindowStartupLocation.CenterScreen);
+        (Title, Width, Height, ResizeMode, WindowStartupLocation) = (Tr("Ajustes do MacFiles"), 796, 620, ResizeMode.CanMinimize, WindowStartupLocation.CenterScreen);
         (FontFamily, FontSize, UseLayoutRounding) = (new("Segoe UI Variable Text"), 13, true);
         MaxHeight = SystemParameters.WorkArea.Height;
         SetResourceReference(BackgroundProperty, "Knob");
         SetResourceReference(ForegroundProperty, "Fg");
         _sections = [("gear", Tr("Geral"), General), ("apps", Tr("Visualização"), Views), ("dock", Tr("Barra lateral"), Side), ("window", Tr("No lugar do Explorer"), Instead), ("keyboard", Tr("Atalhos"), Keys), ("info", Tr("Sobre"), About)];
-        var side = new Border { Width = 200, Child = _list, BorderThickness = new(0, 0, 1, 0) };
+        var side = new Border { Width = 216, Child = _list, BorderThickness = new(0, 0, 1, 0) };
         side.SetResourceReference(Border.BackgroundProperty, "SideBrush");
         side.SetResourceReference(Border.BorderBrushProperty, "HoverBrush");
         DockPanel.SetDock(side, Dock.Left);
         _scroll.Content = _page;
-        Content = new DockPanel { Children = { side, _scroll } };
+        Content = new DockPanel { Children = { side, _scroll }, FlowDirection = Lang.Flow };
         SourceInitialized += (_, _) => Dress();
         Theme.Changed += Dress;
         Closed += (_, _) => Theme.Changed -= Dress;
@@ -56,7 +56,9 @@ sealed class SettingsWindow : Window
         for (var i = 0; i < _sections.Count; i++)
         {
             var k = i;
-            var b = new RadioButton { Content = Line(_sections[i].Icon, _sections[i].Name), IsChecked = i == at, Margin = new(0, 0, 0, 2), GroupName = "secoes" };
+            var line = Line(_sections[i].Icon, _sections[i].Name);
+            (((TextBlock)line.Children[1]).MaxWidth, ((TextBlock)line.Children[1]).TextWrapping) = (150, TextWrapping.Wrap);
+            var b = new RadioButton { Content = line, IsChecked = i == at, Margin = new(0, 0, 0, 2), GroupName = "secoes" };
             b.SetResourceReference(StyleProperty, "SideRow");
             b.Checked += (_, _) => Show(k);
             _list.Children.Add(b);
@@ -86,6 +88,9 @@ sealed class SettingsWindow : Window
         _page.Children.Add(b);
     }
 
+    /// <summary>A largura de um cartao por dentro.</summary>
+    const double Room = 796 - 16 - 216 - 1 - 46 - 30;
+
     void Row(string icon, string text, FrameworkElement? control = null)
     {
         if (_card.Children.Count > 0)
@@ -103,6 +108,16 @@ sealed class SettingsWindow : Window
             row.Children.Add(control);
         }
         _card.Children.Add(row);
+        var label = (StackPanel)row.Children[0];
+        (((TextBlock)label.Children[1]).MaxWidth, ((TextBlock)label.Children[1]).TextWrapping) = (Room - 31, TextWrapping.Wrap);
+        if (control is null) return;
+        // Em algumas linguas os dois nao cabem lado a lado: o controle desce. Medido ja dentro da janela, com a fonte dela.
+        var any = new Size(double.PositiveInfinity, double.PositiveInfinity);
+        label.Measure(any);
+        control.Measure(any);
+        if (label.DesiredSize.Width + control.DesiredSize.Width + 12 <= Room) return;
+        DockPanel.SetDock(label, Dock.Top);
+        (label.Margin, control.Margin) = (new(0, 9, 0, 0), new(0, 6, 0, 9));
     }
 
     void Note(string text)
@@ -122,7 +137,7 @@ sealed class SettingsWindow : Window
 
     void Choice<T>(string icon, string text, T now, (T, string)[] all, Action<T> set)
     {
-        var line = new StackPanel { Orientation = Orientation.Horizontal };
+        var line = new WrapPanel { MaxWidth = Room - 4 };
         foreach (var (value, name) in all)
         {
             var r = new RadioButton { Content = name, IsChecked = Equals(value, now), GroupName = text };
@@ -164,8 +179,36 @@ sealed class SettingsWindow : Window
             colors.Children.Add(r);
         }
         Row("palette", Tr("Cor de destaque"), colors);
+        Tongue();
         Group();
         Row("close", Tr("Encerrar o MacFiles"), Plain(Tr("Encerrar"), () => Application.Current.Shutdown()));
+    }
+
+    /// <summary>Automatico e a lingua do Windows. A troca vale ao reabrir: as janelas ja abertas nao mudam no meio.</summary>
+    void Tongue()
+    {
+        Group();
+        var auto = Tr("Automático") + " · " + Lang.NameOf(Lang.OfWindows());
+        var pick = Plain((Lang.Choice is { } code ? Lang.NameOf(code) : auto) + "  ⌄", () => { });
+        pick.Click += (_, _) =>
+        {
+            var menu = new ContextMenu { PlacementTarget = pick, Placement = System.Windows.Controls.Primitives.PlacementMode.Bottom };
+            void Add(string name, string? to)
+            {
+                var i = new MenuItem { Header = name, IsCheckable = false, Icon = Lang.Choice == to ? new TextBlock { Text = "\uE73E", FontFamily = new("Segoe Fluent Icons, Segoe MDL2 Assets"), FontSize = 12 } : null };
+                i.Click += (_, _) => { Lang.Choose(to); Show(_at); };
+                menu.Items.Add(i);
+            }
+            Add(auto, null);
+            menu.Items.Add(new Separator());
+            foreach (var l in Lang.All) Add(l.Name, l.Code);
+            // A lista e longa: abre ja na lingua em uso.
+            menu.Opened += (_, _) => Dispatcher.BeginInvoke(() => menu.Items.OfType<MenuItem>().FirstOrDefault(i => i.Icon is not null)?.BringIntoView(), System.Windows.Threading.DispatcherPriority.Loaded);
+            menu.IsOpen = true;
+        };
+        Row("text", Tr("Idioma"), pick);
+        if ((Lang.Choice ?? Lang.OfWindows()) == Lang.Code) return;
+        Row("restart", Tr("O idioma novo aparece quando o MacFiles reabrir."), Plain(Tr("Reabrir agora"), () => Updater.Restart(true)));
     }
 
     void Views()
@@ -191,8 +234,8 @@ sealed class SettingsWindow : Window
     void Side()
     {
         Group();
-        foreach (var (icon, name) in new[] { ("start", Tr("Favoritos")), ("picture", Tr("Galeria")), ("pin", Tr("Fixados")), ("cloud", Tr("Nuvem")), ("drive", Tr("Locais")) })
-            Switch(icon, name, !S.Closed.Contains(name), on => { S.Closed.Remove(name); if (!on) S.Closed.Add(name); S.Save(false); Browser.FillSides(); });
+        foreach (var (icon, key, name) in new[] { ("start", "Favoritos", Tr("Favoritos")), ("picture", "Galeria", Tr("Galeria")), ("pin", "Fixados", Tr("Fixados")), ("cloud", "Nuvem", Tr("Nuvem")), ("drive", "Locais", Tr("Locais")) })
+            Switch(icon, name, !S.Closed.Contains(key), on => { S.Closed.Remove(key); if (!on) S.Closed.Add(key); S.Save(false); Browser.FillSides(); });
         Switch("clock", Tr("Recentes"), S.Recents, on => { S.Recents = on; S.Save(false); Browser.FillSides(); });
         Note(Tr("Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo."));
         Group(Tr("Pastas fixadas"));
@@ -251,7 +294,7 @@ sealed class SettingsWindow : Window
 
     void Keys()
     {
-        void Key(string icon, string text, string keys) { var k = new TextBlock { Text = keys }; k.SetResourceReference(TextBlock.ForegroundProperty, "Dim"); Row(icon, text, k); }
+        void Key(string icon, string text, string keys) { var k = Lang.Named(new TextBlock { Text = keys }, keys); k.SetResourceReference(TextBlock.ForegroundProperty, "Dim"); Row(icon, text, k); }
         Group(Tr("Guias"));
         Key("newwindow", Tr("Nova guia"), "Ctrl+T");
         Key("close", Tr("Fechar guia"), "Ctrl+W");
@@ -277,11 +320,13 @@ sealed class SettingsWindow : Window
     {
         Group();
         var v = new TextBlock { Text = typeof(Program).Assembly.GetName().Version!.ToString(3) };
+        Lang.Named(v, v.Text);
         v.SetResourceReference(TextBlock.ForegroundProperty, "Dim");
         Row("info", Tr("Versão"), v);
         Group(Tr("Atualização"));
         Switch("restart", Tr("Atualizar sozinho"), S.AutoUpdate, on => { S.AutoUpdate = on; S.Save(); });
         var state = new TextBlock { Text = Updater.Available is { } ready ? Tr("Há a versão {0}", ready.Version) : Tr("Versão nova"), VerticalAlignment = VerticalAlignment.Center };
+        Lang.Named(state, Tr("Versão"));
         Button look = null!;
         look = Plain(Updater.Available is null ? Tr("Procurar") : Tr("Atualizar agora"), async () =>
         {

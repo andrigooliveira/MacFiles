@@ -15,6 +15,7 @@ Explorador de arquivos para Windows com o visual do MacBar e do MacSnap. A meta 
 - **Barra lateral** (`Places.cs`): Favoritos, Galeria, Fixados, Recentes, Nuvem e Locais. Os fixados são nossos; na primeira vez vêm do Acesso rápido. O topo dela fica na faixa que arrasta a janela: item novo ali precisa de `SetIsHitTestVisibleInChrome`.
 - **Zips** (`Zips.cs`, `Working.cs`): `C:\x.zip\pasta` é um caminho como outro, só leitura. Não usa o Explorer, que perde o .zip quando o WinRAR é o dono. Extrai ao lado, em `.macfiles-*`, e só então põe no lugar. Cópias para abrir ou arrastar ficam em `%TEMP%\MacFiles` por dois dias. Falta: zip com senha, rar e 7z, e mudar um zip por dentro.
 - **Movimento** (`Motion.cs` e o trecho "Itens que mudam de lugar" em `FileView.cs`): compara onde cada item estava e está; só anima o que aparece na tela.
+- **Idiomas** (`idiomas`): no código os textos ficam em português, dentro de `Tr(...)`; cada `código.txt` tem uma tradução. O app segue a língua das telas do Windows, e a escolha da pessoa fica em `lingua.txt` (o `idioma.txt` das versões até a 0.3.0 é ignorado). Texto novo ou mudado: pôr nos arquivos completos de `idiomas` (as variantes pt-PT, en-GB, es-MX, fr-CA, ca-valencia e sr-Cyrl-BA só trazem o que muda da língua de base) e rodar `node idiomas/conferir.mjs`. Para ver o que não coube em uma língua: `--teste pasta --passos textos outra-pasta`, com o código dela em `pasta\lingua.txt`. Para uma língua nova: o arquivo e uma linha em `Lang.All`. As que se escrevem da direita para a esquerda (`Lang.IsRtl`) espelham a janela pelo `FlowDirection`; em `FileView`, que é desenhado à mão, `Write` e `Paint` desviram os textos e as imagens.
 - **Ajustes** (`SettingsWindow.cs`): a engrenagem ou Ctrl+vírgula.
 - **Copiar, mover, lixeira** (`ShellApi.cs`): o motor do próprio Windows, com o progresso e as perguntas dele.
 - **Residente** (`Program.cs`): o app fica aberto com uma janela de reserva pronta (`Browser.Prepare`).
@@ -31,7 +32,7 @@ Explorador de arquivos para Windows com o visual do MacBar e do MacSnap. A meta 
 1. **Feito:** janela, guias, busca, uso dos discos, espiada com Espaço, operações, troca de Abrir e Salvar e das janelas do Explorer.
 2. **Feito:** abrir pastas direto pelo registro e a integração com o MacBar. O Win+E continua interceptado: versões novas do Windows ignoram a troca dele pelo registro (files-community/Files, issue 19192).
 3. **Dia a dia:** lixeira, rede, celular (MTP), desfazer, colunas do Mac, dois painéis, etiquetas.
-4. **Lançamento:** instalador e atualização assinada feitos (`instalador`, `Updater.cs`, `publicar.md`). Faltam as traduções e a página no site.
+4. **Lançamento:** instalador e atualização assinada feitos (`instalador`, `Updater.cs`, `publicar.md`). Traduções feitas. Falta a página no site.
 
 O que foi visto no [Files](https://github.com/files-community/Files) (MIT) serviu só de referência; nenhum código foi copiado.
 

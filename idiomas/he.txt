@@ -1,0 +1,256 @@
+# Português | עברית
+Tamanho dos ícones | גודל הסמלים
+Voltar | הקודם
+Avançar | קדימה
+Buscar | חיפוש
+Visualização | תצוגה
+Ordenar e agrupar | מיון וקיבוץ
+Nova pasta | תיקיה חדשה
+Nova guia | כרטיסיה חדשה
+Ajustes | הגדרות
+Favoritos | מועדפים
+Galeria | גלריה
+Fixados | מוצמדים
+Arraste uma pasta para cá | גרור תיקיה לכאן
+Recentes | אחרונים
+Nuvem | ענן
+Locais | מיקומים
+Este computador | מחשב זה
+Extrair tudo | חלץ הכל
+Abrir | פתח
+Abrir em nova guia | פתח בכרטיסיה חדשה
+Mostrar na pasta | הצג בתיקיה
+Desafixar | בטל הצמדה
+Fixar na barra lateral | הצמד לסרגל הצידי
+Mover para cima | הזז למעלה
+Mover para baixo | הזז למטה
+Fechar guia | סגור כרטיסיה
+Duplicar guia | שכפל כרטיסיה
+Fechar as outras guias | סגור כרטיסיות אחרות
+Nada encontrado | לא נמצאו תוצאות
+Pasta vazia | תיקיה זו ריקה
+1 item | פריט אחד
+{0} itens | {0} פריטים
+{0} de {1} selecionados | נבחרו {0} מתוך {1}
+procurando… | מחפש…
+Ícones | סמלים
+Detalhes | פרטים
+Compacta | קומפקטי
+Lado a lado | אריחים
+Conteúdo | תוכן
+Ver como | הצג בתור
+Ícones extragrandes | סמלים גדולים במיוחד
+Ícones grandes | סמלים גדולים
+Ícones médios | סמלים בינוניים
+Ícones pequenos | סמלים קטנים
+Imagem colada | תמונה שהודבקה
+Texto colado | טקסט שהודבק
+Extraindo {0}… | מחלץ את {0}…
+Extrair para | חילוץ אל
+Extraindo… | מחלץ…
+Vazio | ריק
+Abrir com | פתח באמצעות
+Ordenar por | מיין לפי
+Nome | שם
+Data | תאריך
+Tipo | סוג
+Tamanho | גודל
+Crescente | סדר עולה
+Decrescente | סדר יורד
+Agrupar por | קבץ לפי
+Nenhum | ללא
+Agrupar esta pasta por | קבץ תיקיה זו לפי
+Desafixar da barra lateral | בטל הצמדה לסרגל הצידי
+Espiar | תצוגה מקדימה
+Espaço | רווח
+Abrir com… | פתח באמצעות…
+Manter no Dock | השאר ב-Dock
+Recortar | גזור
+Copiar | העתק
+Copiar caminho | העתק כנתיב
+Duplicar | שכפל
+Extrair para… | חלץ אל…
+Extrair aqui | חלץ לכאן
+Compactar | דחס
+Renomear | שנה שם
+Mover para a Lixeira | העבר לסל המיחזור
+Propriedades | מאפיינים
+Extrair tudo para… | חלץ הכל אל…
+Colar | הדבק
+Esconder arquivos ocultos | הסתר קבצים מוסתרים
+Mostrar arquivos ocultos | הצג קבצים מוסתרים
+Atualizar | רענן
+Manter esta pasta no Dock | השאר תיקיה זו ב-Dock
+Abrir no Terminal | פתח במסוף
+Abrir no Explorer do Windows | פתח בסייר הקבצים
+Local | מיקום
+Uso | שימוש
+Modificado | תאריך שינוי
+Disco | כונן
+Pasta | תיקיית קבצים
+Disco removível | דיסק נשלף
+Disco local | דיסק מקומי
+Pastas | תיקיות
+No futuro | בעתיד
+Hoje | היום
+Ontem | אתמול
+Nesta semana | מוקדם יותר השבוע
+Semana passada | בשבוע שעבר
+Neste mês | מוקדם יותר החודש
+Mês passado | בחודש שעבר
+Neste ano | מוקדם יותר השנה
+Há mais tempo | לפני זמן רב
+Enormes, de 1 GB ou mais | ענקיים, 1 GB ומעלה
+Muito grandes, de 128 MB a 1 GB | גדולים מאוד, מ-128 MB עד 1 GB
+Grandes, de 16 a 128 MB | גדולים, מ-16 עד 128 MB
+Médios, de 1 a 16 MB | בינוניים, מ-1 עד 16 MB
+Pequenos, de 16 KB a 1 MB | קטנים, מ-16 KB עד 1 MB
+Minúsculos, até 16 KB | זעירים, עד 16 KB
+Vazios | ריקים
+{0} de {1} usados | {0} מתוך {1} בשימוש
+Hoje, {0} | היום, {0}
+Ontem, {0} | אתמול, {0}
+Salvar | שמור
+Selecionar pasta | בחר תיקיה
+Cancelar | ביטול
+Usar a janela do Windows desta vez | השתמש הפעם בחלון של Windows
+{0} livres de {1} | {0} פנויים מתוך {1}
+Ajustes do MacFiles | הגדרות MacFiles
+Geral | כללי
+Barra lateral | סרגל צידי
+No lugar do Explorer | במקום סייר הקבצים
+Atalhos | קיצורי דרך
+Sobre | אודות
+Iniciar com o Windows | הפעל עם Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | נשאר מוכן ברקע, כדי שתיקיות ייפתחו מיד.
+Aparência | מראה
+Tema | ערכת נושא
+Automático | אוטומטי
+Claro | בהיר
+Escuro | כהה
+Azul | כחול
+Roxo | סגול
+Rosa | ורוד
+Vermelho | אדום
+Laranja | כתום
+Verde | ירוק
+Grafite | גרפיט
+Cor de destaque | צבע הדגשה
+Encerrar o MacFiles | יציאה מ-MacFiles
+Encerrar | יציאה
+Mostrar como | הצג בתור
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | בכל תיקיה, Ctrl וגלגלת העכבר משנים את הגודל. מתחת לסמל הקטן ביותר, התצוגה עוברת לפרטים.
+Ordem | מיון
+Sentido | כיוון
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | כדי לקבץ תיקיה אחת בלבד, השתמש בלחצן המיון בראש החלון שלה.
+Animar os arquivos ao mover | הנפש קבצים בזמן העברה
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | מקטע כבוי נשאר מכווץ: לחץ על שמו כדי לפתוח אותו. המקטע "אחרונים" נעלם לגמרי.
+Pastas fixadas | תיקיות מוצמדות
+Nenhuma: use o botão direito em uma pasta para fixar | אין: לחץ על תיקיה באמצעות לחצן העכבר הימני כדי להצמיד
+Abrir pastas e discos no MacFiles | פתח תיקיות וכוננים ב-MacFiles
+Trocar as janelas do Explorer | החלף את חלונות סייר הקבצים
+Trocar as janelas de Abrir e Salvar | החלף את חלונות הפתיחה והשמירה
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | האפשרות הראשונה משנה את הרישום של המשתמש שלך, ומחזירה אותו לקדמותו כשמכבים אותה. השנייה מטפלת ב-Win+E ובתוכניות שפותחות את סייר הקבצים. סל המיחזור ולוח הבקרה ממשיכים להיפתח בו.
+Programas que ficam com a janela do Windows | תוכניות שנשארות עם החלון של Windows
+Nomes, separados por vírgula | שמות, מופרדים בפסיקים
+Exemplo: photoshop, winword. | לדוגמה: photoshop, winword.
+Fixar pastas e programas no Dock | הצמד תיקיות ותוכניות ל-Dock
+Conectado | מחובר
+Não encontrado | לא נמצא
+Precisa da versão {0} | נדרשת גרסה {0}
+O MacBar está fechado | MacBar סגור
+Não encontrada | לא נמצאה
+Escolher… | בחר…
+Onde está o MacBar? | היכן נמצא MacBar?
+Pasta do MacBar | התיקיה של MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | גרסה {0} מותקנת. עדכן דרך הגדרות MacBar ופתח דף זה שוב.
+Não há um MacBar.exe nessa pasta. | אין MacBar.exe בתיקיה זו.
+Guias | כרטיסיות
+Reabrir a última fechada | פתח מחדש את האחרונה שנסגרה
+Nova janela | חלון חדש
+Ver | תצוגה
+Espiar o arquivo | תצוגה מקדימה של הקובץ
+Mudar o tamanho, até virar detalhes | שינוי הגודל, עד לתצוגת פרטים
+roda do mouse | גלגלת העכבר
+Trocar a visualização | החלפת התצוגה
+Ctrl+1 a Ctrl+5 | Ctrl+1 עד Ctrl+5
+Digitar um caminho | הקלדת נתיב
+Arquivos | קבצים
+Versão | גרסה
+Atualização | עדכון
+Atualizar sozinho | עדכן אוטומטית
+Há a versão {0} | גרסה {0} זמינה
+Versão nova | גרסה חדשה
+Procurar | בדוק
+Atualizar agora | עדכן כעת
+Baixando: {0}% | מוריד: {0}%
+Você já tem a última | כבר יש לך את הגרסה האחרונה
+Sem conexão para procurar agora | לא ניתן לבדוק כעת: אין חיבור
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | בודק ב-GitHub כל שש שעות, ומתעדכן כשאין חלונות פתוחים של MacFiles.
+Pasta dos ajustes | תיקיית ההגדרות
+Este zip está danificado ou incompleto. | קובץ ה-zip פגום או לא שלם.
+O Windows não deixa abrir esta pasta. | Windows אינו מאפשר לפתוח תיקיה זו.
+Esta pasta não existe mais. | תיקיה זו כבר לא קיימת.
+Não deu para abrir esta pasta. | לא ניתן היה לפתוח תיקיה זו.
+A atualização publicada não tem a assinatura certa. | לעדכון שפורסם אין החתימה הנכונה.
+O arquivo baixado não confere com o publicado. | הקובץ שהורד אינו תואם לקובץ שפורסם.
+O pacote veio incompleto. | החבילה לא שלמה.
+O arquivo é grande demais. | הקובץ גדול מדי.
+Este item não está mais no zip. | פריט זה כבר לא נמצא בקובץ ה-zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | קובץ ה-zip מוגן בסיסמה, ו-MacFiles עדיין לא פותח קבצים כאלה. השתמש באפשרות "פתח באמצעות…" כדי לבחור תוכנית אחרת.
+Baixando o .NET da Microsoft… | מוריד את .NET מ-Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | הקובץ של .NET שהורד אינו חתום על-ידי Microsoft, ולכן לא נפתח. נסה שוב.
+Instalando o .NET. O Windows vai pedir sua permissão… | מתקין את .NET. מערכת Windows תבקש את רשותך…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles זקוק ל-.NET 11 כדי לפעול, וההתקנה שלו בוטלה.
+Não deu para instalar o .NET 11 (código {0}). | לא ניתן היה להתקין את .NET 11 (קוד {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | אין חיבור להורדת .NET 11. בדוק את האינטרנט ונסה שוב.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles דורש Windows 10 (2004) ואילך.
+Fechando o MacFiles… | סוגר את MacFiles…
+Copiando os arquivos… | מעתיק את הקבצים…
+Criando os atalhos… | יוצר קיצורי דרך…
+Pronto | בוצע
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows אינו מאפשר לשמור בתיקיה זו. חזור ובחר תיקיה משלך.
+Este arquivo não traz o MacFiles dentro. | קובץ זה אינו מכיל את MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | החבילה פגומה. הורד שוב את תוכנית ההתקנה.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles עדיין פתוח. לחץ על "יציאה" בהגדרות שלו ונסה שוב.
+O MacFiles não está mais nesta pasta. | MacFiles כבר לא נמצא בתיקיה זו.
+Tirando os atalhos… | מסיר את קיצורי הדרך…
+Apagando os arquivos… | מוחק את הקבצים…
+Levando seus ajustes para a Lixeira… | מעביר את ההגדרות שלך לסל המיחזור…
+Instalador do MacFiles | התקנת MacFiles
+Minimizar | מזער
+Fechar janela | סגור חלון
+Explorador de arquivos para Windows | סייר קבצים עבור Windows
+Desinstalar | הסר התקנה
+Instalar | התקן
+Idioma | שפה
+Local de instalação | מיקום ההתקנה
+Adicionar atalho na área de trabalho | הוסף קיצור דרך לשולחן העבודה
+Apagar os arquivos de configuração | מחק את קובצי ההגדרות
+Seus ajustes vão para a Lixeira | ההגדרות שלך יועברו לסל המיחזור
+Fechar | סגור
+Versão {0} | גרסה {0}
+Desinstalador do MacFiles | הסרת התקנה של MacFiles
+O MacFiles não está instalado | MacFiles אינו מותקן
+Desinstalar o MacFiles | הסר את התקנת MacFiles
+Como você quer instalar? | איך ברצונך להתקין?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | האפליקציה וקיצורי הדרך שלה יוסרו מהמחשב. הקבצים שלך יישארו כפי שהם.
+Escolha a pasta e os atalhos. | בחר את התיקיה ואת קיצורי הדרך.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles זקוק ל-.NET 11, שחסר במחשב זה. הוא יתקבל בהורדה מ-Microsoft (עד 75 MB), ו-Windows יבקש את רשותך.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles מחליף את חלונות סייר הקבצים ואת חלונות הפתיחה והשמירה. אפשר לכבות זאת בהגדרות שלו.
+Desinstalando o MacFiles | מסיר את התקנת MacFiles
+Instalando o MacFiles | מתקין את MacFiles
+Atualizando o MacFiles | מעדכן את MacFiles
+Preparando… | מכין…
+Não deu certo | משהו השתבש
+MacFiles desinstalado | התקנת MacFiles הוסרה
+Tudo pronto! | הכל מוכן!
+Valeu por ter usado. | תודה שהשתמשת.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles מותקן ואפשר לפתוח אותו עכשיו.
+Abrir o MacFiles | פתח את MacFiles
+Onde instalar o MacFiles | היכן להתקין את MacFiles
+Escolher | בחר
+Desenvolvido por | פותח על-ידי
+O idioma novo aparece quando o MacFiles reabrir. | השפה החדשה תופיע כש-MacFiles ייפתח מחדש.
+Reabrir agora | פתח מחדש כעת
+bytes KB MB GB TB | בתים KB MB GB TB

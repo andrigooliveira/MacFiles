@@ -1,0 +1,256 @@
+# Português | ಕನ್ನಡ
+Tamanho dos ícones | ಐಕಾನ್ ಗಾತ್ರ
+Voltar | ಹಿಂದೆ
+Avançar | ಮುಂದೆ
+Buscar | ಹುಡುಕಿ
+Visualização | ವೀಕ್ಷಣೆ
+Ordenar e agrupar | ವಿಂಗಡಣೆ ಮತ್ತು ಗುಂಪು
+Nova pasta | ಹೊಸ ಫೋಲ್ಡರ್
+Nova guia | ಹೊಸ ಟ್ಯಾಬ್
+Ajustes | ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+Favoritos | ಮೆಚ್ಚಿನವುಗಳು
+Galeria | ಗ್ಯಾಲರಿ
+Fixados | ಪಿನ್ ಮಾಡಿರುವುದು
+Arraste uma pasta para cá | ಫೋಲ್ಡರ್ ಅನ್ನು ಇಲ್ಲಿಗೆ ಎಳೆಯಿರಿ
+Recentes | ಇತ್ತೀಚಿನವು
+Nuvem | ಕ್ಲೌಡ್
+Locais | ಸ್ಥಳಗಳು
+Este computador | ಈ PC
+Extrair tudo | ಎಲ್ಲವನ್ನೂ ಹೊರತೆಗೆಯಿರಿ
+Abrir | ತೆರೆಯಿರಿ
+Abrir em nova guia | ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ
+Mostrar na pasta | ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ತೋರಿಸಿ
+Desafixar | ಅನ್‌ಪಿನ್ ಮಾಡಿ
+Fixar na barra lateral | ಸೈಡ್‌ಬಾರ್‌ಗೆ ಪಿನ್ ಮಾಡಿ
+Mover para cima | ಮೇಲಕ್ಕೆ ಸರಿಸಿ
+Mover para baixo | ಕೆಳಕ್ಕೆ ಸರಿಸಿ
+Fechar guia | ಟ್ಯಾಬ್ ಮುಚ್ಚಿ
+Duplicar guia | ಟ್ಯಾಬ್ ನಕಲು ಮಾಡಿ
+Fechar as outras guias | ಇತರ ಟ್ಯಾಬ್‌ಗಳನ್ನು ಮುಚ್ಚಿ
+Nada encontrado | ಏನೂ ಕಂಡುಬಂದಿಲ್ಲ
+Pasta vazia | ಈ ಫೋಲ್ಡರ್ ಖಾಲಿಯಾಗಿದೆ
+1 item | 1 ಐಟಂ
+{0} itens | {0} ಐಟಂಗಳು
+{0} de {1} selecionados | {1} ರಲ್ಲಿ {0} ಆಯ್ಕೆಯಾಗಿದೆ
+procurando… | ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+Ícones | ಐಕಾನ್‌ಗಳು
+Detalhes | ವಿವರಗಳು
+Compacta | ಕಾಂಪ್ಯಾಕ್ಟ್
+Lado a lado | ಟೈಲ್‌ಗಳು
+Conteúdo | ವಿಷಯ
+Ver como | ವೀಕ್ಷಣೆ ವಿಧಾನ
+Ícones extragrandes | ಅತಿ ದೊಡ್ಡ ಐಕಾನ್‌ಗಳು
+Ícones grandes | ದೊಡ್ಡ ಐಕಾನ್‌ಗಳು
+Ícones médios | ಮಧ್ಯಮ ಐಕಾನ್‌ಗಳು
+Ícones pequenos | ಚಿಕ್ಕ ಐಕಾನ್‌ಗಳು
+Imagem colada | ಅಂಟಿಸಿದ ಚಿತ್ರ
+Texto colado | ಅಂಟಿಸಿದ ಪಠ್ಯ
+Extraindo {0}… | {0} ಹೊರತೆಗೆಯಲಾಗುತ್ತಿದೆ…
+Extrair para | ಇಲ್ಲಿಗೆ ಹೊರತೆಗೆಯಿರಿ
+Extraindo… | ಹೊರತೆಗೆಯಲಾಗುತ್ತಿದೆ…
+Vazio | ಖಾಲಿ
+Abrir com | ಇದರೊಂದಿಗೆ ತೆರೆಯಿರಿ
+Ordenar por | ಇದರಂತೆ ವಿಂಗಡಿಸಿ
+Nome | ಹೆಸರು
+Data | ದಿನಾಂಕ
+Tipo | ಪ್ರಕಾರ
+Tamanho | ಗಾತ್ರ
+Crescente | ಆರೋಹಣ
+Decrescente | ಅವರೋಹಣ
+Agrupar por | ಇದರಂತೆ ಗುಂಪು ಮಾಡಿ
+Nenhum | ಯಾವುದೂ ಇಲ್ಲ
+Agrupar esta pasta por | ಈ ಫೋಲ್ಡರ್ ಅನ್ನು ಇದರಂತೆ ಗುಂಪು ಮಾಡಿ
+Desafixar da barra lateral | ಸೈಡ್‌ಬಾರ್‌ನಿಂದ ಅನ್‌ಪಿನ್ ಮಾಡಿ
+Espiar | ಪೂರ್ವವೀಕ್ಷಣೆ
+Espaço | Space
+Abrir com… | ಇದರೊಂದಿಗೆ ತೆರೆಯಿರಿ…
+Manter no Dock | Dock ನಲ್ಲಿ ಇರಿಸಿ
+Recortar | ಕತ್ತರಿಸಿ
+Copiar | ನಕಲಿಸಿ
+Copiar caminho | ಪಾಥ್ ಆಗಿ ನಕಲಿಸಿ
+Duplicar | ಪ್ರತಿ ಮಾಡಿ
+Extrair para… | ಇಲ್ಲಿಗೆ ಹೊರತೆಗೆಯಿರಿ…
+Extrair aqui | ಈ ಫೋಲ್ಡರ್‌ನಲ್ಲೇ ಹೊರತೆಗೆಯಿರಿ
+Compactar | ಸಂಕುಚಿಸಿ
+Renomear | ಮರುಹೆಸರಿಸಿ
+Mover para a Lixeira | ಮರುಬಳಕೆ ಬಿನ್‌ಗೆ ಸರಿಸಿ
+Propriedades | ಗುಣಲಕ್ಷಣಗಳು
+Extrair tudo para… | ಎಲ್ಲವನ್ನೂ ಇಲ್ಲಿಗೆ ಹೊರತೆಗೆಯಿರಿ…
+Colar | ಅಂಟಿಸಿ
+Esconder arquivos ocultos | ಅಡಗಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ
+Mostrar arquivos ocultos | ಅಡಗಿಸಿದ ಫೈಲ್‌ಗಳನ್ನು ತೋರಿಸಿ
+Atualizar | ರಿಫ್ರೆಶ್ ಮಾಡಿ
+Manter esta pasta no Dock | ಈ ಫೋಲ್ಡರ್ ಅನ್ನು Dock ನಲ್ಲಿ ಇರಿಸಿ
+Abrir no Terminal | ಟರ್ಮಿನಲ್ ನಲ್ಲಿ ತೆರೆಯಿರಿ
+Abrir no Explorer do Windows | ಫೈಲ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ
+Local | ಸ್ಥಳ
+Uso | ಬಳಕೆ
+Modificado | ಮಾರ್ಪಡಿಸಿದ ದಿನಾಂಕ
+Disco | ಡ್ರೈವ್
+Pasta | ಫೈಲ್ ಫೋಲ್ಡರ್
+Disco removível | ತೆಗೆಯಬಹುದಾದ ಡಿಸ್ಕ್
+Disco local | ಸ್ಥಳೀಯ ಡಿಸ್ಕ್
+Pastas | ಫೋಲ್ಡರ್‌ಗಳು
+No futuro | ಭವಿಷ್ಯದಲ್ಲಿ
+Hoje | ಇಂದು
+Ontem | ನಿನ್ನೆ
+Nesta semana | ಈ ವಾರದ ಆರಂಭದಲ್ಲಿ
+Semana passada | ಕಳೆದ ವಾರ
+Neste mês | ಈ ತಿಂಗಳ ಆರಂಭದಲ್ಲಿ
+Mês passado | ಕಳೆದ ತಿಂಗಳು
+Neste ano | ಈ ವರ್ಷದ ಆರಂಭದಲ್ಲಿ
+Há mais tempo | ಬಹಳ ಹಿಂದೆ
+Enormes, de 1 GB ou mais | ಬೃಹತ್, 1 GB ಅಥವಾ ಹೆಚ್ಚು
+Muito grandes, de 128 MB a 1 GB | ಬಹಳ ದೊಡ್ಡದು, 128 MB ರಿಂದ 1 GB
+Grandes, de 16 a 128 MB | ದೊಡ್ಡದು, 16 ರಿಂದ 128 MB
+Médios, de 1 a 16 MB | ಮಧ್ಯಮ, 1 ರಿಂದ 16 MB
+Pequenos, de 16 KB a 1 MB | ಚಿಕ್ಕದು, 16 KB ರಿಂದ 1 MB
+Minúsculos, até 16 KB | ಅತಿ ಚಿಕ್ಕದು, 16 KB ವರೆಗೆ
+Vazios | ಖಾಲಿ
+{0} de {1} usados | {1} ರಲ್ಲಿ {0} ಬಳಕೆಯಾಗಿದೆ
+Hoje, {0} | ಇಂದು, {0}
+Ontem, {0} | ನಿನ್ನೆ, {0}
+Salvar | ಉಳಿಸಿ
+Selecionar pasta | ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ
+Cancelar | ರದ್ದುಮಾಡಿ
+Usar a janela do Windows desta vez | ಈ ಬಾರಿ Windows ವಿಂಡೋ ಬಳಸಿ
+{0} livres de {1} | {1} ರಲ್ಲಿ {0} ಖಾಲಿ ಇದೆ
+Ajustes do MacFiles | MacFiles ಸೆಟ್ಟಿಂಗ್‌ಗಳು
+Geral | ಸಾಮಾನ್ಯ
+Barra lateral | ಸೈಡ್‌ಬಾರ್
+No lugar do Explorer | ಎಕ್ಸ್‌ಪ್ಲೋರರ್ ಬದಲಿಗೆ
+Atalhos | ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು
+Sobre | ಕುರಿತು
+Iniciar com o Windows | Windows ಜೊತೆಗೆ ಪ್ರಾರಂಭಿಸಿ
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ಫೋಲ್ಡರ್‌ಗಳು ತಕ್ಷಣ ತೆರೆಯುವಂತೆ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಸಿದ್ಧವಾಗಿರುತ್ತದೆ.
+Aparência | ಗೋಚರತೆ
+Tema | ಥೀಮ್
+Automático | ಸ್ವಯಂ
+Claro | ತಿಳಿ
+Escuro | ಗಾಢ
+Azul | ನೀಲಿ
+Roxo | ನೇರಳೆ
+Rosa | ಗುಲಾಬಿ
+Vermelho | ಕೆಂಪು
+Laranja | ಕಿತ್ತಳೆ
+Verde | ಹಸಿರು
+Grafite | ಗ್ರಾಫೈಟ್
+Cor de destaque | ಆಕ್ಸೆಂಟ್ ಬಣ್ಣ
+Encerrar o MacFiles | MacFiles ನಿಂದ ನಿರ್ಗಮಿಸಿ
+Encerrar | ನಿರ್ಗಮಿಸಿ
+Mostrar como | ತೋರಿಸುವ ವಿಧಾನ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ಯಾವುದೇ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ Ctrl ಒತ್ತಿ ಹಿಡಿದು ಮೌಸ್ ಚಕ್ರವನ್ನು ತಿರುಗಿಸಿದರೆ ಗಾತ್ರ ಬದಲಾಗುತ್ತದೆ. ಅತಿ ಚಿಕ್ಕ ಐಕಾನ್‌ಗಿಂತ ಕೆಳಗೆ ಹೋದರೆ ವಿವರಗಳ ವೀಕ್ಷಣೆಗೆ ಬದಲಾಗುತ್ತದೆ.
+Ordem | ವಿಂಗಡಣೆ
+Sentido | ದಿಕ್ಕು
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ಒಂದೇ ಫೋಲ್ಡರ್ ಅನ್ನು ಗುಂಪು ಮಾಡಲು, ಅದರ ವಿಂಡೋದ ಮೇಲ್ಭಾಗದಲ್ಲಿರುವ ವಿಂಗಡಣೆ ಬಟನ್ ಬಳಸಿ.
+Animar os arquivos ao mover | ಫೈಲ್‌ಗಳು ಸರಿಯುವಾಗ ಅನಿಮೇಶನ್ ತೋರಿಸಿ
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ಆಫ್ ಮಾಡಿದ ವಿಭಾಗ ಕುಗ್ಗಿರುತ್ತದೆ: ತೆರೆಯಲು ಅದರ ಹೆಸರನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ. ಇತ್ತೀಚಿನವು ಸಂಪೂರ್ಣವಾಗಿ ಮರೆಯಾಗುತ್ತದೆ.
+Pastas fixadas | ಪಿನ್ ಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳು
+Nenhuma: use o botão direito em uma pasta para fixar | ಯಾವುದೂ ಇಲ್ಲ: ಪಿನ್ ಮಾಡಲು ಫೋಲ್ಡರ್ ಮೇಲೆ ಬಲ ಕ್ಲಿಕ್ ಮಾಡಿ
+Abrir pastas e discos no MacFiles | ಫೋಲ್ಡರ್‌ಗಳು ಮತ್ತು ಡ್ರೈವ್‌ಗಳನ್ನು MacFiles ನಲ್ಲಿ ತೆರೆಯಿರಿ
+Trocar as janelas do Explorer | ಎಕ್ಸ್‌ಪ್ಲೋರರ್ ವಿಂಡೋಗಳನ್ನು ಬದಲಾಯಿಸಿ
+Trocar as janelas de Abrir e Salvar | ತೆರೆಯಿರಿ ಮತ್ತು ಉಳಿಸಿ ವಿಂಡೋಗಳನ್ನು ಬದಲಾಯಿಸಿ
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ಮೊದಲ ಆಯ್ಕೆಯು ನಿಮ್ಮ ಬಳಕೆದಾರ ಖಾತೆಯ ರಿಜಿಸ್ಟ್ರಿಯನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ; ಆಫ್ ಮಾಡಿದಾಗ ಅದು ಮೊದಲಿನಂತಾಗುತ್ತದೆ. ಎರಡನೆಯದು Win+E ಮತ್ತು ಎಕ್ಸ್‌ಪ್ಲೋರರ್ ತೆರೆಯುವ ಪ್ರೋಗ್ರಾಂಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ. ಮರುಬಳಕೆ ಬಿನ್ ಮತ್ತು ನಿಯಂತ್ರಣ ಫಲಕ ಎಕ್ಸ್‌ಪ್ಲೋರರ್‌ನಲ್ಲೇ ತೆರೆಯುತ್ತವೆ.
+Programas que ficam com a janela do Windows | Windows ವಿಂಡೋವನ್ನೇ ಬಳಸುವ ಪ್ರೋಗ್ರಾಂಗಳು
+Nomes, separados por vírgula | ಹೆಸರುಗಳು, ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿ
+Exemplo: photoshop, winword. | ಉದಾಹರಣೆ: photoshop, winword.
+Fixar pastas e programas no Dock | ಫೋಲ್ಡರ್‌ಗಳು ಮತ್ತು ಪ್ರೋಗ್ರಾಂಗಳನ್ನು Dock ನಲ್ಲಿ ಇರಿಸಿ
+Conectado | ಸಂಪರ್ಕಗೊಂಡಿದೆ
+Não encontrado | ಕಂಡುಬಂದಿಲ್ಲ
+Precisa da versão {0} | ಆವೃತ್ತಿ {0} ಅಗತ್ಯವಿದೆ
+O MacBar está fechado | MacBar ಮುಚ್ಚಿದೆ
+Não encontrada | ಕಂಡುಬಂದಿಲ್ಲ
+Escolher… | ಆರಿಸಿ…
+Onde está o MacBar? | MacBar ಎಲ್ಲಿದೆ?
+Pasta do MacBar | MacBar ಫೋಲ್ಡರ್
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ಆವೃತ್ತಿ {0} ಸ್ಥಾಪನೆಯಾಗಿದೆ. MacBar ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ, ಈ ಪುಟವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.
+Não há um MacBar.exe nessa pasta. | ಆ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ MacBar.exe ಇಲ್ಲ.
+Guias | ಟ್ಯಾಬ್‌ಗಳು
+Reabrir a última fechada | ಕೊನೆಯದಾಗಿ ಮುಚ್ಚಿದ್ದನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ
+Nova janela | ಹೊಸ ವಿಂಡೋ
+Ver | ವೀಕ್ಷಣೆ
+Espiar o arquivo | ಫೈಲ್‌ನ ಪೂರ್ವವೀಕ್ಷಣೆ
+Mudar o tamanho, até virar detalhes | ವಿವರಗಳ ವೀಕ್ಷಣೆಯವರೆಗೆ ಗಾತ್ರ ಬದಲಾಯಿಸಿ
+roda do mouse | ಮೌಸ್ ಚಕ್ರ
+Trocar a visualização | ವೀಕ್ಷಣೆ ಬದಲಾಯಿಸಿ
+Ctrl+1 a Ctrl+5 | Ctrl+1 ರಿಂದ Ctrl+5
+Digitar um caminho | ಪಾಥ್ ಟೈಪ್ ಮಾಡಿ
+Arquivos | ಫೈಲ್‌ಗಳು
+Versão | ಆವೃತ್ತಿ
+Atualização | ಅಪ್‌ಡೇಟ್
+Atualizar sozinho | ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ
+Há a versão {0} | ಆವೃತ್ತಿ {0} ಲಭ್ಯವಿದೆ
+Versão nova | ಹೊಸ ಆವೃತ್ತಿ
+Procurar | ಪರಿಶೀಲಿಸಿ
+Atualizar agora | ಈಗ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ
+Baixando: {0}% | ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ: {0}%
+Você já tem a última | ನೀವು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯನ್ನು ಹೊಂದಿದ್ದೀರಿ
+Sem conexão para procurar agora | ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲದ ಕಾರಣ ಈಗ ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ಪ್ರತಿ ಆರು ಗಂಟೆಗೊಮ್ಮೆ GitHub ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ, MacFiles ನ ಯಾವುದೇ ವಿಂಡೋ ತೆರೆದಿಲ್ಲದಿದ್ದಾಗ ಅಪ್‌ಡೇಟ್ ಮಾಡುತ್ತದೆ.
+Pasta dos ajustes | ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಫೋಲ್ಡರ್
+Este zip está danificado ou incompleto. | ಈ zip ಹಾನಿಗೊಂಡಿದೆ ಅಥವಾ ಅಪೂರ್ಣವಾಗಿದೆ.
+O Windows não deixa abrir esta pasta. | ಈ ಫೋಲ್ಡರ್ ತೆರೆಯಲು Windows ಅನುಮತಿಸುತ್ತಿಲ್ಲ.
+Esta pasta não existe mais. | ಈ ಫೋಲ್ಡರ್ ಈಗ ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ.
+Não deu para abrir esta pasta. | ಈ ಫೋಲ್ಡರ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
+A atualização publicada não tem a assinatura certa. | ಪ್ರಕಟಿಸಿದ ಅಪ್‌ಡೇಟ್‌ನಲ್ಲಿ ಸರಿಯಾದ ಸಹಿ ಇಲ್ಲ.
+O arquivo baixado não confere com o publicado. | ಡೌನ್‌ಲೋಡ್ ಆದ ಫೈಲ್ ಪ್ರಕಟಿಸಿದ ಫೈಲ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.
+O pacote veio incompleto. | ಪ್ಯಾಕೇಜ್ ಅಪೂರ್ಣವಾಗಿದೆ.
+O arquivo é grande demais. | ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ.
+Este item não está mais no zip. | ಈ ಐಟಂ ಈಗ zip ನಲ್ಲಿ ಇಲ್ಲ.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ಈ zip ಗೆ ಪಾಸ್‌ವರ್ಡ್ ಇದೆ; ಅಂತಹ zip ಫೈಲ್‌ಗಳನ್ನು MacFiles ಇನ್ನೂ ತೆರೆಯುವುದಿಲ್ಲ. ಬೇರೆ ಪ್ರೋಗ್ರಾಂ ಆರಿಸಲು “ಇದರೊಂದಿಗೆ ತೆರೆಯಿರಿ…” ಬಳಸಿ.
+Baixando o .NET da Microsoft… | Microsoft ನಿಂದ .NET ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ಡೌನ್‌ಲೋಡ್ ಆದ .NET ಫೈಲ್‌ನಲ್ಲಿ Microsoft ಸಹಿ ಇಲ್ಲದ ಕಾರಣ ಅದನ್ನು ತೆರೆಯಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ. Windows ನಿಮ್ಮ ಅನುಮತಿ ಕೇಳುತ್ತದೆ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ತೆರೆಯಲು .NET 11 ಅಗತ್ಯವಿದೆ, ಆದರೆ ಅದರ ಸ್ಥಾಪನೆ ರದ್ದಾಗಿದೆ.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ (ಕೋಡ್ {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಂಪರ್ಕವಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ಗೆ Windows 10 (2004) ಅಥವಾ ಹೊಸ ಆವೃತ್ತಿ ಅಗತ್ಯವಿದೆ.
+Fechando o MacFiles… | MacFiles ಮುಚ್ಚಲಾಗುತ್ತಿದೆ…
+Copiando os arquivos… | ಫೈಲ್‌ಗಳನ್ನು ನಕಲಿಸಲಾಗುತ್ತಿದೆ…
+Criando os atalhos… | ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ರಚಿಸಲಾಗುತ್ತಿದೆ…
+Pronto | ಮುಗಿದಿದೆ
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | ಈ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಉಳಿಸಲು Windows ಅನುಮತಿಸುತ್ತಿಲ್ಲ. ಹಿಂದೆ ಹೋಗಿ ನಿಮ್ಮದೇ ಫೋಲ್ಡರ್ ಒಂದನ್ನು ಆರಿಸಿ.
+Este arquivo não traz o MacFiles dentro. | ಈ ಫೈಲ್‌ನಲ್ಲಿ MacFiles ಇಲ್ಲ.
+O pacote está estragado. Baixe o instalador de novo. | ಪ್ಯಾಕೇಜ್ ಹಾನಿಗೊಂಡಿದೆ. ಇನ್‌ಸ್ಟಾಲರ್ ಅನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ಇನ್ನೂ ತೆರೆದಿದೆ. ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ “ನಿರ್ಗಮಿಸಿ” ಆಯ್ಕೆಮಾಡಿ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+O MacFiles não está mais nesta pasta. | MacFiles ಈಗ ಈ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಇಲ್ಲ.
+Tirando os atalhos… | ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ತೆಗೆಯಲಾಗುತ್ತಿದೆ…
+Apagando os arquivos… | ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗುತ್ತಿದೆ…
+Levando seus ajustes para a Lixeira… | ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಬಳಕೆ ಬಿನ್‌ಗೆ ಸರಿಸಲಾಗುತ್ತಿದೆ…
+Instalador do MacFiles | MacFiles ಇನ್‌ಸ್ಟಾಲರ್
+Minimizar | ಕಿರಿದಾಗಿಸಿ
+Fechar janela | ವಿಂಡೋ ಮುಚ್ಚಿ
+Explorador de arquivos para Windows | Windows ಗಾಗಿ ಫೈಲ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್
+Desinstalar | ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ
+Instalar | ಸ್ಥಾಪಿಸಿ
+Idioma | ಭಾಷೆ
+Local de instalação | ಸ್ಥಾಪನೆಯ ಸ್ಥಳ
+Adicionar atalho na área de trabalho | ಡೆಸ್ಕ್‌ಟಾಪ್‌ಗೆ ಶಾರ್ಟ್‌ಕಟ್ ಸೇರಿಸಿ
+Apagar os arquivos de configuração | ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಿ
+Seus ajustes vão para a Lixeira | ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮರುಬಳಕೆ ಬಿನ್‌ಗೆ ಹೋಗುತ್ತವೆ
+Fechar | ಮುಚ್ಚಿ
+Versão {0} | ಆವೃತ್ತಿ {0}
+Desinstalador do MacFiles | MacFiles ಅನ್‌ಇನ್‌ಸ್ಟಾಲರ್
+O MacFiles não está instalado | MacFiles ಸ್ಥಾಪನೆಯಾಗಿಲ್ಲ
+Desinstalar o MacFiles | MacFiles ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ
+Como você quer instalar? | ನೀವು ಹೇಗೆ ಸ್ಥಾಪಿಸಲು ಬಯಸುತ್ತೀರಿ?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ಆ್ಯಪ್ ಮತ್ತು ಅದರ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಫೈಲ್‌ಗಳು ಹಾಗೆಯೇ ಇರುತ್ತವೆ.
+Escolha a pasta e os atalhos. | ಫೋಲ್ಡರ್ ಮತ್ತು ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಆರಿಸಿ.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ಗೆ .NET 11 ಅಗತ್ಯವಿದೆ, ಅದು ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಇಲ್ಲ. ಅದು Microsoft ನಿಂದ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತದೆ (75 MB ವರೆಗೆ), ಮತ್ತು Windows ನಿಮ್ಮ ಅನುಮತಿ ಕೇಳುತ್ತದೆ.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | ಎಕ್ಸ್‌ಪ್ಲೋರರ್ ವಿಂಡೋಗಳು ಹಾಗೂ ತೆರೆಯಿರಿ ಮತ್ತು ಉಳಿಸಿ ವಿಂಡೋಗಳ ಬದಲಿಗೆ MacFiles ತೆರೆಯುತ್ತದೆ. ಇದನ್ನು ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆಫ್ ಮಾಡಬಹುದು.
+Desinstalando o MacFiles | MacFiles ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಆಗುತ್ತಿದೆ
+Instalando o MacFiles | MacFiles ಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ
+Atualizando o MacFiles | MacFiles ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತಿದೆ
+Preparando… | ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…
+Não deu certo | ಏನೋ ತಪ್ಪಾಗಿದೆ
+MacFiles desinstalado | MacFiles ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದೆ
+Tudo pronto! | ಎಲ್ಲವೂ ಸಿದ್ಧ!
+Valeu por ter usado. | ಬಳಸಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ಸ್ಥಾಪನೆಯಾಗಿದೆ, ಈಗಲೇ ತೆರೆಯಬಹುದು.
+Abrir o MacFiles | MacFiles ತೆರೆಯಿರಿ
+Onde instalar o MacFiles | MacFiles ಅನ್ನು ಎಲ್ಲಿ ಸ್ಥಾಪಿಸಬೇಕು
+Escolher | ಆರಿಸಿ
+Desenvolvido por | ಅಭಿವೃದ್ಧಿಪಡಿಸಿದವರು:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles ಮತ್ತೆ ತೆರೆದಾಗ ಹೊಸ ಭಾಷೆ ಕಾಣಿಸುತ್ತದೆ.
+Reabrir agora | ಈಗ ಮತ್ತೆ ತೆರೆಯಿರಿ
+bytes KB MB GB TB | ಬೈಟ್‌ಗಳು KB MB GB TB

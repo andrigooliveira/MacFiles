@@ -1,0 +1,12 @@
+# Português | Français (Canada)
+Nuvem | Nuage
+Desafixar | Désépingler
+Desafixar da barra lateral | Désépingler de la barre latérale
+Roxo | Mauve
+Nenhuma: use o botão direito em uma pasta para fixar | Aucun : cliquez avec le bouton droit sur un dossier pour l’épingler
+Onde está o MacBar? | Où se trouve MacBar?
+Digitar um caminho | Entrer un chemin
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Pas de connexion pour télécharger .NET 11. Vérifiez votre connexion Internet et réessayez.
+O pacote está estragado. Baixe o instalador de novo. | Le paquet est endommagé. Téléchargez de nouveau le programme d’installation.
+Como você quer instalar? | Comment voulez-vous l’installer?
+Tudo pronto! | Tout est prêt!

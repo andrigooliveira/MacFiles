@@ -25,7 +25,7 @@ sealed class Working : Window
         no.SetResourceReference(StyleProperty, "BarButton");
         no.SetResourceReference(BackgroundProperty, "CircleBrush");
         no.Click += (_, _) => _stop.Cancel();
-        Content = new StackPanel { Margin = new(20, 16, 20, 16), Children = { new TextBlock { Text = text, TextTrimming = TextTrimming.CharacterEllipsis }, _bar, no } };
+        Content = new StackPanel { FlowDirection = Lang.Flow, Margin = new(20, 16, 20, 16), Children = { new TextBlock { Text = text, TextTrimming = TextTrimming.CharacterEllipsis }, _bar, no } };
         Closing += (_, e) => { if (!_over) { e.Cancel = true; _stop.Cancel(); } };
     }
 

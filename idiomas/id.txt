@@ -1,0 +1,256 @@
+# Português | Bahasa Indonesia
+Tamanho dos ícones | Ukuran ikon
+Voltar | Kembali
+Avançar | Maju
+Buscar | Cari
+Visualização | Tampilan
+Ordenar e agrupar | Urutkan dan kelompokkan
+Nova pasta | Folder baru
+Nova guia | Tab baru
+Ajustes | Pengaturan
+Favoritos | Favorit
+Galeria | Galeri
+Fixados | Disematkan
+Arraste uma pasta para cá | Seret folder ke sini
+Recentes | Terbaru
+Nuvem | Cloud
+Locais | Lokasi
+Este computador | PC ini
+Extrair tudo | Ekstrak semua
+Abrir | Buka
+Abrir em nova guia | Buka di tab baru
+Mostrar na pasta | Tampilkan di folder
+Desafixar | Lepas sematan
+Fixar na barra lateral | Sematkan ke bar samping
+Mover para cima | Pindahkan ke atas
+Mover para baixo | Pindahkan ke bawah
+Fechar guia | Tutup tab
+Duplicar guia | Duplikatkan tab
+Fechar as outras guias | Tutup tab lainnya
+Nada encontrado | Tidak ada hasil
+Pasta vazia | Folder kosong
+1 item | 1 item
+{0} itens | {0} item
+{0} de {1} selecionados | {0} dari {1} dipilih
+procurando… | mencari…
+Ícones | Ikon
+Detalhes | Detail
+Compacta | Ringkas
+Lado a lado | Petak
+Conteúdo | Konten
+Ver como | Tampilkan sebagai
+Ícones extragrandes | Ikon ekstra besar
+Ícones grandes | Ikon besar
+Ícones médios | Ikon sedang
+Ícones pequenos | Ikon kecil
+Imagem colada | Gambar tempelan
+Texto colado | Teks tempelan
+Extraindo {0}… | Mengekstrak {0}…
+Extrair para | Ekstrak ke
+Extraindo… | Mengekstrak…
+Vazio | Kosong
+Abrir com | Buka dengan
+Ordenar por | Urutkan menurut
+Nome | Nama
+Data | Tanggal
+Tipo | Tipe
+Tamanho | Ukuran
+Crescente | Naik
+Decrescente | Turun
+Agrupar por | Kelompokkan menurut
+Nenhum | Tidak ada
+Agrupar esta pasta por | Kelompokkan folder ini menurut
+Desafixar da barra lateral | Lepas dari bar samping
+Espiar | Lihat cepat
+Espaço | Spasi
+Abrir com… | Buka dengan…
+Manter no Dock | Simpan di Dock
+Recortar | Potong
+Copiar | Salin
+Copiar caminho | Salin jalur
+Duplicar | Duplikatkan
+Extrair para… | Ekstrak ke…
+Extrair aqui | Ekstrak di sini
+Compactar | Kompres
+Renomear | Ganti nama
+Mover para a Lixeira | Pindahkan ke Recycle Bin
+Propriedades | Properti
+Extrair tudo para… | Ekstrak semua ke…
+Colar | Tempel
+Esconder arquivos ocultos | Sembunyikan file tersembunyi
+Mostrar arquivos ocultos | Tampilkan file tersembunyi
+Atualizar | Refresh
+Manter esta pasta no Dock | Simpan folder ini di Dock
+Abrir no Terminal | Buka di Terminal
+Abrir no Explorer do Windows | Buka di File Explorer
+Local | Lokasi
+Uso | Penggunaan
+Modificado | Tanggal diubah
+Disco | Disk
+Pasta | Folder file
+Disco removível | Disk lepasan
+Disco local | Disk lokal
+Pastas | Folder
+No futuro | Mendatang
+Hoje | Hari ini
+Ontem | Kemarin
+Nesta semana | Minggu ini
+Semana passada | Minggu lalu
+Neste mês | Bulan ini
+Mês passado | Bulan lalu
+Neste ano | Tahun ini
+Há mais tempo | Lebih lama
+Enormes, de 1 GB ou mais | Raksasa, 1 GB atau lebih
+Muito grandes, de 128 MB a 1 GB | Sangat besar, 128 MB–1 GB
+Grandes, de 16 a 128 MB | Besar, 16–128 MB
+Médios, de 1 a 16 MB | Sedang, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Kecil, 16 KB–1 MB
+Minúsculos, até 16 KB | Sangat kecil, hingga 16 KB
+Vazios | Kosong
+{0} de {1} usados | {0} dari {1} terpakai
+Hoje, {0} | Hari ini, {0}
+Ontem, {0} | Kemarin, {0}
+Salvar | Simpan
+Selecionar pasta | Pilih folder
+Cancelar | Batal
+Usar a janela do Windows desta vez | Gunakan jendela Windows kali ini
+{0} livres de {1} | {0} kosong dari {1}
+Ajustes do MacFiles | Pengaturan MacFiles
+Geral | Umum
+Barra lateral | Bar samping
+No lugar do Explorer | Ganti File Explorer
+Atalhos | Pintasan
+Sobre | Tentang
+Iniciar com o Windows | Mulai bersama Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Siap di latar belakang agar folder langsung terbuka.
+Aparência | Penampilan
+Tema | Tema
+Automático | Otomatis
+Claro | Terang
+Escuro | Gelap
+Azul | Biru
+Roxo | Ungu
+Rosa | Merah muda
+Vermelho | Merah
+Laranja | Oranye
+Verde | Hijau
+Grafite | Grafit
+Cor de destaque | Warna aksen
+Encerrar o MacFiles | Keluar dari MacFiles
+Encerrar | Keluar
+Mostrar como | Tampilkan sebagai
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Di folder mana pun, gunakan Ctrl dan roda mouse untuk mengubah ukuran. Setelah ikon terkecil, tampilan beralih ke detail.
+Ordem | Urutan
+Sentido | Arah
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Untuk mengelompokkan satu folder saja, gunakan tombol urutan di bagian atas jendelanya.
+Animar os arquivos ao mover | Animasikan file saat dipindahkan
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Bagian yang dinonaktifkan akan diciutkan: klik namanya untuk membuka. Terbaru akan hilang sepenuhnya.
+Pastas fixadas | Folder yang disematkan
+Nenhuma: use o botão direito em uma pasta para fixar | Tidak ada: klik kanan folder untuk menyematkan
+Abrir pastas e discos no MacFiles | Buka folder dan disk di MacFiles
+Trocar as janelas do Explorer | Ganti jendela File Explorer
+Trocar as janelas de Abrir e Salvar | Ganti jendela Buka dan Simpan
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Opsi pertama mengubah registri pengguna Anda dan mengembalikannya saat dinonaktifkan. Opsi kedua menangani Win+E dan program yang memanggil File Explorer. Recycle Bin dan Panel Kontrol tetap dibuka di File Explorer.
+Programas que ficam com a janela do Windows | Program yang tetap memakai jendela Windows
+Nomes, separados por vírgula | Nama, dipisahkan dengan koma
+Exemplo: photoshop, winword. | Contoh: photoshop, winword.
+Fixar pastas e programas no Dock | Sematkan folder dan program ke Dock
+Conectado | Terhubung
+Não encontrado | Tidak ditemukan
+Precisa da versão {0} | Memerlukan versi {0}
+O MacBar está fechado | MacBar sedang tertutup
+Não encontrada | Tidak ditemukan
+Escolher… | Pilih…
+Onde está o MacBar? | Di mana MacBar?
+Pasta do MacBar | Folder MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Versi {0} terinstal. Perbarui lewat Pengaturan MacBar, lalu buka lagi halaman ini.
+Não há um MacBar.exe nessa pasta. | Tidak ada MacBar.exe di folder ini.
+Guias | Tab
+Reabrir a última fechada | Buka lagi yang terakhir ditutup
+Nova janela | Jendela baru
+Ver | Tampilan
+Espiar o arquivo | Lihat cepat file
+Mudar o tamanho, até virar detalhes | Ubah ukuran, hingga menjadi detail
+roda do mouse | roda mouse
+Trocar a visualização | Ganti tampilan
+Ctrl+1 a Ctrl+5 | Ctrl+1 hingga Ctrl+5
+Digitar um caminho | Ketik jalur
+Arquivos | File
+Versão | Versi
+Atualização | Pembaruan
+Atualizar sozinho | Perbarui otomatis
+Há a versão {0} | Versi {0} tersedia
+Versão nova | Versi baru
+Procurar | Periksa
+Atualizar agora | Perbarui sekarang
+Baixando: {0}% | Mengunduh: {0}%
+Você já tem a última | Anda sudah memakai versi terbaru
+Sem conexão para procurar agora | Tidak ada koneksi untuk memeriksa sekarang
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Memeriksa GitHub setiap enam jam dan memperbarui saat tidak ada jendela MacFiles yang terbuka.
+Pasta dos ajustes | Folder pengaturan
+Este zip está danificado ou incompleto. | File zip ini rusak atau tidak lengkap.
+O Windows não deixa abrir esta pasta. | Windows tidak mengizinkan folder ini dibuka.
+Esta pasta não existe mais. | Folder ini sudah tidak ada.
+Não deu para abrir esta pasta. | Folder ini tidak dapat dibuka.
+A atualização publicada não tem a assinatura certa. | Tanda tangan pembaruan yang diterbitkan tidak valid.
+O arquivo baixado não confere com o publicado. | File yang diunduh tidak cocok dengan yang diterbitkan.
+O pacote veio incompleto. | Paket yang diterima tidak lengkap.
+O arquivo é grande demais. | File terlalu besar.
+Este item não está mais no zip. | Item ini sudah tidak ada di dalam zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | File zip ini dilindungi kata sandi, dan MacFiles belum bisa membukanya. Gunakan “Buka dengan…” untuk memilih program lain.
+Baixando o .NET da Microsoft… | Mengunduh .NET dari Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | .NET yang diunduh tidak memiliki tanda tangan Microsoft, jadi tidak dibuka. Coba lagi.
+Instalando o .NET. O Windows vai pedir sua permissão… | Menginstal .NET. Windows akan meminta izin Anda…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles memerlukan .NET 11 untuk dibuka, tetapi penginstalannya dibatalkan.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 tidak dapat diinstal (kode {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Tidak ada koneksi untuk mengunduh .NET 11. Periksa internet Anda, lalu coba lagi.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles memerlukan Windows 10 (2004) atau yang lebih baru.
+Fechando o MacFiles… | Menutup MacFiles…
+Copiando os arquivos… | Menyalin file…
+Criando os atalhos… | Membuat pintasan…
+Pronto | Selesai
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows tidak mengizinkan penulisan ke folder ini. Kembali dan pilih folder milik Anda.
+Este arquivo não traz o MacFiles dentro. | File ini tidak berisi MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paket rusak. Unduh ulang penginstalnya.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles masih terbuka. Keluar lewat Pengaturannya, lalu coba lagi.
+O MacFiles não está mais nesta pasta. | MacFiles sudah tidak ada di folder ini.
+Tirando os atalhos… | Menghapus pintasan…
+Apagando os arquivos… | Menghapus file…
+Levando seus ajustes para a Lixeira… | Memindahkan pengaturan Anda ke Recycle Bin…
+Instalador do MacFiles | Penginstal MacFiles
+Minimizar | Minimalkan
+Fechar janela | Tutup jendela
+Explorador de arquivos para Windows | Penjelajah file untuk Windows
+Desinstalar | Hapus instalan
+Instalar | Instal
+Idioma | Bahasa
+Local de instalação | Lokasi penginstalan
+Adicionar atalho na área de trabalho | Tambahkan pintasan ke desktop
+Apagar os arquivos de configuração | Hapus file konfigurasi
+Seus ajustes vão para a Lixeira | Pengaturan Anda akan dipindahkan ke Recycle Bin
+Fechar | Tutup
+Versão {0} | Versi {0}
+Desinstalador do MacFiles | Penghapus Instalan MacFiles
+O MacFiles não está instalado | MacFiles tidak terinstal
+Desinstalar o MacFiles | Hapus instalan MacFiles
+Como você quer instalar? | Bagaimana Anda ingin menginstalnya?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikasi dan pintasannya akan dihapus dari komputer. File Anda tidak akan berubah.
+Escolha a pasta e os atalhos. | Pilih folder dan pintasannya.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles memerlukan .NET 11, yang belum ada di komputer ini. .NET 11 akan diunduh dari Microsoft (hingga 75 MB), dan Windows akan meminta izin Anda.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles menggantikan jendela File Explorer serta jendela Buka dan Simpan. Anda bisa menonaktifkannya di Pengaturan MacFiles.
+Desinstalando o MacFiles | Menghapus instalan MacFiles
+Instalando o MacFiles | Menginstal MacFiles
+Atualizando o MacFiles | Memperbarui MacFiles
+Preparando… | Menyiapkan…
+Não deu certo | Terjadi masalah
+MacFiles desinstalado | Instalan MacFiles dihapus
+Tudo pronto! | Semua siap!
+Valeu por ter usado. | Terima kasih sudah memakainya.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles sudah terinstal dan bisa dibuka sekarang.
+Abrir o MacFiles | Buka MacFiles
+Onde instalar o MacFiles | Tempat menginstal MacFiles
+Escolher | Pilih
+Desenvolvido por | Dikembangkan oleh
+O idioma novo aparece quando o MacFiles reabrir. | Bahasa baru akan muncul saat MacFiles dibuka lagi.
+Reabrir agora | Buka lagi sekarang
+bytes KB MB GB TB | bytes KB MB GB TB

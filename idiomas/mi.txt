@@ -1,0 +1,256 @@
+# Português | Te reo Māori
+Tamanho dos ícones | Rahi ata
+Voltar | Hoki
+Avançar | Whakamua
+Buscar | Rapu
+Visualização | Tirohanga
+Ordenar e agrupar | Kōmaka me te whakarōpū
+Nova pasta | Kōpaki hou
+Nova guia | Ripa hou
+Ajustes | Ngā tautuhinga
+Favoritos | Ngā makau
+Galeria | Taiwhanga
+Fixados | Kua titia
+Arraste uma pasta para cá | Tōia mai tētahi kōpaki ki konei
+Recentes | Nō nā tata nei
+Nuvem | Kapua
+Locais | Ngā tauwāhi
+Este computador | Tēnei PC
+Extrair tudo | Tangohia katoatia
+Abrir | Whakatuwhera
+Abrir em nova guia | Whakatuwhera ki te ripa hou
+Mostrar na pasta | Whakaatu i te kōpaki
+Desafixar | Wetetitia
+Fixar na barra lateral | Titia ki te paetaha
+Mover para cima | Nuku whakarunga
+Mover para baixo | Nuku whakararo
+Fechar guia | Kati ripa
+Duplicar guia | Tāruarua ripa
+Fechar as outras guias | Kati i ērā atu ripa
+Nada encontrado | Kāore he mea i kitea
+Pasta vazia | He kōpaki piako tēnei
+1 item | 1 tūemi
+{0} itens | {0} tūemi
+{0} de {1} selecionados | {0} o te {1} kua tīpakohia
+procurando… | e rapu ana…
+Ícones | Ngā ata
+Detalhes | Taipitopito
+Compacta | Kiato
+Lado a lado | Ngā tāpa
+Conteúdo | Ihirangi
+Ver como | Tirohia hei
+Ícones extragrandes | Ata nui rawa
+Ícones grandes | Ata nui
+Ícones médios | Ata waenga
+Ícones pequenos | Ata iti
+Imagem colada | Pikitia kua whakapiria
+Texto colado | Kuputuhi kua whakapiria
+Extraindo {0}… | E tango ana i {0}…
+Extrair para | Tango ki
+Extraindo… | E tango ana…
+Vazio | Piako
+Abrir com | Whakatuwhera mā
+Ordenar por | Kōmaka mā
+Nome | Ingoa
+Data | Rā
+Tipo | Momo
+Tamanho | Rahi
+Crescente | Piki
+Decrescente | Heke
+Agrupar por | Whakarōpū mā
+Nenhum | Kore
+Agrupar esta pasta por | Whakarōpūhia tēnei kōpaki mā
+Desafixar da barra lateral | Wetetitia i te paetaha
+Espiar | Arokite
+Espaço | Mokowā
+Abrir com… | Whakatuwhera mā…
+Manter no Dock | Puritia ki te Dock
+Recortar | Tapahi
+Copiar | Tārua
+Copiar caminho | Tārua ara
+Duplicar | Tāruarua
+Extrair para… | Tango ki…
+Extrair aqui | Tango ki konei
+Compactar | Kōpeke
+Renomear | Whakaingoa anō
+Mover para a Lixeira | Nuku ki te Ipu Hangarua
+Propriedades | Ngā āhuatanga
+Extrair tudo para… | Tangohia katoatia ki…
+Colar | Whakapiri
+Esconder arquivos ocultos | Hunaia ngā kōnae huna
+Mostrar arquivos ocultos | Whakaaturia ngā kōnae huna
+Atualizar | Tāmata
+Manter esta pasta no Dock | Puritia tēnei kōpaki ki te Dock
+Abrir no Terminal | Whakatuwhera rō Iho Windows
+Abrir no Explorer do Windows | Whakatuwhera ki te Explorer
+Local | Tauwāhi
+Uso | Whakamahinga
+Modificado | Rā whakarerekē
+Disco | Puku
+Pasta | Kōpaki kōnae
+Disco removível | Kōpae tango
+Disco local | Kōpae paetata
+Pastas | Ngā kōpaki
+No futuro | Ā muri ake nei
+Hoje | I tēnei rā
+Ontem | Inanahi
+Nesta semana | I tēnei wiki
+Semana passada | I tērā wiki
+Neste mês | I tēnei marama
+Mês passado | I tērā marama
+Neste ano | I tēnei tau
+Há mais tempo | Nō mua noa atu
+Enormes, de 1 GB ou mais | Nui whakaharahara, 1 GB neke atu
+Muito grandes, de 128 MB a 1 GB | Nui rawa, 128 MB ki te 1 GB
+Grandes, de 16 a 128 MB | Nui, 16 ki te 128 MB
+Médios, de 1 a 16 MB | Waenga, 1 ki te 16 MB
+Pequenos, de 16 KB a 1 MB | Iti, 16 KB ki te 1 MB
+Minúsculos, até 16 KB | Iti rawa, tae atu ki te 16 KB
+Vazios | Piako
+{0} de {1} usados | {0} o te {1} kua whakamahia
+Hoje, {0} | I tēnei rā, {0}
+Ontem, {0} | Inanahi, {0}
+Salvar | Tiaki
+Selecionar pasta | Tīpako kōpaki
+Cancelar | Whakakore
+Usar a janela do Windows desta vez | Whakamahia te matapihi Windows i tēnei wā
+{0} livres de {1} | {0} e wātea ana o te {1}
+Ajustes do MacFiles | Ngā tautuhinga MacFiles
+Geral | Whānui
+Barra lateral | Paetaha
+No lugar do Explorer | Hei whakakapi Explorer
+Atalhos | Ngā pokatata
+Sobre | Mō MacFiles
+Iniciar com o Windows | Tīmata tahi me Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Ka noho rite i te papamuri kia tuwhera wawe ai ngā kōpaki.
+Aparência | Āhua
+Tema | Kaupapa
+Automático | Aunoa
+Claro | Tīahoaho
+Escuro | Pōuri
+Azul | Kahurangi
+Roxo | Waiporoporo
+Rosa | Māwhero
+Vermelho | Whero
+Laranja | Karaka
+Verde | Kākāriki
+Grafite | Matāpango
+Cor de destaque | Tae miramira
+Encerrar o MacFiles | Whakamutu i a MacFiles
+Encerrar | Whakamutu
+Mostrar como | Whakaaturia hei
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | I ngā kōpaki katoa, whakamahia a Ctrl me te wīra kiore hei huri i te rahi. I raro iho i te ata iti katoa, ka huri ki ngā taipitopito.
+Ordem | Kōmakatanga
+Sentido | Ahunga
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Hei whakarōpū i te kōpaki kotahi anake, whakamahia te pātene kōmaka kei runga i tōna matapihi.
+Animar os arquivos ao mover | Whakakorikoria ngā kōnae ina neke
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Ka noho tiango te wāhanga kua whakawetoa: pāwhiria tōna ingoa kia tuwhera. Ka ngaro katoa a “Nō nā tata nei”.
+Pastas fixadas | Ngā kōpaki kua titia
+Nenhuma: use o botão direito em uma pasta para fixar | Kore: pāwhiri matau i tētahi kōpaki hei titi
+Abrir pastas e discos no MacFiles | Whakatuwheratia ngā kōpaki me ngā puku ki MacFiles
+Trocar as janelas do Explorer | Whakakapia ngā matapihi Explorer
+Trocar as janelas de Abrir e Salvar | Whakakapia ngā matapihi Whakatuwhera me Tiaki
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Ka whakarerekē te kōwhiringa tuatahi i te rēhita o tō pūkete, ka whakahoki anō ina whakawetoa e koe. Ka whakahaere te tuarua i a Win+E me ngā papatono e whakatuwhera ana i a Explorer. Ka tuwhera tonu te Ipu Hangarua me te Paewhiri Mana ki reira.
+Programas que ficam com a janela do Windows | Ngā papatono ka pupuri i te matapihi Windows
+Nomes, separados por vírgula | Ngā ingoa, ka wehea ki te piko
+Exemplo: photoshop, winword. | Tauira: photoshop, winword.
+Fixar pastas e programas no Dock | Puritia ngā kōpaki me ngā papatono ki te Dock
+Conectado | Kua hono
+Não encontrado | Kāore i kitea
+Precisa da versão {0} | Me whai i te putanga {0}
+O MacBar está fechado | Kua kati a MacBar
+Não encontrada | Kāore i kitea
+Escolher… | Kōwhiri…
+Onde está o MacBar? | Kei hea a MacBar?
+Pasta do MacBar | Kōpaki MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Kua tāutahia te putanga {0}. Whakahoutia i ngā tautuhinga MacBar, ka whakatuwhera anō i tēnei whārangi.
+Não há um MacBar.exe nessa pasta. | Kāore he MacBar.exe i taua kōpaki.
+Guias | Ngā ripa
+Reabrir a última fechada | Whakatuwhera anō i te ripa i kati whakamutunga
+Nova janela | Matapihi hou
+Ver | Tirohanga
+Espiar o arquivo | Arokite i te kōnae
+Mudar o tamanho, até virar detalhes | Hurihia te rahi, tae noa ki ngā taipitopito
+roda do mouse | wīra kiore
+Trocar a visualização | Hurihia te tirohanga
+Ctrl+1 a Ctrl+5 | Ctrl+1 ki Ctrl+5
+Digitar um caminho | Patohia he ara
+Arquivos | Ngā kōnae
+Versão | Putanga
+Atualização | Whakahoutanga
+Atualizar sozinho | Whakahou aunoa
+Há a versão {0} | Kei te wātea te putanga {0}
+Versão nova | Putanga hou
+Procurar | Taki
+Atualizar agora | Whakahou ināianei
+Baixando: {0}% | E tikiake ana: {0}%
+Você já tem a última | Kei a koe te putanga hou rawa
+Sem conexão para procurar agora | Kāore e taea te taki ināianei: kāore he hononga
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Ka taki i a GitHub ia ono hāora, ka whakahou ina kāore he matapihi MacFiles e tuwhera ana.
+Pasta dos ajustes | Kōpaki tautuhinga
+Este zip está danificado ou incompleto. | Kua pakaru, kāore rānei i oti tēnei zip.
+O Windows não deixa abrir esta pasta. | Kāore a Windows e whakaae kia whakatuwheratia tēnei kōpaki.
+Esta pasta não existe mais. | Kua kore tēnei kōpaki.
+Não deu para abrir esta pasta. | Kāore i taea te whakatuwhera i tēnei kōpaki.
+A atualização publicada não tem a assinatura certa. | Kāore i te tika te waitohu o te whakahoutanga kua whakaputaina.
+O arquivo baixado não confere com o publicado. | Kāore te kōnae i tikiakehia e ōrite ana ki tērā i whakaputaina.
+O pacote veio incompleto. | Kāore i oti te mōkī.
+O arquivo é grande demais. | He nui rawa te kōnae.
+Este item não está mais no zip. | Kua kore tēnei tūemi i te zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | He kupuhipa tō tēnei zip, ā, kāore anō a MacFiles kia āhei ki te whakatuwhera i ērā. Whakamahia “Whakatuwhera mā…” hei kōwhiri i tētahi atu papatono.
+Baixando o .NET da Microsoft… | E tikiake ana i a .NET i Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Kāore he waitohu Microsoft i te .NET i tikiakehia, nō reira kāore i whakatuwheratia. Ngana anō.
+Instalando o .NET. O Windows vai pedir sua permissão… | E tāuta ana i a .NET. Ka tono a Windows i tō whakaaetanga…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Me whai a MacFiles i a .NET 11 kia tuwhera ai, engari i whakakorea tōna tāutanga.
+Não deu para instalar o .NET 11 (código {0}). | Kāore i taea te tāuta i a .NET 11 (waehere {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Kāore he hononga hei tikiake i a .NET 11. Takina tō ipurangi, ka ngana anō.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Me whai a MacFiles i a Windows 10 (2004), i tētahi putanga hou ake rānei.
+Fechando o MacFiles… | E kati ana i a MacFiles…
+Copiando os arquivos… | E tārua ana i ngā kōnae…
+Criando os atalhos… | E hanga ana i ngā pokatata…
+Pronto | Kua oti
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Kāore a Windows e whakaae kia tiaki ki tēnei kōpaki. Hoki atu, ka kōwhiri i tētahi o ō ake kōpaki.
+Este arquivo não traz o MacFiles dentro. | Kāore a MacFiles i roto i tēnei kōnae.
+O pacote está estragado. Baixe o instalador de novo. | Kua pakaru te mōkī. Tikiakehia anō te pūtāuta.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | Kei te tuwhera tonu a MacFiles. Whakamutua i ōna tautuhinga, ka ngana anō.
+O MacFiles não está mais nesta pasta. | Kua kore a MacFiles i tēnei kōpaki.
+Tirando os atalhos… | E tango ana i ngā pokatata…
+Apagando os arquivos… | E muku ana i ngā kōnae…
+Levando seus ajustes para a Lixeira… | E nuku ana i ō tautuhinga ki te Ipu Hangarua…
+Instalador do MacFiles | Pūtāuta MacFiles
+Minimizar | Whakaiti
+Fechar janela | Kati matapihi
+Explorador de arquivos para Windows | Pūtirotiro kōnae mō Windows
+Desinstalar | Wetetāuta
+Instalar | Tāuta
+Idioma | Reo
+Local de instalação | Tauwāhi tāuta
+Adicionar atalho na área de trabalho | Tāpirihia he pokatata ki te papamahi
+Apagar os arquivos de configuração | Mukua ngā kōnae tautuhinga
+Seus ajustes vão para a Lixeira | Ka nukuhia ō tautuhinga ki te Ipu Hangarua
+Fechar | Kati
+Versão {0} | Putanga {0}
+Desinstalador do MacFiles | Pūwetetāuta MacFiles
+O MacFiles não está instalado | Kāore a MacFiles i te tāuta
+Desinstalar o MacFiles | Wetetāuta i a MacFiles
+Como você quer instalar? | Me pēhea te tāuta?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Ka tangohia te taupānga me ōna pokatata i te rorohiko. Kāore ō kōnae e pāngia.
+Escolha a pasta e os atalhos. | Kōwhiria te kōpaki me ngā pokatata.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Me whai a MacFiles i a .NET 11, engari kāore i tēnei rorohiko. Ka tikiakehia i Microsoft (tae atu ki te 75 MB), ā, ka tono a Windows i tō whakaaetanga.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | Ka whakakapi a MacFiles i ngā matapihi Explorer me ngā matapihi Whakatuwhera me Tiaki. Ka taea te whakaweto i ōna tautuhinga.
+Desinstalando o MacFiles | E wetetāuta ana i a MacFiles
+Instalando o MacFiles | E tāuta ana i a MacFiles
+Atualizando o MacFiles | E whakahou ana i a MacFiles
+Preparando… | E whakarite ana…
+Não deu certo | I rahua
+MacFiles desinstalado | Kua wetetāutahia a MacFiles
+Tudo pronto! | Kua rite katoa!
+Valeu por ter usado. | Ngā mihi mō te whakamahi.
+O MacFiles está instalado e pode ser aberto agora. | Kua tāutahia a MacFiles, ka taea te whakatuwhera ināianei.
+Abrir o MacFiles | Whakatuwhera i a MacFiles
+Onde instalar o MacFiles | Ki hea tāuta ai i a MacFiles
+Escolher | Kōwhiri
+Desenvolvido por | Nā
+O idioma novo aparece quando o MacFiles reabrir. | Ka puta te reo hou ina tuwhera anō a MacFiles.
+Reabrir agora | Whakatuwhera anō ināianei
+bytes KB MB GB TB | paita KB MB GB TB

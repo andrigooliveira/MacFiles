@@ -1,0 +1,256 @@
+# Português | Українська
+Tamanho dos ícones | Розмір піктограм
+Voltar | Назад
+Avançar | Вперед
+Buscar | Пошук
+Visualização | Вигляд
+Ordenar e agrupar | Сортування й групування
+Nova pasta | Нова папка
+Nova guia | Нова вкладка
+Ajustes | Налаштування
+Favoritos | Вибране
+Galeria | Галерея
+Fixados | Закріплені
+Arraste uma pasta para cá | Перетягніть папку сюди
+Recentes | Останні
+Nuvem | Хмара
+Locais | Місця
+Este computador | Цей ПК
+Extrair tudo | Видобути все
+Abrir | Відкрити
+Abrir em nova guia | Відкрити в новій вкладці
+Mostrar na pasta | Показати в папці
+Desafixar | Відкріпити
+Fixar na barra lateral | Закріпити на бічній панелі
+Mover para cima | Перемістити вгору
+Mover para baixo | Перемістити вниз
+Fechar guia | Закрити вкладку
+Duplicar guia | Дублювати вкладку
+Fechar as outras guias | Закрити інші вкладки
+Nada encontrado | Нічого не знайдено
+Pasta vazia | Папка порожня
+1 item | 1 елемент
+{0} itens | Елементів: {0}
+{0} de {1} selecionados | Вибрано: {0} з {1}
+procurando… | триває пошук…
+Ícones | Піктограми
+Detalhes | Подробиці
+Compacta | Компактно
+Lado a lado | Плитки
+Conteúdo | Вміст
+Ver como | Показувати як
+Ícones extragrandes | Дуже великі піктограми
+Ícones grandes | Великі піктограми
+Ícones médios | Середні піктограми
+Ícones pequenos | Малі піктограми
+Imagem colada | Вставлене зображення
+Texto colado | Вставлений текст
+Extraindo {0}… | Видобування: {0}…
+Extrair para | Видобути до
+Extraindo… | Видобування…
+Vazio | Порожньо
+Abrir com | Відкрити за допомогою
+Ordenar por | Сортувати за
+Nome | Ім’я
+Data | Дата
+Tipo | Тип
+Tamanho | Розмір
+Crescente | За зростанням
+Decrescente | За спаданням
+Agrupar por | Групувати за
+Nenhum | Немає
+Agrupar esta pasta por | Групувати цю папку за
+Desafixar da barra lateral | Відкріпити від бічної панелі
+Espiar | Швидкий перегляд
+Espaço | Пробіл
+Abrir com… | Відкрити за допомогою…
+Manter no Dock | Залишити в Dock
+Recortar | Вирізати
+Copiar | Копіювати
+Copiar caminho | Копіювати як шлях
+Duplicar | Дублювати
+Extrair para… | Видобути до…
+Extrair aqui | Видобути сюди
+Compactar | Стиснути
+Renomear | Перейменувати
+Mover para a Lixeira | Перемістити до кошика
+Propriedades | Властивості
+Extrair tudo para… | Видобути все до…
+Colar | Вставити
+Esconder arquivos ocultos | Сховати приховані файли
+Mostrar arquivos ocultos | Показати приховані файли
+Atualizar | Оновити
+Manter esta pasta no Dock | Залишити цю папку в Dock
+Abrir no Terminal | Відкрити в Terminal
+Abrir no Explorer do Windows | Відкрити в Провіднику Windows
+Local | Розташування
+Uso | Зайнято
+Modificado | Дата змінення
+Disco | Диск
+Pasta | Папка
+Disco removível | Знімний диск
+Disco local | Локальний диск
+Pastas | Папки
+No futuro | У майбутньому
+Hoje | Сьогодні
+Ontem | Учора
+Nesta semana | Раніше цього тижня
+Semana passada | Минулого тижня
+Neste mês | Раніше цього місяця
+Mês passado | Минулого місяця
+Neste ano | Раніше цього року
+Há mais tempo | Давно
+Enormes, de 1 GB ou mais | Гігантські, від 1 ГБ
+Muito grandes, de 128 MB a 1 GB | Величезні, від 128 МБ до 1 ГБ
+Grandes, de 16 a 128 MB | Великі, від 16 до 128 МБ
+Médios, de 1 a 16 MB | Середні, від 1 до 16 МБ
+Pequenos, de 16 KB a 1 MB | Малі, від 16 КБ до 1 МБ
+Minúsculos, até 16 KB | Крихітні, до 16 КБ
+Vazios | Порожні
+{0} de {1} usados | Зайнято {0} з {1}
+Hoje, {0} | Сьогодні, {0}
+Ontem, {0} | Учора, {0}
+Salvar | Зберегти
+Selecionar pasta | Вибрати папку
+Cancelar | Скасувати
+Usar a janela do Windows desta vez | Цього разу використати вікно Windows
+{0} livres de {1} | Вільно {0} з {1}
+Ajustes do MacFiles | Налаштування MacFiles
+Geral | Загальні
+Barra lateral | Бічна панель
+No lugar do Explorer | Замість Провідника
+Atalhos | Сполучення клавіш
+Sobre | Про програму
+Iniciar com o Windows | Запускати разом із Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Працює у фоні, щоб папки відкривалися миттєво.
+Aparência | Оформлення
+Tema | Тема
+Automático | Авто
+Claro | Світла
+Escuro | Темна
+Azul | Синій
+Roxo | Фіолетовий
+Rosa | Рожевий
+Vermelho | Червоний
+Laranja | Оранжевий
+Verde | Зелений
+Grafite | Графітовий
+Cor de destaque | Колір акценту
+Encerrar o MacFiles | Завершити роботу MacFiles
+Encerrar | Завершити
+Mostrar como | Показувати як
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | У будь-якій папці розмір змінюється коліщатком миші з натиснутою клавішею Ctrl. Після найменших піктограм вмикаються подробиці.
+Ordem | Сортування
+Sentido | Порядок
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Щоб згрупувати лише одну папку, натисніть кнопку сортування вгорі її вікна.
+Animar os arquivos ao mover | Анімувати переміщення файлів
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Вимкнений розділ залишається згорнутим: щоб відкрити його, натисніть назву. Розділ «Останні» зникає повністю.
+Pastas fixadas | Закріплені папки
+Nenhuma: use o botão direito em uma pasta para fixar | Немає. Щоб закріпити папку, клацніть її правою кнопкою миші
+Abrir pastas e discos no MacFiles | Відкривати папки й диски в MacFiles
+Trocar as janelas do Explorer | Замінювати вікна Провідника
+Trocar as janelas de Abrir e Salvar | Замінювати вікна відкриття та збереження
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Перший параметр змінює реєстр вашого користувача й повертає все як було, якщо його вимкнути. Другий відповідає за Win+E і програми, які викликають Провідник. Кошик і Панель керування й надалі відкриваються в ньому.
+Programas que ficam com a janela do Windows | Програми, у яких залишається вікно Windows
+Nomes, separados por vírgula | Імена через кому
+Exemplo: photoshop, winword. | Приклад: photoshop, winword.
+Fixar pastas e programas no Dock | Закріплювати папки й програми в Dock
+Conectado | Підключено
+Não encontrado | Не знайдено
+Precisa da versão {0} | Потрібна версія {0}
+O MacBar está fechado | MacBar не запущено
+Não encontrada | Не знайдено
+Escolher… | Вибрати…
+Onde está o MacBar? | Де розташовано MacBar?
+Pasta do MacBar | Папка MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Встановлено версію {0}. Оновіть MacBar у його налаштуваннях і знову відкрийте цю сторінку.
+Não há um MacBar.exe nessa pasta. | У цій папці немає MacBar.exe.
+Guias | Вкладки
+Reabrir a última fechada | Відкрити останню закриту
+Nova janela | Нове вікно
+Ver | Вигляд
+Espiar o arquivo | Швидкий перегляд файлу
+Mudar o tamanho, até virar detalhes | Змінити розмір, аж до подробиць
+roda do mouse | коліщатко миші
+Trocar a visualização | Змінити вигляд
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Ввести шлях
+Arquivos | Файли
+Versão | Версія
+Atualização | Оновлення
+Atualizar sozinho | Оновлювати автоматично
+Há a versão {0} | Доступна версія {0}
+Versão nova | Нова версія
+Procurar | Перевірити
+Atualizar agora | Оновити
+Baixando: {0}% | Завантаження: {0}%
+Você já tem a última | У вас остання версія
+Sem conexão para procurar agora | Немає підключення, перевірити не вдалося
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Перевіряє GitHub кожні шість годин і оновлюється, коли всі вікна MacFiles закрито.
+Pasta dos ajustes | Папка налаштувань
+Este zip está danificado ou incompleto. | Цей ZIP-файл пошкоджений або неповний.
+O Windows não deixa abrir esta pasta. | Windows не дозволяє відкрити цю папку.
+Esta pasta não existe mais. | Цієї папки більше немає.
+Não deu para abrir esta pasta. | Не вдалося відкрити цю папку.
+A atualização publicada não tem a assinatura certa. | Опубліковане оновлення має неправильний підпис.
+O arquivo baixado não confere com o publicado. | Завантажений файл не збігається з опублікованим.
+O pacote veio incompleto. | Пакет завантажено не повністю.
+O arquivo é grande demais. | Файл завеликий.
+Este item não está mais no zip. | Цього елемента більше немає в ZIP-файлі.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Цей ZIP-файл захищено паролем, а MacFiles поки не відкриває такі файли. Виберіть іншу програму через «Відкрити за допомогою…».
+Baixando o .NET da Microsoft… | Завантаження .NET із сайту Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Завантажений .NET не має підпису Microsoft, тому його не запущено. Спробуйте ще раз.
+Instalando o .NET. O Windows vai pedir sua permissão… | Встановлення .NET. Windows попросить дозволу…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Для роботи MacFiles потрібен .NET 11, але його встановлення скасовано.
+Não deu para instalar o .NET 11 (código {0}). | Не вдалося встановити .NET 11 (код {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Немає підключення, щоб завантажити .NET 11. Перевірте інтернет і спробуйте ще раз.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Для MacFiles потрібна Windows 10 (2004) або новіша.
+Fechando o MacFiles… | Закриття MacFiles…
+Copiando os arquivos… | Копіювання файлів…
+Criando os atalhos… | Створення ярликів…
+Pronto | Готово
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows не дозволяє запис у цю папку. Поверніться й виберіть одну зі своїх папок.
+Este arquivo não traz o MacFiles dentro. | У цьому файлі немає MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Пакет пошкоджено. Завантажте інсталятор ще раз.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles досі відкрито. Завершіть його роботу в його налаштуваннях і спробуйте ще раз.
+O MacFiles não está mais nesta pasta. | MacFiles більше немає в цій папці.
+Tirando os atalhos… | Видалення ярликів…
+Apagando os arquivos… | Видалення файлів…
+Levando seus ajustes para a Lixeira… | Переміщення налаштувань до кошика…
+Instalador do MacFiles | Інсталятор MacFiles
+Minimizar | Згорнути
+Fechar janela | Закрити вікно
+Explorador de arquivos para Windows | Файловий менеджер для Windows
+Desinstalar | Видалити
+Instalar | Встановити
+Idioma | Мова
+Local de instalação | Папка встановлення
+Adicionar atalho na área de trabalho | Додати ярлик на робочий стіл
+Apagar os arquivos de configuração | Видалити файли налаштувань
+Seus ajustes vão para a Lixeira | Налаштування буде переміщено до кошика
+Fechar | Закрити
+Versão {0} | Версія {0}
+Desinstalador do MacFiles | Видалення MacFiles
+O MacFiles não está instalado | MacFiles не встановлено
+Desinstalar o MacFiles | Видалити MacFiles
+Como você quer instalar? | Як встановити MacFiles?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Програму та її ярлики буде видалено з комп’ютера. Ваші файли залишаться на місці.
+Escolha a pasta e os atalhos. | Виберіть папку та ярлики.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Для MacFiles потрібен .NET 11, якого немає на цьому комп’ютері. Його буде завантажено із сайту Microsoft (до 75 МБ), і Windows попросить дозволу.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles замінює вікна Провідника, а також вікна відкриття та збереження. Це можна вимкнути в його налаштуваннях.
+Desinstalando o MacFiles | Видалення MacFiles
+Instalando o MacFiles | Встановлення MacFiles
+Atualizando o MacFiles | Оновлення MacFiles
+Preparando… | Підготовка…
+Não deu certo | Не вдалося
+MacFiles desinstalado | MacFiles видалено
+Tudo pronto! | Усе готово!
+Valeu por ter usado. | Дякуємо, що користувалися.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles встановлено, його вже можна відкрити.
+Abrir o MacFiles | Відкрити MacFiles
+Onde instalar o MacFiles | Куди встановити MacFiles
+Escolher | Вибрати
+Desenvolvido por | Розробник:
+O idioma novo aparece quando o MacFiles reabrir. | Нова мова з’явиться після перезапуску MacFiles.
+Reabrir agora | Перезапустити
+bytes KB MB GB TB | байт КБ МБ ГБ ТБ

@@ -1,0 +1,256 @@
+# Português | മലയാളം
+Tamanho dos ícones | ഐക്കൺ വലുപ്പം
+Voltar | പിന്നോട്ട്
+Avançar | മുന്നോട്ട്
+Buscar | തിരയുക
+Visualização | കാഴ്ച
+Ordenar e agrupar | അടുക്കലും ഗ്രൂപ്പും
+Nova pasta | പുതിയ ഫോൾഡർ
+Nova guia | പുതിയ ടാബ്
+Ajustes | ക്രമീകരണങ്ങൾ
+Favoritos | പ്രിയപ്പെട്ടവ
+Galeria | ഗാലറി
+Fixados | പിൻ ചെയ്തവ
+Arraste uma pasta para cá | ഒരു ഫോൾഡർ ഇവിടേക്ക് വലിച്ചിടുക
+Recentes | സമീപകാലത്തുള്ളവ
+Nuvem | ക്ലൗഡ്
+Locais | ഇടങ്ങൾ
+Este computador | ഈ PC
+Extrair tudo | എല്ലാം എക്സ്ട്രാക്റ്റ് ചെയ്യുക
+Abrir | തുറക്കുക
+Abrir em nova guia | പുതിയ ടാബിൽ തുറക്കുക
+Mostrar na pasta | ഫോൾഡറിൽ കാണിക്കുക
+Desafixar | അൺപിൻ ചെയ്യുക
+Fixar na barra lateral | സൈഡ്‌ബാറിൽ പിൻ ചെയ്യുക
+Mover para cima | മുകളിലേക്ക് നീക്കുക
+Mover para baixo | താഴേക്ക് നീക്കുക
+Fechar guia | ടാബ് അടയ്ക്കുക
+Duplicar guia | ടാബിന്റെ തനിപ്പകർപ്പ് ഉണ്ടാക്കുക
+Fechar as outras guias | മറ്റ് ടാബുകൾ അടയ്ക്കുക
+Nada encontrado | ഒന്നും കണ്ടെത്തിയില്ല
+Pasta vazia | ഈ ഫോൾഡർ ശൂന്യമാണ്
+1 item | 1 ഇനം
+{0} itens | {0} ഇനങ്ങൾ
+{0} de {1} selecionados | {1} എണ്ണത്തിൽ {0} തിരഞ്ഞെടുത്തു
+procurando… | തിരയുന്നു…
+Ícones | ഐക്കണുകൾ
+Detalhes | വിശദാംശങ്ങൾ
+Compacta | കോംപാക്റ്റ്
+Lado a lado | ടൈലുകൾ
+Conteúdo | ഉള്ളടക്കം
+Ver como | കാണേണ്ട രീതി
+Ícones extragrandes | വളരെ വലിയ ഐക്കണുകൾ
+Ícones grandes | വലിയ ഐക്കണുകൾ
+Ícones médios | ഇടത്തരം ഐക്കണുകൾ
+Ícones pequenos | ചെറിയ ഐക്കണുകൾ
+Imagem colada | ഒട്ടിച്ച ചിത്രം
+Texto colado | ഒട്ടിച്ച വാചകം
+Extraindo {0}… | {0} എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നു…
+Extrair para | എക്സ്ട്രാക്റ്റ് ചെയ്യേണ്ട ഇടം
+Extraindo… | എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നു…
+Vazio | ശൂന്യം
+Abrir com | ഇതുപയോഗിച്ച് തുറക്കുക
+Ordenar por | ഇതനുസരിച്ച് അടുക്കുക
+Nome | പേര്
+Data | തീയതി
+Tipo | തരം
+Tamanho | വലുപ്പം
+Crescente | ആരോഹണം
+Decrescente | അവരോഹണം
+Agrupar por | ഇതനുസരിച്ച് ഗ്രൂപ്പാക്കുക
+Nenhum | ഒന്നുമില്ല
+Agrupar esta pasta por | ഈ ഫോൾഡർ ഇതനുസരിച്ച് ഗ്രൂപ്പാക്കുക
+Desafixar da barra lateral | സൈഡ്‌ബാറിൽ നിന്ന് അൺപിൻ ചെയ്യുക
+Espiar | പ്രിവ്യൂ
+Espaço | Space
+Abrir com… | ഇതുപയോഗിച്ച് തുറക്കുക…
+Manter no Dock | Dock-ൽ നിലനിർത്തുക
+Recortar | മുറിക്കുക
+Copiar | പകർത്തുക
+Copiar caminho | പാത്ത് ആയി പകർത്തുക
+Duplicar | തനിപ്പകർപ്പ് ഉണ്ടാക്കുക
+Extrair para… | എക്സ്ട്രാക്റ്റ് ചെയ്യേണ്ട ഇടം…
+Extrair aqui | ഇവിടെ എക്സ്ട്രാക്റ്റ് ചെയ്യുക
+Compactar | ചുരുക്കുക
+Renomear | പേരുമാറ്റുക
+Mover para a Lixeira | റീസൈക്കിൾ ബിന്നിലേക്ക് നീക്കുക
+Propriedades | ഗുണവിശേഷതകൾ
+Extrair tudo para… | എല്ലാം എക്സ്ട്രാക്റ്റ് ചെയ്യേണ്ട ഇടം…
+Colar | ഒട്ടിക്കുക
+Esconder arquivos ocultos | മറഞ്ഞിരിക്കുന്ന ഫയലുകൾ മറയ്ക്കുക
+Mostrar arquivos ocultos | മറഞ്ഞിരിക്കുന്ന ഫയലുകൾ കാണിക്കുക
+Atualizar | പുതുക്കുക
+Manter esta pasta no Dock | ഈ ഫോൾഡർ Dock-ൽ നിലനിർത്തുക
+Abrir no Terminal | ടെർമിനലിൽ തുറക്കുക
+Abrir no Explorer do Windows | ഫയൽ എക്സ്പ്ലോററിൽ തുറക്കുക
+Local | സ്ഥാനം
+Uso | ഉപയോഗം
+Modificado | പരിഷ്‌ക്കരിച്ച തീയതി
+Disco | ഡ്രൈവ്
+Pasta | ഫയൽ ഫോൾഡർ
+Disco removível | നീക്കംചെയ്യാവുന്ന ഡിസ്ക്
+Disco local | ലോക്കൽ ഡിസ്ക്
+Pastas | ഫോൾഡറുകൾ
+No futuro | ഭാവിയിൽ
+Hoje | ഇന്ന്
+Ontem | ഇന്നലെ
+Nesta semana | ഈ ആഴ്ച നേരത്തെ
+Semana passada | കഴിഞ്ഞ ആഴ്ച
+Neste mês | ഈ മാസം നേരത്തെ
+Mês passado | കഴിഞ്ഞ മാസം
+Neste ano | ഈ വർഷം നേരത്തെ
+Há mais tempo | വളരെക്കാലം മുമ്പ്
+Enormes, de 1 GB ou mais | ഭീമം, 1 GB അല്ലെങ്കിൽ കൂടുതൽ
+Muito grandes, de 128 MB a 1 GB | വളരെ വലുത്, 128 MB മുതൽ 1 GB വരെ
+Grandes, de 16 a 128 MB | വലുത്, 16 മുതൽ 128 MB വരെ
+Médios, de 1 a 16 MB | ഇടത്തരം, 1 മുതൽ 16 MB വരെ
+Pequenos, de 16 KB a 1 MB | ചെറുത്, 16 KB മുതൽ 1 MB വരെ
+Minúsculos, até 16 KB | തീരെ ചെറുത്, 16 KB വരെ
+Vazios | ശൂന്യം
+{0} de {1} usados | {1}-ൽ {0} ഉപയോഗിച്ചു
+Hoje, {0} | ഇന്ന്, {0}
+Ontem, {0} | ഇന്നലെ, {0}
+Salvar | സംരക്ഷിക്കുക
+Selecionar pasta | ഫോൾഡർ തിരഞ്ഞെടുക്കുക
+Cancelar | റദ്ദാക്കുക
+Usar a janela do Windows desta vez | ഇത്തവണ Windows വിൻഡോ ഉപയോഗിക്കുക
+{0} livres de {1} | {1}-ൽ {0} ഒഴിവുണ്ട്
+Ajustes do MacFiles | MacFiles ക്രമീകരണങ്ങൾ
+Geral | പൊതുവായവ
+Barra lateral | സൈഡ്‌ബാർ
+No lugar do Explorer | എക്സ്പ്ലോററിന് പകരം
+Atalhos | കുറുക്കുവഴികൾ
+Sobre | ആമുഖം
+Iniciar com o Windows | Windows-നൊപ്പം ആരംഭിക്കുക
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ഫോൾഡറുകൾ ഉടനടി തുറക്കാൻ പശ്ചാത്തലത്തിൽ തയ്യാറായിരിക്കും.
+Aparência | രൂപഭാവം
+Tema | തീം
+Automático | സ്വയമേവ
+Claro | ഇളം
+Escuro | ഇരുണ്ട
+Azul | നീല
+Roxo | പർപ്പിൾ
+Rosa | പിങ്ക്
+Vermelho | ചുവപ്പ്
+Laranja | ഓറഞ്ച്
+Verde | പച്ച
+Grafite | ഗ്രാഫൈറ്റ്
+Cor de destaque | ആക്സന്റ് നിറം
+Encerrar o MacFiles | MacFiles-ൽ നിന്ന് പുറത്തുകടക്കുക
+Encerrar | പുറത്തുകടക്കുക
+Mostrar como | കാണിക്കേണ്ട രീതി
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ഏത് ഫോൾഡറിലും Ctrl അമർത്തിപ്പിടിച്ച് മൗസ് വീൽ തിരിച്ചാൽ വലുപ്പം മാറും. ഏറ്റവും ചെറിയ ഐക്കണിനും താഴെ പോയാൽ വിശദാംശങ്ങളുടെ കാഴ്ചയിലേക്ക് മാറും.
+Ordem | അടുക്കൽ
+Sentido | ദിശ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ഒരു ഫോൾഡർ മാത്രം ഗ്രൂപ്പാക്കാൻ, അതിന്റെ വിൻഡോയുടെ മുകളിലുള്ള അടുക്കൽ ബട്ടൺ ഉപയോഗിക്കുക.
+Animar os arquivos ao mover | ഫയലുകൾ നീങ്ങുമ്പോൾ ആനിമേഷൻ കാണിക്കുക
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ഓഫാക്കിയ വിഭാഗം ചുരുങ്ങിയിരിക്കും: തുറക്കാൻ അതിന്റെ പേരിൽ ക്ലിക്ക് ചെയ്യുക. സമീപകാലത്തുള്ളവ പൂർണ്ണമായും മറയും.
+Pastas fixadas | പിൻ ചെയ്ത ഫോൾഡറുകൾ
+Nenhuma: use o botão direito em uma pasta para fixar | ഒന്നുമില്ല: പിൻ ചെയ്യാൻ ഒരു ഫോൾഡറിൽ വലത് ക്ലിക്ക് ചെയ്യുക
+Abrir pastas e discos no MacFiles | ഫോൾഡറുകളും ഡ്രൈവുകളും MacFiles-ൽ തുറക്കുക
+Trocar as janelas do Explorer | എക്സ്പ്ലോറർ വിൻഡോകൾ മാറ്റിസ്ഥാപിക്കുക
+Trocar as janelas de Abrir e Salvar | തുറക്കുക, സംരക്ഷിക്കുക വിൻഡോകൾ മാറ്റിസ്ഥാപിക്കുക
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ആദ്യത്തേത് നിങ്ങളുടെ ഉപയോക്തൃ അക്കൗണ്ടിന്റെ രജിസ്ട്രി മാറ്റുന്നു; ഓഫാക്കുമ്പോൾ അത് പഴയപടിയാകും. രണ്ടാമത്തേത് Win+E-യും എക്സ്പ്ലോറർ തുറക്കുന്ന പ്രോഗ്രാമുകളും കൈകാര്യം ചെയ്യുന്നു. റീസൈക്കിൾ ബിന്നും നിയന്ത്രണ പാനലും എക്സ്പ്ലോററിൽ തന്നെ തുറക്കും.
+Programas que ficam com a janela do Windows | Windows വിൻഡോ തന്നെ ഉപയോഗിക്കുന്ന പ്രോഗ്രാമുകൾ
+Nomes, separados por vírgula | പേരുകൾ, കോമ ഉപയോഗിച്ച് വേർതിരിക്കുക
+Exemplo: photoshop, winword. | ഉദാഹരണം: photoshop, winword.
+Fixar pastas e programas no Dock | ഫോൾഡറുകളും പ്രോഗ്രാമുകളും Dock-ൽ നിലനിർത്തുക
+Conectado | കണക്റ്റ് ചെയ്തു
+Não encontrado | കണ്ടെത്തിയില്ല
+Precisa da versão {0} | പതിപ്പ് {0} ആവശ്യമാണ്
+O MacBar está fechado | MacBar അടച്ചിരിക്കുന്നു
+Não encontrada | കണ്ടെത്തിയില്ല
+Escolher… | തിരഞ്ഞെടുക്കുക…
+Onde está o MacBar? | MacBar എവിടെയാണ്?
+Pasta do MacBar | MacBar ഫോൾഡർ
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | പതിപ്പ് {0} ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്. MacBar ക്രമീകരണങ്ങളിൽ അപ്‌ഡേറ്റ് ചെയ്ത ശേഷം ഈ പേജ് വീണ്ടും തുറക്കുക.
+Não há um MacBar.exe nessa pasta. | ആ ഫോൾഡറിൽ MacBar.exe ഇല്ല.
+Guias | ടാബുകൾ
+Reabrir a última fechada | അവസാനം അടച്ചത് വീണ്ടും തുറക്കുക
+Nova janela | പുതിയ വിൻഡോ
+Ver | കാഴ്ച
+Espiar o arquivo | ഫയൽ പ്രിവ്യൂ ചെയ്യുക
+Mudar o tamanho, até virar detalhes | വിശദാംശങ്ങളുടെ കാഴ്ച വരെ വലുപ്പം മാറ്റുക
+roda do mouse | മൗസ് വീൽ
+Trocar a visualização | കാഴ്ച മാറ്റുക
+Ctrl+1 a Ctrl+5 | Ctrl+1 മുതൽ Ctrl+5 വരെ
+Digitar um caminho | പാത്ത് ടൈപ്പ് ചെയ്യുക
+Arquivos | ഫയലുകൾ
+Versão | പതിപ്പ്
+Atualização | അപ്‌ഡേറ്റ്
+Atualizar sozinho | സ്വയമേവ അപ്‌ഡേറ്റ് ചെയ്യുക
+Há a versão {0} | പതിപ്പ് {0} ലഭ്യമാണ്
+Versão nova | പുതിയ പതിപ്പ്
+Procurar | പരിശോധിക്കുക
+Atualizar agora | ഇപ്പോൾ അപ്‌ഡേറ്റ് ചെയ്യുക
+Baixando: {0}% | ഡൗൺലോഡ് ചെയ്യുന്നു: {0}%
+Você já tem a última | ഏറ്റവും പുതിയ പതിപ്പാണ് നിങ്ങൾക്കുള്ളത്
+Sem conexão para procurar agora | ഇന്റർനെറ്റ് കണക്ഷൻ ഇല്ലാത്തതിനാൽ ഇപ്പോൾ പരിശോധിക്കാനാവില്ല
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ആറ് മണിക്കൂർ കൂടുമ്പോൾ GitHub-ൽ പരിശോധിക്കുകയും MacFiles വിൻഡോകളൊന്നും തുറന്നിട്ടില്ലാത്തപ്പോൾ അപ്‌ഡേറ്റ് ചെയ്യുകയും ചെയ്യും.
+Pasta dos ajustes | ക്രമീകരണ ഫോൾഡർ
+Este zip está danificado ou incompleto. | ഈ zip കേടായതോ അപൂർണ്ണമോ ആണ്.
+O Windows não deixa abrir esta pasta. | ഈ ഫോൾഡർ തുറക്കാൻ Windows അനുവദിക്കുന്നില്ല.
+Esta pasta não existe mais. | ഈ ഫോൾഡർ ഇപ്പോൾ നിലവിലില്ല.
+Não deu para abrir esta pasta. | ഈ ഫോൾഡർ തുറക്കാനായില്ല.
+A atualização publicada não tem a assinatura certa. | പ്രസിദ്ധീകരിച്ച അപ്‌ഡേറ്റിൽ ശരിയായ ഒപ്പ് ഇല്ല.
+O arquivo baixado não confere com o publicado. | ഡൗൺലോഡ് ചെയ്ത ഫയൽ പ്രസിദ്ധീകരിച്ചതുമായി പൊരുത്തപ്പെടുന്നില്ല.
+O pacote veio incompleto. | പാക്കേജ് അപൂർണ്ണമാണ്.
+O arquivo é grande demais. | ഫയൽ വളരെ വലുതാണ്.
+Este item não está mais no zip. | ഈ ഇനം ഇപ്പോൾ zip-ൽ ഇല്ല.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ഈ zip-ന് പാസ്‌വേഡ് ഉണ്ട്; അത്തരം zip ഫയലുകൾ MacFiles ഇപ്പോൾ തുറക്കില്ല. മറ്റൊരു പ്രോഗ്രാം തിരഞ്ഞെടുക്കാൻ “ഇതുപയോഗിച്ച് തുറക്കുക…” ഉപയോഗിക്കുക.
+Baixando o .NET da Microsoft… | Microsoft-ൽ നിന്ന് .NET ഡൗൺലോഡ് ചെയ്യുന്നു…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ഡൗൺലോഡ് ചെയ്ത .NET ഫയലിൽ Microsoft-ന്റെ ഒപ്പ് ഇല്ലാത്തതിനാൽ അത് തുറന്നില്ല. വീണ്ടും ശ്രമിക്കുക.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ഇൻസ്റ്റാൾ ചെയ്യുന്നു. Windows നിങ്ങളുടെ അനുമതി ചോദിക്കും…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles തുറക്കാൻ .NET 11 ആവശ്യമാണ്, എന്നാൽ അതിന്റെ ഇൻസ്റ്റാളേഷൻ റദ്ദാക്കി.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ഇൻസ്റ്റാൾ ചെയ്യാനായില്ല (കോഡ് {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ഡൗൺലോഡ് ചെയ്യാൻ കണക്ഷൻ ഇല്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-ന് Windows 10 (2004) അല്ലെങ്കിൽ അതിലും പുതിയ പതിപ്പ് ആവശ്യമാണ്.
+Fechando o MacFiles… | MacFiles അടയ്ക്കുന്നു…
+Copiando os arquivos… | ഫയലുകൾ പകർത്തുന്നു…
+Criando os atalhos… | കുറുക്കുവഴികൾ സൃഷ്ടിക്കുന്നു…
+Pronto | പൂർത്തിയായി
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | ഈ ഫോൾഡറിൽ സംരക്ഷിക്കാൻ Windows അനുവദിക്കുന്നില്ല. പിന്നോട്ട് പോയി നിങ്ങളുടെ സ്വന്തം ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+Este arquivo não traz o MacFiles dentro. | ഈ ഫയലിൽ MacFiles ഇല്ല.
+O pacote está estragado. Baixe o instalador de novo. | പാക്കേജ് കേടായിരിക്കുന്നു. ഇൻസ്റ്റാളർ വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ഇപ്പോഴും തുറന്നിരിക്കുന്നു. അതിന്റെ ക്രമീകരണങ്ങളിൽ “പുറത്തുകടക്കുക” തിരഞ്ഞെടുത്ത് വീണ്ടും ശ്രമിക്കുക.
+O MacFiles não está mais nesta pasta. | MacFiles ഇപ്പോൾ ഈ ഫോൾഡറിൽ ഇല്ല.
+Tirando os atalhos… | കുറുക്കുവഴികൾ നീക്കം ചെയ്യുന്നു…
+Apagando os arquivos… | ഫയലുകൾ ഇല്ലാതാക്കുന്നു…
+Levando seus ajustes para a Lixeira… | നിങ്ങളുടെ ക്രമീകരണങ്ങൾ റീസൈക്കിൾ ബിന്നിലേക്ക് നീക്കുന്നു…
+Instalador do MacFiles | MacFiles ഇൻസ്റ്റാളർ
+Minimizar | ചെറുതാക്കുക
+Fechar janela | വിൻഡോ അടയ്ക്കുക
+Explorador de arquivos para Windows | Windows-നുള്ള ഫയൽ എക്സ്പ്ലോറർ
+Desinstalar | അൺഇൻസ്റ്റാൾ ചെയ്യുക
+Instalar | ഇൻസ്റ്റാൾ ചെയ്യുക
+Idioma | ഭാഷ
+Local de instalação | ഇൻസ്റ്റാൾ ചെയ്യുന്ന സ്ഥാനം
+Adicionar atalho na área de trabalho | ഡെസ്ക്ടോപ്പിൽ കുറുക്കുവഴി ചേർക്കുക
+Apagar os arquivos de configuração | ക്രമീകരണ ഫയലുകൾ ഇല്ലാതാക്കുക
+Seus ajustes vão para a Lixeira | നിങ്ങളുടെ ക്രമീകരണങ്ങൾ റീസൈക്കിൾ ബിന്നിലേക്ക് പോകും
+Fechar | അടയ്ക്കുക
+Versão {0} | പതിപ്പ് {0}
+Desinstalador do MacFiles | MacFiles അൺഇൻസ്റ്റാളർ
+O MacFiles não está instalado | MacFiles ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല
+Desinstalar o MacFiles | MacFiles അൺഇൻസ്റ്റാൾ ചെയ്യുക
+Como você quer instalar? | എങ്ങനെ ഇൻസ്റ്റാൾ ചെയ്യണം?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ആപ്പും അതിന്റെ കുറുക്കുവഴികളും കമ്പ്യൂട്ടറിൽ നിന്ന് നീക്കം ചെയ്യും. നിങ്ങളുടെ ഫയലുകൾ അതേപടി നിലനിൽക്കും.
+Escolha a pasta e os atalhos. | ഫോൾഡറും കുറുക്കുവഴികളും തിരഞ്ഞെടുക്കുക.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-ന് .NET 11 ആവശ്യമാണ്, അത് ഈ കമ്പ്യൂട്ടറിൽ ഇല്ല. അത് Microsoft-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യും (75 MB വരെ), Windows നിങ്ങളുടെ അനുമതി ചോദിക്കും.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | എക്സ്പ്ലോറർ വിൻഡോകൾക്കും തുറക്കുക, സംരക്ഷിക്കുക വിൻഡോകൾക്കും പകരം MacFiles തുറക്കും. ഇത് അതിന്റെ ക്രമീകരണങ്ങളിൽ ഓഫാക്കാം.
+Desinstalando o MacFiles | MacFiles അൺഇൻസ്റ്റാൾ ചെയ്യുന്നു
+Instalando o MacFiles | MacFiles ഇൻസ്റ്റാൾ ചെയ്യുന്നു
+Atualizando o MacFiles | MacFiles അപ്‌ഡേറ്റ് ചെയ്യുന്നു
+Preparando… | തയ്യാറാക്കുന്നു…
+Não deu certo | എന്തോ കുഴപ്പം സംഭവിച്ചു
+MacFiles desinstalado | MacFiles അൺഇൻസ്റ്റാൾ ചെയ്തു
+Tudo pronto! | എല്ലാം തയ്യാർ!
+Valeu por ter usado. | ഉപയോഗിച്ചതിന് നന്ദി.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ഇൻസ്റ്റാൾ ചെയ്തു, ഇപ്പോൾ തന്നെ തുറക്കാം.
+Abrir o MacFiles | MacFiles തുറക്കുക
+Onde instalar o MacFiles | MacFiles എവിടെ ഇൻസ്റ്റാൾ ചെയ്യണം
+Escolher | തിരഞ്ഞെടുക്കുക
+Desenvolvido por | വികസിപ്പിച്ചത്:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles വീണ്ടും തുറക്കുമ്പോൾ പുതിയ ഭാഷ ദൃശ്യമാകും.
+Reabrir agora | ഇപ്പോൾ വീണ്ടും തുറക്കുക
+bytes KB MB GB TB | ബൈറ്റുകൾ KB MB GB TB

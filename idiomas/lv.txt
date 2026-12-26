@@ -1,0 +1,256 @@
+# Português | Latviešu
+Tamanho dos ícones | Ikonu lielums
+Voltar | Atpakaļ
+Avançar | Uz priekšu
+Buscar | Meklēt
+Visualização | Skats
+Ordenar e agrupar | Kārtošana un grupēšana
+Nova pasta | Jauna mape
+Nova guia | Jauna cilne
+Ajustes | Iestatījumi
+Favoritos | Izlase
+Galeria | Galerija
+Fixados | Piesprausts
+Arraste uma pasta para cá | Velciet mapi šurp
+Recentes | Nesenie
+Nuvem | Mākonis
+Locais | Vietas
+Este computador | Šis dators
+Extrair tudo | Izvērst visu
+Abrir | Atvērt
+Abrir em nova guia | Atvērt jaunā cilnē
+Mostrar na pasta | Rādīt mapē
+Desafixar | Atspraust
+Fixar na barra lateral | Piespraust sānjoslai
+Mover para cima | Pārvietot uz augšu
+Mover para baixo | Pārvietot uz leju
+Fechar guia | Aizvērt cilni
+Duplicar guia | Dublēt cilni
+Fechar as outras guias | Aizvērt pārējās cilnes
+Nada encontrado | Nekas nav atrasts
+Pasta vazia | Šī mape ir tukša
+1 item | 1 vienums
+{0} itens | Vienumi: {0}
+{0} de {1} selecionados | Atlasīts: {0} no {1}
+procurando… | notiek meklēšana…
+Ícones | Ikonas
+Detalhes | Detaļas
+Compacta | Kompakts
+Lado a lado | Elementi
+Conteúdo | Saturs
+Ver como | Skatīt kā
+Ícones extragrandes | Īpaši lielas ikonas
+Ícones grandes | Lielas ikonas
+Ícones médios | Vidējas ikonas
+Ícones pequenos | Mazas ikonas
+Imagem colada | Ielīmēts attēls
+Texto colado | Ielīmēts teksts
+Extraindo {0}… | Notiek {0} izvēršana…
+Extrair para | Izvērst uz
+Extraindo… | Notiek izvēršana…
+Vazio | Tukšs
+Abrir com | Atvērt ar
+Ordenar por | Kārtot pēc
+Nome | Nosaukums
+Data | Datums
+Tipo | Tips
+Tamanho | Lielums
+Crescente | Augošā secībā
+Decrescente | Dilstošā secībā
+Agrupar por | Grupēt pēc
+Nenhum | Nav
+Agrupar esta pasta por | Grupēt šo mapi pēc
+Desafixar da barra lateral | Atspraust no sānjoslas
+Espiar | Priekšskatīt
+Espaço | Atstarpe
+Abrir com… | Atvērt ar…
+Manter no Dock | Paturēt Dock joslā
+Recortar | Izgriezt
+Copiar | Kopēt
+Copiar caminho | Kopēt kā ceļu
+Duplicar | Dublēt
+Extrair para… | Izvērst uz…
+Extrair aqui | Izvērst šeit
+Compactar | Saspiest
+Renomear | Pārdēvēt
+Mover para a Lixeira | Pārvietot uz atkritni
+Propriedades | Rekvizīti
+Extrair tudo para… | Izvērst visu uz…
+Colar | Ielīmēt
+Esconder arquivos ocultos | Nerādīt slēptos failus
+Mostrar arquivos ocultos | Rādīt slēptos failus
+Atualizar | Atsvaidzināt
+Manter esta pasta no Dock | Paturēt šo mapi Dock joslā
+Abrir no Terminal | Atvērt terminālī
+Abrir no Explorer do Windows | Atvērt failu pārlūkā
+Local | Atrašanās vieta
+Uso | Lietojums
+Modificado | Modificēšanas datums
+Disco | Disks
+Pasta | Failu mape
+Disco removível | Noņemams disks
+Disco local | Lokālais disks
+Pastas | Mapes
+No futuro | Nākotnē
+Hoje | Šodien
+Ontem | Vakar
+Nesta semana | Agrāk šonedēļ
+Semana passada | Pagājušajā nedēļā
+Neste mês | Agrāk šomēnes
+Mês passado | Pagājušajā mēnesī
+Neste ano | Agrāk šogad
+Há mais tempo | Sen
+Enormes, de 1 GB ou mais | Milzīgi, vismaz 1 GB
+Muito grandes, de 128 MB a 1 GB | Ļoti lieli, 128 MB–1 GB
+Grandes, de 16 a 128 MB | Lieli, 16–128 MB
+Médios, de 1 a 16 MB | Vidēji, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Mazi, 16 KB–1 MB
+Minúsculos, até 16 KB | Sīki, līdz 16 KB
+Vazios | Tukši
+{0} de {1} usados | Aizņemts: {0} no {1}
+Hoje, {0} | Šodien, {0}
+Ontem, {0} | Vakar, {0}
+Salvar | Saglabāt
+Selecionar pasta | Atlasīt mapi
+Cancelar | Atcelt
+Usar a janela do Windows desta vez | Šoreiz izmantot Windows logu
+{0} livres de {1} | Brīvs: {0} no {1}
+Ajustes do MacFiles | MacFiles iestatījumi
+Geral | Vispārīgi
+Barra lateral | Sānjosla
+No lugar do Explorer | Failu pārlūka vietā
+Atalhos | Īsinājumtaustiņi
+Sobre | Par
+Iniciar com o Windows | Startēt kopā ar Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Paliek gatavībā fonā, lai mapes atvērtos uzreiz.
+Aparência | Izskats
+Tema | Dizains
+Automático | Automātisks
+Claro | Gaišs
+Escuro | Tumšs
+Azul | Zila
+Roxo | Violeta
+Rosa | Rozā
+Vermelho | Sarkana
+Laranja | Oranža
+Verde | Zaļa
+Grafite | Grafīta
+Cor de destaque | Akcenta krāsa
+Encerrar o MacFiles | Iziet no MacFiles
+Encerrar | Iziet
+Mostrar como | Rādīt kā
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Jebkurā mapē lielumu var mainīt ar Ctrl un peles ritenīti. Aiz mazākās ikonas seko detaļu skats.
+Ordem | Kārtošana
+Sentido | Secība
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Lai grupētu tikai vienu mapi, izmantojiet kārtošanas pogu tās loga augšdaļā.
+Animar os arquivos ao mover | Animēt failu pārvietošanos
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Izslēgta sadaļa paliek sakļauta: lai to atvērtu, noklikšķiniet uz tās nosaukuma. Sadaļa Nesenie pazūd pilnībā.
+Pastas fixadas | Piespraustās mapes
+Nenhuma: use o botão direito em uma pasta para fixar | Nav: lai piespraustu mapi, noklikšķiniet uz tās ar peles labo pogu
+Abrir pastas e discos no MacFiles | Atvērt mapes un diskus programmā MacFiles
+Trocar as janelas do Explorer | Aizstāt failu pārlūka logus
+Trocar as janelas de Abrir e Salvar | Aizstāt atvēršanas un saglabāšanas logus
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Pirmā opcija maina jūsu lietotāja reģistru un pēc izslēgšanas atjauno iepriekšējo stāvokli. Otrā attiecas uz Win+E un programmām, kas atver failu pārlūku. Atkritne un vadības panelis joprojām tiek atvērti failu pārlūkā.
+Programas que ficam com a janela do Windows | Programmas, kas patur Windows logu
+Nomes, separados por vírgula | Nosaukumi, atdalīti ar komatu
+Exemplo: photoshop, winword. | Piemērs: photoshop, winword.
+Fixar pastas e programas no Dock | Piespraust mapes un programmas Dock joslai
+Conectado | Savienots
+Não encontrado | Nav atrasts
+Precisa da versão {0} | Nepieciešama versija {0}
+O MacBar está fechado | MacBar ir aizvērts
+Não encontrada | Nav atrasta
+Escolher… | Izvēlēties…
+Onde está o MacBar? | Kur atrodas MacBar?
+Pasta do MacBar | MacBar mape
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Instalēta versija {0}. Atjauniniet to MacBar iestatījumos un atveriet šo lapu vēlreiz.
+Não há um MacBar.exe nessa pasta. | Šajā mapē nav faila MacBar.exe.
+Guias | Cilnes
+Reabrir a última fechada | Atkārtoti atvērt pēdējo aizvērto cilni
+Nova janela | Jauns logs
+Ver | Skats
+Espiar o arquivo | Priekšskatīt failu
+Mudar o tamanho, até virar detalhes | Mainīt lielumu līdz pat detaļu skatam
+roda do mouse | peles ritenītis
+Trocar a visualização | Mainīt skatu
+Ctrl+1 a Ctrl+5 | Ctrl+1 līdz Ctrl+5
+Digitar um caminho | Ievadīt ceļu
+Arquivos | Faili
+Versão | Versija
+Atualização | Atjaunināšana
+Atualizar sozinho | Atjaunināt automātiski
+Há a versão {0} | Pieejama versija {0}
+Versão nova | Jauna versija
+Procurar | Meklēt
+Atualizar agora | Atjaunināt tūlīt
+Baixando: {0}% | Lejupielāde: {0}%
+Você já tem a última | Jums ir jaunākā versija
+Sem conexão para procurar agora | Pašlaik nevar meklēt: nav savienojuma
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Meklē atjauninājumus vietnē GitHub ik pēc sešām stundām un instalē tos, kad nav atvērts neviens MacFiles logs.
+Pasta dos ajustes | Iestatījumu mape
+Este zip está danificado ou incompleto. | Šis zip fails ir bojāts vai nepilnīgs.
+O Windows não deixa abrir esta pasta. | Windows neļauj atvērt šo mapi.
+Esta pasta não existe mais. | Šī mape vairs nepastāv.
+Não deu para abrir esta pasta. | Neizdevās atvērt šo mapi.
+A atualização publicada não tem a assinatura certa. | Publicētajam atjauninājumam nav pareizā paraksta.
+O arquivo baixado não confere com o publicado. | Lejupielādētais fails neatbilst publicētajam.
+O pacote veio incompleto. | Pakotne ir nepilnīga.
+O arquivo é grande demais. | Fails ir pārāk liels.
+Este item não está mais no zip. | Šī vienuma zip failā vairs nav.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Šis zip fails ir aizsargāts ar paroli, un MacFiles tādus vēl nevar atvērt. Lai izvēlētos citu programmu, izmantojiet „Atvērt ar…”.
+Baixando o .NET da Microsoft… | Notiek .NET lejupielāde no Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Lejupielādētajam .NET nav Microsoft paraksta, tāpēc tas netika atvērts. Mēģiniet vēlreiz.
+Instalando o .NET. O Windows vai pedir sua permissão… | Notiek .NET instalēšana. Windows lūgs jūsu atļauju…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Lai MacFiles darbotos, nepieciešams .NET 11, bet tā instalēšana tika atcelta.
+Não deu para instalar o .NET 11 (código {0}). | Neizdevās instalēt .NET 11 (kods {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nav savienojuma, lai lejupielādētu .NET 11. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles nepieciešama Windows 10 (2004) vai jaunāka versija.
+Fechando o MacFiles… | Notiek MacFiles aizvēršana…
+Copiando os arquivos… | Notiek failu kopēšana…
+Criando os atalhos… | Notiek saīšņu izveide…
+Pronto | Gatavs
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows neļauj rakstīt šajā mapē. Dodieties atpakaļ un izvēlieties kādu no savām mapēm.
+Este arquivo não traz o MacFiles dentro. | Šis fails nesatur MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Pakotne ir bojāta. Lejupielādējiet instalētāju vēlreiz.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles joprojām darbojas. Izejiet no tā, izmantojot tā iestatījumus, un mēģiniet vēlreiz.
+O MacFiles não está mais nesta pasta. | MacFiles vairs nav šajā mapē.
+Tirando os atalhos… | Notiek saīšņu noņemšana…
+Apagando os arquivos… | Notiek failu dzēšana…
+Levando seus ajustes para a Lixeira… | Notiek iestatījumu pārvietošana uz atkritni…
+Instalador do MacFiles | MacFiles instalētājs
+Minimizar | Minimizēt
+Fechar janela | Aizvērt logu
+Explorador de arquivos para Windows | Failu pārlūks sistēmai Windows
+Desinstalar | Atinstalēt
+Instalar | Instalēt
+Idioma | Valoda
+Local de instalação | Instalēšanas vieta
+Adicionar atalho na área de trabalho | Pievienot saīsni darbvirsmai
+Apagar os arquivos de configuração | Dzēst iestatījumu failus
+Seus ajustes vão para a Lixeira | Jūsu iestatījumi tiks pārvietoti uz atkritni
+Fechar | Aizvērt
+Versão {0} | Versija {0}
+Desinstalador do MacFiles | MacFiles atinstalētājs
+O MacFiles não está instalado | MacFiles nav instalēts
+Desinstalar o MacFiles | Atinstalēt MacFiles
+Como você quer instalar? | Kā vēlaties instalēt?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Lietotne un tās saīsnes tiks noņemtas no datora. Jūsu faili paliks neskarti.
+Escolha a pasta e os atalhos. | Izvēlieties mapi un saīsnes.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles nepieciešams .NET 11, kura šajā datorā nav. Tas tiks lejupielādēts no Microsoft (līdz 75 MB), un Windows lūgs jūsu atļauju.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles aizstāj failu pārlūka logus, kā arī atvēršanas un saglabāšanas logus. To var izslēgt lietotnes iestatījumos.
+Desinstalando o MacFiles | Notiek MacFiles atinstalēšana
+Instalando o MacFiles | Notiek MacFiles instalēšana
+Atualizando o MacFiles | Notiek MacFiles atjaunināšana
+Preparando… | Notiek sagatavošana…
+Não deu certo | Neizdevās
+MacFiles desinstalado | MacFiles ir atinstalēts
+Tudo pronto! | Viss gatavs!
+Valeu por ter usado. | Paldies, ka lietojāt!
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ir instalēts, un to jau var atvērt.
+Abrir o MacFiles | Atvērt MacFiles
+Onde instalar o MacFiles | Kur instalēt MacFiles
+Escolher | Izvēlēties
+Desenvolvido por | Izstrādātājs:
+O idioma novo aparece quando o MacFiles reabrir. | Jaunā valoda parādīsies pēc MacFiles atkārtotas atvēršanas.
+Reabrir agora | Atvērt vēlreiz
+bytes KB MB GB TB | baiti KB MB GB TB

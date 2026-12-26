@@ -1,0 +1,256 @@
+# Português | Română
+Tamanho dos ícones | Dimensiunea pictogramelor
+Voltar | Înapoi
+Avançar | Înainte
+Buscar | Căutare
+Visualização | Vizualizare
+Ordenar e agrupar | Sortare și grupare
+Nova pasta | Folder nou
+Nova guia | Filă nouă
+Ajustes | Setări
+Favoritos | Favorite
+Galeria | Galerie
+Fixados | Fixate
+Arraste uma pasta para cá | Glisați un folder aici
+Recentes | Recente
+Nuvem | Cloud
+Locais | Locații
+Este computador | Acest PC
+Extrair tudo | Extragere totală
+Abrir | Deschidere
+Abrir em nova guia | Deschidere în filă nouă
+Mostrar na pasta | Afișare în folder
+Desafixar | Anulare fixare
+Fixar na barra lateral | Fixare în bara laterală
+Mover para cima | Mutare în sus
+Mover para baixo | Mutare în jos
+Fechar guia | Închidere filă
+Duplicar guia | Dublare filă
+Fechar as outras guias | Închidere celelalte file
+Nada encontrado | Niciun rezultat
+Pasta vazia | Acest folder este gol
+1 item | 1 element
+{0} itens | Elemente: {0}
+{0} de {1} selecionados | Selectate: {0} din {1}
+procurando… | se caută…
+Ícones | Pictograme
+Detalhes | Detalii
+Compacta | Compact
+Lado a lado | Dale
+Conteúdo | Conținut
+Ver como | Vizualizare ca
+Ícones extragrandes | Pictograme foarte mari
+Ícones grandes | Pictograme mari
+Ícones médios | Pictograme medii
+Ícones pequenos | Pictograme mici
+Imagem colada | Imagine lipită
+Texto colado | Text lipit
+Extraindo {0}… | Se extrage {0}…
+Extrair para | Extragere în
+Extraindo… | Se extrage…
+Vazio | Gol
+Abrir com | Deschidere cu
+Ordenar por | Sortare după
+Nome | Nume
+Data | Dată
+Tipo | Tip
+Tamanho | Dimensiune
+Crescente | Ascendent
+Decrescente | Descendent
+Agrupar por | Grupare după
+Nenhum | Fără
+Agrupar esta pasta por | Gruparea acestui folder după
+Desafixar da barra lateral | Anulare fixare din bara laterală
+Espiar | Previzualizare
+Espaço | Spațiu
+Abrir com… | Deschidere cu…
+Manter no Dock | Păstrare în Dock
+Recortar | Decupare
+Copiar | Copiere
+Copiar caminho | Copiere cale
+Duplicar | Dublare
+Extrair para… | Extragere în…
+Extrair aqui | Extragere aici
+Compactar | Comprimare
+Renomear | Redenumire
+Mover para a Lixeira | Mutare în Coșul de reciclare
+Propriedades | Proprietăți
+Extrair tudo para… | Extragere totală în…
+Colar | Lipire
+Esconder arquivos ocultos | Ascundere fișiere ascunse
+Mostrar arquivos ocultos | Afișare fișiere ascunse
+Atualizar | Reîmprospătare
+Manter esta pasta no Dock | Păstrarea acestui folder în Dock
+Abrir no Terminal | Deschidere în Terminal
+Abrir no Explorer do Windows | Deschidere în Explorer
+Local | Locație
+Uso | Utilizare
+Modificado | Data modificării
+Disco | Unitate
+Pasta | Folder de fișiere
+Disco removível | Disc amovibil
+Disco local | Disc local
+Pastas | Foldere
+No futuro | În viitor
+Hoje | Astăzi
+Ontem | Ieri
+Nesta semana | Mai devreme în această săptămână
+Semana passada | Săptămâna trecută
+Neste mês | Mai devreme în această lună
+Mês passado | Luna trecută
+Neste ano | Mai devreme în acest an
+Há mais tempo | Cu mult timp în urmă
+Enormes, de 1 GB ou mais | Uriașe, de la 1 GB în sus
+Muito grandes, de 128 MB a 1 GB | Foarte mari, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Mari, 16 – 128 MB
+Médios, de 1 a 16 MB | Medii, 1 – 16 MB
+Pequenos, de 16 KB a 1 MB | Mici, 16 KB – 1 MB
+Minúsculos, até 16 KB | Minuscule, până la 16 KB
+Vazios | Goale
+{0} de {1} usados | {0} utilizați din {1}
+Hoje, {0} | Astăzi, {0}
+Ontem, {0} | Ieri, {0}
+Salvar | Salvare
+Selecionar pasta | Selectare folder
+Cancelar | Anulare
+Usar a janela do Windows desta vez | Folosește fereastra Windows de data aceasta
+{0} livres de {1} | {0} liberi din {1}
+Ajustes do MacFiles | Setări MacFiles
+Geral | General
+Barra lateral | Bară laterală
+No lugar do Explorer | În loc de Explorer
+Atalhos | Comenzi rapide
+Sobre | Despre
+Iniciar com o Windows | Pornire odată cu Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Rămâne pregătit în fundal, pentru ca folderele să se deschidă instantaneu.
+Aparência | Aspect
+Tema | Temă
+Automático | Automat
+Claro | Luminos
+Escuro | Întunecat
+Azul | Albastru
+Roxo | Violet
+Rosa | Roz
+Vermelho | Roșu
+Laranja | Portocaliu
+Verde | Verde
+Grafite | Grafit
+Cor de destaque | Culoare de accent
+Encerrar o MacFiles | Ieșire din MacFiles
+Encerrar | Ieșire
+Mostrar como | Afișare ca
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | În orice folder, Ctrl și rotița mouse-ului modifică dimensiunea. Sub cea mai mică pictogramă, se trece la detalii.
+Ordem | Sortare
+Sentido | Direcție
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Pentru a grupa un singur folder, folosiți butonul de sortare din partea de sus a ferestrei lui.
+Animar os arquivos ao mover | Animarea fișierelor la mutare
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | O secțiune dezactivată rămâne restrânsă: faceți clic pe numele ei pentru a o deschide. Secțiunea Recente dispare complet.
+Pastas fixadas | Foldere fixate
+Nenhuma: use o botão direito em uma pasta para fixar | Niciunul: faceți clic dreapta pe un folder pentru a-l fixa
+Abrir pastas e discos no MacFiles | Deschiderea folderelor și a unităților în MacFiles
+Trocar as janelas do Explorer | Înlocuirea ferestrelor Explorer
+Trocar as janelas de Abrir e Salvar | Înlocuirea ferestrelor Deschidere și Salvare
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Prima opțiune modifică registrul pentru contul dvs. și îl readuce la starea inițială când o dezactivați. A doua se ocupă de Win+E și de programele care deschid Explorer. Coșul de reciclare și Panoul de control se deschid în continuare acolo.
+Programas que ficam com a janela do Windows | Programe care păstrează fereastra Windows
+Nomes, separados por vírgula | Nume, separate prin virgulă
+Exemplo: photoshop, winword. | Exemplu: photoshop, winword.
+Fixar pastas e programas no Dock | Păstrarea folderelor și a programelor în Dock
+Conectado | Conectat
+Não encontrado | Nu a fost găsit
+Precisa da versão {0} | Necesită versiunea {0}
+O MacBar está fechado | MacBar este închis
+Não encontrada | Nu a fost găsit
+Escolher… | Alegere…
+Onde está o MacBar? | Unde este MacBar?
+Pasta do MacBar | Folderul MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Este instalată versiunea {0}. Actualizați din Setări MacBar și deschideți din nou această pagină.
+Não há um MacBar.exe nessa pasta. | Nu există niciun MacBar.exe în acest folder.
+Guias | File
+Reabrir a última fechada | Redeschiderea ultimei file închise
+Nova janela | Fereastră nouă
+Ver | Vizualizare
+Espiar o arquivo | Previzualizarea fișierului
+Mudar o tamanho, até virar detalhes | Modificarea dimensiunii, până la detalii
+roda do mouse | rotița mouse-ului
+Trocar a visualização | Schimbarea vizualizării
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Introducerea unei căi
+Arquivos | Fișiere
+Versão | Versiune
+Atualização | Actualizare
+Atualizar sozinho | Actualizare automată
+Há a versão {0} | Este disponibilă versiunea {0}
+Versão nova | Versiune nouă
+Procurar | Verificare
+Atualizar agora | Actualizare acum
+Baixando: {0}% | Se descarcă: {0}%
+Você já tem a última | Aveți deja cea mai recentă versiune
+Sem conexão para procurar agora | Nu se poate verifica acum: fără conexiune
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Verifică pe GitHub la fiecare șase ore și se actualizează când nu este deschisă nicio fereastră MacFiles.
+Pasta dos ajustes | Folderul cu setări
+Este zip está danificado ou incompleto. | Acest fișier zip este deteriorat sau incomplet.
+O Windows não deixa abrir esta pasta. | Windows nu permite deschiderea acestui folder.
+Esta pasta não existe mais. | Acest folder nu mai există.
+Não deu para abrir esta pasta. | Folderul nu a putut fi deschis.
+A atualização publicada não tem a assinatura certa. | Actualizarea publicată nu are semnătura corectă.
+O arquivo baixado não confere com o publicado. | Fișierul descărcat nu corespunde cu cel publicat.
+O pacote veio incompleto. | Pachetul este incomplet.
+O arquivo é grande demais. | Fișierul este prea mare.
+Este item não está mais no zip. | Acest element nu mai este în fișierul zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Acest fișier zip este protejat prin parolă, iar MacFiles nu poate deschide încă astfel de fișiere. Folosiți „Deschidere cu…” pentru a alege alt program.
+Baixando o .NET da Microsoft… | Se descarcă .NET de la Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Fișierul .NET descărcat nu are semnătura Microsoft, așa că nu a fost deschis. Încercați din nou.
+Instalando o .NET. O Windows vai pedir sua permissão… | Se instalează .NET. Windows vă va cere permisiunea…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles are nevoie de .NET 11 pentru a se deschide, iar instalarea acestuia a fost anulată.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 nu a putut fi instalat (cod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nu există conexiune pentru a descărca .NET 11. Verificați conexiunea la internet și încercați din nou.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles necesită Windows 10 (2004) sau o versiune mai nouă.
+Fechando o MacFiles… | Se închide MacFiles…
+Copiando os arquivos… | Se copiază fișierele…
+Criando os atalhos… | Se creează comenzile rapide…
+Pronto | Gata
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows nu permite salvarea în acest folder. Reveniți și alegeți un folder al dvs.
+Este arquivo não traz o MacFiles dentro. | Acest fișier nu conține MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Pachetul este deteriorat. Descărcați din nou programul de instalare.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles este încă deschis. Alegeți Ieșire din Setările lui și încercați din nou.
+O MacFiles não está mais nesta pasta. | MacFiles nu mai este în acest folder.
+Tirando os atalhos… | Se elimină comenzile rapide…
+Apagando os arquivos… | Se șterg fișierele…
+Levando seus ajustes para a Lixeira… | Setările dvs. se mută în Coșul de reciclare…
+Instalador do MacFiles | Instalare MacFiles
+Minimizar | Minimizare
+Fechar janela | Închidere fereastră
+Explorador de arquivos para Windows | Explorator de fișiere pentru Windows
+Desinstalar | Dezinstalare
+Instalar | Instalare
+Idioma | Limbă
+Local de instalação | Locul instalării
+Adicionar atalho na área de trabalho | Adăugare comandă rapidă pe desktop
+Apagar os arquivos de configuração | Ștergere fișiere de configurare
+Seus ajustes vão para a Lixeira | Setările dvs. ajung în Coșul de reciclare
+Fechar | Închidere
+Versão {0} | Versiunea {0}
+Desinstalador do MacFiles | Dezinstalare MacFiles
+O MacFiles não está instalado | MacFiles nu este instalat
+Desinstalar o MacFiles | Dezinstalare MacFiles
+Como você quer instalar? | Cum doriți să instalați?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplicația și comenzile ei rapide vor fi eliminate de pe computer. Fișierele dvs. rămân așa cum sunt.
+Escolha a pasta e os atalhos. | Alegeți folderul și comenzile rapide.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles are nevoie de .NET 11, care lipsește de pe acest computer. Va fi descărcat de la Microsoft (până la 75 MB), iar Windows vă va cere permisiunea.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles înlocuiește ferestrele Explorer și ferestrele Deschidere și Salvare. Puteți dezactiva acest lucru din Setările lui.
+Desinstalando o MacFiles | Se dezinstalează MacFiles
+Instalando o MacFiles | Se instalează MacFiles
+Atualizando o MacFiles | Se actualizează MacFiles
+Preparando… | Se pregătește…
+Não deu certo | Ceva nu a mers bine
+MacFiles desinstalado | MacFiles a fost dezinstalat
+Tudo pronto! | Totul este gata!
+Valeu por ter usado. | Vă mulțumim că l-ați folosit.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles este instalat și poate fi deschis acum.
+Abrir o MacFiles | Deschidere MacFiles
+Onde instalar o MacFiles | Unde se instalează MacFiles
+Escolher | Alegere
+Desenvolvido por | Dezvoltat de
+O idioma novo aparece quando o MacFiles reabrir. | Limba nouă va apărea când se redeschide MacFiles.
+Reabrir agora | Redeschidere acum
+bytes KB MB GB TB | octeți KB MB GB TB

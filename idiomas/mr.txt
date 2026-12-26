@@ -1,0 +1,256 @@
+# Português | मराठी
+Tamanho dos ícones | चिन्हांचा आकार
+Voltar | मागे
+Avançar | पुढे
+Buscar | शोधा
+Visualização | दृश्य
+Ordenar e agrupar | क्रमवारी आणि गट
+Nova pasta | नवीन फोल्डर
+Nova guia | नवीन टॅब
+Ajustes | सेटिंग्ज
+Favoritos | आवडते
+Galeria | गॅलरी
+Fixados | पिन केलेले
+Arraste uma pasta para cá | एखादे फोल्डर येथे ओढा
+Recentes | अलीकडील
+Nuvem | क्लाउड
+Locais | स्थाने
+Este computador | हा PC
+Extrair tudo | सर्व काढा
+Abrir | उघडा
+Abrir em nova guia | नवीन टॅबमध्ये उघडा
+Mostrar na pasta | फोल्डरमध्ये दाखवा
+Desafixar | अनपिन करा
+Fixar na barra lateral | साइडबारवर पिन करा
+Mover para cima | वर हलवा
+Mover para baixo | खाली हलवा
+Fechar guia | टॅब बंद करा
+Duplicar guia | टॅबची डुप्लिकेट बनवा
+Fechar as outras guias | इतर टॅब बंद करा
+Nada encontrado | काहीही आढळले नाही
+Pasta vazia | हे फोल्डर रिक्त आहे
+1 item | 1 आयटम
+{0} itens | {0} आयटम
+{0} de {1} selecionados | {1} पैकी {0} निवडले
+procurando… | शोधत आहे…
+Ícones | चिन्हे
+Detalhes | तपशील
+Compacta | संक्षिप्त
+Lado a lado | टाइल्स
+Conteúdo | सामग्री
+Ver como | असे पहा
+Ícones extragrandes | अतिरिक्त मोठी चिन्हे
+Ícones grandes | मोठी चिन्हे
+Ícones médios | मध्यम चिन्हे
+Ícones pequenos | लहान चिन्हे
+Imagem colada | चिकटवलेली प्रतिमा
+Texto colado | चिकटवलेला मजकूर
+Extraindo {0}… | {0} काढत आहे…
+Extrair para | फोल्डरमध्ये काढा
+Extraindo… | काढत आहे…
+Vazio | रिक्त
+Abrir com | यासह उघडा
+Ordenar por | यानुसार क्रमवारी लावा
+Nome | नाव
+Data | तारीख
+Tipo | प्रकार
+Tamanho | आकार
+Crescente | चढता
+Decrescente | उतरता
+Agrupar por | यानुसार गट करा
+Nenhum | काहीही नाही
+Agrupar esta pasta por | या फोल्डरचे यानुसार गट करा
+Desafixar da barra lateral | साइडबारवरून अनपिन करा
+Espiar | पूर्वावलोकन
+Espaço | स्पेस
+Abrir com… | यासह उघडा…
+Manter no Dock | Dock मध्ये ठेवा
+Recortar | कापा
+Copiar | कॉपी करा
+Copiar caminho | पथ म्हणून कॉपी करा
+Duplicar | डुप्लिकेट बनवा
+Extrair para… | फोल्डरमध्ये काढा…
+Extrair aqui | येथे काढा
+Compactar | संकुचित करा
+Renomear | पुनर्नामित करा
+Mover para a Lixeira | रीसायकल बिनमध्ये हलवा
+Propriedades | गुणधर्म
+Extrair tudo para… | सर्व फोल्डरमध्ये काढा…
+Colar | चिकटवा
+Esconder arquivos ocultos | लपवलेल्या फाइल दाखवू नका
+Mostrar arquivos ocultos | लपवलेल्या फाइल दाखवा
+Atualizar | रीफ्रेश करा
+Manter esta pasta no Dock | हे फोल्डर Dock मध्ये ठेवा
+Abrir no Terminal | टर्मिनलमध्ये उघडा
+Abrir no Explorer do Windows | फाइल एक्सप्लोररमध्ये उघडा
+Local | स्थान
+Uso | वापर
+Modificado | सुधारित तारीख
+Disco | ड्राइव्ह
+Pasta | फाइल फोल्डर
+Disco removível | काढता येणारी डिस्क
+Disco local | स्थानिक डिस्क
+Pastas | फोल्डर
+No futuro | भविष्यात
+Hoje | आज
+Ontem | काल
+Nesta semana | या आठवड्यात
+Semana passada | मागील आठवड्यात
+Neste mês | या महिन्यात
+Mês passado | मागील महिन्यात
+Neste ano | या वर्षी
+Há mais tempo | खूप पूर्वी
+Enormes, de 1 GB ou mais | प्रचंड, 1 GB किंवा अधिक
+Muito grandes, de 128 MB a 1 GB | खूप मोठ्या, 128 MB ते 1 GB
+Grandes, de 16 a 128 MB | मोठ्या, 16 ते 128 MB
+Médios, de 1 a 16 MB | मध्यम, 1 ते 16 MB
+Pequenos, de 16 KB a 1 MB | लहान, 16 KB ते 1 MB
+Minúsculos, até 16 KB | अगदी लहान, 16 KB पर्यंत
+Vazios | रिक्त
+{0} de {1} usados | {1} पैकी {0} वापरले
+Hoje, {0} | आज, {0}
+Ontem, {0} | काल, {0}
+Salvar | जतन करा
+Selecionar pasta | फोल्डर निवडा
+Cancelar | रद्द करा
+Usar a janela do Windows desta vez | या वेळी Windows ची विंडो वापरा
+{0} livres de {1} | {1} पैकी {0} मोकळे
+Ajustes do MacFiles | MacFiles सेटिंग्ज
+Geral | सामान्य
+Barra lateral | साइडबार
+No lugar do Explorer | एक्सप्लोररऐवजी
+Atalhos | शॉर्टकट
+Sobre | विषयी
+Iniciar com o Windows | Windows सोबत सुरू करा
+Fica pronto em segundo plano, para as pastas abrirem na hora. | पार्श्वभूमीत तयार राहते, त्यामुळे फोल्डर लगेच उघडतात.
+Aparência | स्वरूप
+Tema | थीम
+Automático | स्वयं
+Claro | फिकट
+Escuro | गडद
+Azul | निळा
+Roxo | जांभळा
+Rosa | गुलाबी
+Vermelho | लाल
+Laranja | नारिंगी
+Verde | हिरवा
+Grafite | ग्रॅफाइट
+Cor de destaque | ॲक्सेंट रंग
+Encerrar o MacFiles | MacFiles मधून बाहेर पडा
+Encerrar | बाहेर पडा
+Mostrar como | असे दाखवा
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | कोणत्याही फोल्डरमध्ये Ctrl दाबून माउस व्हील फिरवल्यास आकार बदलतो. सर्वात लहान चिन्हानंतर तपशील दृश्य येते.
+Ordem | क्रमवारी
+Sentido | दिशा
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | फक्त एका फोल्डरमध्ये गट करण्यासाठी, त्याच्या विंडोच्या वरच्या भागातील क्रमवारी बटण वापरा.
+Animar os arquivos ao mover | फाइल सरकताना ॲनिमेशन दाखवा
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | बंद केलेला विभाग मिटलेला राहतो: उघडण्यासाठी त्याच्या नावावर क्लिक करा. “अलीकडील” पूर्णपणे नाहीसा होतो.
+Pastas fixadas | पिन केलेले फोल्डर
+Nenhuma: use o botão direito em uma pasta para fixar | एकही नाही: पिन करण्यासाठी फोल्डरवर राइट-क्लिक करा
+Abrir pastas e discos no MacFiles | फोल्डर आणि ड्राइव्ह MacFiles मध्ये उघडा
+Trocar as janelas do Explorer | फाइल एक्सप्लोररच्या विंडो बदला
+Trocar as janelas de Abrir e Salvar | “उघडा” आणि “जतन करा” विंडो बदला
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | पहिला पर्याय तुमच्या वापरकर्ता खात्याची रजिस्ट्री बदलतो आणि बंद केल्यावर ती पूर्ववत करतो. दुसरा Win+E आणि फाइल एक्सप्लोरर उघडणारे प्रोग्राम हाताळतो. रीसायकल बिन आणि नियंत्रण पॅनेल एक्सप्लोररमध्येच उघडतात.
+Programas que ficam com a janela do Windows | Windows चीच विंडो वापरणारे प्रोग्राम
+Nomes, separados por vírgula | नावे, स्वल्पविरामाने विभक्त
+Exemplo: photoshop, winword. | उदाहरण: photoshop, winword.
+Fixar pastas e programas no Dock | फोल्डर आणि प्रोग्राम Dock मध्ये ठेवा
+Conectado | कनेक्ट केलेले
+Não encontrado | आढळले नाही
+Precisa da versão {0} | आवृत्ती {0} आवश्यक आहे
+O MacBar está fechado | MacBar बंद आहे
+Não encontrada | आढळले नाही
+Escolher… | निवडा…
+Onde está o MacBar? | MacBar कुठे आहे?
+Pasta do MacBar | MacBar चे फोल्डर
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | आवृत्ती {0} इंस्टॉल केलेली आहे. MacBar च्या सेटिंग्जमधून ती अपडेट करा आणि हे पृष्ठ पुन्हा उघडा.
+Não há um MacBar.exe nessa pasta. | त्या फोल्डरमध्ये MacBar.exe नाही.
+Guias | टॅब
+Reabrir a última fechada | शेवटचा बंद केलेला टॅब पुन्हा उघडा
+Nova janela | नवीन विंडो
+Ver | दृश्य
+Espiar o arquivo | फाइलचे पूर्वावलोकन
+Mudar o tamanho, até virar detalhes | आकार बदला, तपशील दृश्यापर्यंत
+roda do mouse | माउस व्हील
+Trocar a visualização | दृश्य बदला
+Ctrl+1 a Ctrl+5 | Ctrl+1 ते Ctrl+5
+Digitar um caminho | पथ टाइप करा
+Arquivos | फाइल
+Versão | आवृत्ती
+Atualização | अपडेट
+Atualizar sozinho | आपोआप अपडेट करा
+Há a versão {0} | आवृत्ती {0} उपलब्ध आहे
+Versão nova | नवीन आवृत्ती
+Procurar | तपासा
+Atualizar agora | आता अपडेट करा
+Baixando: {0}% | डाउनलोड होत आहे: {0}%
+Você já tem a última | तुमच्याकडे नवीनतम आवृत्ती आहे
+Sem conexão para procurar agora | आता तपासता येत नाही: कनेक्शन नाही
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | दर सहा तासांनी GitHub वर तपासते आणि MacFiles ची एकही विंडो उघडी नसताना अपडेट करते.
+Pasta dos ajustes | सेटिंग्जचे फोल्डर
+Este zip está danificado ou incompleto. | ही zip खराब किंवा अपूर्ण आहे.
+O Windows não deixa abrir esta pasta. | Windows हे फोल्डर उघडू देत नाही.
+Esta pasta não existe mais. | हे फोल्डर आता अस्तित्वात नाही.
+Não deu para abrir esta pasta. | हे फोल्डर उघडता आले नाही.
+A atualização publicada não tem a assinatura certa. | प्रकाशित अपडेटची स्वाक्षरी योग्य नाही.
+O arquivo baixado não confere com o publicado. | डाउनलोड केलेली फाइल प्रकाशित फाइलशी जुळत नाही.
+O pacote veio incompleto. | पॅकेज अपूर्ण आहे.
+O arquivo é grande demais. | फाइल खूप मोठी आहे.
+Este item não está mais no zip. | हा आयटम आता zip मध्ये नाही.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | या zip ला पासवर्ड आहे आणि MacFiles अद्याप अशा zip उघडू शकत नाही. दुसरा प्रोग्राम निवडण्यासाठी “यासह उघडा…” वापरा.
+Baixando o .NET da Microsoft… | Microsoft कडून .NET डाउनलोड होत आहे…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | डाउनलोड केलेल्या .NET वर Microsoft ची स्वाक्षरी नाही, म्हणून ते उघडले नाही. पुन्हा प्रयत्न करा.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET इंस्टॉल होत आहे. Windows तुमची परवानगी मागेल…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles उघडण्यासाठी .NET 11 आवश्यक आहे, आणि त्याचे इंस्टॉलेशन रद्द केले गेले.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 इंस्टॉल करता आले नाही (कोड {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 डाउनलोड करण्यासाठी कनेक्शन नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles साठी Windows 10 (2004) किंवा त्यानंतरची आवृत्ती आवश्यक आहे.
+Fechando o MacFiles… | MacFiles बंद होत आहे…
+Copiando os arquivos… | फाइल कॉपी होत आहेत…
+Criando os atalhos… | शॉर्टकट तयार होत आहेत…
+Pronto | पूर्ण झाले
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows या फोल्डरमध्ये जतन करू देत नाही. मागे जा आणि तुमचे स्वतःचे फोल्डर निवडा.
+Este arquivo não traz o MacFiles dentro. | या फाइलमध्ये MacFiles नाही.
+O pacote está estragado. Baixe o instalador de novo. | पॅकेज खराब झाले आहे. इंस्टॉलर पुन्हा डाउनलोड करा.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles अद्याप उघडे आहे. त्याच्या सेटिंग्जमध्ये “बाहेर पडा” निवडा आणि पुन्हा प्रयत्न करा.
+O MacFiles não está mais nesta pasta. | MacFiles आता या फोल्डरमध्ये नाही.
+Tirando os atalhos… | शॉर्टकट काढून टाकत आहे…
+Apagando os arquivos… | फाइल हटवत आहे…
+Levando seus ajustes para a Lixeira… | तुमच्या सेटिंग्ज रीसायकल बिनमध्ये हलवत आहे…
+Instalador do MacFiles | MacFiles इंस्टॉलर
+Minimizar | लहान करा
+Fechar janela | विंडो बंद करा
+Explorador de arquivos para Windows | Windows साठी फाइल एक्सप्लोरर
+Desinstalar | अनइंस्टॉल करा
+Instalar | इंस्टॉल करा
+Idioma | भाषा
+Local de instalação | इंस्टॉल करण्याचे स्थान
+Adicionar atalho na área de trabalho | डेस्कटॉपवर शॉर्टकट जोडा
+Apagar os arquivos de configuração | सेटिंग्जच्या फाइल हटवा
+Seus ajustes vão para a Lixeira | तुमच्या सेटिंग्ज रीसायकल बिनमध्ये जातील
+Fechar | बंद करा
+Versão {0} | आवृत्ती {0}
+Desinstalador do MacFiles | MacFiles अनइंस्टॉलर
+O MacFiles não está instalado | MacFiles इंस्टॉल केलेले नाही
+Desinstalar o MacFiles | MacFiles अनइंस्टॉल करा
+Como você quer instalar? | तुम्हाला कसे इंस्टॉल करायचे आहे?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ॲप आणि त्याचे शॉर्टकट संगणकावरून काढले जातील. तुमच्या फाइल आहेत तशाच राहतील.
+Escolha a pasta e os atalhos. | फोल्डर आणि शॉर्टकट निवडा.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles साठी .NET 11 आवश्यक आहे, जे या संगणकावर नाही. ते Microsoft कडून डाउनलोड केले जाईल (75 MB पर्यंत), आणि Windows तुमची परवानगी मागेल.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles फाइल एक्सप्लोररच्या तसेच “उघडा” आणि “जतन करा” विंडोची जागा घेते. हे त्याच्या सेटिंग्जमध्ये बंद करता येते.
+Desinstalando o MacFiles | MacFiles अनइंस्टॉल होत आहे
+Instalando o MacFiles | MacFiles इंस्टॉल होत आहे
+Atualizando o MacFiles | MacFiles अपडेट होत आहे
+Preparando… | तयारी होत आहे…
+Não deu certo | काहीतरी चुकले
+MacFiles desinstalado | MacFiles अनइंस्टॉल झाले
+Tudo pronto! | सर्व तयार आहे!
+Valeu por ter usado. | वापरल्याबद्दल धन्यवाद.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles इंस्टॉल झाले आहे आणि आता उघडता येईल.
+Abrir o MacFiles | MacFiles उघडा
+Onde instalar o MacFiles | MacFiles कुठे इंस्टॉल करायचे
+Escolher | निवडा
+Desenvolvido por | विकसक:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles पुन्हा उघडल्यावर नवीन भाषा दिसेल.
+Reabrir agora | आता पुन्हा उघडा
+bytes KB MB GB TB | बाइट KB MB GB TB

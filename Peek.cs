@@ -37,6 +37,7 @@ sealed class Peek : Window
     {
         var turn = ++_turn;
         _name.Text = e.Name;
+        Lang.Named(_name, e.Name);
         _detail.Text = e.IsFolder ? e.Kind : $"{e.Kind} · {Folder.SizeText(e.Size)}";
         double w = Math.Min(980, Owner.ActualWidth * 0.86), h = Math.Min(760, Owner.ActualHeight * 0.9);
         FrameworkElement body;

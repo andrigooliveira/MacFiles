@@ -1,0 +1,256 @@
+# Português | አማርኛ
+Tamanho dos ícones | የአዶ መጠን
+Voltar | ተመለስ
+Avançar | ወደ ፊት
+Buscar | ፈልግ
+Visualização | ዕይታ
+Ordenar e agrupar | ደርድር እና ቧድን
+Nova pasta | አዲስ አቃፊ
+Nova guia | አዲስ ትር
+Ajustes | ቅንብሮች
+Favoritos | ተወዳጆች
+Galeria | ማዕከለ ስዕላት
+Fixados | የተሰኩ
+Arraste uma pasta para cá | አቃፊ ወደዚህ ይጎትቱ
+Recentes | የቅርብ ጊዜ
+Nuvem | ደመና
+Locais | አካባቢዎች
+Este computador | ይህ ፒሲ
+Extrair tudo | ሁሉንም አውጣ
+Abrir | ክፈት
+Abrir em nova guia | በአዲስ ትር ክፈት
+Mostrar na pasta | በአቃፊ ውስጥ አሳይ
+Desafixar | ንቀል
+Fixar na barra lateral | በጎን አሞሌ ላይ ሰካ
+Mover para cima | ወደ ላይ አንቀሳቅስ
+Mover para baixo | ወደ ታች አንቀሳቅስ
+Fechar guia | ትር ዝጋ
+Duplicar guia | ትር አባዛ
+Fechar as outras guias | ሌሎች ትሮችን ዝጋ
+Nada encontrado | ምንም አልተገኘም
+Pasta vazia | ይህ አቃፊ ባዶ ነው
+1 item | 1 ንጥል
+{0} itens | {0} ንጥሎች
+{0} de {1} selecionados | ከ{1} ውስጥ {0} ተመርጠዋል
+procurando… | በመፈለግ ላይ…
+Ícones | አዶዎች
+Detalhes | ዝርዝሮች
+Compacta | እምቅ
+Lado a lado | ሰቆች
+Conteúdo | ይዘት
+Ver como | እንደሚከተለው አሳይ
+Ícones extragrandes | በጣም ትልቅ አዶዎች
+Ícones grandes | ትልቅ አዶዎች
+Ícones médios | መካከለኛ አዶዎች
+Ícones pequenos | ትንሽ አዶዎች
+Imagem colada | የተለጠፈ ምስል
+Texto colado | የተለጠፈ ጽሑፍ
+Extraindo {0}… | {0} በማውጣት ላይ…
+Extrair para | አውጣ ወደ
+Extraindo… | በማውጣት ላይ…
+Vazio | ባዶ
+Abrir com | ክፈት በ
+Ordenar por | ደርድር በ
+Nome | ስም
+Data | ቀን
+Tipo | ዓይነት
+Tamanho | መጠን
+Crescente | ወደ ላይ የሚወጣ
+Decrescente | ወደ ታች የሚወርድ
+Agrupar por | ቧድን በ
+Nenhum | ምንም
+Agrupar esta pasta por | ይህን አቃፊ ቧድን በ
+Desafixar da barra lateral | ከጎን አሞሌ ንቀል
+Espiar | ቅድመ ዕይታ
+Espaço | Space
+Abrir com… | ክፈት በ…
+Manter no Dock | በDock ውስጥ አቆይ
+Recortar | ቁረጥ
+Copiar | ቅዳ
+Copiar caminho | እንደ ዱካ ቅዳ
+Duplicar | አባዛ
+Extrair para… | አውጣ ወደ…
+Extrair aqui | እዚህ አውጣ
+Compactar | ጭመቅ
+Renomear | ዳግም ሰይም
+Mover para a Lixeira | ወደ ሪሳይክል ቢን ውሰድ
+Propriedades | ባህሪያት
+Extrair tudo para… | ሁሉንም አውጣ ወደ…
+Colar | ለጥፍ
+Esconder arquivos ocultos | የተደበቁ ፋይሎችን ደብቅ
+Mostrar arquivos ocultos | የተደበቁ ፋይሎችን አሳይ
+Atualizar | አድስ
+Manter esta pasta no Dock | ይህን አቃፊ በDock ውስጥ አቆይ
+Abrir no Terminal | በTerminal ውስጥ ክፈት
+Abrir no Explorer do Windows | በፋይል አሳሽ ውስጥ ክፈት
+Local | አካባቢ
+Uso | አጠቃቀም
+Modificado | የተቀየረበት ቀን
+Disco | አንጻፊ
+Pasta | የፋይል አቃፊ
+Disco removível | ተነቃይ ዲስክ
+Disco local | አካባቢያዊ ዲስክ
+Pastas | አቃፊዎች
+No futuro | ወደፊት
+Hoje | ዛሬ
+Ontem | ትናንት
+Nesta semana | በዚህ ሳምንት ቀደም ብሎ
+Semana passada | ባለፈው ሳምንት
+Neste mês | በዚህ ወር ቀደም ብሎ
+Mês passado | ባለፈው ወር
+Neste ano | በዚህ ዓመት ቀደም ብሎ
+Há mais tempo | ከረጅም ጊዜ በፊት
+Enormes, de 1 GB ou mais | ግዙፍ፣ 1 ጊባ ወይም ከዚያ በላይ
+Muito grandes, de 128 MB a 1 GB | በጣም ትልቅ፣ ከ128 ሜባ እስከ 1 ጊባ
+Grandes, de 16 a 128 MB | ትልቅ፣ ከ16 እስከ 128 ሜባ
+Médios, de 1 a 16 MB | መካከለኛ፣ ከ1 እስከ 16 ሜባ
+Pequenos, de 16 KB a 1 MB | ትንሽ፣ ከ16 ኪባ እስከ 1 ሜባ
+Minúsculos, até 16 KB | በጣም ትንሽ፣ እስከ 16 ኪባ
+Vazios | ባዶ
+{0} de {1} usados | ከ{1} ውስጥ {0} ጥቅም ላይ ውሏል
+Hoje, {0} | ዛሬ፣ {0}
+Ontem, {0} | ትናንት፣ {0}
+Salvar | አስቀምጥ
+Selecionar pasta | አቃፊ ምረጥ
+Cancelar | ይቅር
+Usar a janela do Windows desta vez | ለአሁኑ የWindows መስኮትን ተጠቀም
+{0} livres de {1} | ከ{1} ውስጥ {0} ነፃ
+Ajustes do MacFiles | የMacFiles ቅንብሮች
+Geral | አጠቃላይ
+Barra lateral | የጎን አሞሌ
+No lugar do Explorer | በፋይል አሳሽ ምትክ
+Atalhos | አቋራጮች
+Sobre | ስለ
+Iniciar com o Windows | ከWindows ጋር ጀምር
+Fica pronto em segundo plano, para as pastas abrirem na hora. | አቃፊዎች ወዲያውኑ እንዲከፈቱ ከበስተጀርባ ዝግጁ ሆኖ ይቆያል።
+Aparência | መልክ
+Tema | ገጽታ
+Automático | ራስ-ሰር
+Claro | ብርሃን
+Escuro | ጨለማ
+Azul | ሰማያዊ
+Roxo | ሐምራዊ
+Rosa | ሮዝ
+Vermelho | ቀይ
+Laranja | ብርቱካናማ
+Verde | አረንጓዴ
+Grafite | ግራፋይት
+Cor de destaque | የማድመቂያ ቀለም
+Encerrar o MacFiles | MacFilesን አቋርጥ
+Encerrar | አቋርጥ
+Mostrar como | አሳይ እንደ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | በማንኛውም አቃፊ ውስጥ Ctrlን ተጭነው የመዳፊት መንኮራኩሩን በማሽከርከር መጠኑን ይቀይሩ። ከትንሹ አዶ በታች ሲሆን ወደ ዝርዝሮች ይቀየራል።
+Ordem | አደራደር
+Sentido | አቅጣጫ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | አንድ አቃፊ ብቻ ለመቧደን በመስኮቱ አናት ላይ ያለውን የመደርደሪያ አዝራር ይጠቀሙ።
+Animar os arquivos ao mover | ፋይሎች ሲንቀሳቀሱ እነማ አሳይ
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | የጠፋ ክፍል ተሰብስቦ ይቆያል፦ ለመክፈት ስሙን ጠቅ ያድርጉ። “የቅርብ ጊዜ” ግን ሙሉ በሙሉ ይጠፋል።
+Pastas fixadas | የተሰኩ አቃፊዎች
+Nenhuma: use o botão direito em uma pasta para fixar | ምንም የለም፦ ለመሰካት አቃፊን በቀኝ ጠቅ ያድርጉ
+Abrir pastas e discos no MacFiles | አቃፊዎችን እና አንጻፊዎችን በMacFiles ክፈት
+Trocar as janelas do Explorer | የፋይል አሳሽ መስኮቶችን ተካ
+Trocar as janelas de Abrir e Salvar | የክፈት እና የአስቀምጥ መስኮቶችን ተካ
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | የመጀመሪያው አማራጭ የተጠቃሚ መለያዎን ሬጂስትሪ ይቀይራል፣ ሲያጠፉትም ወደ ነበረበት ይመልሰዋል። ሁለተኛው Win+Eን እና ፋይል አሳሽን የሚከፍቱ ፕሮግራሞችን ያስተናግዳል። ሪሳይክል ቢን እና የቁጥጥር ፓነል አሁንም በፋይል አሳሽ ውስጥ ይከፈታሉ።
+Programas que ficam com a janela do Windows | የWindows መስኮትን የሚጠቀሙ ፕሮግራሞች
+Nomes, separados por vírgula | ስሞች፣ በኮማ የተለዩ
+Exemplo: photoshop, winword. | ምሳሌ፦ photoshop, winword።
+Fixar pastas e programas no Dock | አቃፊዎችን እና ፕሮግራሞችን በDock ውስጥ አቆይ
+Conectado | ተገናኝቷል
+Não encontrado | አልተገኘም
+Precisa da versão {0} | ስሪት {0} ያስፈልጋል
+O MacBar está fechado | MacBar ተዘግቷል
+Não encontrada | አልተገኘም
+Escolher… | ምረጥ…
+Onde está o MacBar? | MacBar የት ነው?
+Pasta do MacBar | የMacBar አቃፊ
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ስሪት {0} ተጭኗል። በMacBar ቅንብሮች ውስጥ ያዘምኑ እና ይህን ገጽ እንደገና ይክፈቱ።
+Não há um MacBar.exe nessa pasta. | በዚያ አቃፊ ውስጥ MacBar.exe የለም።
+Guias | ትሮች
+Reabrir a última fechada | መጨረሻ የተዘጋውን ትር እንደገና ክፈት
+Nova janela | አዲስ መስኮት
+Ver | ዕይታ
+Espiar o arquivo | የፋይሉ ቅድመ ዕይታ
+Mudar o tamanho, até virar detalhes | መጠኑን ቀይር፣ እስከ ዝርዝሮች ድረስ
+roda do mouse | የመዳፊት መንኮራኩር
+Trocar a visualização | ዕይታውን ቀይር
+Ctrl+1 a Ctrl+5 | ከCtrl+1 እስከ Ctrl+5
+Digitar um caminho | ዱካ ተይብ
+Arquivos | ፋይሎች
+Versão | ስሪት
+Atualização | ዝማኔዎች
+Atualizar sozinho | በራስ-ሰር አዘምን
+Há a versão {0} | ስሪት {0} አለ
+Versão nova | አዲስ ስሪት
+Procurar | ፈትሽ
+Atualizar agora | አሁን አዘምን
+Baixando: {0}% | በማውረድ ላይ፦ {0}%
+Você já tem a última | የቅርብ ጊዜው ስሪት አለዎት
+Sem conexão para procurar agora | አሁን መፈተሽ አይቻልም፦ ግንኙነት የለም
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | በየስድስት ሰዓቱ GitHub ላይ ይፈትሻል፣ ምንም የMacFiles መስኮት ክፍት ባልሆነበት ጊዜም ያዘምናል።
+Pasta dos ajustes | የቅንብሮች አቃፊ
+Este zip está danificado ou incompleto. | ይህ የzip ፋይል ተበላሽቷል ወይም ያልተሟላ ነው።
+O Windows não deixa abrir esta pasta. | Windows ይህን አቃፊ መክፈት አይፈቅድም።
+Esta pasta não existe mais. | ይህ አቃፊ ከእንግዲህ የለም።
+Não deu para abrir esta pasta. | ይህን አቃፊ መክፈት አልተቻለም።
+A atualização publicada não tem a assinatura certa. | የታተመው ዝማኔ ትክክለኛው ፊርማ የለውም።
+O arquivo baixado não confere com o publicado. | የወረደው ፋይል ከታተመው ጋር አይዛመድም።
+O pacote veio incompleto. | ጥቅሉ ያልተሟላ ነው።
+O arquivo é grande demais. | ፋይሉ በጣም ትልቅ ነው።
+Este item não está mais no zip. | ይህ ንጥል ከእንግዲህ በzip ፋይሉ ውስጥ የለም።
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ይህ የzip ፋይል የይለፍ ቃል አለው፣ MacFiles ደግሞ የይለፍ ቃል ያላቸውን የzip ፋይሎች ገና አይከፍትም። ሌላ ፕሮግራም ለመምረጥ “ክፈት በ…”ን ይጠቀሙ።
+Baixando o .NET da Microsoft… | .NETን ከMicrosoft በማውረድ ላይ…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | የወረደው .NET የMicrosoft ፊርማ ስለሌለው አልተከፈተም። እንደገና ይሞክሩ።
+Instalando o .NET. O Windows vai pedir sua permissão… | .NETን በመጫን ላይ። Windows ፈቃድዎን ይጠይቃል…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ለመከፈት .NET 11 ያስፈልገዋል፣ ጭነቱ ግን ተሰርዟል።
+Não deu para instalar o .NET 11 (código {0}). | .NET 11ን መጫን አልተቻለም (ኮድ {0})።
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11ን ለማውረድ ግንኙነት የለም። በይነመረብዎን ይፈትሹ እና እንደገና ይሞክሩ።
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles Windows 10 (2004) ወይም ከዚያ በኋላ የመጣ ስሪት ያስፈልገዋል።
+Fechando o MacFiles… | MacFilesን በመዝጋት ላይ…
+Copiando os arquivos… | ፋይሎችን በመቅዳት ላይ…
+Criando os atalhos… | አቋራጮችን በመፍጠር ላይ…
+Pronto | ተጠናቋል
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows በዚህ አቃፊ ውስጥ ማስቀመጥ አይፈቅድም። ይመለሱ እና የራስዎን አቃፊ ይምረጡ።
+Este arquivo não traz o MacFiles dentro. | በዚህ ፋይል ውስጥ MacFiles የለም።
+O pacote está estragado. Baixe o instalador de novo. | ጥቅሉ ተበላሽቷል። ጫኚውን እንደገና ያውርዱ።
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles አሁንም ክፍት ነው። ከቅንብሮቹ ውስጥ ያቋርጡት እና እንደገና ይሞክሩ።
+O MacFiles não está mais nesta pasta. | MacFiles ከእንግዲህ በዚህ አቃፊ ውስጥ የለም።
+Tirando os atalhos… | አቋራጮችን በማስወገድ ላይ…
+Apagando os arquivos… | ፋይሎችን በመሰረዝ ላይ…
+Levando seus ajustes para a Lixeira… | ቅንብሮችዎን ወደ ሪሳይክል ቢን በመውሰድ ላይ…
+Instalador do MacFiles | የMacFiles ጫኚ
+Minimizar | አሳንስ
+Fechar janela | መስኮት ዝጋ
+Explorador de arquivos para Windows | የፋይል አሳሽ ለWindows
+Desinstalar | አራግፍ
+Instalar | ጫን
+Idioma | ቋንቋ
+Local de instalação | የመጫኛ አካባቢ
+Adicionar atalho na área de trabalho | በዴስክቶፕ ላይ አቋራጭ አክል
+Apagar os arquivos de configuração | የቅንብር ፋይሎችን ሰርዝ
+Seus ajustes vão para a Lixeira | ቅንብሮችዎ ወደ ሪሳይክል ቢን ይሄዳሉ
+Fechar | ዝጋ
+Versão {0} | ስሪት {0}
+Desinstalador do MacFiles | የMacFiles ማራገፊያ
+O MacFiles não está instalado | MacFiles አልተጫነም
+Desinstalar o MacFiles | MacFilesን አራግፍ
+Como você quer instalar? | እንዴት መጫን ይፈልጋሉ?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | መተግበሪያው እና አቋራጮቹ ከኮምፒውተሩ ይወገዳሉ። ፋይሎችዎ እንዳሉ ይቆያሉ።
+Escolha a pasta e os atalhos. | አቃፊውን እና አቋራጮቹን ይምረጡ።
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles .NET 11 ያስፈልገዋል፣ በዚህ ኮምፒውተር ላይ ግን የለም። ከMicrosoft ይወርዳል (እስከ 75 ሜባ)፣ Windowsም ፈቃድዎን ይጠይቃል።
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles የፋይል አሳሽ መስኮቶችን እንዲሁም የክፈት እና የአስቀምጥ መስኮቶችን ይተካል። ይህን በቅንብሮቹ ውስጥ ማጥፋት ይችላሉ።
+Desinstalando o MacFiles | MacFilesን በማራገፍ ላይ
+Instalando o MacFiles | MacFilesን በመጫን ላይ
+Atualizando o MacFiles | MacFilesን በማዘመን ላይ
+Preparando… | በማዘጋጀት ላይ…
+Não deu certo | የሆነ ችግር ተፈጥሯል
+MacFiles desinstalado | MacFiles ተራግፏል
+Tudo pronto! | ሁሉም ዝግጁ ነው!
+Valeu por ter usado. | ስለተጠቀሙ እናመሰግናለን።
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ተጭኗል፣ አሁን ሊከፈት ይችላል።
+Abrir o MacFiles | MacFilesን ክፈት
+Onde instalar o MacFiles | MacFiles የት ይጫን
+Escolher | ምረጥ
+Desenvolvido por | ገንቢ፦
+O idioma novo aparece quando o MacFiles reabrir. | አዲሱ ቋንቋ MacFiles እንደገና ሲከፈት ይታያል።
+Reabrir agora | አሁን እንደገና ክፈት
+bytes KB MB GB TB | ባይት ኪባ ሜባ ጊባ ቴባ

@@ -1,0 +1,256 @@
+# Português | Slovenščina
+Tamanho dos ícones | Velikost ikon
+Voltar | Nazaj
+Avançar | Naprej
+Buscar | Iskanje
+Visualização | Pogled
+Ordenar e agrupar | Razvrsti in združi
+Nova pasta | Nova mapa
+Nova guia | Nov zavihek
+Ajustes | Nastavitve
+Favoritos | Priljubljene
+Galeria | Galerija
+Fixados | Pripeto
+Arraste uma pasta para cá | Povlecite mapo sem
+Recentes | Nedavno
+Nuvem | Oblak
+Locais | Mesta
+Este computador | Ta računalnik
+Extrair tudo | Ekstrahiraj vse
+Abrir | Odpri
+Abrir em nova guia | Odpri na novem zavihku
+Mostrar na pasta | Pokaži v mapi
+Desafixar | Odpni
+Fixar na barra lateral | Pripni v stransko vrstico
+Mover para cima | Premakni gor
+Mover para baixo | Premakni dol
+Fechar guia | Zapri zavihek
+Duplicar guia | Podvoji zavihek
+Fechar as outras guias | Zapri druge zavihke
+Nada encontrado | Ni zadetkov
+Pasta vazia | Ta mapa je prazna
+1 item | 1 element
+{0} itens | Elementi: {0}
+{0} de {1} selecionados | Izbrano: {0} od {1}
+procurando… | iskanje…
+Ícones | Ikone
+Detalhes | Podrobnosti
+Compacta | Strnjeno
+Lado a lado | Ploščice
+Conteúdo | Vsebina
+Ver como | Pokaži kot
+Ícones extragrandes | Zelo velike ikone
+Ícones grandes | Velike ikone
+Ícones médios | Srednje velike ikone
+Ícones pequenos | Majhne ikone
+Imagem colada | Prilepljena slika
+Texto colado | Prilepljeno besedilo
+Extraindo {0}… | Ekstrahiranje: {0}…
+Extrair para | Ekstrahiraj v
+Extraindo… | Ekstrahiranje…
+Vazio | Prazno
+Abrir com | Odpri z
+Ordenar por | Razvrsti po
+Nome | Ime
+Data | Datum
+Tipo | Vrsta
+Tamanho | Velikost
+Crescente | Naraščajoče
+Decrescente | Padajoče
+Agrupar por | Združi po
+Nenhum | Brez
+Agrupar esta pasta por | Združi to mapo po
+Desafixar da barra lateral | Odpni iz stranske vrstice
+Espiar | Hitri pogled
+Espaço | Preslednica
+Abrir com… | Odpri z…
+Manter no Dock | Obdrži v Docku
+Recortar | Izreži
+Copiar | Kopiraj
+Copiar caminho | Kopiraj kot pot
+Duplicar | Podvoji
+Extrair para… | Ekstrahiraj v…
+Extrair aqui | Ekstrahiraj sem
+Compactar | Stisni
+Renomear | Preimenuj
+Mover para a Lixeira | Premakni v koš
+Propriedades | Lastnosti
+Extrair tudo para… | Ekstrahiraj vse v…
+Colar | Prilepi
+Esconder arquivos ocultos | Ne pokaži skritih datotek
+Mostrar arquivos ocultos | Pokaži skrite datoteke
+Atualizar | Osveži
+Manter esta pasta no Dock | Obdrži to mapo v Docku
+Abrir no Terminal | Odpri v terminalu
+Abrir no Explorer do Windows | Odpri v Raziskovalcu
+Local | Mesto
+Uso | Zasedenost
+Modificado | Datum spremembe
+Disco | Disk
+Pasta | Mapa z datotekami
+Disco removível | Izmenljivi disk
+Disco local | Lokalni disk
+Pastas | Mape
+No futuro | V prihodnosti
+Hoje | Danes
+Ontem | Včeraj
+Nesta semana | Prej v tem tednu
+Semana passada | Prejšnji teden
+Neste mês | Prej v tem mesecu
+Mês passado | Prejšnji mesec
+Neste ano | Prej v tem letu
+Há mais tempo | Pred dolgim časom
+Enormes, de 1 GB ou mais | Ogromne, 1 GB ali več
+Muito grandes, de 128 MB a 1 GB | Zelo velike, od 128 MB do 1 GB
+Grandes, de 16 a 128 MB | Velike, od 16 do 128 MB
+Médios, de 1 a 16 MB | Srednje velike, od 1 do 16 MB
+Pequenos, de 16 KB a 1 MB | Majhne, od 16 KB do 1 MB
+Minúsculos, até 16 KB | Drobne, do 16 KB
+Vazios | Prazne
+{0} de {1} usados | Zasedeno: {0} od {1}
+Hoje, {0} | Danes, {0}
+Ontem, {0} | Včeraj, {0}
+Salvar | Shrani
+Selecionar pasta | Izberi mapo
+Cancelar | Prekliči
+Usar a janela do Windows desta vez | Tokrat uporabi okno sistema Windows
+{0} livres de {1} | Prosto: {0} od {1}
+Ajustes do MacFiles | Nastavitve za MacFiles
+Geral | Splošno
+Barra lateral | Stranska vrstica
+No lugar do Explorer | Namesto Raziskovalca
+Atalhos | Bližnjice
+Sobre | O programu
+Iniciar com o Windows | Zaženi ob zagonu sistema Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Ostane pripravljen v ozadju, da se mape odprejo takoj.
+Aparência | Videz
+Tema | Tema
+Automático | Samodejno
+Claro | Svetla
+Escuro | Temna
+Azul | Modra
+Roxo | Vijolična
+Rosa | Rožnata
+Vermelho | Rdeča
+Laranja | Oranžna
+Verde | Zelena
+Grafite | Grafitna
+Cor de destaque | Barva poudarka
+Encerrar o MacFiles | Končaj MacFiles
+Encerrar | Končaj
+Mostrar como | Pokaži kot
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | V vsaki mapi lahko velikost spreminjate s tipko Ctrl in kolescem miške. Pod najmanjšo velikostjo ikon se pokažejo podrobnosti.
+Ordem | Razvrščanje
+Sentido | Smer
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Če želite združiti samo eno mapo, uporabite gumb za razvrščanje na vrhu njenega okna.
+Animar os arquivos ao mover | Animiraj premikanje datotek
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Izklopljen razdelek ostane strnjen: odprete ga s klikom imena. Razdelek »Nedavno« povsem izgine.
+Pastas fixadas | Pripete mape
+Nenhuma: use o botão direito em uma pasta para fixar | Ni pripetih map. Mapo pripnete z desnim klikom
+Abrir pastas e discos no MacFiles | Odpiraj mape in diske v programu MacFiles
+Trocar as janelas do Explorer | Zamenjaj okna Raziskovalca
+Trocar as janelas de Abrir e Salvar | Zamenjaj okni »Odpri« in »Shrani«
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Prva možnost spremeni register vašega uporabniškega računa in ob izklopu povrne prejšnje stanje. Druga poskrbi za Win+E in programe, ki odpirajo Raziskovalca. Koš in Nadzorna plošča se še naprej odpirata v njem.
+Programas que ficam com a janela do Windows | Programi, ki obdržijo okno sistema Windows
+Nomes, separados por vírgula | Imena, ločena z vejicami
+Exemplo: photoshop, winword. | Primer: photoshop, winword.
+Fixar pastas e programas no Dock | Pripenjaj mape in programe v Dock
+Conectado | Povezano
+Não encontrado | Ni najden
+Precisa da versão {0} | Potrebna je različica {0}
+O MacBar está fechado | MacBar ni zagnan
+Não encontrada | Ni najdena
+Escolher… | Izberi…
+Onde está o MacBar? | Kje je MacBar?
+Pasta do MacBar | Mapa programa MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Nameščena je različica {0}. Posodobite MacBar v njegovih Nastavitvah in znova odprite to stran.
+Não há um MacBar.exe nessa pasta. | V tej mapi ni datoteke MacBar.exe.
+Guias | Zavihki
+Reabrir a última fechada | Znova odpri nazadnje zaprtega
+Nova janela | Novo okno
+Ver | Pogled
+Espiar o arquivo | Hitri pogled datoteke
+Mudar o tamanho, até virar detalhes | Spremeni velikost, vse do podrobnosti
+roda do mouse | kolesce miške
+Trocar a visualização | Preklopi pogled
+Ctrl+1 a Ctrl+5 | Ctrl+1 do Ctrl+5
+Digitar um caminho | Vnesi pot
+Arquivos | Datoteke
+Versão | Različica
+Atualização | Posodobitve
+Atualizar sozinho | Posodabljaj samodejno
+Há a versão {0} | Na voljo je različica {0}
+Versão nova | Nova različica
+Procurar | Preveri
+Atualizar agora | Posodobi zdaj
+Baixando: {0}% | Prenašanje: {0} %
+Você já tem a última | Imate najnovejšo različico
+Sem conexão para procurar agora | Trenutno ni mogoče preveriti, ni povezave
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Vsakih šest ur preveri GitHub in se posodobi, ko ni odprto nobeno okno programa MacFiles.
+Pasta dos ajustes | Mapa z nastavitvami
+Este zip está danificado ou incompleto. | Ta datoteka ZIP je poškodovana ali nepopolna.
+O Windows não deixa abrir esta pasta. | Windows ne dovoli odpreti te mape.
+Esta pasta não existe mais. | Ta mapa ne obstaja več.
+Não deu para abrir esta pasta. | Te mape ni bilo mogoče odpreti.
+A atualização publicada não tem a assinatura certa. | Objavljena posodobitev nima pravega podpisa.
+O arquivo baixado não confere com o publicado. | Prenesena datoteka se ne ujema z objavljeno.
+O pacote veio incompleto. | Paket je nepopoln.
+O arquivo é grande demais. | Datoteka je prevelika.
+Este item não está mais no zip. | Tega elementa ni več v datoteki ZIP.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Ta datoteka ZIP je zaščitena z geslom, takih pa MacFiles še ne zna odpreti. Z ukazom »Odpri z…« izberite drug program.
+Baixando o .NET da Microsoft… | Prenašanje .NET od Microsofta…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Prenesena datoteka .NET nima Microsoftovega podpisa, zato ni bila zagnana. Poskusite znova.
+Instalando o .NET. O Windows vai pedir sua permissão… | Nameščanje .NET. Windows vas bo prosil za dovoljenje…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles za zagon potrebuje .NET 11, vendar je bila njegova namestitev preklicana.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ni bilo mogoče namestiti (koda {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Ni povezave za prenos .NET 11. Preverite internet in poskusite znova.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles potrebuje Windows 10 (2004) ali novejši.
+Fechando o MacFiles… | Zapiranje programa MacFiles…
+Copiando os arquivos… | Kopiranje datotek…
+Criando os atalhos… | Ustvarjanje bližnjic…
+Pronto | Končano
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ne dovoli shranjevanja v to mapo. Vrnite se in izberite eno od svojih map.
+Este arquivo não traz o MacFiles dentro. | Ta datoteka ne vsebuje programa MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paket je poškodovan. Znova prenesite namestitveni program.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles je še vedno odprt. Končajte ga v njegovih Nastavitvah in poskusite znova.
+O MacFiles não está mais nesta pasta. | Programa MacFiles ni več v tej mapi.
+Tirando os atalhos… | Odstranjevanje bližnjic…
+Apagando os arquivos… | Brisanje datotek…
+Levando seus ajustes para a Lixeira… | Premikanje nastavitev v koš…
+Instalador do MacFiles | Namestitev programa MacFiles
+Minimizar | Minimiraj
+Fechar janela | Zapri okno
+Explorador de arquivos para Windows | Upravitelj datotek za Windows
+Desinstalar | Odstrani
+Instalar | Namesti
+Idioma | Jezik
+Local de instalação | Mesto namestitve
+Adicionar atalho na área de trabalho | Dodaj bližnjico na namizje
+Apagar os arquivos de configuração | Izbriši datoteke z nastavitvami
+Seus ajustes vão para a Lixeira | Vaše nastavitve bodo premaknjene v koš
+Fechar | Zapri
+Versão {0} | Različica {0}
+Desinstalador do MacFiles | Odstranitev programa MacFiles
+O MacFiles não está instalado | MacFiles ni nameščen
+Desinstalar o MacFiles | Odstrani MacFiles
+Como você quer instalar? | Kako želite namestiti program?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Program in njegove bližnjice bodo odstranjeni iz računalnika. Vaše datoteke ostanejo nespremenjene.
+Escolha a pasta e os atalhos. | Izberite mapo in bližnjice.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles potrebuje .NET 11, ki ga v tem računalniku ni. Prenesen bo od Microsofta (do 75 MB), Windows pa vas bo prosil za dovoljenje.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles nadomesti okna Raziskovalca ter okni »Odpri« in »Shrani«. To lahko izklopite v njegovih Nastavitvah.
+Desinstalando o MacFiles | Odstranjevanje programa MacFiles
+Instalando o MacFiles | Nameščanje programa MacFiles
+Atualizando o MacFiles | Posodabljanje programa MacFiles
+Preparando… | Pripravljanje…
+Não deu certo | Nekaj je šlo narobe
+MacFiles desinstalado | MacFiles je odstranjen
+Tudo pronto! | Vse je pripravljeno!
+Valeu por ter usado. | Hvala, ker ste ga uporabljali.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles je nameščen in ga lahko takoj odprete.
+Abrir o MacFiles | Odpri MacFiles
+Onde instalar o MacFiles | Kam namestiti MacFiles
+Escolher | Izberi
+Desenvolvido por | Avtor:
+O idioma novo aparece quando o MacFiles reabrir. | Novi jezik bo viden, ko se MacFiles znova odpre.
+Reabrir agora | Znova odpri
+bytes KB MB GB TB | bajtov KB MB GB TB

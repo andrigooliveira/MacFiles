@@ -1,0 +1,256 @@
+# Português | Malti
+Tamanho dos ícones | Daqs tal-ikoni
+Voltar | Lura
+Avançar | ’Il quddiem
+Buscar | Fittex
+Visualização | Dehra
+Ordenar e agrupar | Issortja u ggruppa
+Nova pasta | Folder ġdid
+Nova guia | Tab ġdida
+Ajustes | Settings
+Favoritos | Favoriti
+Galeria | Gallerija
+Fixados | Imwaħħla
+Arraste uma pasta para cá | Kaxkar folder hawn
+Recentes | Riċenti
+Nuvem | Cloud
+Locais | Postijiet
+Este computador | Dan il-PC
+Extrair tudo | Estratta kollox
+Abrir | Iftaħ
+Abrir em nova guia | Iftaħ f’tab ġdida
+Mostrar na pasta | Uri fil-folder
+Desafixar | Neħħi mill-imwaħħla
+Fixar na barra lateral | Waħħal mal-barra tal-ġenb
+Mover para cima | Mexxi ’l fuq
+Mover para baixo | Mexxi ’l isfel
+Fechar guia | Agħlaq it-tab
+Duplicar guia | Idduplika t-tab
+Fechar as outras guias | Agħlaq it-tabs l-oħra
+Nada encontrado | Ma nstab xejn
+Pasta vazia | Dan il-folder huwa vojt
+1 item | Oġġett 1
+{0} itens | Oġġetti: {0}
+{0} de {1} selecionados | Magħżula: {0} minn {1}
+procurando… | qed infittex…
+Ícones | Ikoni
+Detalhes | Dettalji
+Compacta | Kompatta
+Lado a lado | Madum
+Conteúdo | Kontenut
+Ver como | Ara bħala
+Ícones extragrandes | Ikoni kbar ħafna
+Ícones grandes | Ikoni kbar
+Ícones médios | Ikoni medji
+Ícones pequenos | Ikoni żgħar
+Imagem colada | Stampa ppejstjata
+Texto colado | Test ippejstjat
+Extraindo {0}… | Qed jiġi estratt {0}…
+Extrair para | Estratta fi
+Extraindo… | Qed jiġi estratt…
+Vazio | Vojt
+Abrir com | Iftaħ bi
+Ordenar por | Issortja skont
+Nome | Isem
+Data | Data
+Tipo | Tip
+Tamanho | Daqs
+Crescente | Tiela’
+Decrescente | Nieżel
+Agrupar por | Iggruppa skont
+Nenhum | Xejn
+Agrupar esta pasta por | Iggruppa dan il-folder skont
+Desafixar da barra lateral | Neħħi mill-barra tal-ġenb
+Espiar | Dehra minn qabel
+Espaço | Spazju
+Abrir com… | Iftaħ bi…
+Manter no Dock | Żomm fid-Dock
+Recortar | Aqta’
+Copiar | Ikkopja
+Copiar caminho | Ikkopja l-passaġġ
+Duplicar | Idduplika
+Extrair para… | Estratta fi…
+Extrair aqui | Estratta hawn
+Compactar | Ikkompressa
+Renomear | Semmi mill-ġdid
+Mover para a Lixeira | Mexxi fir-Recycle Bin
+Propriedades | Proprjetajiet
+Extrair tudo para… | Estratta kollox fi…
+Colar | Ippejstja
+Esconder arquivos ocultos | Aħbi l-fajls moħbija
+Mostrar arquivos ocultos | Uri l-fajls moħbija
+Atualizar | Aġġorna
+Manter esta pasta no Dock | Żomm dan il-folder fid-Dock
+Abrir no Terminal | Iftaħ fit-Terminal
+Abrir no Explorer do Windows | Iftaħ fil-File Explorer
+Local | Post
+Uso | Użu
+Modificado | Data tal-modifika
+Disco | Drajv
+Pasta | Folder tal-fajls
+Disco removível | Disk li jinqala’
+Disco local | Disk lokali
+Pastas | Folders
+No futuro | Fil-futur
+Hoje | Illum
+Ontem | Ilbieraħ
+Nesta semana | Aktar kmieni din il-ġimgħa
+Semana passada | Il-ġimgħa li għaddiet
+Neste mês | Aktar kmieni dan ix-xahar
+Mês passado | Ix-xahar li għadda
+Neste ano | Aktar kmieni din is-sena
+Há mais tempo | Żmien ilu
+Enormes, de 1 GB ou mais | Enormi, 1 GB jew aktar
+Muito grandes, de 128 MB a 1 GB | Kbar ħafna, minn 128 MB sa 1 GB
+Grandes, de 16 a 128 MB | Kbar, minn 16 sa 128 MB
+Médios, de 1 a 16 MB | Medji, minn 1 sa 16 MB
+Pequenos, de 16 KB a 1 MB | Żgħar, minn 16 KB sa 1 MB
+Minúsculos, até 16 KB | Żgħar ħafna, sa 16 KB
+Vazios | Vojta
+{0} de {1} usados | {0} użati minn {1}
+Hoje, {0} | Illum, {0}
+Ontem, {0} | Ilbieraħ, {0}
+Salvar | Issejvja
+Selecionar pasta | Agħżel folder
+Cancelar | Ikkanċella
+Usar a janela do Windows desta vez | Uża t-tieqa tal-Windows din id-darba
+{0} livres de {1} | {0} ħielsa minn {1}
+Ajustes do MacFiles | Settings ta’ MacFiles
+Geral | Ġenerali
+Barra lateral | Barra tal-ġenb
+No lugar do Explorer | Minflok File Explorer
+Atalhos | Shortcuts
+Sobre | Dwar
+Iniciar com o Windows | Ibda mal-Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Jibqa’ lest fl-isfond, biex il-folders jinfetħu minnufih.
+Aparência | Dehra tal-app
+Tema | Tema
+Automático | Awto
+Claro | Ċar
+Escuro | Skur
+Azul | Blu
+Roxo | Vjola
+Rosa | Roża
+Vermelho | Aħmar
+Laranja | Oranġjo
+Verde | Aħdar
+Grafite | Grafita
+Cor de destaque | Kulur ta’ enfasi
+Encerrar o MacFiles | Oħroġ minn MacFiles
+Encerrar | Oħroġ
+Mostrar como | Uri bħala
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Fi kwalunkwe folder, Ctrl u r-rota tal-maws ibiddlu d-daqs. Taħt l-iżgħar ikona, id-dehra ssir Dettalji.
+Ordem | Issortjar
+Sentido | Direzzjoni
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Biex tiggruppa folder wieħed biss, uża l-buttuna tal-issortjar fin-naħa ta’ fuq tat-tieqa tiegħu.
+Animar os arquivos ao mover | Anima l-fajls meta jiċċaqilqu
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Taqsima mitfija tibqa’ magħluqa: ikklikkja fuq isimha biex tiftaħha. Riċenti tisparixxi għalkollox.
+Pastas fixadas | Folders imwaħħla
+Nenhuma: use o botão direito em uma pasta para fixar | Xejn: ikklikkja bil-buttuna tal-lemin fuq folder biex twaħħlu
+Abrir pastas e discos no MacFiles | Iftaħ il-folders u d-drajvs f’MacFiles
+Trocar as janelas do Explorer | Ibdel it-twieqi ta’ File Explorer
+Trocar as janelas de Abrir e Salvar | Ibdel it-twieqi Iftaħ u Issejvja
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | L-ewwel għażla tibdel ir-reġistru tal-utent tiegħek u treġġgħu kif kien meta titfiha. It-tieni tieħu ħsieb Win+E u l-programmi li jiftħu File Explorer. Ir-Recycle Bin u l-Control Panel jibqgħu jinfetħu hemm.
+Programas que ficam com a janela do Windows | Programmi li jżommu t-tieqa tal-Windows
+Nomes, separados por vírgula | Ismijiet, separati b’virgola
+Exemplo: photoshop, winword. | Eżempju: photoshop, winword.
+Fixar pastas e programas no Dock | Żomm folders u programmi fid-Dock
+Conectado | Konness
+Não encontrado | Ma nstabx
+Precisa da versão {0} | Jeħtieġ il-verżjoni {0}
+O MacBar está fechado | MacBar huwa magħluq
+Não encontrada | Ma nstabx
+Escolher… | Agħżel…
+Onde está o MacBar? | Fejn hu MacBar?
+Pasta do MacBar | Folder ta’ MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Hija installata l-verżjoni {0}. Aġġorna mis-Settings ta’ MacBar u erġa’ iftaħ din il-paġna.
+Não há um MacBar.exe nessa pasta. | M’hemmx MacBar.exe f’dak il-folder.
+Guias | Tabs
+Reabrir a última fechada | Erġa’ iftaħ l-aħħar tab magħluqa
+Nova janela | Tieqa ġdida
+Ver | Dehra
+Espiar o arquivo | Dehra minn qabel tal-fajl
+Mudar o tamanho, até virar detalhes | Ibdel id-daqs, sa Dettalji
+roda do mouse | rota tal-maws
+Trocar a visualização | Ibdel id-dehra
+Ctrl+1 a Ctrl+5 | Ctrl+1 sa Ctrl+5
+Digitar um caminho | Ittajpja passaġġ
+Arquivos | Fajls
+Versão | Verżjoni
+Atualização | Aġġornament
+Atualizar sozinho | Aġġorna awtomatikament
+Há a versão {0} | Hemm il-verżjoni {0}
+Versão nova | Verżjoni ġdida
+Procurar | Iċċekkja
+Atualizar agora | Aġġorna issa
+Baixando: {0}% | Qed jitniżżel: {0}%
+Você já tem a última | Diġà għandek l-aħħar verżjoni
+Sem conexão para procurar agora | M’hemmx konnessjoni biex tiċċekkja issa
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Jiċċekkja fuq GitHub kull sitt sigħat u jaġġorna meta ma tkun miftuħa l-ebda tieqa ta’ MacFiles.
+Pasta dos ajustes | Folder tas-settings
+Este zip está danificado ou incompleto. | Dan iz-zip huwa bil-ħsara jew mhux komplut.
+O Windows não deixa abrir esta pasta. | Windows ma jħallix li jinfetaħ dan il-folder.
+Esta pasta não existe mais. | Dan il-folder m’għadux jeżisti.
+Não deu para abrir esta pasta. | Dan il-folder ma setax jinfetaħ.
+A atualização publicada não tem a assinatura certa. | L-aġġornament ippubblikat m’għandux il-firma t-tajba.
+O arquivo baixado não confere com o publicado. | Il-fajl imniżżel ma jaqbilx ma’ dak ippubblikat.
+O pacote veio incompleto. | Il-pakkett mhux komplut.
+O arquivo é grande demais. | Il-fajl huwa kbir wisq.
+Este item não está mais no zip. | Dan l-oġġett m’għadux fiz-zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Dan iz-zip għandu password, u MacFiles għadu ma jiftaħx zips bil-password. Uża “Iftaħ bi…” biex tagħżel programm ieħor.
+Baixando o .NET da Microsoft… | Qed jitniżżel .NET minn Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Il-fajl .NET imniżżel mhux iffirmat minn Microsoft, għalhekk ma nfetaħx. Erġa’ pprova.
+Instalando o .NET. O Windows vai pedir sua permissão… | Qed jiġi installat .NET. Windows se jitolbok il-permess…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles jeħtieġ .NET 11 biex jinfetaħ, u l-installazzjoni tiegħu ġiet ikkanċellata.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ma setax jiġi installat (kodiċi {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | M’hemmx konnessjoni biex jitniżżel .NET 11. Iċċekkja l-internet u erġa’ pprova.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles jeħtieġ Windows 10 (2004) jew aktar ġdid.
+Fechando o MacFiles… | Qed jingħalaq MacFiles…
+Copiando os arquivos… | Qed jiġu kkopjati l-fajls…
+Criando os atalhos… | Qed jinħolqu x-shortcuts…
+Pronto | Lest
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ma jħallix li tissejvja f’dan il-folder. Mur lura u agħżel folder tiegħek.
+Este arquivo não traz o MacFiles dentro. | Dan il-fajl ma fihx MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Il-pakkett huwa bil-ħsara. Erġa’ niżżel l-installatur.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles għadu miftuħ. Agħżel Oħroġ mis-Settings tiegħu u erġa’ pprova.
+O MacFiles não está mais nesta pasta. | MacFiles m’għadux f’dan il-folder.
+Tirando os atalhos… | Qed jitneħħew ix-shortcuts…
+Apagando os arquivos… | Qed jitħassru l-fajls…
+Levando seus ajustes para a Lixeira… | Is-settings tiegħek qed jitmexxew fir-Recycle Bin…
+Instalador do MacFiles | Installatur ta’ MacFiles
+Minimizar | Imminimizza
+Fechar janela | Agħlaq it-tieqa
+Explorador de arquivos para Windows | Esploratur tal-fajls għal Windows
+Desinstalar | Iddiżinstalla
+Instalar | Installa
+Idioma | Lingwa
+Local de instalação | Post tal-installazzjoni
+Adicionar atalho na área de trabalho | Żid shortcut fuq id-desktop
+Apagar os arquivos de configuração | Ħassar il-fajls tas-settings
+Seus ajustes vão para a Lixeira | Is-settings tiegħek imorru fir-Recycle Bin
+Fechar | Agħlaq
+Versão {0} | Verżjoni {0}
+Desinstalador do MacFiles | Diżinstallatur ta’ MacFiles
+O MacFiles não está instalado | MacFiles mhux installat
+Desinstalar o MacFiles | Iddiżinstalla MacFiles
+Como você quer instalar? | Kif trid tinstalla?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | L-app u x-shortcuts tagħha jitneħħew mill-kompjuter. Il-fajls tiegħek jibqgħu kif inhuma.
+Escolha a pasta e os atalhos. | Agħżel il-folder u x-shortcuts.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles jeħtieġ .NET 11, li hu nieqes minn dan il-kompjuter. Se jitniżżel minn Microsoft (sa 75 MB), u Windows se jitolbok il-permess.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles jieħu post it-twieqi ta’ File Explorer u t-twieqi Iftaħ u Issejvja. Tista’ titfi dan mis-Settings tiegħu.
+Desinstalando o MacFiles | Qed jiġi ddiżinstallat MacFiles
+Instalando o MacFiles | Qed jiġi installat MacFiles
+Atualizando o MacFiles | Qed jiġi aġġornat MacFiles
+Preparando… | Qed nippreparaw…
+Não deu certo | Xi ħaġa marret ħażin
+MacFiles desinstalado | MacFiles ġie ddiżinstallat
+Tudo pronto! | Kollox lest!
+Valeu por ter usado. | Grazzi talli użajtu.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles huwa installat u jista’ jinfetaħ issa.
+Abrir o MacFiles | Iftaħ MacFiles
+Onde instalar o MacFiles | Fejn tinstalla MacFiles
+Escolher | Agħżel
+Desenvolvido por | Żviluppat minn
+O idioma novo aparece quando o MacFiles reabrir. | Il-lingwa l-ġdida tidher meta MacFiles jerġa’ jinfetaħ.
+Reabrir agora | Erġa’ iftaħ issa
+bytes KB MB GB TB | bytes KB MB GB TB

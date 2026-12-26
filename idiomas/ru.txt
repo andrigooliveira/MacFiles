@@ -1,0 +1,256 @@
+# Português | Русский
+Tamanho dos ícones | Размер значков
+Voltar | Назад
+Avançar | Вперед
+Buscar | Поиск
+Visualização | Вид
+Ordenar e agrupar | Сортировка и группировка
+Nova pasta | Новая папка
+Nova guia | Новая вкладка
+Ajustes | Настройки
+Favoritos | Избранное
+Galeria | Галерея
+Fixados | Закрепленные
+Arraste uma pasta para cá | Перетащите папку сюда
+Recentes | Недавние
+Nuvem | Облако
+Locais | Места
+Este computador | Этот компьютер
+Extrair tudo | Извлечь все
+Abrir | Открыть
+Abrir em nova guia | Открыть в новой вкладке
+Mostrar na pasta | Показать в папке
+Desafixar | Открепить
+Fixar na barra lateral | Закрепить на боковой панели
+Mover para cima | Переместить вверх
+Mover para baixo | Переместить вниз
+Fechar guia | Закрыть вкладку
+Duplicar guia | Дублировать вкладку
+Fechar as outras guias | Закрыть другие вкладки
+Nada encontrado | Ничего не найдено
+Pasta vazia | Папка пуста
+1 item | 1 элемент
+{0} itens | Элементов: {0}
+{0} de {1} selecionados | Выбрано: {0} из {1}
+procurando… | идет поиск…
+Ícones | Значки
+Detalhes | Таблица
+Compacta | Компактно
+Lado a lado | Плитка
+Conteúdo | Содержимое
+Ver como | Показывать как
+Ícones extragrandes | Огромные значки
+Ícones grandes | Крупные значки
+Ícones médios | Обычные значки
+Ícones pequenos | Мелкие значки
+Imagem colada | Вставленное изображение
+Texto colado | Вставленный текст
+Extraindo {0}… | Извлечение: {0}…
+Extrair para | Извлечь в
+Extraindo… | Извлечение…
+Vazio | Пусто
+Abrir com | Открыть с помощью
+Ordenar por | Сортировать по
+Nome | Имя
+Data | Дата
+Tipo | Тип
+Tamanho | Размер
+Crescente | По возрастанию
+Decrescente | По убыванию
+Agrupar por | Группировать по
+Nenhum | Нет
+Agrupar esta pasta por | Группировать эту папку по
+Desafixar da barra lateral | Открепить от боковой панели
+Espiar | Быстрый просмотр
+Espaço | Пробел
+Abrir com… | Открыть с помощью…
+Manter no Dock | Оставить в Dock
+Recortar | Вырезать
+Copiar | Копировать
+Copiar caminho | Копировать как путь
+Duplicar | Дублировать
+Extrair para… | Извлечь в…
+Extrair aqui | Извлечь сюда
+Compactar | Сжать
+Renomear | Переименовать
+Mover para a Lixeira | Переместить в корзину
+Propriedades | Свойства
+Extrair tudo para… | Извлечь все в…
+Colar | Вставить
+Esconder arquivos ocultos | Скрыть скрытые файлы
+Mostrar arquivos ocultos | Показать скрытые файлы
+Atualizar | Обновить
+Manter esta pasta no Dock | Оставить эту папку в Dock
+Abrir no Terminal | Открыть в Терминале
+Abrir no Explorer do Windows | Открыть в Проводнике Windows
+Local | Расположение
+Uso | Занято
+Modificado | Дата изменения
+Disco | Диск
+Pasta | Папка
+Disco removível | Съемный диск
+Disco local | Локальный диск
+Pastas | Папки
+No futuro | В будущем
+Hoje | Сегодня
+Ontem | Вчера
+Nesta semana | Ранее на этой неделе
+Semana passada | На прошлой неделе
+Neste mês | Ранее в этом месяце
+Mês passado | В прошлом месяце
+Neste ano | Ранее в этом году
+Há mais tempo | Давно
+Enormes, de 1 GB ou mais | Гигантские, от 1 ГБ
+Muito grandes, de 128 MB a 1 GB | Огромные, от 128 МБ до 1 ГБ
+Grandes, de 16 a 128 MB | Большие, от 16 до 128 МБ
+Médios, de 1 a 16 MB | Средние, от 1 до 16 МБ
+Pequenos, de 16 KB a 1 MB | Маленькие, от 16 КБ до 1 МБ
+Minúsculos, até 16 KB | Крошечные, до 16 КБ
+Vazios | Пустые
+{0} de {1} usados | Занято {0} из {1}
+Hoje, {0} | Сегодня, {0}
+Ontem, {0} | Вчера, {0}
+Salvar | Сохранить
+Selecionar pasta | Выбрать папку
+Cancelar | Отмена
+Usar a janela do Windows desta vez | На этот раз использовать окно Windows
+{0} livres de {1} | Свободно {0} из {1}
+Ajustes do MacFiles | Настройки MacFiles
+Geral | Основные
+Barra lateral | Боковая панель
+No lugar do Explorer | Вместо Проводника
+Atalhos | Сочетания клавиш
+Sobre | О программе
+Iniciar com o Windows | Запускать вместе с Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Работает в фоне, чтобы папки открывались мгновенно.
+Aparência | Оформление
+Tema | Тема
+Automático | Авто
+Claro | Светлая
+Escuro | Темная
+Azul | Синий
+Roxo | Фиолетовый
+Rosa | Розовый
+Vermelho | Красный
+Laranja | Оранжевый
+Verde | Зеленый
+Grafite | Графитовый
+Cor de destaque | Цвет акцента
+Encerrar o MacFiles | Завершить работу MacFiles
+Encerrar | Завершить
+Mostrar como | Показывать как
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | В любой папке размер меняется колесом мыши с зажатой клавишей Ctrl. После самых мелких значков включается таблица.
+Ordem | Сортировка
+Sentido | Порядок
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Чтобы сгруппировать только одну папку, нажмите кнопку сортировки в верхней части ее окна.
+Animar os arquivos ao mover | Анимировать перемещение файлов
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Отключенный раздел остается свернутым: чтобы открыть его, нажмите на название. Раздел «Недавние» исчезает полностью.
+Pastas fixadas | Закрепленные папки
+Nenhuma: use o botão direito em uma pasta para fixar | Нет. Чтобы закрепить папку, щелкните ее правой кнопкой мыши
+Abrir pastas e discos no MacFiles | Открывать папки и диски в MacFiles
+Trocar as janelas do Explorer | Заменять окна Проводника
+Trocar as janelas de Abrir e Salvar | Заменять окна открытия и сохранения
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Первый параметр меняет реестр вашего пользователя и возвращает все как было, если его отключить. Второй отвечает за Win+E и программы, которые вызывают Проводник. Корзина и Панель управления по-прежнему открываются в нем.
+Programas que ficam com a janela do Windows | Программы, в которых остается окно Windows
+Nomes, separados por vírgula | Имена через запятую
+Exemplo: photoshop, winword. | Пример: photoshop, winword.
+Fixar pastas e programas no Dock | Закреплять папки и программы в Dock
+Conectado | Подключено
+Não encontrado | Не найдено
+Precisa da versão {0} | Нужна версия {0}
+O MacBar está fechado | MacBar не запущен
+Não encontrada | Не найдена
+Escolher… | Выбрать…
+Onde está o MacBar? | Где находится MacBar?
+Pasta do MacBar | Папка MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Установлена версия {0}. Обновите MacBar в его настройках и снова откройте эту страницу.
+Não há um MacBar.exe nessa pasta. | В этой папке нет MacBar.exe.
+Guias | Вкладки
+Reabrir a última fechada | Открыть последнюю закрытую
+Nova janela | Новое окно
+Ver | Вид
+Espiar o arquivo | Быстрый просмотр файла
+Mudar o tamanho, até virar detalhes | Изменить размер, вплоть до таблицы
+roda do mouse | колесо мыши
+Trocar a visualização | Сменить вид
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Ввести путь
+Arquivos | Файлы
+Versão | Версия
+Atualização | Обновление
+Atualizar sozinho | Обновлять автоматически
+Há a versão {0} | Доступна версия {0}
+Versão nova | Новая версия
+Procurar | Проверить
+Atualizar agora | Обновить
+Baixando: {0}% | Загрузка: {0}%
+Você já tem a última | У вас последняя версия
+Sem conexão para procurar agora | Нет подключения, проверить не удалось
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Проверяет GitHub каждые шесть часов и обновляется, когда все окна MacFiles закрыты.
+Pasta dos ajustes | Папка настроек
+Este zip está danificado ou incompleto. | Этот ZIP-файл поврежден или неполный.
+O Windows não deixa abrir esta pasta. | Windows не разрешает открыть эту папку.
+Esta pasta não existe mais. | Этой папки больше нет.
+Não deu para abrir esta pasta. | Не удалось открыть эту папку.
+A atualização publicada não tem a assinatura certa. | У опубликованного обновления неверная подпись.
+O arquivo baixado não confere com o publicado. | Загруженный файл не совпадает с опубликованным.
+O pacote veio incompleto. | Пакет загружен не полностью.
+O arquivo é grande demais. | Файл слишком большой.
+Este item não está mais no zip. | Этого элемента больше нет в ZIP-файле.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Этот ZIP-файл защищен паролем, а MacFiles пока не открывает такие файлы. Выберите другую программу через «Открыть с помощью…».
+Baixando o .NET da Microsoft… | Загрузка .NET с сайта Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | У загруженного .NET нет подписи Microsoft, поэтому он не был запущен. Попробуйте еще раз.
+Instalando o .NET. O Windows vai pedir sua permissão… | Установка .NET. Windows запросит разрешение…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Для работы MacFiles нужен .NET 11, но его установка была отменена.
+Não deu para instalar o .NET 11 (código {0}). | Не удалось установить .NET 11 (код {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Нет подключения, чтобы загрузить .NET 11. Проверьте интернет и попробуйте еще раз.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Для MacFiles нужна Windows 10 (2004) или новее.
+Fechando o MacFiles… | Закрытие MacFiles…
+Copiando os arquivos… | Копирование файлов…
+Criando os atalhos… | Создание ярлыков…
+Pronto | Готово
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows не разрешает запись в эту папку. Вернитесь и выберите одну из своих папок.
+Este arquivo não traz o MacFiles dentro. | В этом файле нет MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Пакет поврежден. Загрузите установщик еще раз.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles еще открыт. Завершите его работу в его настройках и попробуйте еще раз.
+O MacFiles não está mais nesta pasta. | MacFiles больше нет в этой папке.
+Tirando os atalhos… | Удаление ярлыков…
+Apagando os arquivos… | Удаление файлов…
+Levando seus ajustes para a Lixeira… | Перемещение настроек в корзину…
+Instalador do MacFiles | Установщик MacFiles
+Minimizar | Свернуть
+Fechar janela | Закрыть окно
+Explorador de arquivos para Windows | Файловый менеджер для Windows
+Desinstalar | Удалить
+Instalar | Установить
+Idioma | Язык
+Local de instalação | Папка установки
+Adicionar atalho na área de trabalho | Добавить ярлык на рабочий стол
+Apagar os arquivos de configuração | Удалить файлы настроек
+Seus ajustes vão para a Lixeira | Настройки будут перемещены в корзину
+Fechar | Закрыть
+Versão {0} | Версия {0}
+Desinstalador do MacFiles | Удаление MacFiles
+O MacFiles não está instalado | MacFiles не установлен
+Desinstalar o MacFiles | Удалить MacFiles
+Como você quer instalar? | Как установить MacFiles?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Приложение и его ярлыки будут удалены с компьютера. Ваши файлы останутся на месте.
+Escolha a pasta e os atalhos. | Выберите папку и ярлыки.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Для MacFiles нужен .NET 11, которого нет на этом компьютере. Он будет загружен с сайта Microsoft (до 75 МБ), и Windows запросит разрешение.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles заменяет окна Проводника, а также окна открытия и сохранения. Это можно отключить в его настройках.
+Desinstalando o MacFiles | Удаление MacFiles
+Instalando o MacFiles | Установка MacFiles
+Atualizando o MacFiles | Обновление MacFiles
+Preparando… | Подготовка…
+Não deu certo | Не получилось
+MacFiles desinstalado | MacFiles удален
+Tudo pronto! | Все готово!
+Valeu por ter usado. | Спасибо, что пользовались.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles установлен, его уже можно открыть.
+Abrir o MacFiles | Открыть MacFiles
+Onde instalar o MacFiles | Куда установить MacFiles
+Escolher | Выбрать
+Desenvolvido por | Разработчик:
+O idioma novo aparece quando o MacFiles reabrir. | Новый язык появится после перезапуска MacFiles.
+Reabrir agora | Перезапустить
+bytes KB MB GB TB | байт КБ МБ ГБ ТБ

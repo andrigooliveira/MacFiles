@@ -1,0 +1,256 @@
+# Português | ଓଡ଼ିଆ
+Tamanho dos ícones | ଆଇକନର ଆକାର
+Voltar | ପଛକୁ
+Avançar | ଆଗକୁ
+Buscar | ସନ୍ଧାନ କରନ୍ତୁ
+Visualização | ଦୃଶ୍ୟ
+Ordenar e agrupar | ସଜାନ୍ତୁ ଓ ଗୋଷ୍ଠୀ କରନ୍ତୁ
+Nova pasta | ନୂତନ ଫୋଲ୍ଡର
+Nova guia | ନୂତନ ଟାବ୍
+Ajustes | ସେଟିଂସ୍
+Favoritos | ପସନ୍ଦର
+Galeria | ଗ୍ୟାଲେରୀ
+Fixados | ପିନ୍ ହୋଇଥିବା
+Arraste uma pasta para cá | ଏଠାକୁ ଏକ ଫୋଲ୍ଡର ଟାଣି ଆଣନ୍ତୁ
+Recentes | ସାମ୍ପ୍ରତିକ
+Nuvem | କ୍ଲାଉଡ୍
+Locais | ସ୍ଥାନଗୁଡ଼ିକ
+Este computador | ଏହି PC
+Extrair tudo | ସବୁ ଏକ୍ସଟ୍ରାକ୍ଟ କରନ୍ତୁ
+Abrir | ଖୋଲନ୍ତୁ
+Abrir em nova guia | ନୂତନ ଟାବ୍‌ରେ ଖୋଲନ୍ତୁ
+Mostrar na pasta | ଫୋଲ୍ଡରରେ ଦେଖାନ୍ତୁ
+Desafixar | ଅନ୍‌ପିନ୍ କରନ୍ତୁ
+Fixar na barra lateral | ସାଇଡ୍‌ବାର୍‌ରେ ପିନ୍ କରନ୍ତୁ
+Mover para cima | ଉପରକୁ ନିଅନ୍ତୁ
+Mover para baixo | ତଳକୁ ନିଅନ୍ତୁ
+Fechar guia | ଟାବ୍ ବନ୍ଦ କରନ୍ତୁ
+Duplicar guia | ଟାବ୍‌ର ନକଲ ତିଆରି କରନ୍ତୁ
+Fechar as outras guias | ଅନ୍ୟ ଟାବ୍‌ଗୁଡ଼ିକ ବନ୍ଦ କରନ୍ତୁ
+Nada encontrado | କିଛି ମିଳିଲା ନାହିଁ
+Pasta vazia | ଏହି ଫୋଲ୍ଡର ଖାଲି ଅଛି
+1 item | 1ଟି ଆଇଟମ୍
+{0} itens | {0}ଟି ଆଇଟମ୍
+{0} de {1} selecionados | {1}ଟିରୁ {0}ଟି ଚୟନିତ
+procurando… | ଖୋଜା ଚାଲିଛି…
+Ícones | ଆଇକନ
+Detalhes | ବିବରଣୀ
+Compacta | କମ୍ପାକ୍ଟ
+Lado a lado | ଟାଇଲ୍
+Conteúdo | ବିଷୟବସ୍ତୁ
+Ver como | ଯେପରି ଦେଖିବେ
+Ícones extragrandes | ଅତିରିକ୍ତ ବଡ଼ ଆଇକନ
+Ícones grandes | ବଡ଼ ଆଇକନ
+Ícones médios | ମଧ୍ୟମ ଆଇକନ
+Ícones pequenos | ଛୋଟ ଆଇକନ
+Imagem colada | ପେଷ୍ଟ ହୋଇଥିବା ଛବି
+Texto colado | ପେଷ୍ଟ ହୋଇଥିବା ପାଠ୍ୟ
+Extraindo {0}… | {0} ଏକ୍ସଟ୍ରାକ୍ଟ ହେଉଛି…
+Extrair para | ଯେଉଁଠାରେ ଏକ୍ସଟ୍ରାକ୍ଟ କରିବେ
+Extraindo… | ଏକ୍ସଟ୍ରାକ୍ଟ ହେଉଛି…
+Vazio | ଖାଲି
+Abrir com | ଏହା ସହିତ ଖୋଲନ୍ତୁ
+Ordenar por | ଏହା ଅନୁସାରେ ସଜାନ୍ତୁ
+Nome | ନାମ
+Data | ତାରିଖ
+Tipo | ପ୍ରକାର
+Tamanho | ଆକାର
+Crescente | ଆରୋହୀ
+Decrescente | ଅବରୋହୀ
+Agrupar por | ଏହା ଅନୁସାରେ ଗୋଷ୍ଠୀ କରନ୍ତୁ
+Nenhum | କିଛି ନାହିଁ
+Agrupar esta pasta por | ଏହି ଫୋଲ୍ଡରକୁ ଏହା ଅନୁସାରେ ଗୋଷ୍ଠୀ କରନ୍ତୁ
+Desafixar da barra lateral | ସାଇଡ୍‌ବାର୍‌ରୁ ଅନ୍‌ପିନ୍ କରନ୍ତୁ
+Espiar | ପୂର୍ବାବଲୋକନ
+Espaço | ସ୍ପେସ୍
+Abrir com… | ଏହା ସହିତ ଖୋଲନ୍ତୁ…
+Manter no Dock | Dockରେ ରଖନ୍ତୁ
+Recortar | କଟ୍ କରନ୍ତୁ
+Copiar | କପି କରନ୍ତୁ
+Copiar caminho | ପାଥ୍ ଭାବେ କପି କରନ୍ତୁ
+Duplicar | ନକଲ ତିଆରି କରନ୍ତୁ
+Extrair para… | ଅନ୍ୟ ଫୋଲ୍ଡରରେ ଏକ୍ସଟ୍ରାକ୍ଟ କରନ୍ତୁ…
+Extrair aqui | ଏଠାରେ ଏକ୍ସଟ୍ରାକ୍ଟ କରନ୍ତୁ
+Compactar | ସଙ୍କୁଚିତ କରନ୍ତୁ
+Renomear | ପୁନଃନାମକରଣ କରନ୍ତୁ
+Mover para a Lixeira | ରିସାଇକଲ୍ ବିନ୍‌କୁ ନିଅନ୍ତୁ
+Propriedades | ଗୁଣଧର୍ମ
+Extrair tudo para… | ସବୁ ଅନ୍ୟ ଫୋଲ୍ଡରରେ ଏକ୍ସଟ୍ରାକ୍ଟ କରନ୍ତୁ…
+Colar | ପେଷ୍ଟ କରନ୍ତୁ
+Esconder arquivos ocultos | ଲୁକ୍କାୟିତ ଫାଇଲ ଦେଖାନ୍ତୁ ନାହିଁ
+Mostrar arquivos ocultos | ଲୁକ୍କାୟିତ ଫାଇଲ ଦେଖାନ୍ତୁ
+Atualizar | ରିଫ୍ରେଶ୍ କରନ୍ତୁ
+Manter esta pasta no Dock | ଏହି ଫୋଲ୍ଡରକୁ Dockରେ ରଖନ୍ତୁ
+Abrir no Terminal | ଟର୍ମିନାଲରେ ଖୋଲନ୍ତୁ
+Abrir no Explorer do Windows | ଫାଇଲ ଏକ୍ସପ୍ଲୋରରରେ ଖୋଲନ୍ତୁ
+Local | ସ୍ଥାନ
+Uso | ବ୍ୟବହାର
+Modificado | ପରିବର୍ତ୍ତନ ତାରିଖ
+Disco | ଡ୍ରାଇଭ୍
+Pasta | ଫାଇଲ ଫୋଲ୍ଡର
+Disco removível | ଅପସାରଣୀୟ ଡିସ୍କ
+Disco local | ସ୍ଥାନୀୟ ଡିସ୍କ
+Pastas | ଫୋଲ୍ଡର
+No futuro | ଭବିଷ୍ୟତରେ
+Hoje | ଆଜି
+Ontem | ଗତକାଲି
+Nesta semana | ଏହି ସପ୍ତାହ ଆରମ୍ଭରେ
+Semana passada | ଗତ ସପ୍ତାହ
+Neste mês | ଏହି ମାସ ଆରମ୍ଭରେ
+Mês passado | ଗତ ମାସ
+Neste ano | ଏହି ବର୍ଷ ଆରମ୍ଭରେ
+Há mais tempo | ବହୁ ଦିନ ତଳେ
+Enormes, de 1 GB ou mais | ବିଶାଳ, 1 GB କିମ୍ବା ଅଧିକ
+Muito grandes, de 128 MB a 1 GB | ବହୁତ ବଡ଼, 128 MBରୁ 1 GB
+Grandes, de 16 a 128 MB | ବଡ଼, 16ରୁ 128 MB
+Médios, de 1 a 16 MB | ମଧ୍ୟମ, 1ରୁ 16 MB
+Pequenos, de 16 KB a 1 MB | ଛୋଟ, 16 KBରୁ 1 MB
+Minúsculos, até 16 KB | ଅତି ଛୋଟ, ସର୍ବାଧିକ 16 KB
+Vazios | ଖାଲି
+{0} de {1} usados | {1}ରୁ {0} ବ୍ୟବହୃତ
+Hoje, {0} | ଆଜି, {0}
+Ontem, {0} | ଗତକାଲି, {0}
+Salvar | ସେଭ୍ କରନ୍ତୁ
+Selecionar pasta | ଫୋଲ୍ଡର ଚୟନ କରନ୍ତୁ
+Cancelar | ବାତିଲ କରନ୍ତୁ
+Usar a janela do Windows desta vez | ଏଥର Windowsର ୱିଣ୍ଡୋ ବ୍ୟବହାର କରନ୍ତୁ
+{0} livres de {1} | {1}ରୁ {0} ଖାଲି
+Ajustes do MacFiles | MacFiles ସେଟିଂସ୍
+Geral | ସାଧାରଣ
+Barra lateral | ସାଇଡ୍‌ବାର୍
+No lugar do Explorer | ଏକ୍ସପ୍ଲୋରର ବଦଳରେ
+Atalhos | ସର୍ଟକଟ୍
+Sobre | ବିଷୟରେ
+Iniciar com o Windows | Windows ସହିତ ଆରମ୍ଭ କରନ୍ତୁ
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ପୃଷ୍ଠଭୂମିରେ ପ୍ରସ୍ତୁତ ରହେ, ଯାହାଫଳରେ ଫୋଲ୍ଡର ତୁରନ୍ତ ଖୋଲେ।
+Aparência | ରୂପ
+Tema | ଥିମ୍
+Automático | ଅଟୋ
+Claro | ହାଲୁକା
+Escuro | ଗାଢ଼
+Azul | ନୀଳ
+Roxo | ବାଇଗଣୀ
+Rosa | ଗୋଲାପୀ
+Vermelho | ଲାଲ
+Laranja | କମଳା
+Verde | ସବୁଜ
+Grafite | ଗ୍ରାଫାଇଟ୍
+Cor de destaque | ଆକ୍ସେଣ୍ଟ ରଙ୍ଗ
+Encerrar o MacFiles | MacFilesରୁ ପ୍ରସ୍ଥାନ କରନ୍ତୁ
+Encerrar | ପ୍ରସ୍ଥାନ କରନ୍ତୁ
+Mostrar como | ଯେପରି ଦେଖାଇବ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ଯେକୌଣସି ଫୋଲ୍ଡରରେ Ctrl ଦବାଇ ମାଉସ୍ ଚକ ଘୂରାଇଲେ ଆକାର ବଦଳେ। ସବୁଠାରୁ ଛୋଟ ଆଇକନ ପରେ ବିବରଣୀ ଦୃଶ୍ୟ ଆସେ।
+Ordem | ସଜାଇବା
+Sentido | କ୍ରମ
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | କେବଳ ଗୋଟିଏ ଫୋଲ୍ଡରକୁ ଗୋଷ୍ଠୀ କରିବାକୁ ତାହାର ୱିଣ୍ଡୋ ଉପରେ ଥିବା ସଜାଇବା ବଟନ୍ ବ୍ୟବହାର କରନ୍ତୁ।
+Animar os arquivos ao mover | ଫାଇଲ ଘୁଞ୍ଚିବା ବେଳେ ଆନିମେସନ୍ ଦେଖାନ୍ତୁ
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ବନ୍ଦ ଥିବା ବିଭାଗ ସଙ୍କୁଚିତ ରହେ: ଖୋଲିବାକୁ ତାହାର ନାମରେ କ୍ଲିକ୍ କରନ୍ତୁ। “ସାମ୍ପ୍ରତିକ” ସମ୍ପୂର୍ଣ୍ଣ ହଟିଯାଏ।
+Pastas fixadas | ପିନ୍ ହୋଇଥିବା ଫୋଲ୍ଡର
+Nenhuma: use o botão direito em uma pasta para fixar | କିଛି ନାହିଁ: ପିନ୍ କରିବାକୁ କୌଣସି ଫୋଲ୍ଡରରେ ରାଇଟ୍-କ୍ଲିକ୍ କରନ୍ତୁ
+Abrir pastas e discos no MacFiles | ଫୋଲ୍ଡର ଓ ଡ୍ରାଇଭ୍ MacFilesରେ ଖୋଲନ୍ତୁ
+Trocar as janelas do Explorer | ଫାଇଲ ଏକ୍ସପ୍ଲୋରର ୱିଣ୍ଡୋ ବଦଳରେ MacFiles
+Trocar as janelas de Abrir e Salvar | ଖୋଲିବା ଓ ସେଭ୍ କରିବା ୱିଣ୍ଡୋ ବଦଳରେ MacFiles
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ପ୍ରଥମଟି ଆପଣଙ୍କ ୟୁଜର୍ ରେଜିଷ୍ଟ୍ରି ବଦଳାଏ ଏବଂ ବନ୍ଦ କଲେ ପୂର୍ବ ଅବସ୍ଥାକୁ ଫେରାଇ ଆଣେ। ଦ୍ୱିତୀୟଟି Win+E ଏବଂ ଫାଇଲ ଏକ୍ସପ୍ଲୋରର ଖୋଲୁଥିବା ପ୍ରୋଗ୍ରାମଗୁଡ଼ିକୁ ସମ୍ଭାଳେ। ରିସାଇକଲ୍ ବିନ୍ ଓ କଣ୍ଟ୍ରୋଲ୍ ପ୍ୟାନେଲ୍ ଫାଇଲ ଏକ୍ସପ୍ଲୋରରରେ ହିଁ ଖୋଲିବ।
+Programas que ficam com a janela do Windows | ଯେଉଁ ପ୍ରୋଗ୍ରାମରେ Windowsର ୱିଣ୍ଡୋ ରହିବ
+Nomes, separados por vírgula | ନାମ, କମା ଦ୍ୱାରା ଅଲଗା
+Exemplo: photoshop, winword. | ଉଦାହରଣ: photoshop, winword.
+Fixar pastas e programas no Dock | ଫୋଲ୍ଡର ଓ ପ୍ରୋଗ୍ରାମ Dockରେ ରଖନ୍ତୁ
+Conectado | ସଂଯୁକ୍ତ
+Não encontrado | ମିଳିଲା ନାହିଁ
+Precisa da versão {0} | ସଂସ୍କରଣ {0} ଆବଶ୍ୟକ
+O MacBar está fechado | MacBar ବନ୍ଦ ଅଛି
+Não encontrada | ମିଳିଲା ନାହିଁ
+Escolher… | ବାଛନ୍ତୁ…
+Onde está o MacBar? | MacBar କେଉଁଠାରେ ଅଛି?
+Pasta do MacBar | MacBar ଫୋଲ୍ଡର
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ସଂସ୍କରଣ {0} ଇନଷ୍ଟଲ୍ ହୋଇଛି। MacBar ସେଟିଂସ୍‌ରୁ ଅପଡେଟ୍ କରି ଏହି ପୃଷ୍ଠାକୁ ପୁଣି ଖୋଲନ୍ତୁ।
+Não há um MacBar.exe nessa pasta. | ସେହି ଫୋଲ୍ଡରରେ MacBar.exe ନାହିଁ।
+Guias | ଟାବ୍
+Reabrir a última fechada | ଶେଷରେ ବନ୍ଦ ହୋଇଥିବା ଟାବ୍ ପୁଣି ଖୋଲନ୍ତୁ
+Nova janela | ନୂତନ ୱିଣ୍ଡୋ
+Ver | ଦେଖିବା
+Espiar o arquivo | ଫାଇଲର ପୂର୍ବାବଲୋକନ ଦେଖନ୍ତୁ
+Mudar o tamanho, até virar detalhes | ଆକାର ବଦଳାନ୍ତୁ, ବିବରଣୀ ଦୃଶ୍ୟ ପର୍ଯ୍ୟନ୍ତ
+roda do mouse | ମାଉସ୍ ଚକ
+Trocar a visualização | ଦୃଶ୍ୟ ବଦଳାନ୍ତୁ
+Ctrl+1 a Ctrl+5 | Ctrl+1ରୁ Ctrl+5
+Digitar um caminho | ପାଥ୍ ଟାଇପ୍ କରନ୍ତୁ
+Arquivos | ଫାଇଲ
+Versão | ସଂସ୍କରଣ
+Atualização | ଅପଡେଟ୍
+Atualizar sozinho | ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅପଡେଟ୍ କରନ୍ତୁ
+Há a versão {0} | ସଂସ୍କରଣ {0} ଉପଲବ୍ଧ
+Versão nova | ନୂତନ ସଂସ୍କରଣ
+Procurar | ଯାଞ୍ଚ କରନ୍ତୁ
+Atualizar agora | ଏବେ ଅପଡେଟ୍ କରନ୍ତୁ
+Baixando: {0}% | ଡାଉନଲୋଡ୍ ହେଉଛି: {0}%
+Você já tem a última | ଆପଣଙ୍କ ପାଖରେ ସର୍ବଶେଷ ସଂସ୍କରଣ ଅଛି
+Sem conexão para procurar agora | ସଂଯୋଗ ନାହିଁ, ଏବେ ଯାଞ୍ଚ କରିହେବ ନାହିଁ
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ପ୍ରତି ଛଅ ଘଣ୍ଟାରେ GitHubରେ ଯାଞ୍ଚ କରେ ଏବଂ MacFilesର କୌଣସି ୱିଣ୍ଡୋ ଖୋଲା ନଥିଲେ ଅପଡେଟ୍ କରେ।
+Pasta dos ajustes | ସେଟିଂସ୍ ଫୋଲ୍ଡର
+Este zip está danificado ou incompleto. | ଏହି zip ଫାଇଲ ନଷ୍ଟ ହୋଇଛି କିମ୍ବା ଅସମ୍ପୂର୍ଣ୍ଣ ଅଛି।
+O Windows não deixa abrir esta pasta. | Windows ଏହି ଫୋଲ୍ଡର ଖୋଲିବାକୁ ଦେଉନାହିଁ।
+Esta pasta não existe mais. | ଏହି ଫୋଲ୍ଡର ଆଉ ନାହିଁ।
+Não deu para abrir esta pasta. | ଏହି ଫୋଲ୍ଡର ଖୋଲିହେଲା ନାହିଁ।
+A atualização publicada não tem a assinatura certa. | ପ୍ରକାଶିତ ଅପଡେଟ୍‌ର ସ୍ୱାକ୍ଷର ଠିକ୍ ନୁହେଁ।
+O arquivo baixado não confere com o publicado. | ଡାଉନଲୋଡ୍ ହୋଇଥିବା ଫାଇଲ ପ୍ରକାଶିତ ଫାଇଲ ସହିତ ମେଳ ଖାଉନାହିଁ।
+O pacote veio incompleto. | ପ୍ୟାକେଜ୍ ଅସମ୍ପୂର୍ଣ୍ଣ ଅଛି।
+O arquivo é grande demais. | ଫାଇଲଟି ବହୁତ ବଡ଼।
+Este item não está mais no zip. | ଏହି ଆଇଟମ୍ ଆଉ zip ଫାଇଲରେ ନାହିଁ।
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ଏହି zip ଫାଇଲରେ ପାସୱାର୍ଡ ଅଛି, ଏବଂ MacFiles ଏପର୍ଯ୍ୟନ୍ତ ଏଭଳି ଫାଇଲ ଖୋଲିପାରେ ନାହିଁ। ଅନ୍ୟ ପ୍ରୋଗ୍ରାମ ବାଛିବାକୁ “ଏହା ସହିତ ଖୋଲନ୍ତୁ…” ବ୍ୟବହାର କରନ୍ତୁ।
+Baixando o .NET da Microsoft… | Microsoftରୁ .NET ଡାଉନଲୋଡ୍ ହେଉଛି…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ଡାଉନଲୋଡ୍ ହୋଇଥିବା .NET ଫାଇଲରେ Microsoftର ସ୍ୱାକ୍ଷର ନାହିଁ, ତେଣୁ ତାହା ଖୋଲାଗଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ଇନଷ୍ଟଲ୍ ହେଉଛି। Windows ଆପଣଙ୍କ ଅନୁମତି ମାଗିବ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ଚଲାଇବାକୁ .NET 11 ଆବଶ୍ୟକ, କିନ୍ତୁ ତାହାର ଇନଷ୍ଟଲେସନ୍ ବାତିଲ ହେଲା।
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ଇନଷ୍ଟଲ୍ ହୋଇପାରିଲା ନାହିଁ (କୋଡ୍ {0})।
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ଡାଉନଲୋଡ୍ କରିବାକୁ ସଂଯୋଗ ନାହିଁ। ଇଣ୍ଟରନେଟ୍ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ପାଇଁ Windows 10 (2004) କିମ୍ବା ତା’ପରର ସଂସ୍କରଣ ଆବଶ୍ୟକ।
+Fechando o MacFiles… | MacFiles ବନ୍ଦ ହେଉଛି…
+Copiando os arquivos… | ଫାଇଲ କପି ହେଉଛି…
+Criando os atalhos… | ସର୍ଟକଟ୍ ତିଆରି ହେଉଛି…
+Pronto | ସମାପ୍ତ
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ଏହି ଫୋଲ୍ଡରରେ ସେଭ୍ କରିବାକୁ ଦେଉନାହିଁ। ପଛକୁ ଯାଇ ଆପଣଙ୍କ ନିଜର ଏକ ଫୋଲ୍ଡର ବାଛନ୍ତୁ।
+Este arquivo não traz o MacFiles dentro. | ଏହି ଫାଇଲ ଭିତରେ MacFiles ନାହିଁ।
+O pacote está estragado. Baixe o instalador de novo. | ପ୍ୟାକେଜ୍ ନଷ୍ଟ ହୋଇଛି। ଇନଷ୍ଟଲର୍ ପୁଣି ଡାଉନଲୋଡ୍ କରନ୍ତୁ।
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ଏବେ ବି ଖୋଲା ଅଛି। ତାହାର ସେଟିଂସ୍‌କୁ ଯାଇ “ପ୍ରସ୍ଥାନ କରନ୍ତୁ” ବାଛନ୍ତୁ, ତା’ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+O MacFiles não está mais nesta pasta. | MacFiles ଆଉ ଏହି ଫୋଲ୍ଡରରେ ନାହିଁ।
+Tirando os atalhos… | ସର୍ଟକଟ୍ ହଟାଯାଉଛି…
+Apagando os arquivos… | ଫାଇଲ ଡିଲିଟ୍ ହେଉଛି…
+Levando seus ajustes para a Lixeira… | ଆପଣଙ୍କ ସେଟିଂସ୍ ରିସାଇକଲ୍ ବିନ୍‌କୁ ନିଆଯାଉଛି…
+Instalador do MacFiles | MacFiles ଇନଷ୍ଟଲର୍
+Minimizar | ମିନିମାଇଜ୍ କରନ୍ତୁ
+Fechar janela | ୱିଣ୍ଡୋ ବନ୍ଦ କରନ୍ତୁ
+Explorador de arquivos para Windows | Windows ପାଇଁ ଫାଇଲ ଏକ୍ସପ୍ଲୋରର
+Desinstalar | ଅନଇନଷ୍ଟଲ୍ କରନ୍ତୁ
+Instalar | ଇନଷ୍ଟଲ୍ କରନ୍ତୁ
+Idioma | ଭାଷା
+Local de instalação | ଇନଷ୍ଟଲ୍ ସ୍ଥାନ
+Adicionar atalho na área de trabalho | ଡେସ୍କଟପ୍‌ରେ ସର୍ଟକଟ୍ ଯୋଗ କରନ୍ତୁ
+Apagar os arquivos de configuração | ସେଟିଂସ୍ ଫାଇଲ ଡିଲିଟ୍ କରନ୍ତୁ
+Seus ajustes vão para a Lixeira | ଆପଣଙ୍କ ସେଟିଂସ୍ ରିସାଇକଲ୍ ବିନ୍‌କୁ ଯିବ
+Fechar | ବନ୍ଦ କରନ୍ତୁ
+Versão {0} | ସଂସ୍କରଣ {0}
+Desinstalador do MacFiles | MacFiles ଅନଇନଷ୍ଟଲର୍
+O MacFiles não está instalado | MacFiles ଇନଷ୍ଟଲ୍ ହୋଇନାହିଁ
+Desinstalar o MacFiles | MacFiles ଅନଇନଷ୍ଟଲ୍ କରନ୍ତୁ
+Como você quer instalar? | ଆପଣ କିପରି ଇନଷ୍ଟଲ୍ କରିବାକୁ ଚାହାଁନ୍ତି?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ଆପ୍ ଓ ତାହାର ସର୍ଟକଟ୍ ଏହି କମ୍ପ୍ୟୁଟରରୁ ହଟିଯିବ। ଆପଣଙ୍କ ଫାଇଲ ଯେମିତି ଅଛି ସେମିତି ରହିବ।
+Escolha a pasta e os atalhos. | ଫୋଲ୍ଡର ଓ ସର୍ଟକଟ୍ ବାଛନ୍ତୁ।
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ପାଇଁ .NET 11 ଆବଶ୍ୟକ, ଯାହା ଏହି କମ୍ପ୍ୟୁଟରରେ ନାହିଁ। ଏହା Microsoftରୁ ଡାଉନଲୋଡ୍ ହେବ (ସର୍ବାଧିକ 75 MB), ଏବଂ Windows ଆପଣଙ୍କ ଅନୁମତି ମାଗିବ।
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | ଫାଇଲ ଏକ୍ସପ୍ଲୋରର ଏବଂ ଖୋଲିବା ଓ ସେଭ୍ କରିବା ୱିଣ୍ଡୋ ବଦଳରେ MacFiles ଖୋଲିବ। ଏହାକୁ MacFiles ସେଟିଂସ୍‌ରୁ ବନ୍ଦ କରିହେବ।
+Desinstalando o MacFiles | MacFiles ଅନଇନଷ୍ଟଲ୍ ହେଉଛି
+Instalando o MacFiles | MacFiles ଇନଷ୍ଟଲ୍ ହେଉଛି
+Atualizando o MacFiles | MacFiles ଅପଡେଟ୍ ହେଉଛି
+Preparando… | ପ୍ରସ୍ତୁତ ହେଉଛି…
+Não deu certo | କାମ ହେଲା ନାହିଁ
+MacFiles desinstalado | MacFiles ଅନଇନଷ୍ଟଲ୍ ହେଲା
+Tudo pronto! | ସବୁ ପ୍ରସ୍ତୁତ!
+Valeu por ter usado. | ବ୍ୟବହାର କରିଥିବାରୁ ଧନ୍ୟବାଦ।
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ଇନଷ୍ଟଲ୍ ହୋଇଛି, ଏବେ ଖୋଲିପାରିବେ।
+Abrir o MacFiles | MacFiles ଖୋଲନ୍ତୁ
+Onde instalar o MacFiles | MacFiles କେଉଁଠାରେ ଇନଷ୍ଟଲ୍ କରିବେ
+Escolher | ବାଛନ୍ତୁ
+Desenvolvido por | ବିକାଶକାରୀ:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles ପୁଣି ଖୋଲିଲେ ନୂତନ ଭାଷା ଦେଖାଯିବ।
+Reabrir agora | ଏବେ ପୁଣି ଖୋଲନ୍ତୁ
+bytes KB MB GB TB | ବାଇଟ୍ KB MB GB TB

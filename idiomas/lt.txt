@@ -1,0 +1,256 @@
+# Português | Lietuvių
+Tamanho dos ícones | Piktogramų dydis
+Voltar | Atgal
+Avançar | Pirmyn
+Buscar | Ieškoti
+Visualização | Rodinys
+Ordenar e agrupar | Rūšiavimas ir grupavimas
+Nova pasta | Naujas aplankas
+Nova guia | Naujas skirtukas
+Ajustes | Parametrai
+Favoritos | Parankiniai
+Galeria | Galerija
+Fixados | Prisegta
+Arraste uma pasta para cá | Vilkite aplanką čia
+Recentes | Naujausi
+Nuvem | Debesis
+Locais | Vietos
+Este computador | Šis kompiuteris
+Extrair tudo | Išskleisti viską
+Abrir | Atidaryti
+Abrir em nova guia | Atidaryti naujame skirtuke
+Mostrar na pasta | Rodyti aplanke
+Desafixar | Atsegti
+Fixar na barra lateral | Prisegti prie šoninės juostos
+Mover para cima | Perkelti aukštyn
+Mover para baixo | Perkelti žemyn
+Fechar guia | Uždaryti skirtuką
+Duplicar guia | Dubliuoti skirtuką
+Fechar as outras guias | Uždaryti kitus skirtukus
+Nada encontrado | Nieko nerasta
+Pasta vazia | Šis aplankas tuščias
+1 item | 1 elementas
+{0} itens | Elementų: {0}
+{0} de {1} selecionados | Pasirinkta: {0} iš {1}
+procurando… | ieškoma…
+Ícones | Piktogramos
+Detalhes | Išsamiai
+Compacta | Glaustai
+Lado a lado | Išklotinės
+Conteúdo | Turinys
+Ver como | Rodyti kaip
+Ícones extragrandes | Labai didelės piktogramos
+Ícones grandes | Didelės piktogramos
+Ícones médios | Vidutinės piktogramos
+Ícones pequenos | Mažos piktogramos
+Imagem colada | Įklijuotas vaizdas
+Texto colado | Įklijuotas tekstas
+Extraindo {0}… | Išskleidžiama: {0}…
+Extrair para | Išskleisti į
+Extraindo… | Išskleidžiama…
+Vazio | Tuščia
+Abrir com | Atidaryti naudojant
+Ordenar por | Rūšiuoti pagal
+Nome | Pavadinimas
+Data | Data
+Tipo | Tipas
+Tamanho | Dydis
+Crescente | Didėjančiai
+Decrescente | Mažėjančiai
+Agrupar por | Grupuoti pagal
+Nenhum | Nėra
+Agrupar esta pasta por | Grupuoti šį aplanką pagal
+Desafixar da barra lateral | Atsegti nuo šoninės juostos
+Espiar | Peržiūrėti
+Espaço | Tarpas
+Abrir com… | Atidaryti naudojant…
+Manter no Dock | Laikyti Dock juostoje
+Recortar | Iškirpti
+Copiar | Kopijuoti
+Copiar caminho | Kopijuoti kaip kelią
+Duplicar | Dubliuoti
+Extrair para… | Išskleisti į…
+Extrair aqui | Išskleisti čia
+Compactar | Glaudinti
+Renomear | Pervardyti
+Mover para a Lixeira | Perkelti į šiukšlinę
+Propriedades | Ypatybės
+Extrair tudo para… | Išskleisti viską į…
+Colar | Įklijuoti
+Esconder arquivos ocultos | Nerodyti paslėptų failų
+Mostrar arquivos ocultos | Rodyti paslėptus failus
+Atualizar | Atnaujinti
+Manter esta pasta no Dock | Laikyti šį aplanką Dock juostoje
+Abrir no Terminal | Atidaryti naudojant terminalą
+Abrir no Explorer do Windows | Atidaryti failų naršyklėje
+Local | Vieta
+Uso | Naudojimas
+Modificado | Modifikavimo data
+Disco | Diskas
+Pasta | Failų aplankas
+Disco removível | Keičiamasis diskas
+Disco local | Vietinis diskas
+Pastas | Aplankai
+No futuro | Ateityje
+Hoje | Šiandien
+Ontem | Vakar
+Nesta semana | Anksčiau šią savaitę
+Semana passada | Praėjusią savaitę
+Neste mês | Anksčiau šį mėnesį
+Mês passado | Praėjusį mėnesį
+Neste ano | Anksčiau šiais metais
+Há mais tempo | Seniai
+Enormes, de 1 GB ou mais | Milžiniški, 1 GB ir daugiau
+Muito grandes, de 128 MB a 1 GB | Labai dideli, 128 MB–1 GB
+Grandes, de 16 a 128 MB | Dideli, 16–128 MB
+Médios, de 1 a 16 MB | Vidutiniai, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Maži, 16 KB–1 MB
+Minúsculos, até 16 KB | Mažyčiai, iki 16 KB
+Vazios | Tušti
+{0} de {1} usados | Naudojama {0} iš {1}
+Hoje, {0} | Šiandien, {0}
+Ontem, {0} | Vakar, {0}
+Salvar | Įrašyti
+Selecionar pasta | Pasirinkti aplanką
+Cancelar | Atšaukti
+Usar a janela do Windows desta vez | Šį kartą naudoti Windows langą
+{0} livres de {1} | Laisva {0} iš {1}
+Ajustes do MacFiles | MacFiles parametrai
+Geral | Bendra
+Barra lateral | Šoninė juosta
+No lugar do Explorer | Vietoj failų naršyklės
+Atalhos | Spartieji klavišai
+Sobre | Apie
+Iniciar com o Windows | Paleisti kartu su Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Lieka parengta fone, kad aplankai atsidarytų iškart.
+Aparência | Išvaizda
+Tema | Tema
+Automático | Automatinė
+Claro | Šviesi
+Escuro | Tamsi
+Azul | Mėlyna
+Roxo | Violetinė
+Rosa | Rožinė
+Vermelho | Raudona
+Laranja | Oranžinė
+Verde | Žalia
+Grafite | Grafito
+Cor de destaque | Paryškinimo spalva
+Encerrar o MacFiles | Išjungti MacFiles
+Encerrar | Išjungti
+Mostrar como | Rodyti kaip
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Bet kuriame aplanke dydį galima keisti laikant Ctrl ir sukant pelės ratuką. Už mažiausios piktogramos įjungiamas išsamus rodinys.
+Ordem | Rūšiavimas
+Sentido | Tvarka
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Norėdami grupuoti tik vieną aplanką, naudokite rūšiavimo mygtuką jo lango viršuje.
+Animar os arquivos ao mover | Animuoti perkeliamus failus
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Išjungta sekcija lieka sutraukta: norėdami ją atidaryti, spustelėkite jos pavadinimą. Sekcija „Naujausi“ dingsta visiškai.
+Pastas fixadas | Prisegti aplankai
+Nenhuma: use o botão direito em uma pasta para fixar | Nėra: norėdami prisegti aplanką, spustelėkite jį dešiniuoju pelės mygtuku
+Abrir pastas e discos no MacFiles | Atidaryti aplankus ir diskus su MacFiles
+Trocar as janelas do Explorer | Pakeisti failų naršyklės langus
+Trocar as janelas de Abrir e Salvar | Pakeisti atidarymo ir įrašymo langus
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Pirmoji parinktis pakeičia jūsų naudotojo registrą, o ją išjungus atkuriama ankstesnė būsena. Antroji skirta Win+E ir programoms, kurios atidaro failų naršyklę. Šiukšlinė ir valdymo skydas toliau atidaromi failų naršyklėje.
+Programas que ficam com a janela do Windows | Programos, kurioms paliekamas Windows langas
+Nomes, separados por vírgula | Pavadinimai, atskirti kableliais
+Exemplo: photoshop, winword. | Pavyzdys: photoshop, winword.
+Fixar pastas e programas no Dock | Prisegti aplankus ir programas prie Dock juostos
+Conectado | Prijungta
+Não encontrado | Nerasta
+Precisa da versão {0} | Reikia versijos {0}
+O MacBar está fechado | MacBar neveikia
+Não encontrada | Nerastas
+Escolher… | Pasirinkti…
+Onde está o MacBar? | Kur yra MacBar?
+Pasta do MacBar | MacBar aplankas
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Įdiegta versija {0}. Naujinkite ją MacBar parametruose ir vėl atidarykite šį puslapį.
+Não há um MacBar.exe nessa pasta. | Šiame aplanke nėra failo MacBar.exe.
+Guias | Skirtukai
+Reabrir a última fechada | Vėl atidaryti paskutinį uždarytą skirtuką
+Nova janela | Naujas langas
+Ver | Rodinys
+Espiar o arquivo | Peržiūrėti failą
+Mudar o tamanho, até virar detalhes | Keisti dydį iki išsamaus rodinio
+roda do mouse | pelės ratukas
+Trocar a visualização | Keisti rodinį
+Ctrl+1 a Ctrl+5 | nuo Ctrl+1 iki Ctrl+5
+Digitar um caminho | Įvesti kelią
+Arquivos | Failai
+Versão | Versija
+Atualização | Naujinimas
+Atualizar sozinho | Naujinti automatiškai
+Há a versão {0} | Yra versija {0}
+Versão nova | Nauja versija
+Procurar | Ieškoti
+Atualizar agora | Naujinti dabar
+Baixando: {0}% | Atsisiunčiama: {0}%
+Você já tem a última | Turite naujausią versiją
+Sem conexão para procurar agora | Dabar ieškoti negalima: nėra ryšio
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Naujinimų GitHub svetainėje ieškoma kas šešias valandas, o jie įdiegiami, kai neatidarytas nė vienas MacFiles langas.
+Pasta dos ajustes | Parametrų aplankas
+Este zip está danificado ou incompleto. | Šis zip failas sugadintas arba nepilnas.
+O Windows não deixa abrir esta pasta. | Windows neleidžia atidaryti šio aplanko.
+Esta pasta não existe mais. | Šio aplanko nebėra.
+Não deu para abrir esta pasta. | Nepavyko atidaryti šio aplanko.
+A atualização publicada não tem a assinatura certa. | Paskelbto naujinimo parašas netinkamas.
+O arquivo baixado não confere com o publicado. | Atsisiųstas failas neatitinka paskelbto.
+O pacote veio incompleto. | Paketas nepilnas.
+O arquivo é grande demais. | Failas per didelis.
+Este item não está mais no zip. | Šio elemento zip faile nebėra.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Šis zip failas apsaugotas slaptažodžiu, o MacFiles tokių dar neatidaro. Norėdami pasirinkti kitą programą, naudokite „Atidaryti naudojant…“.
+Baixando o .NET da Microsoft… | Atsisiunčiama .NET iš Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Atsisiųstas .NET failas neturi Microsoft parašo, todėl nebuvo atidarytas. Bandykite dar kartą.
+Instalando o .NET. O Windows vai pedir sua permissão… | Diegiama .NET. Windows paprašys jūsų leidimo…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Kad MacFiles veiktų, reikia .NET 11, bet jos diegimas buvo atšauktas.
+Não deu para instalar o .NET 11 (código {0}). | Nepavyko įdiegti .NET 11 (kodas {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nėra ryšio, todėl negalima atsisiųsti .NET 11. Patikrinkite interneto ryšį ir bandykite dar kartą.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles reikia Windows 10 (2004) arba naujesnės versijos.
+Fechando o MacFiles… | Uždaroma MacFiles…
+Copiando os arquivos… | Kopijuojami failai…
+Criando os atalhos… | Kuriamos nuorodos…
+Pronto | Atlikta
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows neleidžia rašyti į šį aplanką. Grįžkite ir pasirinkite savo aplanką.
+Este arquivo não traz o MacFiles dentro. | Šiame faile nėra MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paketas sugadintas. Atsisiųskite diegimo programą iš naujo.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles vis dar veikia. Išjunkite ją parametruose ir bandykite dar kartą.
+O MacFiles não está mais nesta pasta. | MacFiles šiame aplanke nebėra.
+Tirando os atalhos… | Šalinamos nuorodos…
+Apagando os arquivos… | Naikinami failai…
+Levando seus ajustes para a Lixeira… | Parametrai perkeliami į šiukšlinę…
+Instalador do MacFiles | MacFiles diegimo programa
+Minimizar | Sumažinti
+Fechar janela | Uždaryti langą
+Explorador de arquivos para Windows | Failų naršyklė, skirta Windows
+Desinstalar | Pašalinti
+Instalar | Įdiegti
+Idioma | Kalba
+Local de instalação | Diegimo vieta
+Adicionar atalho na área de trabalho | Pridėti nuorodą darbalaukyje
+Apagar os arquivos de configuração | Naikinti parametrų failus
+Seus ajustes vão para a Lixeira | Jūsų parametrai bus perkelti į šiukšlinę
+Fechar | Uždaryti
+Versão {0} | Versija {0}
+Desinstalador do MacFiles | MacFiles šalinimo programa
+O MacFiles não está instalado | MacFiles neįdiegta
+Desinstalar o MacFiles | Pašalinti MacFiles
+Como você quer instalar? | Kaip norite įdiegti?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Programa ir jos nuorodos bus pašalintos iš kompiuterio. Jūsų failai liks nepakeisti.
+Escolha a pasta e os atalhos. | Pasirinkite aplanką ir nuorodas.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles reikia .NET 11, kurios šiame kompiuteryje nėra. Ji bus atsisiųsta iš Microsoft (iki 75 MB), o Windows paprašys jūsų leidimo.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles pakeičia failų naršyklės, taip pat atidarymo ir įrašymo langus. Tai galima išjungti programos parametruose.
+Desinstalando o MacFiles | Šalinama MacFiles
+Instalando o MacFiles | Diegiama MacFiles
+Atualizando o MacFiles | Naujinama MacFiles
+Preparando… | Ruošiama…
+Não deu certo | Nepavyko
+MacFiles desinstalado | MacFiles pašalinta
+Tudo pronto! | Viskas paruošta!
+Valeu por ter usado. | Ačiū, kad naudojotės!
+O MacFiles está instalado e pode ser aberto agora. | MacFiles įdiegta ir ją jau galima atidaryti.
+Abrir o MacFiles | Atidaryti MacFiles
+Onde instalar o MacFiles | Kur įdiegti MacFiles
+Escolher | Pasirinkti
+Desenvolvido por | Kūrėjas:
+O idioma novo aparece quando o MacFiles reabrir. | Nauja kalba bus rodoma iš naujo atidarius MacFiles.
+Reabrir agora | Atidaryti iš naujo
+bytes KB MB GB TB | baitai KB MB GB TB

@@ -1,0 +1,256 @@
+# Português | 简体中文
+Tamanho dos ícones | 图标大小
+Voltar | 返回
+Avançar | 前进
+Buscar | 搜索
+Visualização | 查看
+Ordenar e agrupar | 排序和分组
+Nova pasta | 新建文件夹
+Nova guia | 新建标签页
+Ajustes | 设置
+Favoritos | 收藏夹
+Galeria | 库
+Fixados | 已固定
+Arraste uma pasta para cá | 将文件夹拖到此处
+Recentes | 最近使用
+Nuvem | 云端
+Locais | 位置
+Este computador | 此电脑
+Extrair tudo | 全部解压缩
+Abrir | 打开
+Abrir em nova guia | 在新标签页中打开
+Mostrar na pasta | 在文件夹中显示
+Desafixar | 取消固定
+Fixar na barra lateral | 固定到侧边栏
+Mover para cima | 上移
+Mover para baixo | 下移
+Fechar guia | 关闭标签页
+Duplicar guia | 复制标签页
+Fechar as outras guias | 关闭其他标签页
+Nada encontrado | 未找到任何项目
+Pasta vazia | 此文件夹为空
+1 item | 1 个项目
+{0} itens | {0} 个项目
+{0} de {1} selecionados | 已选择 {0} 项，共 {1} 项
+procurando… | 正在搜索…
+Ícones | 图标
+Detalhes | 详细信息
+Compacta | 紧凑
+Lado a lado | 平铺
+Conteúdo | 内容
+Ver como | 查看方式
+Ícones extragrandes | 超大图标
+Ícones grandes | 大图标
+Ícones médios | 中等图标
+Ícones pequenos | 小图标
+Imagem colada | 粘贴的图片
+Texto colado | 粘贴的文本
+Extraindo {0}… | 正在解压缩 {0}…
+Extrair para | 解压缩到
+Extraindo… | 正在解压缩…
+Vazio | （空）
+Abrir com | 打开方式
+Ordenar por | 排序方式
+Nome | 名称
+Data | 日期
+Tipo | 类型
+Tamanho | 大小
+Crescente | 递增
+Decrescente | 递减
+Agrupar por | 分组依据
+Nenhum | 无
+Agrupar esta pasta por | 此文件夹的分组依据
+Desafixar da barra lateral | 从侧边栏取消固定
+Espiar | 快速查看
+Espaço | 空格
+Abrir com… | 打开方式…
+Manter no Dock | 在程序坞中保留
+Recortar | 剪切
+Copiar | 复制
+Copiar caminho | 复制文件地址
+Duplicar | 创建副本
+Extrair para… | 解压缩到…
+Extrair aqui | 解压缩到此处
+Compactar | 压缩
+Renomear | 重命名
+Mover para a Lixeira | 移到回收站
+Propriedades | 属性
+Extrair tudo para… | 全部解压缩到…
+Colar | 粘贴
+Esconder arquivos ocultos | 不显示隐藏的文件
+Mostrar arquivos ocultos | 显示隐藏的文件
+Atualizar | 刷新
+Manter esta pasta no Dock | 在程序坞中保留此文件夹
+Abrir no Terminal | 在终端中打开
+Abrir no Explorer do Windows | 在 Windows 文件资源管理器中打开
+Local | 位置
+Uso | 已用空间
+Modificado | 修改日期
+Disco | 磁盘
+Pasta | 文件夹
+Disco removível | 可移动磁盘
+Disco local | 本地磁盘
+Pastas | 文件夹
+No futuro | 未来
+Hoje | 今天
+Ontem | 昨天
+Nesta semana | 本周早些时候
+Semana passada | 上周
+Neste mês | 本月早些时候
+Mês passado | 上月
+Neste ano | 今年早些时候
+Há mais tempo | 很久以前
+Enormes, de 1 GB ou mais | 巨大（1 GB 及以上）
+Muito grandes, de 128 MB a 1 GB | 特大（128 MB - 1 GB）
+Grandes, de 16 a 128 MB | 大（16 - 128 MB）
+Médios, de 1 a 16 MB | 中（1 - 16 MB）
+Pequenos, de 16 KB a 1 MB | 小（16 KB - 1 MB）
+Minúsculos, até 16 KB | 微小（不超过 16 KB）
+Vazios | 空
+{0} de {1} usados | 已用 {0}，共 {1}
+Hoje, {0} | 今天 {0}
+Ontem, {0} | 昨天 {0}
+Salvar | 保存
+Selecionar pasta | 选择文件夹
+Cancelar | 取消
+Usar a janela do Windows desta vez | 这次使用 Windows 自带窗口
+{0} livres de {1} | {0} 可用，共 {1}
+Ajustes do MacFiles | MacFiles 设置
+Geral | 常规
+Barra lateral | 侧边栏
+No lugar do Explorer | 替代文件资源管理器
+Atalhos | 快捷键
+Sobre | 关于
+Iniciar com o Windows | 随 Windows 启动
+Fica pronto em segundo plano, para as pastas abrirem na hora. | 在后台待命，文件夹一点即开。
+Aparência | 外观
+Tema | 主题
+Automático | 自动
+Claro | 浅色
+Escuro | 深色
+Azul | 蓝色
+Roxo | 紫色
+Rosa | 粉色
+Vermelho | 红色
+Laranja | 橙色
+Verde | 绿色
+Grafite | 石墨色
+Cor de destaque | 主题色
+Encerrar o MacFiles | 退出 MacFiles
+Encerrar | 退出
+Mostrar como | 显示方式
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | 在任意文件夹中，按住 Ctrl 并滚动鼠标滚轮即可调整大小。缩到最小图标后再缩小，会切换为详细信息。
+Ordem | 排序
+Sentido | 顺序
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | 如果只想对某个文件夹分组，请使用该文件夹窗口顶部的排序按钮。
+Animar os arquivos ao mover | 移动文件时显示动画
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | 关闭的栏目会折叠起来，点击名称即可展开。“最近使用”则会完全隐藏。
+Pastas fixadas | 固定的文件夹
+Nenhuma: use o botão direito em uma pasta para fixar | 无。右键点击文件夹即可固定
+Abrir pastas e discos no MacFiles | 用 MacFiles 打开文件夹和磁盘
+Trocar as janelas do Explorer | 替换文件资源管理器窗口
+Trocar as janelas de Abrir e Salvar | 替换“打开”和“保存”窗口
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | 第一项会修改当前用户的注册表，关闭后即恢复原状。第二项负责 Win+E 以及调用文件资源管理器的程序。回收站和控制面板仍由文件资源管理器打开。
+Programas que ficam com a janela do Windows | 继续使用 Windows 自带窗口的程序
+Nomes, separados por vírgula | 程序名称，用逗号分隔
+Exemplo: photoshop, winword. | 例如：photoshop, winword。
+Fixar pastas e programas no Dock | 将文件夹和程序固定到程序坞
+Conectado | 已连接
+Não encontrado | 未找到
+Precisa da versão {0} | 需要 {0} 版本
+O MacBar está fechado | MacBar 未运行
+Não encontrada | 未找到
+Escolher… | 选择…
+Onde está o MacBar? | MacBar 在哪里？
+Pasta do MacBar | MacBar 文件夹
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | 当前安装的是 {0} 版本。请在 MacBar 的设置中更新，然后重新打开此页面。
+Não há um MacBar.exe nessa pasta. | 该文件夹中没有 MacBar.exe。
+Guias | 标签页
+Reabrir a última fechada | 重新打开上次关闭的标签页
+Nova janela | 新建窗口
+Ver | 查看
+Espiar o arquivo | 快速查看文件
+Mudar o tamanho, até virar detalhes | 调整大小，直至切换为详细信息
+roda do mouse | 鼠标滚轮
+Trocar a visualização | 切换查看方式
+Ctrl+1 a Ctrl+5 | Ctrl+1 至 Ctrl+5
+Digitar um caminho | 输入路径
+Arquivos | 文件
+Versão | 版本
+Atualização | 更新
+Atualizar sozinho | 自动更新
+Há a versão {0} | 有新版本 {0}
+Versão nova | 新版本
+Procurar | 检查
+Atualizar agora | 立即更新
+Baixando: {0}% | 正在下载：{0}%
+Você já tem a última | 已是最新版本
+Sem conexão para procurar agora | 没有网络连接，暂时无法检查
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | 每六小时在 GitHub 上检查一次，并在未打开任何 MacFiles 窗口时更新。
+Pasta dos ajustes | 设置文件夹
+Este zip está danificado ou incompleto. | 此 ZIP 文件已损坏或不完整。
+O Windows não deixa abrir esta pasta. | Windows 不允许打开此文件夹。
+Esta pasta não existe mais. | 此文件夹已不存在。
+Não deu para abrir esta pasta. | 无法打开此文件夹。
+A atualização publicada não tem a assinatura certa. | 所发布更新的签名不正确。
+O arquivo baixado não confere com o publicado. | 下载的文件与发布的文件不一致。
+O pacote veio incompleto. | 安装包不完整。
+O arquivo é grande demais. | 文件太大。
+Este item não está mais no zip. | 此项目已不在 ZIP 文件中。
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | 此 ZIP 文件有密码，MacFiles 暂不支持打开加密的 ZIP 文件。请使用“打开方式…”选择其他程序。
+Baixando o .NET da Microsoft… | 正在从 Microsoft 下载 .NET…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | 下载的 .NET 没有 Microsoft 签名，因此未运行。请重试。
+Instalando o .NET. O Windows vai pedir sua permissão… | 正在安装 .NET。Windows 将请求你的许可…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles 需要 .NET 11 才能运行，但其安装已被取消。
+Não deu para instalar o .NET 11 (código {0}). | 无法安装 .NET 11（代码 {0}）。
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | 没有网络连接，无法下载 .NET 11。请检查网络后重试。
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles 需要 Windows 10 (2004) 或更高版本。
+Fechando o MacFiles… | 正在关闭 MacFiles…
+Copiando os arquivos… | 正在复制文件…
+Criando os atalhos… | 正在创建快捷方式…
+Pronto | 完成
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows 不允许写入此文件夹。请返回并选择你自己的文件夹。
+Este arquivo não traz o MacFiles dentro. | 此文件中不包含 MacFiles。
+O pacote está estragado. Baixe o instalador de novo. | 安装包已损坏。请重新下载安装程序。
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles 仍在运行。请在其设置中退出，然后重试。
+O MacFiles não está mais nesta pasta. | MacFiles 已不在此文件夹中。
+Tirando os atalhos… | 正在移除快捷方式…
+Apagando os arquivos… | 正在删除文件…
+Levando seus ajustes para a Lixeira… | 正在将设置移到回收站…
+Instalador do MacFiles | MacFiles 安装程序
+Minimizar | 最小化
+Fechar janela | 关闭窗口
+Explorador de arquivos para Windows | 适用于 Windows 的文件管理器
+Desinstalar | 卸载
+Instalar | 安装
+Idioma | 语言
+Local de instalação | 安装位置
+Adicionar atalho na área de trabalho | 添加桌面快捷方式
+Apagar os arquivos de configuração | 删除设置文件
+Seus ajustes vão para a Lixeira | 你的设置将移到回收站
+Fechar | 关闭
+Versão {0} | 版本 {0}
+Desinstalador do MacFiles | MacFiles 卸载程序
+O MacFiles não está instalado | MacFiles 未安装
+Desinstalar o MacFiles | 卸载 MacFiles
+Como você quer instalar? | 你想如何安装？
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | 应用及其快捷方式将从电脑中移除，你的文件不受影响。
+Escolha a pasta e os atalhos. | 选择文件夹和快捷方式。
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles 需要 .NET 11，但这台电脑尚未安装。安装程序将从 Microsoft 下载（最多 75 MB），Windows 会请求你的许可。
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles 将替代文件资源管理器窗口以及“打开”和“保存”窗口。你可以在其设置中关闭此功能。
+Desinstalando o MacFiles | 正在卸载 MacFiles
+Instalando o MacFiles | 正在安装 MacFiles
+Atualizando o MacFiles | 正在更新 MacFiles
+Preparando… | 正在准备…
+Não deu certo | 出错了
+MacFiles desinstalado | MacFiles 已卸载
+Tudo pronto! | 一切就绪！
+Valeu por ter usado. | 感谢使用。
+O MacFiles está instalado e pode ser aberto agora. | MacFiles 已安装，现在可以打开了。
+Abrir o MacFiles | 打开 MacFiles
+Onde instalar o MacFiles | MacFiles 的安装位置
+Escolher | 选择
+Desenvolvido por | 开发者：
+O idioma novo aparece quando o MacFiles reabrir. | 新语言将在重新打开 MacFiles 后生效。
+Reabrir agora | 立即重新打开
+bytes KB MB GB TB | bytes KB MB GB TB

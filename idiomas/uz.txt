@@ -1,0 +1,256 @@
+# Português | O‘zbekcha
+Tamanho dos ícones | Belgilar o‘lchami
+Voltar | Orqaga
+Avançar | Oldinga
+Buscar | Qidirish
+Visualização | Ko‘rinish
+Ordenar e agrupar | Saralash va guruhlash
+Nova pasta | Yangi jild
+Nova guia | Yangi varaq
+Ajustes | Sozlamalar
+Favoritos | Sevimlilar
+Galeria | Galereya
+Fixados | Qadalganlar
+Arraste uma pasta para cá | Jildni shu yerga torting
+Recentes | So‘nggilar
+Nuvem | Bulut
+Locais | Joylar
+Este computador | Bu kompyuter
+Extrair tudo | Hammasini chiqarish
+Abrir | Ochish
+Abrir em nova guia | Yangi varaqda ochish
+Mostrar na pasta | Jildda ko‘rsatish
+Desafixar | Yechib olish
+Fixar na barra lateral | Yon panelga qadash
+Mover para cima | Yuqoriga surish
+Mover para baixo | Pastga surish
+Fechar guia | Varaqni yopish
+Duplicar guia | Varaqdan nusxa ochish
+Fechar as outras guias | Boshqa varaqlarni yopish
+Nada encontrado | Hech narsa topilmadi
+Pasta vazia | Jild bo‘sh
+1 item | 1 ta element
+{0} itens | {0} ta element
+{0} de {1} selecionados | Tanlangan: {0} / {1}
+procurando… | qidirilmoqda…
+Ícones | Belgilar
+Detalhes | Tafsilotlar
+Compacta | Ixcham
+Lado a lado | Plitkalar
+Conteúdo | Tarkib
+Ver como | Ko‘rinish turi
+Ícones extragrandes | Juda katta belgilar
+Ícones grandes | Katta belgilar
+Ícones médios | O‘rtacha belgilar
+Ícones pequenos | Kichik belgilar
+Imagem colada | Qo‘yilgan rasm
+Texto colado | Qo‘yilgan matn
+Extraindo {0}… | {0} chiqarilmoqda…
+Extrair para | Chiqarish joyi
+Extraindo… | Chiqarilmoqda…
+Vazio | Bo‘sh
+Abrir com | Bu bilan ochish
+Ordenar por | Saralash
+Nome | Nomi
+Data | Sana
+Tipo | Turi
+Tamanho | Hajmi
+Crescente | O‘sish bo‘yicha
+Decrescente | Kamayish bo‘yicha
+Agrupar por | Guruhlash
+Nenhum | Yo‘q
+Agrupar esta pasta por | Bu jildni guruhlash
+Desafixar da barra lateral | Yon paneldan olib tashlash
+Espiar | Tezkor ko‘rish
+Espaço | Probel
+Abrir com… | Bu bilan ochish…
+Manter no Dock | Dockda saqlash
+Recortar | Kesib olish
+Copiar | Nusxa olish
+Copiar caminho | Yo‘lidan nusxa olish
+Duplicar | Nusxasini yaratish
+Extrair para… | Jildga chiqarish…
+Extrair aqui | Shu yerga chiqarish
+Compactar | Siqish
+Renomear | Nomini o‘zgartirish
+Mover para a Lixeira | Chiqindi qutisiga tashlash
+Propriedades | Xususiyatlar
+Extrair tudo para… | Hammasini jildga chiqarish…
+Colar | Qo‘yish
+Esconder arquivos ocultos | Yashirin fayllarni yashirish
+Mostrar arquivos ocultos | Yashirin fayllarni ko‘rsatish
+Atualizar | Yangilash
+Manter esta pasta no Dock | Bu jildni Dockda saqlash
+Abrir no Terminal | Terminalda ochish
+Abrir no Explorer do Windows | Windows Explorerda ochish
+Local | Joylashuvi
+Uso | Band joy
+Modificado | O‘zgartirilgan sana
+Disco | Disk
+Pasta | Fayllar jildi
+Disco removível | Olinadigan disk
+Disco local | Mahalliy disk
+Pastas | Jildlar
+No futuro | Kelajakda
+Hoje | Bugun
+Ontem | Kecha
+Nesta semana | Shu hafta
+Semana passada | O‘tgan hafta
+Neste mês | Shu oy
+Mês passado | O‘tgan oy
+Neste ano | Shu yil
+Há mais tempo | Ancha oldin
+Enormes, de 1 GB ou mais | Ulkan, 1 GB va undan katta
+Muito grandes, de 128 MB a 1 GB | Juda katta, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Katta, 16–128 MB
+Médios, de 1 a 16 MB | O‘rtacha, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Kichik, 16 KB – 1 MB
+Minúsculos, até 16 KB | Juda kichik, 16 KB gacha
+Vazios | Bo‘sh
+{0} de {1} usados | Band: {0} / {1}
+Hoje, {0} | Bugun, {0}
+Ontem, {0} | Kecha, {0}
+Salvar | Saqlash
+Selecionar pasta | Jildni tanlash
+Cancelar | Bekor qilish
+Usar a janela do Windows desta vez | Bu safar Windows oynasidan foydalanish
+{0} livres de {1} | Bo‘sh: {0} / {1}
+Ajustes do MacFiles | MacFiles sozlamalari
+Geral | Umumiy
+Barra lateral | Yon panel
+No lugar do Explorer | Explorer o‘rnida
+Atalhos | Yorliqlar
+Sobre | Dastur haqida
+Iniciar com o Windows | Windows bilan birga ishga tushirish
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Jildlar darhol ochilishi uchun orqa fonda tayyor turadi.
+Aparência | Tashqi ko‘rinish
+Tema | Mavzu
+Automático | Avto
+Claro | Yorug‘
+Escuro | Tungi
+Azul | Ko‘k
+Roxo | Binafsha
+Rosa | Pushti
+Vermelho | Qizil
+Laranja | To‘q sariq
+Verde | Yashil
+Grafite | Grafit
+Cor de destaque | Urg‘u rangi
+Encerrar o MacFiles | MacFiles dasturidan chiqish
+Encerrar | Chiqish
+Mostrar como | Ko‘rsatish turi
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Istalgan jildda o‘lchamni Ctrl va sichqoncha g‘ildiragi bilan o‘zgartirish mumkin. Eng kichik belgidan keyin tafsilotlarga o‘tadi.
+Ordem | Saralash
+Sentido | Yo‘nalish
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Faqat bitta jildni guruhlash uchun uning oynasi tepasidagi saralash tugmasidan foydalaning.
+Animar os arquivos ao mover | Fayllar siljiganda animatsiya ko‘rsatish
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | O‘chirilgan bo‘lim yig‘ilgan holda turadi: ochish uchun nomini bosing. “So‘nggilar” esa butunlay yashiriladi.
+Pastas fixadas | Qadalgan jildlar
+Nenhuma: use o botão direito em uma pasta para fixar | Yo‘q: qadash uchun jildni sichqonchaning o‘ng tugmasi bilan bosing
+Abrir pastas e discos no MacFiles | Jild va disklarni MacFiles dasturida ochish
+Trocar as janelas do Explorer | Explorer oynalarini almashtirish
+Trocar as janelas de Abrir e Salvar | “Ochish” va “Saqlash” oynalarini almashtirish
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Birinchisi hisobingiz reyestrini o‘zgartiradi va o‘chirilganda avvalgi holatiga qaytaradi. Ikkinchisi Win+E va Explorerni chaqiradigan dasturlar uchun ishlaydi. Chiqindi qutisi va Boshqaruv paneli avvalgidek Explorerda ochiladi.
+Programas que ficam com a janela do Windows | Windows oynasidan foydalanadigan dasturlar
+Nomes, separados por vírgula | Nomlar, vergul bilan ajratilgan
+Exemplo: photoshop, winword. | Masalan: photoshop, winword.
+Fixar pastas e programas no Dock | Jild va dasturlarni Dockda saqlash
+Conectado | Ulangan
+Não encontrado | Topilmadi
+Precisa da versão {0} | {0} versiyasi kerak
+O MacBar está fechado | MacBar yopiq
+Não encontrada | Topilmadi
+Escolher… | Tanlash…
+Onde está o MacBar? | MacBar qayerda?
+Pasta do MacBar | MacBar jildi
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} versiyasi o‘rnatilgan. Uni MacBar sozlamalarida yangilang va bu sahifani qayta oching.
+Não há um MacBar.exe nessa pasta. | Bu jildda MacBar.exe yo‘q.
+Guias | Varaqlar
+Reabrir a última fechada | Oxirgi yopilganini qayta ochish
+Nova janela | Yangi oyna
+Ver | Ko‘rinish
+Espiar o arquivo | Faylni tezkor ko‘rish
+Mudar o tamanho, até virar detalhes | O‘lchamni o‘zgartirish, oxirida tafsilotlarga o‘tish
+roda do mouse | sichqoncha g‘ildiragi
+Trocar a visualização | Ko‘rinishni almashtirish
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Yo‘lni kiritish
+Arquivos | Fayllar
+Versão | Versiya
+Atualização | Yangilanish
+Atualizar sozinho | Avtomatik yangilash
+Há a versão {0} | {0} versiyasi chiqdi
+Versão nova | Yangi versiya
+Procurar | Tekshirish
+Atualizar agora | Hozir yangilash
+Baixando: {0}% | Yuklab olinmoqda: {0}%
+Você já tem a última | Sizda eng so‘nggi versiya
+Sem conexão para procurar agora | Hozir tekshirib bo‘lmaydi: aloqa yo‘q
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | GitHubni har olti soatda tekshiradi va MacFiles oynalari ochiq bo‘lmaganda yangilaydi.
+Pasta dos ajustes | Sozlamalar jildi
+Este zip está danificado ou incompleto. | Bu zip fayl shikastlangan yoki to‘liq emas.
+O Windows não deixa abrir esta pasta. | Windows bu jildni ochishga ruxsat bermayapti.
+Esta pasta não existe mais. | Bu jild endi mavjud emas.
+Não deu para abrir esta pasta. | Bu jildni ochib bo‘lmadi.
+A atualização publicada não tem a assinatura certa. | E’lon qilingan yangilanishning imzosi noto‘g‘ri.
+O arquivo baixado não confere com o publicado. | Yuklab olingan fayl e’lon qilingan faylga mos kelmadi.
+O pacote veio incompleto. | Paket to‘liq emas.
+O arquivo é grande demais. | Fayl juda katta.
+Este item não está mais no zip. | Bu element endi zip faylda yo‘q.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Bu zip fayl parol bilan himoyalangan, MacFiles esa hozircha bunday fayllarni ocha olmaydi. Boshqa dasturni tanlash uchun “Bu bilan ochish…” buyrug‘idan foydalaning.
+Baixando o .NET da Microsoft… | .NET Microsoft saytidan yuklab olinmoqda…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Yuklab olingan .NET faylida Microsoft imzosi yo‘q, shuning uchun u ochilmadi. Qayta urinib ko‘ring.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET o‘rnatilmoqda. Windows sizdan ruxsat so‘raydi…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ochilishi uchun .NET 11 kerak, lekin uni o‘rnatish bekor qilindi.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 o‘rnatilmadi (kod: {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 yuklab olinmadi: aloqa yo‘q. Internetni tekshirib, qayta urinib ko‘ring.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles uchun Windows 10 (2004) yoki undan yangi versiya kerak.
+Fechando o MacFiles… | MacFiles yopilmoqda…
+Copiando os arquivos… | Fayllar nusxalanmoqda…
+Criando os atalhos… | Yorliqlar yaratilmoqda…
+Pronto | Tayyor
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows bu jildga yozishga ruxsat bermayapti. Orqaga qaytib, o‘zingizga tegishli jildni tanlang.
+Este arquivo não traz o MacFiles dentro. | Bu fayl ichida MacFiles yo‘q.
+O pacote está estragado. Baixe o instalador de novo. | Paket shikastlangan. O‘rnatuvchini qaytadan yuklab oling.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles hali ochiq. Uning sozlamalarida “Chiqish” tugmasini bosib, qayta urinib ko‘ring.
+O MacFiles não está mais nesta pasta. | MacFiles endi bu jildda emas.
+Tirando os atalhos… | Yorliqlar olib tashlanmoqda…
+Apagando os arquivos… | Fayllar o‘chirilmoqda…
+Levando seus ajustes para a Lixeira… | Sozlamalaringiz Chiqindi qutisiga tashlanmoqda…
+Instalador do MacFiles | MacFiles o‘rnatuvchisi
+Minimizar | Yig‘ish
+Fechar janela | Oynani yopish
+Explorador de arquivos para Windows | Windows uchun fayl menejeri
+Desinstalar | O‘chirish
+Instalar | O‘rnatish
+Idioma | Til
+Local de instalação | O‘rnatish joyi
+Adicionar atalho na área de trabalho | Ish stoliga yorliq qo‘shish
+Apagar os arquivos de configuração | Sozlama fayllarini o‘chirish
+Seus ajustes vão para a Lixeira | Sozlamalaringiz Chiqindi qutisiga tashlanadi
+Fechar | Yopish
+Versão {0} | Versiya {0}
+Desinstalador do MacFiles | MacFiles dasturini o‘chirish
+O MacFiles não está instalado | MacFiles o‘rnatilmagan
+Desinstalar o MacFiles | MacFiles dasturini o‘chirish
+Como você quer instalar? | Qanday o‘rnatmoqchisiz?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Dastur va uning yorliqlari kompyuterdan olib tashlanadi. Fayllaringizga tegilmaydi.
+Escolha a pasta e os atalhos. | Jild va yorliqlarni tanlang.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles uchun .NET 11 kerak, u esa bu kompyuterda yo‘q. U Microsoft saytidan yuklab olinadi (75 MB gacha), Windows esa sizdan ruxsat so‘raydi.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles Explorer oynalari hamda “Ochish” va “Saqlash” oynalari o‘rnini egallaydi. Buni uning sozlamalarida o‘chirib qo‘yish mumkin.
+Desinstalando o MacFiles | MacFiles o‘chirilmoqda
+Instalando o MacFiles | MacFiles o‘rnatilmoqda
+Atualizando o MacFiles | MacFiles yangilanmoqda
+Preparando… | Tayyorlanmoqda…
+Não deu certo | Xatolik yuz berdi
+MacFiles desinstalado | MacFiles o‘chirildi
+Tudo pronto! | Hammasi tayyor!
+Valeu por ter usado. | Foydalanganingiz uchun rahmat.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles o‘rnatildi, endi uni ochishingiz mumkin.
+Abrir o MacFiles | MacFiles dasturini ochish
+Onde instalar o MacFiles | MacFiles qayerga o‘rnatilsin
+Escolher | Tanlash
+Desenvolvido por | Dasturchi:
+O idioma novo aparece quando o MacFiles reabrir. | Yangi til MacFiles qayta ochilganda ko‘rinadi.
+Reabrir agora | Hozir qayta ochish
+bytes KB MB GB TB | bayt KB MB GB TB

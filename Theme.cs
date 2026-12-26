@@ -21,8 +21,12 @@ public static class Theme
     public static bool IsLight { get; private set; }
     public static event Action? Changed;
 
+    /// <summary>A seta de "mais adiante".</summary>
+    public static string Onward => Lang.IsRtl ? "\uE76B" : "\uE76C";
+
     public static void Start(Application app)
     {
+        (app.Resources["Flow"], app.Resources["Onward"]) = (Lang.Flow, Onward);
         Icons.Register(app.Resources);
         Paint(app);
         app.Resources.MergedDictionaries.Add(new ResourceDictionary { Source = new Uri("pack://application:,,,/MacFiles;component/Theme.xaml") });

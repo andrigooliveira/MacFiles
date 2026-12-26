@@ -1,0 +1,74 @@
+# Português | Valencià
+Voltar | Arrere
+Avançar | Avant
+Arraste uma pasta para cá | Arrossega una carpeta ací
+Este computador | Este ordinador
+Extrair tudo | Extrau-ho tot
+Abrir | Obri
+Abrir em nova guia | Obri en una pestanya nova
+Mostrar na pasta | Mostra en la carpeta
+Pasta vazia | Esta carpeta està buida
+Ícones pequenos | Icones xicotetes
+Imagem colada | Imatge apegada
+Texto colado | Text apegat
+Extrair para | Extrau en
+Abrir com | Obri amb
+Agrupar esta pasta por | Agrupa esta carpeta per
+Abrir com… | Obri amb…
+Manter no Dock | Mantín en el Dock
+Extrair para… | Extrau en…
+Extrair aqui | Extrau ací
+Extrair tudo para… | Extrau-ho tot en…
+Colar | Apega
+Manter esta pasta no Dock | Mantín esta carpeta en el Dock
+Abrir no Terminal | Obri-ho en el Terminal
+Abrir no Explorer do Windows | Obri en l’Explorador de fitxers
+Hoje | Hui
+Nesta semana | A principis d’esta setmana
+Neste mês | A principis d’este mes
+Neste ano | A principis d’este any
+Pequenos, de 16 KB a 1 MB | Xicotets, de 16 KB a 1 MB
+Hoje, {0} | Hui, {0}
+Salvar | Guarda
+Usar a janela do Windows desta vez | Utilitza la finestra del Windows esta vegada
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Es queda a punt en segon terme perquè les carpetes s’òbriguen a l’instant.
+Aparência | Aspecte
+Encerrar o MacFiles | Ix del MacFiles
+Encerrar | Ix
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Per a agrupar una sola carpeta, utilitza el botó d’orde de la part superior de la seua finestra.
+Ordem | Orde
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Una secció desactivada queda replegada: fes clic en el seu nom per a obrir-la. Recents desapareix del tot.
+Nenhuma: use o botão direito em uma pasta para fixar | Cap: fes clic amb el botó dret en una carpeta per a ancorar-la
+Abrir pastas e discos no MacFiles | Obri les carpetes i les unitats en el MacFiles
+Trocar as janelas de Abrir e Salvar | Substitueix les finestres d’Obri i Guarda
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | La primera opció canvia el registre del teu usuari i el deixa com estava quan la desactives. La segona s’encarrega de Win+E i dels programes que obrin l’Explorador. La Paperera de reciclatge i el Tauler de control s’hi continuen obrint.
+Fixar pastas e programas no Dock | Mantín carpetes i programes en el Dock
+Onde está o MacBar? | On està el MacBar?
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | La versió {0} està instal·lada. Actualitza-la des de la Configuració del MacBar i torna a obrir esta pàgina.
+Não há um MacBar.exe nessa pasta. | No hi ha cap MacBar.exe en esta carpeta.
+Sem conexão para procurar agora | No hi ha connexió per a cercar ara
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Cerca en GitHub cada sis hores i s’actualitza quan no hi ha cap finestra del MacFiles oberta.
+Este zip está danificado ou incompleto. | Este zip està danyat o incomplet.
+O Windows não deixa abrir esta pasta. | El Windows no permet obrir esta carpeta.
+Esta pasta não existe mais. | Esta carpeta ja no existeix.
+Não deu para abrir esta pasta. | No s’ha pogut obrir esta carpeta.
+O arquivo baixado não confere com o publicado. | El fitxer baixat no coincideix amb el publicat.
+Este item não está mais no zip. | Este element ja no està en el zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Este zip té contrasenya, i el MacFiles encara no obri fitxers zip amb contrasenya. Utilitza «Obri amb…» per a triar un altre programa.
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | El MacFiles necessita el .NET 11 per a obrir-se, i la instal·lació s’ha cancel·lat.
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | No hi ha connexió per a baixar el .NET 11. Comprova la connexió a Internet i torna-ho a provar.
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | El Windows no permet guardar en esta carpeta. Torna arrere i tria una carpeta teua.
+Este arquivo não traz o MacFiles dentro. | Este fitxer no conté el MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | El paquet està danyat. Torna a baixar l’instal·lador.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | El MacFiles encara està obert. Tria «Ix» en la seua Configuració i torna-ho a provar.
+O MacFiles não está mais nesta pasta. | El MacFiles ja no està en esta carpeta.
+Levando seus ajustes para a Lixeira… | S’està movent la teua configuració a la Paperera de reciclatge…
+Adicionar atalho na área de trabalho | Afig una drecera a l’escriptori
+Seus ajustes vão para a Lixeira | La teua configuració anirà a la Paperera de reciclatge
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | L’aplicació i les seues dreceres se suprimiran de l’ordinador. Els teus fitxers es queden com estan.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | El MacFiles necessita el .NET 11, que falta en este ordinador. Es baixarà de Microsoft (fins a 75 MB) i el Windows et demanarà permís.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | El MacFiles substitueix les finestres de l’Explorador i les d’Obri i Guarda. Ho pots desactivar en la seua Configuració.
+Não deu certo | Alguna cosa ha anat mal
+Valeu por ter usado. | Gràcies per haver-lo utilitzat.
+Abrir o MacFiles | Obri el MacFiles
+O idioma novo aparece quando o MacFiles reabrir. | L’idioma nou apareixerà quan el MacFiles es torne a obrir.

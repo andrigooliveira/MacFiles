@@ -1,0 +1,256 @@
+# Português | Türkçe
+Tamanho dos ícones | Simge boyutu
+Voltar | Geri
+Avançar | İleri
+Buscar | Ara
+Visualização | Görünüm
+Ordenar e agrupar | Sırala ve gruplandır
+Nova pasta | Yeni klasör
+Nova guia | Yeni sekme
+Ajustes | Ayarlar
+Favoritos | Sık kullanılanlar
+Galeria | Galeri
+Fixados | Sabitlenenler
+Arraste uma pasta para cá | Buraya bir klasör sürükleyin
+Recentes | Son kullanılanlar
+Nuvem | Bulut
+Locais | Konumlar
+Este computador | Bu bilgisayar
+Extrair tudo | Tümünü ayıkla
+Abrir | Aç
+Abrir em nova guia | Yeni sekmede aç
+Mostrar na pasta | Klasörde göster
+Desafixar | Sabitlemeyi kaldır
+Fixar na barra lateral | Kenar çubuğuna sabitle
+Mover para cima | Yukarı taşı
+Mover para baixo | Aşağı taşı
+Fechar guia | Sekmeyi kapat
+Duplicar guia | Sekmeyi çoğalt
+Fechar as outras guias | Diğer sekmeleri kapat
+Nada encontrado | Sonuç bulunamadı
+Pasta vazia | Klasör boş
+1 item | 1 öğe
+{0} itens | {0} öğe
+{0} de {1} selecionados | {0}/{1} seçili
+procurando… | aranıyor…
+Ícones | Simgeler
+Detalhes | Ayrıntılar
+Compacta | Kompakt
+Lado a lado | Döşemeler
+Conteúdo | İçerik
+Ver como | Görünüm biçimi
+Ícones extragrandes | Çok büyük simgeler
+Ícones grandes | Büyük simgeler
+Ícones médios | Orta boy simgeler
+Ícones pequenos | Küçük simgeler
+Imagem colada | Yapıştırılan resim
+Texto colado | Yapıştırılan metin
+Extraindo {0}… | {0} ayıklanıyor…
+Extrair para | Ayıklama konumu
+Extraindo… | Ayıklanıyor…
+Vazio | Boş
+Abrir com | Birlikte aç
+Ordenar por | Sıralama ölçütü
+Nome | Ad
+Data | Tarih
+Tipo | Tür
+Tamanho | Boyut
+Crescente | Artan
+Decrescente | Azalan
+Agrupar por | Gruplandırma ölçütü
+Nenhum | Yok
+Agrupar esta pasta por | Bu klasörü şuna göre gruplandır
+Desafixar da barra lateral | Kenar çubuğundan kaldır
+Espiar | Göz at
+Espaço | Boşluk
+Abrir com… | Birlikte aç…
+Manter no Dock | Dock'ta tut
+Recortar | Kes
+Copiar | Kopyala
+Copiar caminho | Yolu kopyala
+Duplicar | Çoğalt
+Extrair para… | Şuraya ayıkla…
+Extrair aqui | Buraya ayıkla
+Compactar | Sıkıştır
+Renomear | Yeniden adlandır
+Mover para a Lixeira | Geri Dönüşüm Kutusu'na taşı
+Propriedades | Özellikler
+Extrair tudo para… | Tümünü şuraya ayıkla…
+Colar | Yapıştır
+Esconder arquivos ocultos | Gizli dosyaları gizle
+Mostrar arquivos ocultos | Gizli dosyaları göster
+Atualizar | Yenile
+Manter esta pasta no Dock | Bu klasörü Dock'ta tut
+Abrir no Terminal | Terminalde Aç
+Abrir no Explorer do Windows | Dosya Gezgini'nde aç
+Local | Konum
+Uso | Kullanım
+Modificado | Değiştirme tarihi
+Disco | Disk
+Pasta | Dosya klasörü
+Disco removível | Çıkarılabilir disk
+Disco local | Yerel disk
+Pastas | Klasörler
+No futuro | Gelecekte
+Hoje | Bugün
+Ontem | Dün
+Nesta semana | Bu hafta
+Semana passada | Geçen hafta
+Neste mês | Bu ay
+Mês passado | Geçen ay
+Neste ano | Bu yıl
+Há mais tempo | Uzun zaman önce
+Enormes, de 1 GB ou mais | Devasa, 1 GB ve üzeri
+Muito grandes, de 128 MB a 1 GB | Çok büyük, 128 MB - 1 GB
+Grandes, de 16 a 128 MB | Büyük, 16 - 128 MB
+Médios, de 1 a 16 MB | Orta, 1 - 16 MB
+Pequenos, de 16 KB a 1 MB | Küçük, 16 KB - 1 MB
+Minúsculos, até 16 KB | Minik, en fazla 16 KB
+Vazios | Boş
+{0} de {1} usados | {0} / {1} kullanılıyor
+Hoje, {0} | Bugün {0}
+Ontem, {0} | Dün {0}
+Salvar | Kaydet
+Selecionar pasta | Klasör seç
+Cancelar | İptal
+Usar a janela do Windows desta vez | Bu kez Windows penceresini kullan
+{0} livres de {1} | Boş: {0} / {1}
+Ajustes do MacFiles | MacFiles Ayarları
+Geral | Genel
+Barra lateral | Kenar çubuğu
+No lugar do Explorer | Dosya Gezgini yerine
+Atalhos | Kısayollar
+Sobre | Hakkında
+Iniciar com o Windows | Windows ile başlat
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Klasörler anında açılsın diye arka planda hazır bekler.
+Aparência | Görünüş
+Tema | Tema
+Automático | Otomatik
+Claro | Açık
+Escuro | Koyu
+Azul | Mavi
+Roxo | Mor
+Rosa | Pembe
+Vermelho | Kırmızı
+Laranja | Turuncu
+Verde | Yeşil
+Grafite | Grafit
+Cor de destaque | Vurgu rengi
+Encerrar o MacFiles | MacFiles'tan çık
+Encerrar | Çık
+Mostrar como | Görünüm biçimi
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Her klasörde Ctrl ve fare tekerleğiyle boyutu değiştirebilirsiniz. En küçük simgeden sonra ayrıntılara geçilir.
+Ordem | Sıralama
+Sentido | Yön
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Tek bir klasörü gruplandırmak için o klasörün penceresinin üstündeki sıralama düğmesini kullanın.
+Animar os arquivos ao mover | Dosyalar taşınırken animasyon göster
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Kapatılan bölüm daraltılmış olarak kalır; açmak için adına tıklayın. Son kullanılanlar ise tamamen gizlenir.
+Pastas fixadas | Sabitlenen klasörler
+Nenhuma: use o botão direito em uma pasta para fixar | Yok: sabitlemek için bir klasöre sağ tıklayın
+Abrir pastas e discos no MacFiles | Klasörleri ve diskleri MacFiles'ta aç
+Trocar as janelas do Explorer | Dosya Gezgini pencerelerini değiştir
+Trocar as janelas de Abrir e Salvar | Aç ve Kaydet pencerelerini değiştir
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | İlki, kullanıcınızın kayıt defterini değiştirir ve kapattığınızda eski haline döndürür. İkincisi, Win+E kısayolunu ve Dosya Gezgini'ni çağıran programları devralır. Geri Dönüşüm Kutusu ve Denetim Masası, Dosya Gezgini ile açılmaya devam eder.
+Programas que ficam com a janela do Windows | Windows penceresini kullanmaya devam eden programlar
+Nomes, separados por vírgula | Virgülle ayrılmış adlar
+Exemplo: photoshop, winword. | Örnek: photoshop, winword.
+Fixar pastas e programas no Dock | Klasörleri ve programları Dock'a sabitle
+Conectado | Bağlı
+Não encontrado | Bulunamadı
+Precisa da versão {0} | {0} sürümü gerekli
+O MacBar está fechado | MacBar kapalı
+Não encontrada | Bulunamadı
+Escolher… | Seç…
+Onde está o MacBar? | MacBar nerede?
+Pasta do MacBar | MacBar klasörü
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} sürümü yüklü. MacBar Ayarları'ndan güncelleyip bu sayfayı yeniden açın.
+Não há um MacBar.exe nessa pasta. | Bu klasörde MacBar.exe yok.
+Guias | Sekmeler
+Reabrir a última fechada | Son kapatılanı yeniden aç
+Nova janela | Yeni pencere
+Ver | Görünüm
+Espiar o arquivo | Dosyaya göz at
+Mudar o tamanho, até virar detalhes | Boyutu değiştir, en küçükte ayrıntılara geç
+roda do mouse | fare tekerleği
+Trocar a visualização | Görünümü değiştir
+Ctrl+1 a Ctrl+5 | Ctrl+1 - Ctrl+5
+Digitar um caminho | Yol yaz
+Arquivos | Dosyalar
+Versão | Sürüm
+Atualização | Güncelleme
+Atualizar sozinho | Otomatik güncelle
+Há a versão {0} | {0} sürümü çıktı
+Versão nova | Yeni sürüm
+Procurar | Denetle
+Atualizar agora | Şimdi güncelle
+Baixando: {0}% | İndiriliyor: %{0}
+Você já tem a última | En son sürümü kullanıyorsunuz
+Sem conexão para procurar agora | Şu anda denetlenemiyor, bağlantı yok
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Altı saatte bir GitHub'ı denetler ve açık MacFiles penceresi yokken güncellemeyi yükler.
+Pasta dos ajustes | Ayarlar klasörü
+Este zip está danificado ou incompleto. | Bu zip dosyası bozuk veya eksik.
+O Windows não deixa abrir esta pasta. | Windows bu klasörün açılmasına izin vermiyor.
+Esta pasta não existe mais. | Bu klasör artık yok.
+Não deu para abrir esta pasta. | Bu klasör açılamadı.
+A atualização publicada não tem a assinatura certa. | Yayımlanan güncellemenin imzası geçerli değil.
+O arquivo baixado não confere com o publicado. | İndirilen dosya, yayımlanan dosyayla eşleşmiyor.
+O pacote veio incompleto. | Paket eksik indirildi.
+O arquivo é grande demais. | Dosya çok büyük.
+Este item não está mais no zip. | Bu öğe artık zip dosyasında yok.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Bu zip dosyası parolalı ve MacFiles henüz parolalı zip dosyalarını açamıyor. Başka bir program seçmek için “Birlikte aç…” seçeneğini kullanın.
+Baixando o .NET da Microsoft… | .NET, Microsoft'tan indiriliyor…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | İndirilen .NET'te Microsoft imzası bulunmadığı için dosya açılmadı. Yeniden deneyin.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET yükleniyor. Windows izninizi isteyecek…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles'ın açılması için .NET 11 gerekiyor, ancak yükleme iptal edildi.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 yüklenemedi (kod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11'i indirmek için bağlantı yok. İnternetinizi denetleyip yeniden deneyin.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles için Windows 10 (2004) veya daha yeni bir sürüm gerekiyor.
+Fechando o MacFiles… | MacFiles kapatılıyor…
+Copiando os arquivos… | Dosyalar kopyalanıyor…
+Criando os atalhos… | Kısayollar oluşturuluyor…
+Pronto | Bitti
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows bu klasöre yazılmasına izin vermiyor. Geri dönüp size ait bir klasör seçin.
+Este arquivo não traz o MacFiles dentro. | Bu dosyanın içinde MacFiles yok.
+O pacote está estragado. Baixe o instalador de novo. | Paket bozuk. Yükleyiciyi yeniden indirin.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles hâlâ açık. Kendi Ayarlar bölümünden çıkıp yeniden deneyin.
+O MacFiles não está mais nesta pasta. | MacFiles artık bu klasörde değil.
+Tirando os atalhos… | Kısayollar kaldırılıyor…
+Apagando os arquivos… | Dosyalar siliniyor…
+Levando seus ajustes para a Lixeira… | Ayarlarınız Geri Dönüşüm Kutusu'na taşınıyor…
+Instalador do MacFiles | MacFiles Yükleyicisi
+Minimizar | Simge durumuna küçült
+Fechar janela | Pencereyi kapat
+Explorador de arquivos para Windows | Windows için dosya gezgini
+Desinstalar | Kaldır
+Instalar | Yükle
+Idioma | Dil
+Local de instalação | Yükleme konumu
+Adicionar atalho na área de trabalho | Masaüstüne kısayol ekle
+Apagar os arquivos de configuração | Yapılandırma dosyalarını sil
+Seus ajustes vão para a Lixeira | Ayarlarınız Geri Dönüşüm Kutusu'na taşınır
+Fechar | Kapat
+Versão {0} | Sürüm {0}
+Desinstalador do MacFiles | MacFiles Kaldırıcısı
+O MacFiles não está instalado | MacFiles yüklü değil
+Desinstalar o MacFiles | MacFiles'ı kaldır
+Como você quer instalar? | Nasıl yüklemek istersiniz?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Uygulama ve kısayolları bilgisayardan kaldırılır. Dosyalarınıza dokunulmaz.
+Escolha a pasta e os atalhos. | Klasörü ve kısayolları seçin.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles için .NET 11 gerekiyor, ancak bu bilgisayarda yok. Microsoft'tan indirilecek (en fazla 75 MB) ve Windows izninizi isteyecek.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles; Dosya Gezgini, Aç ve Kaydet pencerelerinin yerini alır. Bunu MacFiles Ayarları'ndan kapatabilirsiniz.
+Desinstalando o MacFiles | MacFiles kaldırılıyor
+Instalando o MacFiles | MacFiles yükleniyor
+Atualizando o MacFiles | MacFiles güncelleniyor
+Preparando… | Hazırlanıyor…
+Não deu certo | Bir sorun oluştu
+MacFiles desinstalado | MacFiles kaldırıldı
+Tudo pronto! | Her şey hazır!
+Valeu por ter usado. | Kullandığınız için teşekkürler.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles yüklendi, artık açabilirsiniz.
+Abrir o MacFiles | MacFiles'ı aç
+Onde instalar o MacFiles | MacFiles'ın yükleneceği yer
+Escolher | Seç
+Desenvolvido por | Geliştiren:
+O idioma novo aparece quando o MacFiles reabrir. | Yeni dil, MacFiles yeniden açıldığında görünür.
+Reabrir agora | Şimdi yeniden aç
+bytes KB MB GB TB | bytes KB MB GB TB

@@ -1,0 +1,256 @@
+# Português | ქართული
+Tamanho dos ícones | ხატულების ზომა
+Voltar | უკან
+Avançar | წინ
+Buscar | ძიება
+Visualização | ხედი
+Ordenar e agrupar | დალაგება და დაჯგუფება
+Nova pasta | ახალი საქაღალდე
+Nova guia | ახალი ჩანართი
+Ajustes | პარამეტრები
+Favoritos | რჩეულები
+Galeria | გალერეა
+Fixados | მიმაგრებული
+Arraste uma pasta para cá | გადმოიტანეთ საქაღალდე აქ
+Recentes | ბოლოდროინდელი
+Nuvem | ღრუბელი
+Locais | მდებარეობები
+Este computador | ეს კომპიუტერი
+Extrair tudo | ყველას ამოღება
+Abrir | გახსნა
+Abrir em nova guia | ახალ ჩანართში გახსნა
+Mostrar na pasta | საქაღალდეში ჩვენება
+Desafixar | მოხსნა
+Fixar na barra lateral | გვერდით ზოლზე მიმაგრება
+Mover para cima | ზემოთ გადატანა
+Mover para baixo | ქვემოთ გადატანა
+Fechar guia | ჩანართის დახურვა
+Duplicar guia | ჩანართის დუბლირება
+Fechar as outras guias | სხვა ჩანართების დახურვა
+Nada encontrado | ვერაფერი მოიძებნა
+Pasta vazia | ეს საქაღალდე ცარიელია
+1 item | 1 ელემენტი
+{0} itens | {0} ელემენტი
+{0} de {1} selecionados | მონიშნულია {0} / {1}
+procurando… | მიმდინარეობს ძიება…
+Ícones | ხატულები
+Detalhes | დეტალები
+Compacta | მჭიდრო
+Lado a lado | ფილები
+Conteúdo | შიგთავსი
+Ver como | ხედი
+Ícones extragrandes | ძალიან დიდი ხატულები
+Ícones grandes | დიდი ხატულები
+Ícones médios | საშუალო ხატულები
+Ícones pequenos | პატარა ხატულები
+Imagem colada | ჩასმული სურათი
+Texto colado | ჩასმული ტექსტი
+Extraindo {0}… | მიმდინარეობს ამოღება: {0}…
+Extrair para | ამოღების ადგილი
+Extraindo… | მიმდინარეობს ამოღება…
+Vazio | ცარიელი
+Abrir com | გახსნა პროგრამით
+Ordenar por | დალაგების კრიტერიუმი
+Nome | სახელი
+Data | თარიღი
+Tipo | ტიპი
+Tamanho | ზომა
+Crescente | ზრდადობით
+Decrescente | კლებადობით
+Agrupar por | დაჯგუფების კრიტერიუმი
+Nenhum | არცერთი
+Agrupar esta pasta por | ამ საქაღალდის დაჯგუფების კრიტერიუმი
+Desafixar da barra lateral | გვერდითი ზოლიდან მოხსნა
+Espiar | გადახედვა
+Espaço | Space
+Abrir com… | გახსნა პროგრამით…
+Manter no Dock | Dock-ში დატოვება
+Recortar | ამოჭრა
+Copiar | კოპირება
+Copiar caminho | გეზის კოპირება
+Duplicar | დუბლირება
+Extrair para… | ამოღება საქაღალდეში…
+Extrair aqui | აქ ამოღება
+Compactar | შეკუმშვა
+Renomear | სახელის შეცვლა
+Mover para a Lixeira | სანაგვეში გადატანა
+Propriedades | თვისებები
+Extrair tudo para… | ყველას ამოღება საქაღალდეში…
+Colar | ჩასმა
+Esconder arquivos ocultos | დამალული ფაილების დამალვა
+Mostrar arquivos ocultos | დამალული ფაილების ჩვენება
+Atualizar | განახლება
+Manter esta pasta no Dock | ამ საქაღალდის Dock-ში დატოვება
+Abrir no Terminal | Terminal-ში გახსნა
+Abrir no Explorer do Windows | ფაილების მნახველში გახსნა
+Local | მდებარეობა
+Uso | გამოყენება
+Modificado | შეცვლის თარიღი
+Disco | დისკი
+Pasta | ფაილების საქაღალდე
+Disco removível | მოსახსნელი დისკი
+Disco local | ლოკალური დისკი
+Pastas | საქაღალდეები
+No futuro | მომავალში
+Hoje | დღეს
+Ontem | გუშინ
+Nesta semana | ამ კვირაში
+Semana passada | გასულ კვირას
+Neste mês | ამ თვეში
+Mês passado | გასულ თვეს
+Neste ano | ამ წელს
+Há mais tempo | დიდი ხნის წინ
+Enormes, de 1 GB ou mais | უზარმაზარი, 1 გბ და მეტი
+Muito grandes, de 128 MB a 1 GB | ძალიან დიდი, 128 მბ – 1 გბ
+Grandes, de 16 a 128 MB | დიდი, 16–128 მბ
+Médios, de 1 a 16 MB | საშუალო, 1–16 მბ
+Pequenos, de 16 KB a 1 MB | პატარა, 16 კბ – 1 მბ
+Minúsculos, até 16 KB | პაწაწინა, 16 კბ-მდე
+Vazios | ცარიელი
+{0} de {1} usados | გამოყენებულია {0} / {1}
+Hoje, {0} | დღეს, {0}
+Ontem, {0} | გუშინ, {0}
+Salvar | შენახვა
+Selecionar pasta | საქაღალდის არჩევა
+Cancelar | გაუქმება
+Usar a janela do Windows desta vez | ამჯერად Windows-ის ფანჯრის გამოყენება
+{0} livres de {1} | თავისუფალია {0} / {1}
+Ajustes do MacFiles | MacFiles-ის პარამეტრები
+Geral | ზოგადი
+Barra lateral | გვერდითი ზოლი
+No lugar do Explorer | მნახველის ჩანაცვლება
+Atalhos | მალსახმობები
+Sobre | პროგრამის შესახებ
+Iniciar com o Windows | Windows-თან ერთად გაშვება
+Fica pronto em segundo plano, para as pastas abrirem na hora. | მზადაა ფონურ რეჟიმში, რომ საქაღალდეები მყისიერად გაიხსნას.
+Aparência | იერსახე
+Tema | თემა
+Automático | ავტომატური
+Claro | ღია
+Escuro | მუქი
+Azul | ლურჯი
+Roxo | იისფერი
+Rosa | ვარდისფერი
+Vermelho | წითელი
+Laranja | ნარინჯისფერი
+Verde | მწვანე
+Grafite | გრაფიტისფერი
+Cor de destaque | აქცენტის ფერი
+Encerrar o MacFiles | MacFiles-იდან გასვლა
+Encerrar | გასვლა
+Mostrar como | ჩვენების ხედი
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ნებისმიერ საქაღალდეში ზომის შესაცვლელად დააჭირეთ Ctrl-ს და დაატრიალეთ მაუსის გორგოლაჭი. ყველაზე პატარა ხატულის შემდეგ ხედი დეტალებზე გადადის.
+Ordem | დალაგება
+Sentido | მიმართულება
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | მხოლოდ ერთი საქაღალდის დასაჯგუფებლად გამოიყენეთ დალაგების ღილაკი მისი ფანჯრის ზედა ნაწილში.
+Animar os arquivos ao mover | ანიმაცია ფაილების გადატანისას
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | გამორთული განყოფილება ჩაკეცილი რჩება: გასაშლელად დააწკაპუნეთ მის სახელზე. „ბოლოდროინდელი“ მთლიანად ქრება.
+Pastas fixadas | მიმაგრებული საქაღალდეები
+Nenhuma: use o botão direito em uma pasta para fixar | არ არის: მისამაგრებლად დააწკაპუნეთ საქაღალდეზე მარჯვენა ღილაკით
+Abrir pastas e discos no MacFiles | საქაღალდეებისა და დისკების MacFiles-ში გახსნა
+Trocar as janelas do Explorer | ფაილების მნახველის ფანჯრების ჩანაცვლება
+Trocar as janelas de Abrir e Salvar | გახსნისა და შენახვის ფანჯრების ჩანაცვლება
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | პირველი ცვლის თქვენი მომხმარებლის რეესტრს და გამორთვისას აღადგენს ძველ მდგომარეობას. მეორე მართავს Win+E-ს და პროგრამებს, რომლებიც ფაილების მნახველს ხსნიან. სანაგვე და მართვის პანელი კვლავ ფაილების მნახველში იხსნება.
+Programas que ficam com a janela do Windows | პროგრამები, რომლებიც Windows-ის ფანჯარას ინარჩუნებენ
+Nomes, separados por vírgula | სახელები, მძიმით გამოყოფილი
+Exemplo: photoshop, winword. | მაგალითად: photoshop, winword.
+Fixar pastas e programas no Dock | საქაღალდეებისა და პროგრამების Dock-ში დატოვება
+Conectado | დაკავშირებულია
+Não encontrado | ვერ მოიძებნა
+Precisa da versão {0} | საჭიროა ვერსია {0}
+O MacBar está fechado | MacBar დახურულია
+Não encontrada | ვერ მოიძებნა
+Escolher… | არჩევა…
+Onde está o MacBar? | სად არის MacBar?
+Pasta do MacBar | MacBar-ის საქაღალდე
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | დაინსტალირებულია ვერსია {0}. განაახლეთ MacBar-ის პარამეტრებიდან და ხელახლა გახსენით ეს გვერდი.
+Não há um MacBar.exe nessa pasta. | ამ საქაღალდეში MacBar.exe არ არის.
+Guias | ჩანართები
+Reabrir a última fechada | ბოლოს დახურული ჩანართის გახსნა
+Nova janela | ახალი ფანჯარა
+Ver | ხედი
+Espiar o arquivo | ფაილის გადახედვა
+Mudar o tamanho, até virar detalhes | ზომის შეცვლა, დეტალების ხედამდე
+roda do mouse | მაუსის გორგოლაჭი
+Trocar a visualização | ხედის შეცვლა
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | გეზის აკრეფა
+Arquivos | ფაილები
+Versão | ვერსია
+Atualização | განახლებები
+Atualizar sozinho | ავტომატური განახლება
+Há a versão {0} | ხელმისაწვდომია ვერსია {0}
+Versão nova | ახალი ვერსია
+Procurar | შემოწმება
+Atualizar agora | ახლავე განახლება
+Baixando: {0}% | ჩამოტვირთვა: {0}%
+Você já tem a última | უკვე გაქვთ უახლესი ვერსია
+Sem conexão para procurar agora | ახლა შემოწმება შეუძლებელია: კავშირი არ არის
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ამოწმებს GitHub-ს ექვს საათში ერთხელ და ახლდება, როცა MacFiles-ის არცერთი ფანჯარა არ არის გახსნილი.
+Pasta dos ajustes | პარამეტრების საქაღალდე
+Este zip está danificado ou incompleto. | ეს zip დაზიანებულია ან არასრულია.
+O Windows não deixa abrir esta pasta. | Windows არ იძლევა ამ საქაღალდის გახსნის უფლებას.
+Esta pasta não existe mais. | ეს საქაღალდე აღარ არსებობს.
+Não deu para abrir esta pasta. | ამ საქაღალდის გახსნა ვერ მოხერხდა.
+A atualização publicada não tem a assinatura certa. | გამოქვეყნებულ განახლებას სწორი ხელმოწერა არ აქვს.
+O arquivo baixado não confere com o publicado. | ჩამოტვირთული ფაილი არ ემთხვევა გამოქვეყნებულს.
+O pacote veio incompleto. | პაკეტი არასრულია.
+O arquivo é grande demais. | ფაილი ზედმეტად დიდია.
+Este item não está mais no zip. | ეს ელემენტი zip-ში აღარ არის.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ეს zip პაროლითაა დაცული, MacFiles კი ასეთ zip-ებს ჯერ ვერ ხსნის. სხვა პროგრამის ასარჩევად გამოიყენეთ „გახსნა პროგრამით…“.
+Baixando o .NET da Microsoft… | მიმდინარეობს .NET-ის ჩამოტვირთვა Microsoft-იდან…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ჩამოტვირთულ .NET-ს Microsoft-ის ხელმოწერა არ აქვს, ამიტომ არ გაიხსნა. სცადეთ ხელახლა.
+Instalando o .NET. O Windows vai pedir sua permissão… | მიმდინარეობს .NET-ის ინსტალაცია. Windows ნებართვას მოგთხოვთ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles-ის გასახსნელად საჭიროა .NET 11, მისი ინსტალაცია კი გაუქმდა.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11-ის ინსტალაცია ვერ მოხერხდა (კოდი {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11-ის ჩამოსატვირთად კავშირი არ არის. შეამოწმეთ ინტერნეტი და სცადეთ ხელახლა.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-ს სჭირდება Windows 10 (2004) ან უფრო ახალი.
+Fechando o MacFiles… | იხურება MacFiles…
+Copiando os arquivos… | მიმდინარეობს ფაილების კოპირება…
+Criando os atalhos… | იქმნება მალსახმობები…
+Pronto | მზადაა
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows არ იძლევა ამ საქაღალდეში შენახვის უფლებას. დაბრუნდით უკან და აირჩიეთ თქვენი საქაღალდე.
+Este arquivo não traz o MacFiles dentro. | ეს ფაილი MacFiles-ს არ შეიცავს.
+O pacote está estragado. Baixe o instalador de novo. | პაკეტი დაზიანებულია. ხელახლა ჩამოტვირთეთ ინსტალატორი.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ჯერ კიდევ გახსნილია. გამოდით მისი პარამეტრებიდან და სცადეთ ხელახლა.
+O MacFiles não está mais nesta pasta. | MacFiles ამ საქაღალდეში აღარ არის.
+Tirando os atalhos… | იშლება მალსახმობები…
+Apagando os arquivos… | იშლება ფაილები…
+Levando seus ajustes para a Lixeira… | თქვენი პარამეტრები სანაგვეში გადადის…
+Instalador do MacFiles | MacFiles-ის ინსტალატორი
+Minimizar | ჩაკეცვა
+Fechar janela | ფანჯრის დახურვა
+Explorador de arquivos para Windows | ფაილების მნახველი Windows-ისთვის
+Desinstalar | დეინსტალაცია
+Instalar | ინსტალაცია
+Idioma | ენა
+Local de instalação | ინსტალაციის ადგილი
+Adicionar atalho na área de trabalho | სამუშაო დაფაზე მალსახმობის დამატება
+Apagar os arquivos de configuração | პარამეტრების ფაილების წაშლა
+Seus ajustes vão para a Lixeira | თქვენი პარამეტრები სანაგვეში გადავა
+Fechar | დახურვა
+Versão {0} | ვერსია {0}
+Desinstalador do MacFiles | MacFiles-ის დეინსტალატორი
+O MacFiles não está instalado | MacFiles არ არის დაინსტალირებული
+Desinstalar o MacFiles | MacFiles-ის დეინსტალაცია
+Como você quer instalar? | როგორ გსურთ ინსტალაცია?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | აპი და მისი მალსახმობები კომპიუტერიდან წაიშლება. თქვენი ფაილები უცვლელი დარჩება.
+Escolha a pasta e os atalhos. | აირჩიეთ საქაღალდე და მალსახმობები.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-ს სჭირდება .NET 11, რომელიც ამ კომპიუტერზე არ არის. ის Microsoft-იდან ჩამოიტვირთება (75 მბ-მდე) და Windows ნებართვას მოგთხოვთ.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ანაცვლებს ფაილების მნახველის, ასევე გახსნისა და შენახვის ფანჯრებს. ამის გამორთვა მის პარამეტრებში შეგიძლიათ.
+Desinstalando o MacFiles | მიმდინარეობს MacFiles-ის დეინსტალაცია
+Instalando o MacFiles | მიმდინარეობს MacFiles-ის ინსტალაცია
+Atualizando o MacFiles | მიმდინარეობს MacFiles-ის განახლება
+Preparando… | მიმდინარეობს მომზადება…
+Não deu certo | ვერ მოხერხდა
+MacFiles desinstalado | MacFiles დეინსტალირებულია
+Tudo pronto! | ყველაფერი მზადაა!
+Valeu por ter usado. | გმადლობთ, რომ იყენებდით.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles დაინსტალირებულია და შეგიძლიათ გახსნათ.
+Abrir o MacFiles | MacFiles-ის გახსნა
+Onde instalar o MacFiles | სად დაინსტალირდეს MacFiles
+Escolher | არჩევა
+Desenvolvido por | დეველოპერი:
+O idioma novo aparece quando o MacFiles reabrir. | ახალი ენა გამოჩნდება MacFiles-ის ხელახლა გახსნისას.
+Reabrir agora | ახლავე ხელახლა გახსნა
+bytes KB MB GB TB | ბაიტი კბ მბ გბ ტბ

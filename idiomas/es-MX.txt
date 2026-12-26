@@ -1,0 +1,8 @@
+# Português | Español (México)
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Se queda listo en segundo plano para que las carpetas se abran al instante.
+Nenhuma: use o botão direito em uma pasta para fixar | Ninguna: haz clic derecho en una carpeta para anclarla
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Sin conexión para descargar .NET 11. Revisa tu conexión a Internet e inténtalo de nuevo.
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows no permite guardar en esta carpeta. Regresa y elige una carpeta tuya.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles todavía está abierto. Usa “Salir” en su Configuración e inténtalo de nuevo.
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | La aplicación y sus accesos directos se quitarán de la computadora. Tus archivos se quedan como están.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles necesita .NET 11, que falta en esta computadora. Se descargará de Microsoft (hasta 75 MB) y Windows te pedirá permiso.

@@ -71,6 +71,41 @@
     <Style x:Key="Group" TargetType="Border"><Setter Property="Background" Value="{DynamicResource Card}"/><Setter Property="BorderBrush" Value="{DynamicResource Line}"/><Setter Property="BorderThickness" Value="1"/><Setter Property="CornerRadius" Value="12"/><Setter Property="Padding" Value="16,0"/><Setter Property="Margin" Value="0,0,0,14"/></Style>
     <Style x:Key="Muted" TargetType="TextBlock"><Setter Property="Foreground" Value="{DynamicResource Dim}"/></Style>
     <Style x:Key="Rule" TargetType="Rectangle"><Setter Property="Height" Value="1"/><Setter Property="Fill" Value="{DynamicResource Line}"/></Style>
+    <!-- Rolagem fina, sem setas -->
+    <Style x:Key="ScrollEmpty" TargetType="RepeatButton">
+      <Setter Property="Focusable" Value="False"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="RepeatButton"><Border Background="Transparent"/></ControlTemplate></Setter.Value>
+      </Setter>
+    </Style>
+    <Style TargetType="ScrollBar">
+      <Style.Triggers>
+        <Trigger Property="Orientation" Value="Vertical">
+          <Setter Property="Width" Value="10"/>
+          <Setter Property="MinWidth" Value="10"/>
+          <Setter Property="Template">
+            <Setter.Value>
+              <ControlTemplate TargetType="ScrollBar">
+                <Track x:Name="PART_Track" IsDirectionReversed="True" Margin="0,2">
+                  <Track.DecreaseRepeatButton><RepeatButton Style="{StaticResource ScrollEmpty}" Command="ScrollBar.PageUpCommand"/></Track.DecreaseRepeatButton>
+                  <Track.IncreaseRepeatButton><RepeatButton Style="{StaticResource ScrollEmpty}" Command="ScrollBar.PageDownCommand"/></Track.IncreaseRepeatButton>
+                  <Track.Thumb>
+                    <Thumb>
+                      <Thumb.Template>
+                        <ControlTemplate TargetType="Thumb">
+                          <Grid Background="Transparent"><Border x:Name="Bar" Width="6" CornerRadius="3" Background="{DynamicResource Soft}"/></Grid>
+                          <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Bar" Property="Background" Value="{DynamicResource Dim}"/></Trigger></ControlTemplate.Triggers>
+                        </ControlTemplate>
+                      </Thumb.Template>
+                    </Thumb>
+                  </Track.Thumb>
+                </Track>
+              </ControlTemplate>
+            </Setter.Value>
+          </Setter>
+        </Trigger>
+      </Style.Triggers>
+    </Style>
   </Window.Resources>
 
   <Grid Margin="30,24,30,36">
@@ -96,10 +131,14 @@
         <TextBlock Style="{StaticResource Muted}" Text="Explorador de arquivos para Windows" FontSize="14.5" HorizontalAlignment="Center"/>
         <TextBlock x:Name="VersionText" Style="{StaticResource Muted}" FontSize="12" HorizontalAlignment="Center" Margin="0,6,0,24"/>
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-          <Button x:Name="RemoveButton" Style="{StaticResource Pill}" Width="150" Margin="0,0,12,0" Content="Desinstalar" Click="OnRemove"/>
-          <Button x:Name="InstallButton" Style="{StaticResource Main}" Width="150" Content="Instalar" Click="OnInstall"/>
+          <Button x:Name="RemoveButton" Style="{StaticResource Pill}" MinWidth="150" Margin="0,0,12,0" Content="Desinstalar" Click="OnRemove"/>
+          <Button x:Name="InstallButton" Style="{StaticResource Main}" MinWidth="150" Content="Instalar" Click="OnInstall"/>
         </StackPanel>
-        <StackPanel x:Name="FlagRow" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,24,0,0" AutomationProperties.Name="Idioma"/>
+        <Button x:Name="SpeakButton" Style="{StaticResource Pill}" Height="30" MinWidth="0" FontSize="12.5" HorizontalAlignment="Center" Margin="0,20,0,0" AutomationProperties.Name="Idioma" Click="OnSpeak"/>
+        <Popup x:Name="Tongues" PlacementTarget="{Binding ElementName=SpeakButton}" Placement="Center" StaysOpen="False" AllowsTransparency="True" PopupAnimation="Fade">
+          <Border CornerRadius="14" Background="{DynamicResource Back}" BorderBrush="{DynamicResource Rim}" BorderThickness="1" Padding="8" Margin="22"><Border.Effect><DropShadowEffect BlurRadius="20" ShadowDepth="5" Direction="270" Opacity="0.35"/></Border.Effect>
+            <ScrollViewer MaxHeight="330" VerticalScrollBarVisibility="Auto" Focusable="False"><UniformGrid x:Name="TongueGrid" Columns="3"/></ScrollViewer></Border>
+        </Popup>
       </StackPanel>
       <TextBlock Style="{StaticResource Muted}" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Bottom">Desenvolvido por <Hyperlink Foreground="{DynamicResource Accent}" TextDecorations="{x:Null}" Click="OnAuthor">Andrigo Oliveira</Hyperlink></TextBlock>
     </Grid>

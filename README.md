@@ -4,7 +4,7 @@
 
 Explorador de arquivos para Windows com o jeito do Mac. Ele entra no lugar das janelas do Explorer e também das janelas de Abrir e Salvar dos outros programas. Sem conta, sem nuvem e com o código todo aqui.
 
-Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com/andrigooliveira/MacBar) e do [MacSnap](https://github.com/andrigooliveira/MacSnap). Esta é uma das primeiras versões: ainda faltam coisas, e por enquanto ela fala só português.
+Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com/andrigooliveira/MacBar) e do [MacSnap](https://github.com/andrigooliveira/MacSnap). Esta é uma das primeiras versões: ainda faltam coisas.
 
 ## O que faz
 
@@ -17,6 +17,7 @@ Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com
 - **Animações** quando arquivos entram, saem ou mudam de lugar, com opção de desligar.
 - **Botão direito** com as opções do Windows e dos seus programas, junto das do MacFiles.
 - **Espiar** um arquivo com a barra de espaço.
+- **88 idiomas:** são todos os que o Windows 11 usa nas telas dele. O MacFiles abre no idioma do Windows, e dá para escolher outro em Ajustes → Geral. Em árabe, hebraico, persa, urdu e uigur a janela inteira fica da direita para a esquerda. As traduções não foram revisadas por falantes nativos: se algo soar estranho, abra uma issue.
 - **Com o MacBar aberto**, pastas e programas vão para o Dock pelo botão direito. Precisa de um MacBar mais novo que o 1.17.0.
 
 | Atalho | O que faz |

@@ -1,0 +1,256 @@
+# Português | ไทย
+Tamanho dos ícones | ขนาดไอคอน
+Voltar | ย้อนกลับ
+Avançar | ไปข้างหน้า
+Buscar | ค้นหา
+Visualização | มุมมอง
+Ordenar e agrupar | จัดเรียงและจัดกลุ่ม
+Nova pasta | โฟลเดอร์ใหม่
+Nova guia | แท็บใหม่
+Ajustes | การตั้งค่า
+Favoritos | รายการโปรด
+Galeria | แกลเลอรี
+Fixados | ปักหมุดไว้
+Arraste uma pasta para cá | ลากโฟลเดอร์มาที่นี่
+Recentes | ล่าสุด
+Nuvem | คลาวด์
+Locais | ตำแหน่งที่ตั้ง
+Este computador | พีซีเครื่องนี้
+Extrair tudo | แยกทั้งหมด
+Abrir | เปิด
+Abrir em nova guia | เปิดในแท็บใหม่
+Mostrar na pasta | แสดงในโฟลเดอร์
+Desafixar | ถอนหมุด
+Fixar na barra lateral | ปักหมุดที่แถบด้านข้าง
+Mover para cima | ย้ายขึ้น
+Mover para baixo | ย้ายลง
+Fechar guia | ปิดแท็บ
+Duplicar guia | ทำแท็บซ้ำ
+Fechar as outras guias | ปิดแท็บอื่นๆ
+Nada encontrado | ไม่พบรายการใด
+Pasta vazia | โฟลเดอร์นี้ว่างเปล่า
+1 item | 1 รายการ
+{0} itens | {0} รายการ
+{0} de {1} selecionados | เลือกอยู่ {0} จาก {1} รายการ
+procurando… | กำลังค้นหา…
+Ícones | ไอคอน
+Detalhes | รายละเอียด
+Compacta | กะทัดรัด
+Lado a lado | ไทล์
+Conteúdo | เนื้อหา
+Ver como | ดูเป็น
+Ícones extragrandes | ไอคอนขนาดใหญ่พิเศษ
+Ícones grandes | ไอคอนขนาดใหญ่
+Ícones médios | ไอคอนขนาดกลาง
+Ícones pequenos | ไอคอนขนาดเล็ก
+Imagem colada | รูปภาพที่วาง
+Texto colado | ข้อความที่วาง
+Extraindo {0}… | กำลังแยก {0}…
+Extrair para | แยกไปที่
+Extraindo… | กำลังแยก…
+Vazio | ว่าง
+Abrir com | เปิดด้วย
+Ordenar por | จัดเรียงตาม
+Nome | ชื่อ
+Data | วันที่
+Tipo | ชนิด
+Tamanho | ขนาด
+Crescente | น้อยไปหามาก
+Decrescente | มากไปหาน้อย
+Agrupar por | จัดกลุ่มตาม
+Nenhum | ไม่มี
+Agrupar esta pasta por | จัดกลุ่มโฟลเดอร์นี้ตาม
+Desafixar da barra lateral | ถอนหมุดจากแถบด้านข้าง
+Espiar | ดูตัวอย่าง
+Espaço | Space
+Abrir com… | เปิดด้วย…
+Manter no Dock | เก็บไว้ใน Dock
+Recortar | ตัด
+Copiar | คัดลอก
+Copiar caminho | คัดลอกเป็นเส้นทาง
+Duplicar | ทำซ้ำ
+Extrair para… | แยกไปที่…
+Extrair aqui | แยกที่นี่
+Compactar | บีบอัด
+Renomear | เปลี่ยนชื่อ
+Mover para a Lixeira | ย้ายไปยังถังรีไซเคิล
+Propriedades | คุณสมบัติ
+Extrair tudo para… | แยกทั้งหมดไปที่…
+Colar | วาง
+Esconder arquivos ocultos | ซ่อนไฟล์ที่ซ่อนอยู่
+Mostrar arquivos ocultos | แสดงไฟล์ที่ซ่อนอยู่
+Atualizar | รีเฟรช
+Manter esta pasta no Dock | เก็บโฟลเดอร์นี้ไว้ใน Dock
+Abrir no Terminal | เปิดใน Terminal
+Abrir no Explorer do Windows | เปิดใน File Explorer
+Local | ตำแหน่งที่ตั้ง
+Uso | การใช้งาน
+Modificado | วันที่ปรับเปลี่ยน
+Disco | ไดรฟ์
+Pasta | โฟลเดอร์ไฟล์
+Disco removível | ดิสก์แบบถอดได้
+Disco local | ดิสก์ภายในเครื่อง
+Pastas | โฟลเดอร์
+No futuro | ในอนาคต
+Hoje | วันนี้
+Ontem | เมื่อวานนี้
+Nesta semana | ก่อนหน้านี้ในสัปดาห์นี้
+Semana passada | สัปดาห์ที่แล้ว
+Neste mês | ก่อนหน้านี้ในเดือนนี้
+Mês passado | เดือนที่แล้ว
+Neste ano | ก่อนหน้านี้ในปีนี้
+Há mais tempo | นานมาแล้ว
+Enormes, de 1 GB ou mais | มหึมา 1 GB ขึ้นไป
+Muito grandes, de 128 MB a 1 GB | ใหญ่มาก 128 MB ถึง 1 GB
+Grandes, de 16 a 128 MB | ใหญ่ 16 ถึง 128 MB
+Médios, de 1 a 16 MB | กลาง 1 ถึง 16 MB
+Pequenos, de 16 KB a 1 MB | เล็ก 16 KB ถึง 1 MB
+Minúsculos, até 16 KB | เล็กมาก ไม่เกิน 16 KB
+Vazios | ว่าง
+{0} de {1} usados | ใช้ไป {0} จาก {1}
+Hoje, {0} | วันนี้ {0}
+Ontem, {0} | เมื่อวานนี้ {0}
+Salvar | บันทึก
+Selecionar pasta | เลือกโฟลเดอร์
+Cancelar | ยกเลิก
+Usar a janela do Windows desta vez | ใช้หน้าต่างของ Windows ในครั้งนี้
+{0} livres de {1} | ว่าง {0} จาก {1}
+Ajustes do MacFiles | การตั้งค่า MacFiles
+Geral | ทั่วไป
+Barra lateral | แถบด้านข้าง
+No lugar do Explorer | แทนที่ File Explorer
+Atalhos | ทางลัด
+Sobre | เกี่ยวกับ
+Iniciar com o Windows | เริ่มพร้อมกับ Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | พร้อมทำงานอยู่เบื้องหลัง เพื่อให้โฟลเดอร์เปิดได้ทันที
+Aparência | ลักษณะที่ปรากฏ
+Tema | ธีม
+Automático | อัตโนมัติ
+Claro | สว่าง
+Escuro | มืด
+Azul | น้ำเงิน
+Roxo | ม่วง
+Rosa | ชมพู
+Vermelho | แดง
+Laranja | ส้ม
+Verde | เขียว
+Grafite | แกรไฟต์
+Cor de destaque | สีเน้น
+Encerrar o MacFiles | ออกจาก MacFiles
+Encerrar | ออก
+Mostrar como | แสดงเป็น
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | ในโฟลเดอร์ใดก็ได้ ให้กด Ctrl ค้างไว้แล้วหมุนล้อเมาส์เพื่อเปลี่ยนขนาด เมื่อเล็กกว่าไอคอนขนาดเล็กสุด จะเปลี่ยนเป็นรายละเอียด
+Ordem | การจัดเรียง
+Sentido | ทิศทาง
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ถ้าต้องการจัดกลุ่มเพียงโฟลเดอร์เดียว ให้ใช้ปุ่มจัดเรียงที่ด้านบนของหน้าต่างโฟลเดอร์นั้น
+Animar os arquivos ao mover | แสดงภาพเคลื่อนไหวเมื่อย้ายไฟล์
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | ส่วนที่ปิดไว้จะถูกยุบ คลิกชื่อเพื่อเปิดดู ยกเว้น “ล่าสุด” ที่จะหายไปทั้งหมด
+Pastas fixadas | โฟลเดอร์ที่ปักหมุด
+Nenhuma: use o botão direito em uma pasta para fixar | ไม่มี: คลิกขวาที่โฟลเดอร์เพื่อปักหมุด
+Abrir pastas e discos no MacFiles | เปิดโฟลเดอร์และไดรฟ์ใน MacFiles
+Trocar as janelas do Explorer | แทนที่หน้าต่าง File Explorer
+Trocar as janelas de Abrir e Salvar | แทนที่หน้าต่างเปิดและบันทึก
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | ตัวเลือกแรกจะเปลี่ยนรีจิสทรีของบัญชีผู้ใช้ของคุณ และคืนค่าเดิมเมื่อคุณปิดตัวเลือกนี้ ตัวเลือกที่สองจะจัดการ Win+E และโปรแกรมที่เรียกใช้ File Explorer ส่วนถังรีไซเคิลและแผงควบคุมยังคงเปิดใน File Explorer
+Programas que ficam com a janela do Windows | โปรแกรมที่ยังใช้หน้าต่างของ Windows
+Nomes, separados por vírgula | ชื่อโปรแกรม คั่นด้วยเครื่องหมายจุลภาค
+Exemplo: photoshop, winword. | ตัวอย่าง: photoshop, winword
+Fixar pastas e programas no Dock | เก็บโฟลเดอร์และโปรแกรมไว้ใน Dock
+Conectado | เชื่อมต่อแล้ว
+Não encontrado | ไม่พบ
+Precisa da versão {0} | ต้องใช้เวอร์ชัน {0}
+O MacBar está fechado | MacBar ปิดอยู่
+Não encontrada | ไม่พบ
+Escolher… | เลือก…
+Onde está o MacBar? | MacBar อยู่ที่ไหน
+Pasta do MacBar | โฟลเดอร์ MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ติดตั้งเวอร์ชัน {0} อยู่ โปรดอัปเดตในการตั้งค่าของ MacBar แล้วเปิดหน้านี้อีกครั้ง
+Não há um MacBar.exe nessa pasta. | ไม่มี MacBar.exe ในโฟลเดอร์นั้น
+Guias | แท็บ
+Reabrir a última fechada | เปิดแท็บที่ปิดล่าสุดอีกครั้ง
+Nova janela | หน้าต่างใหม่
+Ver | มุมมอง
+Espiar o arquivo | ดูตัวอย่างไฟล์
+Mudar o tamanho, até virar detalhes | เปลี่ยนขนาด จนถึงมุมมองรายละเอียด
+roda do mouse | ล้อเมาส์
+Trocar a visualização | เปลี่ยนมุมมอง
+Ctrl+1 a Ctrl+5 | Ctrl+1 ถึง Ctrl+5
+Digitar um caminho | พิมพ์เส้นทาง
+Arquivos | ไฟล์
+Versão | เวอร์ชัน
+Atualização | การอัปเดต
+Atualizar sozinho | อัปเดตโดยอัตโนมัติ
+Há a versão {0} | มีเวอร์ชัน {0} แล้ว
+Versão nova | เวอร์ชันใหม่
+Procurar | ตรวจหา
+Atualizar agora | อัปเดตเลย
+Baixando: {0}% | กำลังดาวน์โหลด: {0}%
+Você já tem a última | คุณใช้เวอร์ชันล่าสุดอยู่แล้ว
+Sem conexão para procurar agora | ตรวจหาไม่ได้ในขณะนี้ เนื่องจากไม่มีการเชื่อมต่อ
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ตรวจหาบน GitHub ทุกหกชั่วโมง และอัปเดตเมื่อไม่มีหน้าต่าง MacFiles เปิดอยู่
+Pasta dos ajustes | โฟลเดอร์การตั้งค่า
+Este zip está danificado ou incompleto. | ไฟล์ zip นี้เสียหายหรือไม่สมบูรณ์
+O Windows não deixa abrir esta pasta. | Windows ไม่อนุญาตให้เปิดโฟลเดอร์นี้
+Esta pasta não existe mais. | ไม่มีโฟลเดอร์นี้อีกต่อไป
+Não deu para abrir esta pasta. | เปิดโฟลเดอร์นี้ไม่ได้
+A atualização publicada não tem a assinatura certa. | การอัปเดตที่เผยแพร่มีลายเซ็นไม่ถูกต้อง
+O arquivo baixado não confere com o publicado. | ไฟล์ที่ดาวน์โหลดไม่ตรงกับไฟล์ที่เผยแพร่
+O pacote veio incompleto. | แพคเกจไม่สมบูรณ์
+O arquivo é grande demais. | ไฟล์มีขนาดใหญ่เกินไป
+Este item não está mais no zip. | ไม่มีรายการนี้ในไฟล์ zip แล้ว
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ไฟล์ zip นี้มีรหัสผ่าน และ MacFiles ยังเปิดไฟล์ zip ที่มีรหัสผ่านไม่ได้ ใช้ “เปิดด้วย…” เพื่อเลือกโปรแกรมอื่น
+Baixando o .NET da Microsoft… | กำลังดาวน์โหลด .NET จาก Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ไฟล์ .NET ที่ดาวน์โหลดไม่มีลายเซ็นของ Microsoft จึงไม่ได้เปิด โปรดลองอีกครั้ง
+Instalando o .NET. O Windows vai pedir sua permissão… | กำลังติดตั้ง .NET โดย Windows จะขออนุญาตจากคุณ…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ต้องใช้ .NET 11 ในการเปิด แต่การติดตั้งถูกยกเลิก
+Não deu para instalar o .NET 11 (código {0}). | ติดตั้ง .NET 11 ไม่ได้ (รหัส {0})
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | ไม่มีการเชื่อมต่อสำหรับดาวน์โหลด .NET 11 โปรดตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles ต้องใช้ Windows 10 (2004) ขึ้นไป
+Fechando o MacFiles… | กำลังปิด MacFiles…
+Copiando os arquivos… | กำลังคัดลอกไฟล์…
+Criando os atalhos… | กำลังสร้างทางลัด…
+Pronto | เสร็จสิ้น
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ไม่อนุญาตให้บันทึกลงในโฟลเดอร์นี้ โปรดย้อนกลับแล้วเลือกโฟลเดอร์ของคุณเอง
+Este arquivo não traz o MacFiles dentro. | ไม่มี MacFiles อยู่ในไฟล์นี้
+O pacote está estragado. Baixe o instalador de novo. | แพคเกจเสียหาย โปรดดาวน์โหลดตัวติดตั้งอีกครั้ง
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ยังเปิดอยู่ โปรดออกจากโปรแกรมในการตั้งค่าของ MacFiles แล้วลองอีกครั้ง
+O MacFiles não está mais nesta pasta. | MacFiles ไม่ได้อยู่ในโฟลเดอร์นี้แล้ว
+Tirando os atalhos… | กำลังเอาทางลัดออก…
+Apagando os arquivos… | กำลังลบไฟล์…
+Levando seus ajustes para a Lixeira… | กำลังย้ายการตั้งค่าของคุณไปยังถังรีไซเคิล…
+Instalador do MacFiles | ตัวติดตั้ง MacFiles
+Minimizar | ย่อเล็กสุด
+Fechar janela | ปิดหน้าต่าง
+Explorador de arquivos para Windows | ตัวจัดการไฟล์สำหรับ Windows
+Desinstalar | ถอนการติดตั้ง
+Instalar | ติดตั้ง
+Idioma | ภาษา
+Local de instalação | ตำแหน่งที่ติดตั้ง
+Adicionar atalho na área de trabalho | เพิ่มทางลัดบนเดสก์ท็อป
+Apagar os arquivos de configuração | ลบไฟล์การตั้งค่า
+Seus ajustes vão para a Lixeira | การตั้งค่าของคุณจะย้ายไปยังถังรีไซเคิล
+Fechar | ปิด
+Versão {0} | เวอร์ชัน {0}
+Desinstalador do MacFiles | ตัวถอนการติดตั้ง MacFiles
+O MacFiles não está instalado | ไม่ได้ติดตั้ง MacFiles ไว้
+Desinstalar o MacFiles | ถอนการติดตั้ง MacFiles
+Como você quer instalar? | คุณต้องการติดตั้งอย่างไร
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | แอปและทางลัดจะถูกเอาออกจากคอมพิวเตอร์ ส่วนไฟล์ของคุณจะยังอยู่เหมือนเดิม
+Escolha a pasta e os atalhos. | เลือกโฟลเดอร์และทางลัด
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ต้องใช้ .NET 11 ซึ่งยังไม่มีในคอมพิวเตอร์เครื่องนี้ ระบบจะดาวน์โหลดจาก Microsoft (ไม่เกิน 75 MB) และ Windows จะขออนุญาตจากคุณ
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles จะแทนที่หน้าต่าง File Explorer รวมถึงหน้าต่างเปิดและบันทึก คุณปิดได้ในการตั้งค่าของ MacFiles
+Desinstalando o MacFiles | กำลังถอนการติดตั้ง MacFiles
+Instalando o MacFiles | กำลังติดตั้ง MacFiles
+Atualizando o MacFiles | กำลังอัปเดต MacFiles
+Preparando… | กำลังเตรียม…
+Não deu certo | เกิดข้อผิดพลาด
+MacFiles desinstalado | ถอนการติดตั้ง MacFiles แล้ว
+Tudo pronto! | เรียบร้อยแล้ว!
+Valeu por ter usado. | ขอบคุณที่ใช้งาน
+O MacFiles está instalado e pode ser aberto agora. | ติดตั้ง MacFiles แล้วและพร้อมเปิดใช้งาน
+Abrir o MacFiles | เปิด MacFiles
+Onde instalar o MacFiles | ติดตั้ง MacFiles ไว้ที่ไหน
+Escolher | เลือก
+Desenvolvido por | พัฒนาโดย
+O idioma novo aparece quando o MacFiles reabrir. | ภาษาใหม่จะแสดงเมื่อเปิด MacFiles อีกครั้ง
+Reabrir agora | เปิดใหม่เลย
+bytes KB MB GB TB | ไบต์ KB MB GB TB

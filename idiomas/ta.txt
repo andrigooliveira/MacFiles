@@ -1,0 +1,256 @@
+# Português | தமிழ்
+Tamanho dos ícones | ஐகான் அளவு
+Voltar | பின்செல்
+Avançar | முன்செல்
+Buscar | தேடு
+Visualização | காட்சி
+Ordenar e agrupar | வரிசையும் குழுவும்
+Nova pasta | புதிய கோப்புறை
+Nova guia | புதிய தாவல்
+Ajustes | அமைப்புகள்
+Favoritos | பிடித்தவை
+Galeria | கேலரி
+Fixados | பின் செய்தவை
+Arraste uma pasta para cá | கோப்புறையை இங்கே இழுக்கவும்
+Recentes | சமீபத்தியவை
+Nuvem | கிளவுட்
+Locais | இடங்கள்
+Este computador | இந்த PC
+Extrair tudo | அனைத்தையும் பிரித்தெடு
+Abrir | திற
+Abrir em nova guia | புதிய தாவலில் திற
+Mostrar na pasta | கோப்புறையில் காட்டு
+Desafixar | பின் நீக்கு
+Fixar na barra lateral | பக்கப்பட்டியில் பின் செய்
+Mover para cima | மேலே நகர்த்து
+Mover para baixo | கீழே நகர்த்து
+Fechar guia | தாவலை மூடு
+Duplicar guia | தாவலைப் பிரதியெடு
+Fechar as outras guias | மற்ற தாவல்களை மூடு
+Nada encontrado | எதுவும் கிடைக்கவில்லை
+Pasta vazia | இந்தக் கோப்புறை காலியாக உள்ளது
+1 item | 1 உருப்படி
+{0} itens | {0} உருப்படிகள்
+{0} de {1} selecionados | {1} இல் {0} தேர்ந்தெடுக்கப்பட்டது
+procurando… | தேடுகிறது…
+Ícones | ஐகான்கள்
+Detalhes | விவரங்கள்
+Compacta | சுருக்கம்
+Lado a lado | டைல்கள்
+Conteúdo | உள்ளடக்கம்
+Ver como | காட்சி முறை
+Ícones extragrandes | மிகப் பெரிய ஐகான்கள்
+Ícones grandes | பெரிய ஐகான்கள்
+Ícones médios | நடுத்தர ஐகான்கள்
+Ícones pequenos | சிறிய ஐகான்கள்
+Imagem colada | ஒட்டிய படம்
+Texto colado | ஒட்டிய உரை
+Extraindo {0}… | {0} பிரித்தெடுக்கப்படுகிறது…
+Extrair para | பிரித்தெடுக்கும் இடம்
+Extraindo… | பிரித்தெடுக்கிறது…
+Vazio | காலி
+Abrir com | இதன் மூலம் திற
+Ordenar por | இதன்படி வரிசைப்படுத்து
+Nome | பெயர்
+Data | தேதி
+Tipo | வகை
+Tamanho | அளவு
+Crescente | ஏறுவரிசை
+Decrescente | இறங்குவரிசை
+Agrupar por | இதன்படி குழுவாக்கு
+Nenhum | எதுவுமில்லை
+Agrupar esta pasta por | இந்தக் கோப்புறையை இதன்படி குழுவாக்கு
+Desafixar da barra lateral | பக்கப்பட்டியிலிருந்து பின் நீக்கு
+Espiar | முன்னோட்டம்
+Espaço | Space
+Abrir com… | இதன் மூலம் திற…
+Manter no Dock | Dock-இல் வைத்திரு
+Recortar | வெட்டு
+Copiar | நகலெடு
+Copiar caminho | பாதையாக நகலெடு
+Duplicar | பிரதியெடு
+Extrair para… | பிரித்தெடுக்கும் இடம்…
+Extrair aqui | இங்கே பிரித்தெடு
+Compactar | சுருக்கு
+Renomear | மறுபெயரிடு
+Mover para a Lixeira | மறுசுழற்சித் தொட்டிக்கு நகர்த்து
+Propriedades | பண்புகள்
+Extrair tudo para… | அனைத்தையும் பிரித்தெடுக்கும் இடம்…
+Colar | ஒட்டு
+Esconder arquivos ocultos | மறைந்த கோப்புகளை மறை
+Mostrar arquivos ocultos | மறைந்த கோப்புகளைக் காட்டு
+Atualizar | புதுப்பி
+Manter esta pasta no Dock | இந்தக் கோப்புறையை Dock-இல் வைத்திரு
+Abrir no Terminal | முனையத்தில் திற
+Abrir no Explorer do Windows | கோப்பு எக்ஸ்ப்ளோரரில் திற
+Local | இடம்
+Uso | பயன்பாடு
+Modificado | மாற்றிய தேதி
+Disco | இயக்ககம்
+Pasta | கோப்புறை
+Disco removível | அகற்றக்கூடிய வட்டு
+Disco local | உள்ளக வட்டு
+Pastas | கோப்புறைகள்
+No futuro | எதிர்காலத்தில்
+Hoje | இன்று
+Ontem | நேற்று
+Nesta semana | இந்த வாரத்தில் முன்னர்
+Semana passada | கடந்த வாரம்
+Neste mês | இந்த மாதத்தில் முன்னர்
+Mês passado | கடந்த மாதம்
+Neste ano | இந்த ஆண்டில் முன்னர்
+Há mais tempo | நீண்ட காலத்திற்கு முன்பு
+Enormes, de 1 GB ou mais | மாபெரியவை, 1 GB அல்லது அதற்கு மேல்
+Muito grandes, de 128 MB a 1 GB | மிகப் பெரியவை, 128 MB முதல் 1 GB வரை
+Grandes, de 16 a 128 MB | பெரியவை, 16 முதல் 128 MB வரை
+Médios, de 1 a 16 MB | நடுத்தரமானவை, 1 முதல் 16 MB வரை
+Pequenos, de 16 KB a 1 MB | சிறியவை, 16 KB முதல் 1 MB வரை
+Minúsculos, até 16 KB | மிகச் சிறியவை, 16 KB வரை
+Vazios | காலியானவை
+{0} de {1} usados | {1} இல் {0} பயன்பாட்டில்
+Hoje, {0} | இன்று, {0}
+Ontem, {0} | நேற்று, {0}
+Salvar | சேமி
+Selecionar pasta | கோப்புறையைத் தேர்ந்தெடு
+Cancelar | ரத்துசெய்
+Usar a janela do Windows desta vez | இந்த முறை Windows சாளரத்தைப் பயன்படுத்து
+{0} livres de {1} | {1} இல் {0} காலி
+Ajustes do MacFiles | MacFiles அமைப்புகள்
+Geral | பொது
+Barra lateral | பக்கப்பட்டி
+No lugar do Explorer | எக்ஸ்ப்ளோரருக்கு மாற்று
+Atalhos | குறுக்குவழிகள்
+Sobre | அறிமுகம்
+Iniciar com o Windows | Windows உடன் தொடங்கு
+Fica pronto em segundo plano, para as pastas abrirem na hora. | கோப்புறைகள் உடனே திறக்க, பின்னணியில் தயாராக இருக்கும்.
+Aparência | தோற்றம்
+Tema | தீம்
+Automático | தானியங்கு
+Claro | வெளிர்
+Escuro | இருள்
+Azul | நீலம்
+Roxo | ஊதா
+Rosa | இளஞ்சிவப்பு
+Vermelho | சிவப்பு
+Laranja | ஆரஞ்சு
+Verde | பச்சை
+Grafite | கிராஃபைட்
+Cor de destaque | தனிப்படுத்தும் நிறம்
+Encerrar o MacFiles | MacFiles-இலிருந்து வெளியேறு
+Encerrar | வெளியேறு
+Mostrar como | காட்டும் முறை
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | எந்தக் கோப்புறையிலும் Ctrl-ஐ அழுத்தியபடி மவுஸ் சக்கரத்தைச் சுழற்றினால் அளவு மாறும். மிகச் சிறிய ஐகானுக்குக் கீழே சென்றால் விவரங்கள் காட்சிக்கு மாறும்.
+Ordem | வரிசை
+Sentido | திசை
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ஒரு கோப்புறையை மட்டும் குழுவாக்க, அதன் சாளரத்தின் மேலே உள்ள வரிசைப் பொத்தானைப் பயன்படுத்தவும்.
+Animar os arquivos ao mover | கோப்புகள் நகரும்போது அசைவூட்டு
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | முடக்கிய பிரிவு சுருங்கியிருக்கும்: திறக்க அதன் பெயரைக் கிளிக் செய்யவும். சமீபத்தியவை முழுவதும் மறைந்துவிடும்.
+Pastas fixadas | பின் செய்த கோப்புறைகள்
+Nenhuma: use o botão direito em uma pasta para fixar | எதுவுமில்லை: பின் செய்ய, கோப்புறையை வலது கிளிக் செய்யவும்
+Abrir pastas e discos no MacFiles | கோப்புறைகளையும் இயக்ககங்களையும் MacFiles-இல் திற
+Trocar as janelas do Explorer | எக்ஸ்ப்ளோரர் சாளரங்களை மாற்று
+Trocar as janelas de Abrir e Salvar | திற, சேமி சாளரங்களை மாற்று
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | முதல் விருப்பம் உங்கள் பயனர் கணக்கின் ரெஜிஸ்ட்ரியை மாற்றும்; அதை முடக்கினால் பழைய நிலைக்குத் திரும்பும். இரண்டாவது, Win+E-ஐயும் எக்ஸ்ப்ளோரரைத் திறக்கும் நிரல்களையும் கவனித்துக்கொள்ளும். மறுசுழற்சித் தொட்டியும் கட்டுப்பாட்டுப் பலகமும் தொடர்ந்து எக்ஸ்ப்ளோரரிலேயே திறக்கும்.
+Programas que ficam com a janela do Windows | Windows சாளரத்தையே பயன்படுத்தும் நிரல்கள்
+Nomes, separados por vírgula | பெயர்கள், காற்புள்ளியால் பிரிக்கவும்
+Exemplo: photoshop, winword. | எடுத்துக்காட்டு: photoshop, winword.
+Fixar pastas e programas no Dock | கோப்புறைகளையும் நிரல்களையும் Dock-இல் வைத்திரு
+Conectado | இணைக்கப்பட்டது
+Não encontrado | கிடைக்கவில்லை
+Precisa da versão {0} | பதிப்பு {0} தேவை
+O MacBar está fechado | MacBar மூடப்பட்டுள்ளது
+Não encontrada | கிடைக்கவில்லை
+Escolher… | தேர்வுசெய்…
+Onde está o MacBar? | MacBar எங்கே உள்ளது?
+Pasta do MacBar | MacBar கோப்புறை
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | பதிப்பு {0} நிறுவப்பட்டுள்ளது. MacBar அமைப்புகளில் புதுப்பித்து, இந்தப் பக்கத்தை மீண்டும் திறக்கவும்.
+Não há um MacBar.exe nessa pasta. | அந்தக் கோப்புறையில் MacBar.exe இல்லை.
+Guias | தாவல்கள்
+Reabrir a última fechada | கடைசியாக மூடியதை மீண்டும் திற
+Nova janela | புதிய சாளரம்
+Ver | காட்சி
+Espiar o arquivo | கோப்பை முன்னோட்டமிடு
+Mudar o tamanho, até virar detalhes | அளவை மாற்று, விவரங்கள் காட்சி வரை
+roda do mouse | மவுஸ் சக்கரம்
+Trocar a visualização | காட்சியை மாற்று
+Ctrl+1 a Ctrl+5 | Ctrl+1 முதல் Ctrl+5 வரை
+Digitar um caminho | பாதையை உள்ளிடு
+Arquivos | கோப்புகள்
+Versão | பதிப்பு
+Atualização | புதுப்பிப்பு
+Atualizar sozinho | தானாகப் புதுப்பி
+Há a versão {0} | பதிப்பு {0} கிடைக்கிறது
+Versão nova | புதிய பதிப்பு
+Procurar | சரிபார்
+Atualizar agora | இப்போதே புதுப்பி
+Baixando: {0}% | பதிவிறக்குகிறது: {0}%
+Você já tem a última | உங்களிடம் சமீபத்திய பதிப்பு உள்ளது
+Sem conexão para procurar agora | இணைய இணைப்பு இல்லாததால் இப்போது சரிபார்க்க முடியவில்லை
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ஆறு மணிநேரத்திற்கு ஒருமுறை GitHub-இல் சரிபார்த்து, MacFiles சாளரம் எதுவும் திறந்திருக்காதபோது புதுப்பிக்கும்.
+Pasta dos ajustes | அமைப்புகள் கோப்புறை
+Este zip está danificado ou incompleto. | இந்த zip சேதமடைந்துள்ளது அல்லது முழுமையாக இல்லை.
+O Windows não deixa abrir esta pasta. | இந்தக் கோப்புறையைத் திறக்க Windows அனுமதிக்கவில்லை.
+Esta pasta não existe mais. | இந்தக் கோப்புறை இப்போது இல்லை.
+Não deu para abrir esta pasta. | இந்தக் கோப்புறையைத் திறக்க முடியவில்லை.
+A atualização publicada não tem a assinatura certa. | வெளியிடப்பட்ட புதுப்பிப்பில் சரியான கையொப்பம் இல்லை.
+O arquivo baixado não confere com o publicado. | பதிவிறக்கிய கோப்பு, வெளியிடப்பட்ட கோப்புடன் பொருந்தவில்லை.
+O pacote veio incompleto. | தொகுப்பு முழுமையாக இல்லை.
+O arquivo é grande demais. | கோப்பு மிகப் பெரியதாக உள்ளது.
+Este item não está mais no zip. | இந்த உருப்படி இப்போது zip-இல் இல்லை.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | இந்த zip கடவுச்சொல்லால் பாதுகாக்கப்பட்டுள்ளது; இத்தகைய zip கோப்புகளை MacFiles இன்னும் திறக்காது. வேறு நிரலைத் தேர்வுசெய்ய “இதன் மூலம் திற…” என்பதைப் பயன்படுத்தவும்.
+Baixando o .NET da Microsoft… | Microsoft-இலிருந்து .NET பதிவிறக்கப்படுகிறது…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | பதிவிறக்கிய .NET கோப்பில் Microsoft கையொப்பம் இல்லாததால் அது திறக்கப்படவில்லை. மீண்டும் முயலவும்.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET நிறுவப்படுகிறது. Windows உங்கள் அனுமதியைக் கேட்கும்…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles இயங்க .NET 11 தேவை, ஆனால் அதன் நிறுவல் ரத்துசெய்யப்பட்டது.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11-ஐ நிறுவ முடியவில்லை (குறியீடு {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11-ஐப் பதிவிறக்க இணைப்பு இல்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-க்கு Windows 10 (2004) அல்லது அதற்குப் பிந்தைய பதிப்பு தேவை.
+Fechando o MacFiles… | MacFiles மூடப்படுகிறது…
+Copiando os arquivos… | கோப்புகள் நகலெடுக்கப்படுகின்றன…
+Criando os atalhos… | குறுக்குவழிகள் உருவாக்கப்படுகின்றன…
+Pronto | முடிந்தது
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | இந்தக் கோப்புறையில் சேமிக்க Windows அனுமதிக்கவில்லை. பின்சென்று உங்கள் சொந்தக் கோப்புறை ஒன்றைத் தேர்வுசெய்யவும்.
+Este arquivo não traz o MacFiles dentro. | இந்தக் கோப்பில் MacFiles இல்லை.
+O pacote está estragado. Baixe o instalador de novo. | தொகுப்பு சேதமடைந்துள்ளது. நிறுவியை மீண்டும் பதிவிறக்கவும்.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles இன்னும் திறந்துள்ளது. அதன் அமைப்புகளில் “வெளியேறு” என்பதைத் தேர்வுசெய்து, மீண்டும் முயலவும்.
+O MacFiles não está mais nesta pasta. | MacFiles இப்போது இந்தக் கோப்புறையில் இல்லை.
+Tirando os atalhos… | குறுக்குவழிகள் அகற்றப்படுகின்றன…
+Apagando os arquivos… | கோப்புகள் நீக்கப்படுகின்றன…
+Levando seus ajustes para a Lixeira… | உங்கள் அமைப்புகள் மறுசுழற்சித் தொட்டிக்கு நகர்த்தப்படுகின்றன…
+Instalador do MacFiles | MacFiles நிறுவி
+Minimizar | சிறிதாக்கு
+Fechar janela | சாளரத்தை மூடு
+Explorador de arquivos para Windows | Windows-க்கான கோப்பு உலாவி
+Desinstalar | நிறுவல் நீக்கு
+Instalar | நிறுவு
+Idioma | மொழி
+Local de instalação | நிறுவும் இடம்
+Adicionar atalho na área de trabalho | டெஸ்க்டாப்பில் குறுக்குவழியைச் சேர்
+Apagar os arquivos de configuração | அமைப்புக் கோப்புகளை நீக்கு
+Seus ajustes vão para a Lixeira | உங்கள் அமைப்புகள் மறுசுழற்சித் தொட்டிக்குச் செல்லும்
+Fechar | மூடு
+Versão {0} | பதிப்பு {0}
+Desinstalador do MacFiles | MacFiles நிறுவல் நீக்கி
+O MacFiles não está instalado | MacFiles நிறுவப்படவில்லை
+Desinstalar o MacFiles | MacFiles-ஐ நிறுவல் நீக்கு
+Como você quer instalar? | எப்படி நிறுவ விரும்புகிறீர்கள்?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | பயன்பாடும் அதன் குறுக்குவழிகளும் கணினியிலிருந்து அகற்றப்படும். உங்கள் கோப்புகள் அப்படியே இருக்கும்.
+Escolha a pasta e os atalhos. | கோப்புறையையும் குறுக்குவழிகளையும் தேர்வுசெய்யவும்.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-க்கு .NET 11 தேவை, அது இந்தக் கணினியில் இல்லை. அது Microsoft-இலிருந்து பதிவிறக்கப்படும் (75 MB வரை); Windows உங்கள் அனுமதியைக் கேட்கும்.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | எக்ஸ்ப்ளோரர் சாளரங்களுக்கும் திற, சேமி சாளரங்களுக்கும் பதிலாக MacFiles திறக்கும். இதை அதன் அமைப்புகளில் முடக்கலாம்.
+Desinstalando o MacFiles | MacFiles நிறுவல் நீக்கப்படுகிறது
+Instalando o MacFiles | MacFiles நிறுவப்படுகிறது
+Atualizando o MacFiles | MacFiles புதுப்பிக்கப்படுகிறது
+Preparando… | தயாராகிறது…
+Não deu certo | ஏதோ தவறாகிவிட்டது
+MacFiles desinstalado | MacFiles நிறுவல் நீக்கப்பட்டது
+Tudo pronto! | எல்லாம் தயார்!
+Valeu por ter usado. | பயன்படுத்தியதற்கு நன்றி.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles நிறுவப்பட்டது, இப்போதே திறக்கலாம்.
+Abrir o MacFiles | MacFiles-ஐத் திற
+Onde instalar o MacFiles | MacFiles-ஐ எங்கே நிறுவுவது
+Escolher | தேர்வுசெய்
+Desenvolvido por | உருவாக்கியவர்:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles மீண்டும் திறக்கும்போது புதிய மொழி தோன்றும்.
+Reabrir agora | இப்போதே மீண்டும் திற
+bytes KB MB GB TB | பைட்டுகள் KB MB GB TB

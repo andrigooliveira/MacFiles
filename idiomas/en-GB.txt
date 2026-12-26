@@ -1,0 +1,5 @@
+# Português | English (United Kingdom)
+Favoritos | Favourites
+Cor de destaque | Accent colour
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles needs .NET 11 to run, and its installation was cancelled.
+Minimizar | Minimise

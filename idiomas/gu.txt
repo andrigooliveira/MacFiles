@@ -1,0 +1,256 @@
+# Português | ગુજરાતી
+Tamanho dos ícones | આઇકનનું કદ
+Voltar | પાછળ
+Avançar | આગળ
+Buscar | શોધો
+Visualização | દૃશ્ય
+Ordenar e agrupar | સૉર્ટ અને જૂથ
+Nova pasta | નવું ફોલ્ડર
+Nova guia | નવું ટૅબ
+Ajustes | સેટિંગ્સ
+Favoritos | મનપસંદ
+Galeria | ગૅલેરી
+Fixados | પિન કરેલા
+Arraste uma pasta para cá | કોઈ ફોલ્ડર અહીં ખેંચો
+Recentes | તાજેતરના
+Nuvem | ક્લાઉડ
+Locais | સ્થાનો
+Este computador | આ PC
+Extrair tudo | બધું બહાર કાઢો
+Abrir | ખોલો
+Abrir em nova guia | નવા ટૅબમાં ખોલો
+Mostrar na pasta | ફોલ્ડરમાં બતાવો
+Desafixar | અનપિન કરો
+Fixar na barra lateral | સાઇડબાર પર પિન કરો
+Mover para cima | ઉપર ખસેડો
+Mover para baixo | નીચે ખસેડો
+Fechar guia | ટૅબ બંધ કરો
+Duplicar guia | ટૅબનું ડુપ્લિકેટ બનાવો
+Fechar as outras guias | અન્ય ટૅબ બંધ કરો
+Nada encontrado | કંઈ મળ્યું નહીં
+Pasta vazia | આ ફોલ્ડર ખાલી છે
+1 item | 1 આઇટમ
+{0} itens | {0} આઇટમ
+{0} de {1} selecionados | {1} માંથી {0} પસંદ કરેલી
+procurando… | શોધી રહ્યું છે…
+Ícones | આઇકન
+Detalhes | વિગતો
+Compacta | સંક્ષિપ્ત
+Lado a lado | ટાઇલ્સ
+Conteúdo | સામગ્રી
+Ver como | આ રીતે જુઓ
+Ícones extragrandes | વધારાના મોટા આઇકન
+Ícones grandes | મોટા આઇકન
+Ícones médios | મધ્યમ આઇકન
+Ícones pequenos | નાના આઇકન
+Imagem colada | પેસ્ટ કરેલી છબી
+Texto colado | પેસ્ટ કરેલું લખાણ
+Extraindo {0}… | {0} બહાર કાઢી રહ્યું છે…
+Extrair para | ફોલ્ડરમાં બહાર કાઢો
+Extraindo… | બહાર કાઢી રહ્યું છે…
+Vazio | ખાલી
+Abrir com | આની સાથે ખોલો
+Ordenar por | આના દ્વારા સૉર્ટ કરો
+Nome | નામ
+Data | તારીખ
+Tipo | પ્રકાર
+Tamanho | કદ
+Crescente | ચડતું
+Decrescente | ઊતરતું
+Agrupar por | આના દ્વારા જૂથ બનાવો
+Nenhum | કોઈ નહીં
+Agrupar esta pasta por | આ ફોલ્ડરના જૂથ આના દ્વારા બનાવો
+Desafixar da barra lateral | સાઇડબાર પરથી અનપિન કરો
+Espiar | પૂર્વાવલોકન
+Espaço | સ્પેસ
+Abrir com… | આની સાથે ખોલો…
+Manter no Dock | Dock માં રાખો
+Recortar | કટ કરો
+Copiar | કૉપિ કરો
+Copiar caminho | પાથ તરીકે કૉપિ કરો
+Duplicar | ડુપ્લિકેટ બનાવો
+Extrair para… | ફોલ્ડરમાં બહાર કાઢો…
+Extrair aqui | અહીં બહાર કાઢો
+Compactar | સંકુચિત કરો
+Renomear | નામ બદલો
+Mover para a Lixeira | રિસાયકલ બિનમાં ખસેડો
+Propriedades | ગુણધર્મો
+Extrair tudo para… | બધું ફોલ્ડરમાં બહાર કાઢો…
+Colar | પેસ્ટ કરો
+Esconder arquivos ocultos | છુપાયેલી ફાઇલો ન બતાવો
+Mostrar arquivos ocultos | છુપાયેલી ફાઇલો બતાવો
+Atualizar | રિફ્રેશ કરો
+Manter esta pasta no Dock | આ ફોલ્ડરને Dock માં રાખો
+Abrir no Terminal | ટર્મિનલમાં ખોલો
+Abrir no Explorer do Windows | ફાઇલ એક્સપ્લોરરમાં ખોલો
+Local | સ્થાન
+Uso | વપરાશ
+Modificado | સંશોધિત તારીખ
+Disco | ડ્રાઇવ
+Pasta | ફાઇલ ફોલ્ડર
+Disco removível | દૂર કરી શકાય તેવી ડિસ્ક
+Disco local | સ્થાનિક ડિસ્ક
+Pastas | ફોલ્ડર્સ
+No futuro | ભવિષ્યમાં
+Hoje | આજે
+Ontem | ગઈકાલે
+Nesta semana | આ અઠવાડિયે
+Semana passada | ગયા અઠવાડિયે
+Neste mês | આ મહિને
+Mês passado | ગયા મહિને
+Neste ano | આ વર્ષે
+Há mais tempo | ઘણા સમય પહેલાં
+Enormes, de 1 GB ou mais | વિશાળ, 1 GB કે વધુ
+Muito grandes, de 128 MB a 1 GB | ઘણી મોટી, 128 MB થી 1 GB
+Grandes, de 16 a 128 MB | મોટી, 16 થી 128 MB
+Médios, de 1 a 16 MB | મધ્યમ, 1 થી 16 MB
+Pequenos, de 16 KB a 1 MB | નાની, 16 KB થી 1 MB
+Minúsculos, até 16 KB | ઘણી નાની, 16 KB સુધી
+Vazios | ખાલી
+{0} de {1} usados | {1} માંથી {0} વપરાયેલ
+Hoje, {0} | આજે, {0}
+Ontem, {0} | ગઈકાલે, {0}
+Salvar | સાચવો
+Selecionar pasta | ફોલ્ડર પસંદ કરો
+Cancelar | રદ કરો
+Usar a janela do Windows desta vez | આ વખતે Windows ની વિંડો વાપરો
+{0} livres de {1} | {1} માંથી {0} ખાલી
+Ajustes do MacFiles | MacFiles સેટિંગ્સ
+Geral | સામાન્ય
+Barra lateral | સાઇડબાર
+No lugar do Explorer | એક્સપ્લોરરની જગ્યાએ
+Atalhos | શૉર્ટકટ
+Sobre | વિશે
+Iniciar com o Windows | Windows સાથે શરૂ કરો
+Fica pronto em segundo plano, para as pastas abrirem na hora. | પૃષ્ઠભૂમિમાં તૈયાર રહે છે, જેથી ફોલ્ડર્સ તરત ખૂલે.
+Aparência | દેખાવ
+Tema | થીમ
+Automático | સ્વતઃ
+Claro | આછી
+Escuro | ઘેરી
+Azul | વાદળી
+Roxo | જાંબલી
+Rosa | ગુલાબી
+Vermelho | લાલ
+Laranja | નારંગી
+Verde | લીલો
+Grafite | ગ્રેફાઇટ
+Cor de destaque | ઍક્સેંટ રંગ
+Encerrar o MacFiles | MacFiles માંથી બહાર નીકળો
+Encerrar | બહાર નીકળો
+Mostrar como | આ રીતે બતાવો
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | કોઈપણ ફોલ્ડરમાં Ctrl દબાવીને માઉસ વ્હીલ ફેરવવાથી કદ બદલાય છે. સૌથી નાના આઇકન પછી વિગતો દૃશ્ય આવે છે.
+Ordem | સૉર્ટ ક્રમ
+Sentido | દિશા
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | ફક્ત એક ફોલ્ડરમાં જૂથ બનાવવા માટે, તેની વિંડોમાં ઉપર આવેલું સૉર્ટ બટન વાપરો.
+Animar os arquivos ao mover | ફાઇલો ખસે ત્યારે ઍનિમેશન બતાવો
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | બંધ કરેલો વિભાગ સંકેલાયેલો રહે છે: ખોલવા માટે તેના નામ પર ક્લિક કરો. “તાજેતરના” સંપૂર્ણપણે અદૃશ્ય થઈ જાય છે.
+Pastas fixadas | પિન કરેલા ફોલ્ડર્સ
+Nenhuma: use o botão direito em uma pasta para fixar | એકપણ નહીં: પિન કરવા માટે ફોલ્ડર પર રાઇટ-ક્લિક કરો
+Abrir pastas e discos no MacFiles | ફોલ્ડર્સ અને ડ્રાઇવ MacFiles માં ખોલો
+Trocar as janelas do Explorer | ફાઇલ એક્સપ્લોરરની વિંડો બદલો
+Trocar as janelas de Abrir e Salvar | “ખોલો” અને “સાચવો” વિંડો બદલો
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | પહેલો વિકલ્પ તમારા વપરાશકર્તા ખાતાની રજિસ્ટ્રી બદલે છે અને બંધ કરવા પર તેને પહેલાં જેવી કરી દે છે. બીજો Win+E અને ફાઇલ એક્સપ્લોરર ખોલતા પ્રોગ્રામ સંભાળે છે. રિસાયકલ બિન અને કંટ્રોલ પૅનલ એક્સપ્લોરરમાં જ ખૂલે છે.
+Programas que ficam com a janela do Windows | Windows ની જ વિંડો વાપરતા પ્રોગ્રામ
+Nomes, separados por vírgula | નામો, અલ્પવિરામથી અલગ કરેલાં
+Exemplo: photoshop, winword. | ઉદાહરણ: photoshop, winword.
+Fixar pastas e programas no Dock | ફોલ્ડર્સ અને પ્રોગ્રામ Dock માં રાખો
+Conectado | કનેક્ટ થયેલું
+Não encontrado | મળ્યું નહીં
+Precisa da versão {0} | સંસ્કરણ {0} જરૂરી છે
+O MacBar está fechado | MacBar બંધ છે
+Não encontrada | મળ્યું નહીં
+Escolher… | પસંદ કરો…
+Onde está o MacBar? | MacBar ક્યાં છે?
+Pasta do MacBar | MacBar નું ફોલ્ડર
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | સંસ્કરણ {0} ઇન્સ્ટૉલ કરેલું છે. MacBar ના સેટિંગ્સમાંથી તેને અપડેટ કરો અને આ પૃષ્ઠ ફરીથી ખોલો.
+Não há um MacBar.exe nessa pasta. | તે ફોલ્ડરમાં MacBar.exe નથી.
+Guias | ટૅબ્સ
+Reabrir a última fechada | છેલ્લું બંધ કરેલું ટૅબ ફરીથી ખોલો
+Nova janela | નવી વિંડો
+Ver | દૃશ્ય
+Espiar o arquivo | ફાઇલનું પૂર્વાવલોકન
+Mudar o tamanho, até virar detalhes | કદ બદલો, વિગતો દૃશ્ય સુધી
+roda do mouse | માઉસ વ્હીલ
+Trocar a visualização | દૃશ્ય બદલો
+Ctrl+1 a Ctrl+5 | Ctrl+1 થી Ctrl+5
+Digitar um caminho | પાથ લખો
+Arquivos | ફાઇલો
+Versão | સંસ્કરણ
+Atualização | અપડેટ
+Atualizar sozinho | આપમેળે અપડેટ કરો
+Há a versão {0} | સંસ્કરણ {0} ઉપલબ્ધ છે
+Versão nova | નવું સંસ્કરણ
+Procurar | તપાસો
+Atualizar agora | હમણાં અપડેટ કરો
+Baixando: {0}% | ડાઉનલોડ થઈ રહ્યું છે: {0}%
+Você já tem a última | તમારી પાસે નવીનતમ સંસ્કરણ છે
+Sem conexão para procurar agora | હમણાં તપાસી શકાતું નથી: કનેક્શન નથી
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | દર છ કલાકે GitHub પર તપાસે છે અને MacFiles ની કોઈ વિંડો ખુલ્લી ન હોય ત્યારે અપડેટ કરે છે.
+Pasta dos ajustes | સેટિંગ્સનું ફોલ્ડર
+Este zip está danificado ou incompleto. | આ zip ક્ષતિગ્રસ્ત અથવા અધૂરી છે.
+O Windows não deixa abrir esta pasta. | Windows આ ફોલ્ડર ખોલવાની પરવાનગી આપતું નથી.
+Esta pasta não existe mais. | આ ફોલ્ડર હવે હાજર નથી.
+Não deu para abrir esta pasta. | આ ફોલ્ડર ખોલી શકાયું નહીં.
+A atualização publicada não tem a assinatura certa. | પ્રકાશિત અપડેટની સહી સાચી નથી.
+O arquivo baixado não confere com o publicado. | ડાઉનલોડ કરેલી ફાઇલ પ્રકાશિત ફાઇલ સાથે મેળ ખાતી નથી.
+O pacote veio incompleto. | પૅકેજ અધૂરું છે.
+O arquivo é grande demais. | ફાઇલ ઘણી મોટી છે.
+Este item não está mais no zip. | આ આઇટમ હવે zip માં નથી.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | આ zip પર પાસવર્ડ છે અને MacFiles હજી આવી zip ખોલી શકતું નથી. બીજો પ્રોગ્રામ પસંદ કરવા “આની સાથે ખોલો…” વાપરો.
+Baixando o .NET da Microsoft… | Microsoft પરથી .NET ડાઉનલોડ થઈ રહ્યું છે…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ડાઉનલોડ કરેલા .NET પર Microsoft ની સહી નથી, તેથી તેને ખોલવામાં આવ્યું નથી. ફરીથી પ્રયાસ કરો.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ઇન્સ્ટૉલ થઈ રહ્યું છે. Windows તમારી પરવાનગી માંગશે…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ખોલવા માટે .NET 11 જરૂરી છે, અને તેનું ઇન્સ્ટૉલેશન રદ કરવામાં આવ્યું.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ઇન્સ્ટૉલ થઈ શક્યું નહીં (કોડ {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ડાઉનલોડ કરવા માટે કનેક્શન નથી. ઇન્ટરનેટ તપાસો અને ફરીથી પ્રયાસ કરો.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles માટે Windows 10 (2004) અથવા તે પછીનું સંસ્કરણ જરૂરી છે.
+Fechando o MacFiles… | MacFiles બંધ થઈ રહ્યું છે…
+Copiando os arquivos… | ફાઇલો કૉપિ થઈ રહી છે…
+Criando os atalhos… | શૉર્ટકટ બની રહ્યા છે…
+Pronto | પૂર્ણ
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows આ ફોલ્ડરમાં સાચવવાની પરવાનગી આપતું નથી. પાછળ જાઓ અને તમારું પોતાનું કોઈ ફોલ્ડર પસંદ કરો.
+Este arquivo não traz o MacFiles dentro. | આ ફાઇલમાં MacFiles નથી.
+O pacote está estragado. Baixe o instalador de novo. | પૅકેજ ક્ષતિગ્રસ્ત છે. ઇન્સ્ટૉલર ફરીથી ડાઉનલોડ કરો.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles હજી ખુલ્લું છે. તેના સેટિંગ્સમાં “બહાર નીકળો” પસંદ કરો અને ફરીથી પ્રયાસ કરો.
+O MacFiles não está mais nesta pasta. | MacFiles હવે આ ફોલ્ડરમાં નથી.
+Tirando os atalhos… | શૉર્ટકટ દૂર થઈ રહ્યા છે…
+Apagando os arquivos… | ફાઇલો કાઢી નાખવામાં આવી રહી છે…
+Levando seus ajustes para a Lixeira… | તમારા સેટિંગ્સ રિસાયકલ બિનમાં ખસેડાઈ રહ્યા છે…
+Instalador do MacFiles | MacFiles ઇન્સ્ટૉલર
+Minimizar | નાનું કરો
+Fechar janela | વિંડો બંધ કરો
+Explorador de arquivos para Windows | Windows માટે ફાઇલ એક્સપ્લોરર
+Desinstalar | અનઇન્સ્ટૉલ કરો
+Instalar | ઇન્સ્ટૉલ કરો
+Idioma | ભાષા
+Local de instalação | ઇન્સ્ટૉલ કરવાનું સ્થાન
+Adicionar atalho na área de trabalho | ડેસ્કટૉપ પર શૉર્ટકટ ઉમેરો
+Apagar os arquivos de configuração | સેટિંગ્સની ફાઇલો કાઢી નાખો
+Seus ajustes vão para a Lixeira | તમારા સેટિંગ્સ રિસાયકલ બિનમાં જશે
+Fechar | બંધ કરો
+Versão {0} | સંસ્કરણ {0}
+Desinstalador do MacFiles | MacFiles અનઇન્સ્ટૉલર
+O MacFiles não está instalado | MacFiles ઇન્સ્ટૉલ કરેલું નથી
+Desinstalar o MacFiles | MacFiles અનઇન્સ્ટૉલ કરો
+Como você quer instalar? | તમે કેવી રીતે ઇન્સ્ટૉલ કરવા માંગો છો?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ઍપ અને તેના શૉર્ટકટ કમ્પ્યુટર પરથી દૂર થશે. તમારી ફાઇલો જેમ છે તેમ જ રહેશે.
+Escolha a pasta e os atalhos. | ફોલ્ડર અને શૉર્ટકટ પસંદ કરો.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles માટે .NET 11 જરૂરી છે, જે આ કમ્પ્યુટર પર નથી. તે Microsoft પરથી ડાઉનલોડ થશે (75 MB સુધી), અને Windows તમારી પરવાનગી માંગશે.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ફાઇલ એક્સપ્લોરરની તેમજ “ખોલો” અને “સાચવો” વિંડોની જગ્યા લે છે. તેને તેના સેટિંગ્સમાં બંધ કરી શકાય છે.
+Desinstalando o MacFiles | MacFiles અનઇન્સ્ટૉલ થઈ રહ્યું છે
+Instalando o MacFiles | MacFiles ઇન્સ્ટૉલ થઈ રહ્યું છે
+Atualizando o MacFiles | MacFiles અપડેટ થઈ રહ્યું છે
+Preparando… | તૈયારી થઈ રહી છે…
+Não deu certo | કંઈક ખોટું થયું
+MacFiles desinstalado | MacFiles અનઇન્સ્ટૉલ થઈ ગયું
+Tudo pronto! | બધું તૈયાર છે!
+Valeu por ter usado. | વાપરવા બદલ આભાર.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ઇન્સ્ટૉલ થઈ ગયું છે અને હવે ખોલી શકાય છે.
+Abrir o MacFiles | MacFiles ખોલો
+Onde instalar o MacFiles | MacFiles ક્યાં ઇન્સ્ટૉલ કરવું
+Escolher | પસંદ કરો
+Desenvolvido por | ડેવલપર:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles ફરીથી ખૂલશે ત્યારે નવી ભાષા દેખાશે.
+Reabrir agora | હમણાં ફરીથી ખોલો
+bytes KB MB GB TB | બાઇટ KB MB GB TB

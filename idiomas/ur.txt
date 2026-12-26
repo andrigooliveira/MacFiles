@@ -1,0 +1,256 @@
+# Português | اردو
+Tamanho dos ícones | آئیکنز کا سائز
+Voltar | واپس
+Avançar | آگے
+Buscar | تلاش کریں
+Visualização | منظر
+Ordenar e agrupar | ترتیب اور گروپ بندی
+Nova pasta | نیا فولڈر
+Nova guia | نیا ٹیب
+Ajustes | سیٹنگز
+Favoritos | پسندیدہ
+Galeria | گیلری
+Fixados | پن شدہ
+Arraste uma pasta para cá | کوئی فولڈر یہاں گھسیٹیں
+Recentes | حالیہ
+Nuvem | کلاؤڈ
+Locais | مقامات
+Este computador | یہ PC
+Extrair tudo | سب نکالیں
+Abrir | کھولیں
+Abrir em nova guia | نئے ٹیب میں کھولیں
+Mostrar na pasta | فولڈر میں دکھائیں
+Desafixar | ان پن کریں
+Fixar na barra lateral | سائیڈ بار پر پن کریں
+Mover para cima | اوپر منتقل کریں
+Mover para baixo | نیچے منتقل کریں
+Fechar guia | ٹیب بند کریں
+Duplicar guia | ٹیب کی نقل بنائیں
+Fechar as outras guias | دیگر ٹیبز بند کریں
+Nada encontrado | کچھ نہیں ملا
+Pasta vazia | یہ فولڈر خالی ہے
+1 item | 1 آئٹم
+{0} itens | {0} آئٹمز
+{0} de {1} selecionados | {1} میں سے {0} منتخب
+procurando… | تلاش جاری ہے…
+Ícones | آئیکنز
+Detalhes | تفصیلات
+Compacta | کمپیکٹ
+Lado a lado | ٹائلز
+Conteúdo | مواد
+Ver como | بطور دیکھیں
+Ícones extragrandes | بہت بڑے آئیکنز
+Ícones grandes | بڑے آئیکنز
+Ícones médios | درمیانے آئیکنز
+Ícones pequenos | چھوٹے آئیکنز
+Imagem colada | پیسٹ شدہ تصویر
+Texto colado | پیسٹ شدہ متن
+Extraindo {0}… | {0} کو نکالا جا رہا ہے…
+Extrair para | نکالنے کی جگہ
+Extraindo… | نکالا جا رہا ہے…
+Vazio | خالی
+Abrir com | اس کے ساتھ کھولیں
+Ordenar por | ترتیب بلحاظ
+Nome | نام
+Data | تاریخ
+Tipo | قسم
+Tamanho | سائز
+Crescente | صعودی
+Decrescente | نزولی
+Agrupar por | گروپ بلحاظ
+Nenhum | کوئی نہیں
+Agrupar esta pasta por | اس فولڈر کا گروپ بلحاظ
+Desafixar da barra lateral | سائیڈ بار سے ان پن کریں
+Espiar | پیش منظر
+Espaço | اسپیس
+Abrir com… | اس کے ساتھ کھولیں…
+Manter no Dock | Dock میں رکھیں
+Recortar | کاٹیں
+Copiar | کاپی کریں
+Copiar caminho | بطور پاتھ کاپی کریں
+Duplicar | نقل بنائیں
+Extrair para… | منتخب جگہ پر نکالیں…
+Extrair aqui | اسی جگہ نکالیں
+Compactar | کمپریس کریں
+Renomear | نام تبدیل کریں
+Mover para a Lixeira | ری سائیکل بن میں منتقل کریں
+Propriedades | خواص
+Extrair tudo para… | سب منتخب جگہ پر نکالیں…
+Colar | پیسٹ کریں
+Esconder arquivos ocultos | پوشیدہ فائلیں چھپائیں
+Mostrar arquivos ocultos | پوشیدہ فائلیں دکھائیں
+Atualizar | تازہ کریں
+Manter esta pasta no Dock | یہ فولڈر Dock میں رکھیں
+Abrir no Terminal | Terminal میں کھولیں
+Abrir no Explorer do Windows | فائل ایکسپلورر میں کھولیں
+Local | مقام
+Uso | استعمال
+Modificado | ترمیم کی تاریخ
+Disco | ڈرائیو
+Pasta | فائل فولڈر
+Disco removível | ہٹنے والی ڈسک
+Disco local | مقامی ڈسک
+Pastas | فولڈرز
+No futuro | مستقبل میں
+Hoje | آج
+Ontem | گزشتہ کل
+Nesta semana | اس ہفتے کے شروع میں
+Semana passada | گزشتہ ہفتے
+Neste mês | اس ماہ کے شروع میں
+Mês passado | گزشتہ ماہ
+Neste ano | اس سال کے شروع میں
+Há mais tempo | کافی عرصہ پہلے
+Enormes, de 1 GB ou mais | بہت ہی بڑی، 1 GB یا زیادہ
+Muito grandes, de 128 MB a 1 GB | بہت بڑی، 128 MB سے 1 GB
+Grandes, de 16 a 128 MB | بڑی، 16 سے 128 MB
+Médios, de 1 a 16 MB | درمیانی، 1 سے 16 MB
+Pequenos, de 16 KB a 1 MB | چھوٹی، 16 KB سے 1 MB
+Minúsculos, até 16 KB | بہت چھوٹی، 16 KB تک
+Vazios | خالی
+{0} de {1} usados | {1} میں سے {0} استعمال شدہ
+Hoje, {0} | آج، {0}
+Ontem, {0} | گزشتہ کل، {0}
+Salvar | محفوظ کریں
+Selecionar pasta | فولڈر منتخب کریں
+Cancelar | منسوخ کریں
+Usar a janela do Windows desta vez | اس بار Windows کی ونڈو استعمال کریں
+{0} livres de {1} | {1} میں سے {0} خالی
+Ajustes do MacFiles | MacFiles کی سیٹنگز
+Geral | عمومی
+Barra lateral | سائیڈ بار
+No lugar do Explorer | ایکسپلورر کی جگہ
+Atalhos | شارٹ کٹس
+Sobre | تعارف
+Iniciar com o Windows | Windows کے ساتھ شروع کریں
+Fica pronto em segundo plano, para as pastas abrirem na hora. | پس منظر میں تیار رہتا ہے تاکہ فولڈرز فوراً کھلیں۔
+Aparência | ظاہری شکل
+Tema | تھیم
+Automático | خودکار
+Claro | ہلکی
+Escuro | گہری
+Azul | نیلا
+Roxo | جامنی
+Rosa | گلابی
+Vermelho | سرخ
+Laranja | نارنجی
+Verde | سبز
+Grafite | گریفائٹ
+Cor de destaque | نمایاں رنگ
+Encerrar o MacFiles | MacFiles سے باہر نکلیں
+Encerrar | باہر نکلیں
+Mostrar como | بطور دکھائیں
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | کسی بھی فولڈر میں Ctrl اور ماؤس وہیل سے سائز بدلتا ہے۔ سب سے چھوٹے آئیکن کے بعد تفصیلات کا منظر آ جاتا ہے۔
+Ordem | ترتیب
+Sentido | سمت
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | صرف ایک فولڈر کی گروپ بندی کے لیے اس کی ونڈو کے اوپر ترتیب کا بٹن استعمال کریں۔
+Animar os arquivos ao mover | منتقلی کے وقت فائلوں کی اینیمیشن دکھائیں
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | بند کیا گیا سیکشن سمٹا رہتا ہے: کھولنے کے لیے اس کے نام پر کلک کریں۔ ”حالیہ“ مکمل طور پر غائب ہو جاتا ہے۔
+Pastas fixadas | پن شدہ فولڈرز
+Nenhuma: use o botão direito em uma pasta para fixar | کوئی نہیں: پن کرنے کے لیے کسی فولڈر پر دایاں کلک کریں
+Abrir pastas e discos no MacFiles | فولڈرز اور ڈرائیوز MacFiles میں کھولیں
+Trocar as janelas do Explorer | فائل ایکسپلورر کی ونڈوز تبدیل کریں
+Trocar as janelas de Abrir e Salvar | کھولنے اور محفوظ کرنے کی ونڈوز تبدیل کریں
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | پہلا اختیار آپ کے صارف اکاؤنٹ کی رجسٹری بدلتا ہے اور بند کرنے پر اسے پہلے جیسا کر دیتا ہے۔ دوسرا Win+E اور ان پروگراموں کو سنبھالتا ہے جو فائل ایکسپلورر کھولتے ہیں۔ ری سائیکل بن اور کنٹرول پینل ایکسپلورر ہی میں کھلتے رہیں گے۔
+Programas que ficam com a janela do Windows | وہ پروگرام جو Windows کی ونڈو ہی استعمال کریں
+Nomes, separados por vírgula | نام، کوما سے الگ کیے ہوئے
+Exemplo: photoshop, winword. | مثال: photoshop, winword.
+Fixar pastas e programas no Dock | فولڈرز اور پروگرام Dock پر پن کریں
+Conectado | منسلک
+Não encontrado | نہیں ملا
+Precisa da versão {0} | ورژن {0} درکار ہے
+O MacBar está fechado | MacBar بند ہے
+Não encontrada | نہیں ملا
+Escolher… | منتخب کریں…
+Onde está o MacBar? | MacBar کہاں ہے؟
+Pasta do MacBar | MacBar کا فولڈر
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | ورژن {0} انسٹال ہے۔ MacBar کی سیٹنگز سے اپ ڈیٹ کریں اور یہ صفحہ دوبارہ کھولیں۔
+Não há um MacBar.exe nessa pasta. | اس فولڈر میں MacBar.exe نہیں ہے۔
+Guias | ٹیبز
+Reabrir a última fechada | آخری بند کیا گیا ٹیب دوبارہ کھولیں
+Nova janela | نئی ونڈو
+Ver | منظر
+Espiar o arquivo | فائل کا پیش منظر
+Mudar o tamanho, até virar detalhes | سائز بدلیں، تفصیلات کے منظر تک
+roda do mouse | ماؤس وہیل
+Trocar a visualização | منظر بدلیں
+Ctrl+1 a Ctrl+5 | Ctrl+1 تا Ctrl+5
+Digitar um caminho | پاتھ ٹائپ کریں
+Arquivos | فائلیں
+Versão | ورژن
+Atualização | اپ ڈیٹ
+Atualizar sozinho | خودکار طور پر اپ ڈیٹ کریں
+Há a versão {0} | ورژن {0} دستیاب ہے
+Versão nova | نیا ورژن
+Procurar | چیک کریں
+Atualizar agora | ابھی اپ ڈیٹ کریں
+Baixando: {0}% | ڈاؤن لوڈ جاری ہے: {0}%
+Você já tem a última | آپ کے پاس تازہ ترین ورژن ہے
+Sem conexão para procurar agora | ابھی چیک نہیں ہو سکتا: کنکشن نہیں ہے
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | ہر چھ گھنٹے بعد GitHub پر چیک کرتا ہے اور جب MacFiles کی کوئی ونڈو کھلی نہ ہو تو اپ ڈیٹ ہو جاتا ہے۔
+Pasta dos ajustes | سیٹنگز کا فولڈر
+Este zip está danificado ou incompleto. | یہ zip فائل خراب یا نامکمل ہے۔
+O Windows não deixa abrir esta pasta. | Windows اس فولڈر کو کھولنے کی اجازت نہیں دیتا۔
+Esta pasta não existe mais. | یہ فولڈر اب موجود نہیں ہے۔
+Não deu para abrir esta pasta. | یہ فولڈر نہیں کھل سکا۔
+A atualização publicada não tem a assinatura certa. | شائع شدہ اپ ڈیٹ پر درست دستخط نہیں ہیں۔
+O arquivo baixado não confere com o publicado. | ڈاؤن لوڈ کی گئی فائل شائع شدہ فائل سے مماثل نہیں ہے۔
+O pacote veio incompleto. | پیکیج نامکمل ہے۔
+O arquivo é grande demais. | فائل بہت بڑی ہے۔
+Este item não está mais no zip. | یہ آئٹم اب zip فائل میں نہیں ہے۔
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | یہ zip فائل پاس ورڈ سے محفوظ ہے، اور MacFiles ابھی ایسی فائلیں نہیں کھولتا۔ دوسرا پروگرام چننے کے لیے ”اس کے ساتھ کھولیں…“ استعمال کریں۔
+Baixando o .NET da Microsoft… | Microsoft سے .NET ڈاؤن لوڈ ہو رہا ہے…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ڈاؤن لوڈ کیے گئے .NET پر Microsoft کے دستخط نہیں ہیں، اس لیے اسے نہیں کھولا گیا۔ دوبارہ کوشش کریں۔
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET انسٹال ہو رہا ہے۔ Windows آپ سے اجازت مانگے گا…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles کو چلنے کے لیے .NET 11 درکار ہے، اور اس کی انسٹالیشن منسوخ کر دی گئی۔
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 انسٹال نہیں ہو سکا (کوڈ {0})۔
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ڈاؤن لوڈ کرنے کے لیے کنکشن نہیں ہے۔ انٹرنیٹ چیک کریں اور دوبارہ کوشش کریں۔
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles کے لیے Windows 10 (2004) یا اس سے نیا ورژن درکار ہے۔
+Fechando o MacFiles… | MacFiles بند ہو رہا ہے…
+Copiando os arquivos… | فائلیں کاپی ہو رہی ہیں…
+Criando os atalhos… | شارٹ کٹس بنائے جا رہے ہیں…
+Pronto | ہو گیا
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows اس فولڈر میں محفوظ کرنے کی اجازت نہیں دیتا۔ واپس جائیں اور اپنا کوئی فولڈر منتخب کریں۔
+Este arquivo não traz o MacFiles dentro. | اس فائل میں MacFiles موجود نہیں ہے۔
+O pacote está estragado. Baixe o instalador de novo. | پیکیج خراب ہے۔ انسٹالر دوبارہ ڈاؤن لوڈ کریں۔
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ابھی کھلا ہے۔ اس کی سیٹنگز میں ”باہر نکلیں“ دبائیں اور دوبارہ کوشش کریں۔
+O MacFiles não está mais nesta pasta. | MacFiles اب اس فولڈر میں نہیں ہے۔
+Tirando os atalhos… | شارٹ کٹس ہٹائے جا رہے ہیں…
+Apagando os arquivos… | فائلیں حذف ہو رہی ہیں…
+Levando seus ajustes para a Lixeira… | آپ کی سیٹنگز ری سائیکل بن میں منتقل ہو رہی ہیں…
+Instalador do MacFiles | MacFiles انسٹالر
+Minimizar | چھوٹا کریں
+Fechar janela | ونڈو بند کریں
+Explorador de arquivos para Windows | Windows کے لیے فائل ایکسپلورر
+Desinstalar | ان انسٹال کریں
+Instalar | انسٹال کریں
+Idioma | زبان
+Local de instalação | انسٹالیشن کا مقام
+Adicionar atalho na área de trabalho | ڈیسک ٹاپ پر شارٹ کٹ شامل کریں
+Apagar os arquivos de configuração | سیٹنگز کی فائلیں حذف کریں
+Seus ajustes vão para a Lixeira | آپ کی سیٹنگز ری سائیکل بن میں جائیں گی
+Fechar | بند کریں
+Versão {0} | ورژن {0}
+Desinstalador do MacFiles | MacFiles ان انسٹالر
+O MacFiles não está instalado | MacFiles انسٹال نہیں ہے
+Desinstalar o MacFiles | MacFiles ان انسٹال کریں
+Como você quer instalar? | آپ کیسے انسٹال کرنا چاہتے ہیں؟
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ایپ اور اس کے شارٹ کٹس کمپیوٹر سے ہٹا دیے جائیں گے۔ آپ کی فائلیں جوں کی توں رہیں گی۔
+Escolha a pasta e os atalhos. | فولڈر اور شارٹ کٹس منتخب کریں۔
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles کو .NET 11 درکار ہے، جو اس کمپیوٹر پر موجود نہیں۔ اسے Microsoft سے ڈاؤن لوڈ کیا جائے گا (75 MB تک)، اور Windows آپ سے اجازت مانگے گا۔
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles فائل ایکسپلورر کی ونڈوز اور کھولنے اور محفوظ کرنے کی ونڈوز کی جگہ لیتا ہے۔ آپ اسے اس کی سیٹنگز میں بند کر سکتے ہیں۔
+Desinstalando o MacFiles | MacFiles ان انسٹال ہو رہا ہے
+Instalando o MacFiles | MacFiles انسٹال ہو رہا ہے
+Atualizando o MacFiles | MacFiles اپ ڈیٹ ہو رہا ہے
+Preparando… | تیاری ہو رہی ہے…
+Não deu certo | کچھ غلط ہو گیا
+MacFiles desinstalado | MacFiles ان انسٹال ہو گیا
+Tudo pronto! | سب تیار ہے!
+Valeu por ter usado. | استعمال کرنے کا شکریہ۔
+O MacFiles está instalado e pode ser aberto agora. | MacFiles انسٹال ہو گیا ہے اور اب کھولا جا سکتا ہے۔
+Abrir o MacFiles | MacFiles کھولیں
+Onde instalar o MacFiles | MacFiles کہاں انسٹال کریں
+Escolher | منتخب کریں
+Desenvolvido por | ڈویلپر:
+O idioma novo aparece quando o MacFiles reabrir. | نئی زبان MacFiles دوبارہ کھلنے پر نظر آئے گی۔
+Reabrir agora | ابھی دوبارہ کھولیں
+bytes KB MB GB TB | بائٹس KB MB GB TB

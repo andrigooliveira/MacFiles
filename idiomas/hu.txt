@@ -1,0 +1,256 @@
+# Português | Magyar
+Tamanho dos ícones | Ikonméret
+Voltar | Vissza
+Avançar | Előre
+Buscar | Keresés
+Visualização | Nézet
+Ordenar e agrupar | Rendezés és csoportosítás
+Nova pasta | Új mappa
+Nova guia | Új lap
+Ajustes | Beállítások
+Favoritos | Kedvencek
+Galeria | Galéria
+Fixados | Rögzítve
+Arraste uma pasta para cá | Húzzon ide egy mappát
+Recentes | Legutóbbiak
+Nuvem | Felhő
+Locais | Helyek
+Este computador | Ez a gép
+Extrair tudo | Az összes kibontása
+Abrir | Megnyitás
+Abrir em nova guia | Megnyitás új lapon
+Mostrar na pasta | Megjelenítés a mappában
+Desafixar | Rögzítés feloldása
+Fixar na barra lateral | Rögzítés az oldalsávon
+Mover para cima | Mozgatás felfelé
+Mover para baixo | Mozgatás lefelé
+Fechar guia | Lap bezárása
+Duplicar guia | Lap duplikálása
+Fechar as outras guias | A többi lap bezárása
+Nada encontrado | Nincs találat
+Pasta vazia | Ez a mappa üres
+1 item | 1 elem
+{0} itens | {0} elem
+{0} de {1} selecionados | {0} / {1} kijelölve
+procurando… | keresés…
+Ícones | Ikonok
+Detalhes | Részletek
+Compacta | Kompakt
+Lado a lado | Mozaik
+Conteúdo | Tartalom
+Ver como | Nézet
+Ícones extragrandes | Extra nagy ikonok
+Ícones grandes | Nagy ikonok
+Ícones médios | Közepes ikonok
+Ícones pequenos | Kis ikonok
+Imagem colada | Beillesztett kép
+Texto colado | Beillesztett szöveg
+Extraindo {0}… | {0} kibontása…
+Extrair para | Kibontás ide
+Extraindo… | Kibontás…
+Vazio | Üres
+Abrir com | Társítás
+Ordenar por | Rendezési szempont
+Nome | Név
+Data | Dátum
+Tipo | Típus
+Tamanho | Méret
+Crescente | Növekvő
+Decrescente | Csökkenő
+Agrupar por | Csoportosítási szempont
+Nenhum | Nincs
+Agrupar esta pasta por | A mappa csoportosítási szempontja
+Desafixar da barra lateral | Rögzítés feloldása az oldalsávon
+Espiar | Előnézet
+Espaço | Szóköz
+Abrir com… | Társítás…
+Manter no Dock | Maradjon a Dockon
+Recortar | Kivágás
+Copiar | Másolás
+Copiar caminho | Másolás elérési útként
+Duplicar | Duplikálás
+Extrair para… | Kibontás ide…
+Extrair aqui | Kibontás helyben
+Compactar | Tömörítés
+Renomear | Átnevezés
+Mover para a Lixeira | Áthelyezés a Lomtárba
+Propriedades | Tulajdonságok
+Extrair tudo para… | Az összes kibontása ide…
+Colar | Beillesztés
+Esconder arquivos ocultos | Rejtett fájlok elrejtése
+Mostrar arquivos ocultos | Rejtett fájlok megjelenítése
+Atualizar | Frissítés
+Manter esta pasta no Dock | A mappa maradjon a Dockon
+Abrir no Terminal | Megnyitás a terminálban
+Abrir no Explorer do Windows | Megnyitás a Fájlkezelőben
+Local | Hely
+Uso | Használat
+Modificado | Módosítás dátuma
+Disco | Meghajtó
+Pasta | Fájlmappa
+Disco removível | Cserélhető lemez
+Disco local | Helyi lemez
+Pastas | Mappák
+No futuro | A jövőben
+Hoje | Ma
+Ontem | Tegnap
+Nesta semana | Korábban a héten
+Semana passada | Múlt héten
+Neste mês | Korábban a hónapban
+Mês passado | Múlt hónapban
+Neste ano | Korábban az évben
+Há mais tempo | Régen
+Enormes, de 1 GB ou mais | Óriási, legalább 1 GB
+Muito grandes, de 128 MB a 1 GB | Nagyon nagy, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Nagy, 16–128 MB
+Médios, de 1 a 16 MB | Közepes, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Kicsi, 16 KB – 1 MB
+Minúsculos, até 16 KB | Apró, legfeljebb 16 KB
+Vazios | Üres
+{0} de {1} usados | {0} foglalt, összesen {1}
+Hoje, {0} | Ma, {0}
+Ontem, {0} | Tegnap, {0}
+Salvar | Mentés
+Selecionar pasta | Mappa kiválasztása
+Cancelar | Mégse
+Usar a janela do Windows desta vez | Most a Windows ablakának használata
+{0} livres de {1} | {0} szabad, összesen {1}
+Ajustes do MacFiles | A MacFiles beállításai
+Geral | Általános
+Barra lateral | Oldalsáv
+No lugar do Explorer | A Fájlkezelő helyett
+Atalhos | Billentyűparancsok
+Sobre | Névjegy
+Iniciar com o Windows | Indítás a Windowszal
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Készen áll a háttérben, így a mappák azonnal megnyílnak.
+Aparência | Megjelenés
+Tema | Téma
+Automático | Automatikus
+Claro | Világos
+Escuro | Sötét
+Azul | Kék
+Roxo | Lila
+Rosa | Rózsaszín
+Vermelho | Piros
+Laranja | Narancssárga
+Verde | Zöld
+Grafite | Grafit
+Cor de destaque | Kiemelőszín
+Encerrar o MacFiles | Kilépés a MacFilesból
+Encerrar | Kilépés
+Mostrar como | Megjelenítés módja
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | A Ctrl és az egér görgője bármelyik mappában módosítja a méretet. A legkisebb ikon után a részletek nézet következik.
+Ordem | Rendezés
+Sentido | Irány
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Ha csak egy mappát szeretne csoportosítani, használja az ablaka tetején lévő rendezés gombot.
+Animar os arquivos ao mover | Fájlok animálása mozgatáskor
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | A kikapcsolt szakasz összecsukva marad: a nevére kattintva nyitható ki. A Legutóbbiak teljesen eltűnik.
+Pastas fixadas | Rögzített mappák
+Nenhuma: use o botão direito em uma pasta para fixar | Nincs: a rögzítéshez kattintson a jobb gombbal egy mappára
+Abrir pastas e discos no MacFiles | Mappák és meghajtók megnyitása a MacFilesban
+Trocar as janelas do Explorer | A Fájlkezelő ablakainak lecserélése
+Trocar as janelas de Abrir e Salvar | A Megnyitás és a Mentés ablak lecserélése
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Az első a saját felhasználójának beállításjegyzékét módosítja, és kikapcsoláskor visszaállítja az eredeti állapotot. A második a Win+E billentyűparancsot és a Fájlkezelőt megnyitó programokat kezeli. A Lomtár és a Vezérlőpult továbbra is a Fájlkezelőben nyílik meg.
+Programas que ficam com a janela do Windows | A Windows ablakát megtartó programok
+Nomes, separados por vírgula | Nevek, vesszővel elválasztva
+Exemplo: photoshop, winword. | Példa: photoshop, winword.
+Fixar pastas e programas no Dock | Mappák és programok rögzítése a Dockon
+Conectado | Csatlakoztatva
+Não encontrado | Nem található
+Precisa da versão {0} | Szükséges verzió: {0}
+O MacBar está fechado | A MacBar nem fut
+Não encontrada | Nem található
+Escolher… | Tallózás…
+Onde está o MacBar? | Hol található a MacBar?
+Pasta do MacBar | A MacBar mappája
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Telepített verzió: {0}. Frissítse a MacBar beállításaiban, majd nyissa meg újra ezt az oldalt.
+Não há um MacBar.exe nessa pasta. | Ebben a mappában nincs MacBar.exe.
+Guias | Lapok
+Reabrir a última fechada | Utoljára bezárt lap újranyitása
+Nova janela | Új ablak
+Ver | Nézet
+Espiar o arquivo | A fájl előnézete
+Mudar o tamanho, até virar detalhes | Méret módosítása, egészen a részletekig
+roda do mouse | egérgörgő
+Trocar a visualização | Nézet váltása
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Elérési út beírása
+Arquivos | Fájlok
+Versão | Verzió
+Atualização | Frissítés
+Atualizar sozinho | Automatikus frissítés
+Há a versão {0} | Elérhető verzió: {0}
+Versão nova | Új verzió
+Procurar | Keresés
+Atualizar agora | Frissítés most
+Baixando: {0}% | Letöltés: {0}%
+Você já tem a última | A legújabb verziót használja
+Sem conexão para procurar agora | Most nem kereshető frissítés: nincs kapcsolat
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Hatóránként keres frissítést a GitHubon, és akkor telepíti, amikor nincs nyitva MacFiles-ablak.
+Pasta dos ajustes | Beállítások mappája
+Este zip está danificado ou incompleto. | Ez a zip sérült vagy hiányos.
+O Windows não deixa abrir esta pasta. | A Windows nem engedi megnyitni ezt a mappát.
+Esta pasta não existe mais. | Ez a mappa már nem létezik.
+Não deu para abrir esta pasta. | Nem sikerült megnyitni ezt a mappát.
+A atualização publicada não tem a assinatura certa. | A közzétett frissítés aláírása nem megfelelő.
+O arquivo baixado não confere com o publicado. | A letöltött fájl nem egyezik a közzétettel.
+O pacote veio incompleto. | A csomag hiányos.
+O arquivo é grande demais. | A fájl túl nagy.
+Este item não está mais no zip. | Ez az elem már nincs a zipben.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Ez a zip jelszóval védett, és a MacFiles az ilyet még nem tudja megnyitni. A „Társítás…” paranccsal választhat másik programot.
+Baixando o .NET da Microsoft… | A .NET letöltése a Microsofttól…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | A letöltött .NET nem rendelkezik a Microsoft aláírásával, ezért nem lett megnyitva. Próbálja újra.
+Instalando o .NET. O Windows vai pedir sua permissão… | A .NET telepítése. A Windows engedélyt fog kérni…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | A MacFiles futtatásához .NET 11 szükséges, de a telepítését megszakították.
+Não deu para instalar o .NET 11 (código {0}). | Nem sikerült telepíteni a .NET 11-et (kód: {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nincs kapcsolat a .NET 11 letöltéséhez. Ellenőrizze az internetkapcsolatot, és próbálja újra.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | A MacFiles használatához Windows 10 (2004) vagy újabb szükséges.
+Fechando o MacFiles… | A MacFiles bezárása…
+Copiando os arquivos… | Fájlok másolása…
+Criando os atalhos… | Parancsikonok létrehozása…
+Pronto | Kész
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | A Windows nem engedi az írást ebbe a mappába. Lépjen vissza, és válasszon egy saját mappát.
+Este arquivo não traz o MacFiles dentro. | Ez a fájl nem tartalmazza a MacFilest.
+O pacote está estragado. Baixe o instalador de novo. | A csomag sérült. Töltse le újra a telepítőt.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | A MacFiles még fut. Lépjen ki belőle a beállításaiban, és próbálja újra.
+O MacFiles não está mais nesta pasta. | A MacFiles már nincs ebben a mappában.
+Tirando os atalhos… | Parancsikonok eltávolítása…
+Apagando os arquivos… | Fájlok törlése…
+Levando seus ajustes para a Lixeira… | A beállítások áthelyezése a Lomtárba…
+Instalador do MacFiles | MacFiles telepítő
+Minimizar | Kis méret
+Fechar janela | Ablak bezárása
+Explorador de arquivos para Windows | Fájlkezelő Windowshoz
+Desinstalar | Eltávolítás
+Instalar | Telepítés
+Idioma | Nyelv
+Local de instalação | Telepítés helye
+Adicionar atalho na área de trabalho | Parancsikon hozzáadása az asztalhoz
+Apagar os arquivos de configuração | Beállításfájlok törlése
+Seus ajustes vão para a Lixeira | A beállítások a Lomtárba kerülnek
+Fechar | Bezárás
+Versão {0} | Verzió: {0}
+Desinstalador do MacFiles | MacFiles eltávolító
+O MacFiles não está instalado | A MacFiles nincs telepítve
+Desinstalar o MacFiles | A MacFiles eltávolítása
+Como você quer instalar? | Hogyan szeretné telepíteni?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Az alkalmazás és a parancsikonjai törlődnek a számítógépről. A fájljai változatlanok maradnak.
+Escolha a pasta e os atalhos. | Válassza ki a mappát és a parancsikonokat.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | A MacFiles használatához .NET 11 szükséges, amely hiányzik erről a számítógépről. A telepítő letölti a Microsofttól (legfeljebb 75 MB), és a Windows engedélyt fog kérni.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | A MacFiles a Fájlkezelő, valamint a Megnyitás és a Mentés ablakainak helyére lép. Ez a beállításaiban kikapcsolható.
+Desinstalando o MacFiles | A MacFiles eltávolítása
+Instalando o MacFiles | A MacFiles telepítése
+Atualizando o MacFiles | A MacFiles frissítése
+Preparando… | Előkészítés…
+Não deu certo | Nem sikerült
+MacFiles desinstalado | A MacFiles eltávolítva
+Tudo pronto! | Minden kész!
+Valeu por ter usado. | Köszönjük, hogy használta.
+O MacFiles está instalado e pode ser aberto agora. | A MacFiles telepítve van, és már meg is nyitható.
+Abrir o MacFiles | A MacFiles megnyitása
+Onde instalar o MacFiles | A MacFiles telepítési helye
+Escolher | Kiválasztás
+Desenvolvido por | Fejlesztő:
+O idioma novo aparece quando o MacFiles reabrir. | Az új nyelv a MacFiles újranyitása után jelenik meg.
+Reabrir agora | Újranyitás most
+bytes KB MB GB TB | bájt KB MB GB TB

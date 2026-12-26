@@ -38,6 +38,20 @@ using (var key = ECDsa.Create(ECCurve.NamedCurves.nistP256))
     })
         if (ok != wanted) { bad++; Console.WriteLine($"ERRO assinatura {name}"); }
 }
+
+// A lingua do Windows vira uma das do app.
+foreach (var (names, wanted) in new[]
+{
+    ("pt-BR", "pt"), ("pt-PT", "pt-PT"), ("pt", "pt"), ("es-MX", "es-MX"), ("es-AR", "es-MX"), ("de-AT", "de"), ("fr-CA", "fr-CA"), ("fr-CH", "fr"), ("en-GB", "en-GB"), ("en-US", "en"), ("sr-Latn-RS", "sr-Latn"), ("sr-Cyrl-RS", "sr-Cyrl"), ("sr-Cyrl-BA", "sr-Cyrl-BA"), ("ca-ES-valencia", "ca-valencia"), ("chr-CHER-US", "chr"), ("az-Latn-AZ", "az"), ("nn-NO", "nn"), ("fil-PH", "fil"), ("zh-CN", "zh-Hans"), ("zh-SG", "zh-Hans"), ("zh-Hans-HK", "zh-Hans"),
+    ("zh-TW", "zh-Hant"), ("zh-HK", "zh-Hant"), ("zh-Hant-TW", "zh-Hant"), ("JA-jp", "ja"), ("eo", "en"), ("zu-ZA,es-ES", "es"), ("zu-ZA,de-DE,en-US", "de"), ("", "en"),
+})
+    if (Lang.Pick(names.Split(',')) is var got && got != wanted) { bad++; Console.WriteLine($"ERRO lingua {names}: {got}, e nao {wanted}"); }
+foreach (var (code, _, culture) in Lang.All)
+{
+    if (Lang.Pick([culture]) != code) { bad++; Console.WriteLine($"ERRO {culture} vira {Lang.Pick([culture])}, e nao {code}"); }
+    Lang.Use(code);
+    if (Lang.Code != code || Lang.Culture.Name == "" || (!code.StartsWith("pt") && Lang.Tr("Nova pasta") == "Nova pasta")) { bad++; Console.WriteLine($"ERRO lingua {code} ({culture}) nao carregou"); }
+}
 Console.WriteLine(bad == 0 ? "Tudo certo" : $"{bad} erros");
 return bad;
 

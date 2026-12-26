@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics;
+using System.Linq;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
@@ -22,10 +23,11 @@ public partial class SetupWindow : Window
     {
         InitializeComponent();
         Lang.Apply(this);
-        AddFlags();
+        AddTongues();
         _folder = _installed ?? Places.DefaultTarget;
         VersionText.Text = Tr("Versão {0}", Installer.Version);
-        InstallButton.Content = _installed is null ? Tr("Instalar") : Tr("Atualizar");
+        Lang.Named(VersionText, VersionText.Text);
+        InstallButton.Content = _installed is null ? Tr("Instalar") : Tr("Atualizar agora");
         if (!Installer.HasPackage)
         {
             Title = Tr("Desinstalador do MacFiles");
@@ -63,22 +65,34 @@ public partial class SetupWindow : Window
 
     // ---- Idioma ----
 
-    void AddFlags()
+    /// <summary>A pessoa trocou de lingua aqui. Sem isso o app segue a do Windows.</summary>
+    internal static bool Spoke;
+
+    void AddTongues()
     {
-        if (Lang.All.Length < 2) return;
+        SpeakButton.Content = Lang.NameOf(Lang.Code) + "  ⌄";
         foreach (var (code, name, _) in Lang.All)
         {
-            var flag = new RadioButton { Content = new Image { Source = Flags.Get(code), Width = 28 }, ToolTip = name, IsChecked = code == Lang.Code };
-            AutomationProperties.SetName(flag, name);
-            flag.Checked += (_, _) => Speak(code);
-            FlagRow.Children.Add(flag);
+            var tongue = new RadioButton { Content = new TextBlock { Text = name, Margin = new(9, 4, 9, 4) }, IsChecked = code == Lang.Code };
+            tongue.SetResourceReference(ForegroundProperty, "Fg");
+            tongue.Click += (_, _) => Speak(code);
+            TongueGrid.Children.Add(tongue);
         }
+    }
+
+    void OnSpeak(object s, RoutedEventArgs e)
+    {
+        Tongues.IsOpen = true;
+        // A lista e longa: abre ja na lingua em uso.
+        Dispatcher.BeginInvoke(() => TongueGrid.Children.OfType<RadioButton>().FirstOrDefault(r => r.IsChecked == true)?.BringIntoView(), System.Windows.Threading.DispatcherPriority.Loaded);
     }
 
     /// <summary>Troca por uma janela igual, ja na outra lingua. A escolha so e gravada ao instalar.</summary>
     void Speak(string code)
     {
+        Tongues.IsOpen = false;
         if (code == Lang.Code) return;
+        Spoke = true;
         Lang.Use(code);
         var next = new SetupWindow { WindowStartupLocation = WindowStartupLocation.Manual, Left = Left, Top = Top };
         next.ContentRendered += (_, _) => Close();
@@ -101,7 +115,7 @@ public partial class SetupWindow : Window
         RemoveRows.Visibility = removing ? Visibility.Visible : Visibility.Collapsed;
         PickButton.Visibility = removing || _installed is not null ? Visibility.Collapsed : Visibility.Visible;
         NoteText.Text = !removing && Dotnet.Missing.Length > 0 ? Tr("O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão.") : removing ? "" : Tr("O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele.");
-        GoButton.Content = removing ? Tr("Desinstalar") : _installed is null ? Tr("Instalar") : Tr("Atualizar");
+        GoButton.Content = removing ? Tr("Desinstalar") : _installed is null ? Tr("Instalar") : Tr("Atualizar agora");
         ShowFolder();
         Show(Options, back);
         GoButton.Focus();
@@ -110,6 +124,7 @@ public partial class SetupWindow : Window
     void ShowFolder()
     {
         PathText.Text = _folder;
+        Lang.Named(PathText, _folder);
         PathText.ToolTip = _folder;
     }
 

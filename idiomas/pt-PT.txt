@@ -1,0 +1,128 @@
+# Português | Português (Portugal)
+Buscar | Procurar
+Visualização | Ver
+Nova guia | Novo separador
+Ajustes | Definições
+Fixados | Afixados
+Arraste uma pasta para cá | Arraste uma pasta para aqui
+Locais | Localizações
+Este computador | Este PC
+Abrir em nova guia | Abrir num novo separador
+Fixar na barra lateral | Afixar na barra lateral
+Fechar guia | Fechar separador
+Duplicar guia | Duplicar separador
+Fechar as outras guias | Fechar os outros separadores
+Nada encontrado | Nenhum resultado
+procurando… | a procurar…
+Lado a lado | Mosaicos
+Ícones extragrandes | Ícones muito grandes
+Extraindo {0}… | A extrair {0}…
+Extraindo… | A extrair…
+Espiar | Pré-visualizar
+Manter no Dock | Manter na Dock
+Recortar | Cortar
+Compactar | Comprimir
+Renomear | Mudar o nome
+Mover para a Lixeira | Mover para a Reciclagem
+Esconder arquivos ocultos | Ocultar ficheiros ocultos
+Mostrar arquivos ocultos | Mostrar ficheiros ocultos
+Manter esta pasta no Dock | Manter esta pasta na Dock
+Abrir no Explorer do Windows | Abrir no Explorador de Ficheiros
+Local | Localização
+Uso | Utilização
+Modificado | Data de modificação
+Disco removível | Disco amovível
+Nesta semana | No início desta semana
+Semana passada | A semana passada
+Neste mês | No início deste mês
+Mês passado | O mês passado
+Neste ano | No início deste ano
+Há mais tempo | Há muito tempo
+{0} de {1} usados | {0} de {1} utilizados
+Salvar | Guardar
+Ajustes do MacFiles | Definições do MacFiles
+No lugar do Explorer | Em vez do Explorador
+Sobre | Acerca de
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Fica pronto em segundo plano, para as pastas abrirem de imediato.
+Aparência | Aspeto
+Rosa | Cor-de-rosa
+Encerrar o MacFiles | Sair do MacFiles
+Encerrar | Sair
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Em qualquer pasta, Ctrl e a roda do rato mudam o tamanho. Abaixo do ícone mais pequeno, passa para detalhes.
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Para agrupar só uma pasta, use o botão de ordenação no topo da janela dela.
+Animar os arquivos ao mover | Animar os ficheiros ao mover
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Uma secção desligada fica recolhida: clique no nome dela para a abrir. A secção Recentes desaparece por completo.
+Pastas fixadas | Pastas afixadas
+Nenhuma: use o botão direito em uma pasta para fixar | Nenhuma: clique com o botão direito numa pasta para a afixar
+Trocar as janelas do Explorer | Substituir as janelas do Explorador
+Trocar as janelas de Abrir e Salvar | Substituir as janelas Abrir e Guardar
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | A primeira altera o registo do seu utilizador e repõe-no quando a desliga. A segunda trata do Win+E e dos programas que chamam o Explorador. A Reciclagem e o Painel de Controlo continuam a abrir nele.
+Programas que ficam com a janela do Windows | Programas que mantêm a janela do Windows
+Fixar pastas e programas no Dock | Manter pastas e programas na Dock
+Conectado | Ligado
+Precisa da versão {0} | Requer a versão {0}
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | A versão {0} está instalada. Atualize-a nas Definições do MacBar e volte a abrir esta página.
+Não há um MacBar.exe nessa pasta. | Não existe nenhum MacBar.exe nessa pasta.
+Guias | Separadores
+Reabrir a última fechada | Reabrir o último fechado
+Espiar o arquivo | Pré-visualizar o ficheiro
+Mudar o tamanho, até virar detalhes | Mudar o tamanho, até passar para detalhes
+roda do mouse | roda do rato
+Trocar a visualização | Mudar a vista
+Digitar um caminho | Escrever um caminho
+Arquivos | Ficheiros
+Atualizar sozinho | Atualizar automaticamente
+Há a versão {0} | Versão {0} disponível
+Versão nova | Nova versão
+Baixando: {0}% | A transferir: {0}%
+Você já tem a última | Já tem a versão mais recente
+Sem conexão para procurar agora | Sem ligação para procurar agora
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Procura no GitHub de seis em seis horas e atualiza quando não há nenhuma janela do MacFiles aberta.
+Pasta dos ajustes | Pasta das definições
+Este zip está danificado ou incompleto. | Este ficheiro zip está danificado ou incompleto.
+O Windows não deixa abrir esta pasta. | O Windows não permite abrir esta pasta.
+Esta pasta não existe mais. | Esta pasta já não existe.
+Não deu para abrir esta pasta. | Não foi possível abrir esta pasta.
+A atualização publicada não tem a assinatura certa. | A atualização publicada não tem a assinatura correta.
+O arquivo baixado não confere com o publicado. | O ficheiro transferido não corresponde ao publicado.
+O pacote veio incompleto. | O pacote está incompleto.
+O arquivo é grande demais. | O ficheiro é demasiado grande.
+Este item não está mais no zip. | Este item já não está no ficheiro zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Este ficheiro zip tem palavra-passe, e o MacFiles ainda não abre ficheiros zip com palavra-passe. Use “Abrir com…” para escolher outro programa.
+Baixando o .NET da Microsoft… | A transferir o .NET da Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | O .NET transferido não tem a assinatura da Microsoft, por isso não foi aberto. Tente novamente.
+Instalando o .NET. O Windows vai pedir sua permissão… | A instalar o .NET. O Windows vai pedir a sua permissão…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | O MacFiles precisa do .NET 11 para abrir, e a instalação deste foi cancelada.
+Não deu para instalar o .NET 11 (código {0}). | Não foi possível instalar o .NET 11 (código {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Sem ligação para transferir o .NET 11. Verifique a ligação à Internet e tente novamente.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | O MacFiles requer o Windows 10 (2004) ou mais recente.
+Fechando o MacFiles… | A fechar o MacFiles…
+Copiando os arquivos… | A copiar os ficheiros…
+Criando os atalhos… | A criar os atalhos…
+Pronto | Concluído
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | O Windows não permite guardar nesta pasta. Volte atrás e escolha uma pasta sua.
+Este arquivo não traz o MacFiles dentro. | Este ficheiro não contém o MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | O pacote está danificado. Transfira novamente o instalador.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | O MacFiles ainda está aberto. Escolha Sair nas Definições dele e tente novamente.
+O MacFiles não está mais nesta pasta. | O MacFiles já não está nesta pasta.
+Tirando os atalhos… | A remover os atalhos…
+Apagando os arquivos… | A eliminar os ficheiros…
+Levando seus ajustes para a Lixeira… | A mover as suas definições para a Reciclagem…
+Explorador de arquivos para Windows | Explorador de ficheiros para Windows
+Local de instalação | Localização da instalação
+Adicionar atalho na área de trabalho | Adicionar atalho ao ambiente de trabalho
+Apagar os arquivos de configuração | Eliminar os ficheiros de configuração
+Seus ajustes vão para a Lixeira | As suas definições vão para a Reciclagem
+Como você quer instalar? | Como quer instalar?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | A aplicação e os respetivos atalhos são removidos do computador. Os seus ficheiros ficam como estão.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | O MacFiles precisa do .NET 11, que não está instalado neste computador. Será transferido da Microsoft (até 75 MB), e o Windows vai pedir a sua permissão.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | O MacFiles substitui as janelas do Explorador e as janelas Abrir e Guardar. Pode desligar isto nas Definições dele.
+Desinstalando o MacFiles | A desinstalar o MacFiles
+Instalando o MacFiles | A instalar o MacFiles
+Atualizando o MacFiles | A atualizar o MacFiles
+Preparando… | A preparar…
+Não deu certo | Algo correu mal
+Tudo pronto! | Está tudo pronto!
+Valeu por ter usado. | Obrigado por ter usado.
+O MacFiles está instalado e pode ser aberto agora. | O MacFiles está instalado e já pode ser aberto.
+O idioma novo aparece quando o MacFiles reabrir. | O novo idioma aparece quando o MacFiles voltar a abrir.

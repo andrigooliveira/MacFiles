@@ -1,0 +1,256 @@
+# Português | Suomi
+Tamanho dos ícones | Kuvakkeiden koko
+Voltar | Takaisin
+Avançar | Eteenpäin
+Buscar | Etsi
+Visualização | Näytä
+Ordenar e agrupar | Lajittele ja ryhmittele
+Nova pasta | Uusi kansio
+Nova guia | Uusi välilehti
+Ajustes | Asetukset
+Favoritos | Suosikit
+Galeria | Galleria
+Fixados | Kiinnitetyt
+Arraste uma pasta para cá | Vedä kansio tähän
+Recentes | Viimeisimmät
+Nuvem | Pilvi
+Locais | Sijainnit
+Este computador | Tämä tietokone
+Extrair tudo | Pura kaikki
+Abrir | Avaa
+Abrir em nova guia | Avaa uudessa välilehdessä
+Mostrar na pasta | Näytä kansiossa
+Desafixar | Irrota
+Fixar na barra lateral | Kiinnitä sivupalkkiin
+Mover para cima | Siirrä ylös
+Mover para baixo | Siirrä alas
+Fechar guia | Sulje välilehti
+Duplicar guia | Monista välilehti
+Fechar as outras guias | Sulje muut välilehdet
+Nada encontrado | Mitään ei löytynyt
+Pasta vazia | Kansio on tyhjä
+1 item | 1 kohde
+{0} itens | {0} kohdetta
+{0} de {1} selecionados | {0}/{1} valittu
+procurando… | etsitään…
+Ícones | Kuvakkeet
+Detalhes | Tiedot
+Compacta | Tiivis
+Lado a lado | Ruudut
+Conteúdo | Sisältö
+Ver como | Näkymä
+Ícones extragrandes | Erittäin suuret kuvakkeet
+Ícones grandes | Suuret kuvakkeet
+Ícones médios | Keskikokoiset kuvakkeet
+Ícones pequenos | Pienet kuvakkeet
+Imagem colada | Liitetty kuva
+Texto colado | Liitetty teksti
+Extraindo {0}… | Puretaan {0}…
+Extrair para | Pura kansioon
+Extraindo… | Puretaan…
+Vazio | Tyhjä
+Abrir com | Avaa sovelluksessa
+Ordenar por | Lajitteluperuste
+Nome | Nimi
+Data | Päivämäärä
+Tipo | Tyyppi
+Tamanho | Koko
+Crescente | Nouseva
+Decrescente | Laskeva
+Agrupar por | Ryhmittelyperuste
+Nenhum | Ei mitään
+Agrupar esta pasta por | Tämän kansion ryhmittelyperuste
+Desafixar da barra lateral | Irrota sivupalkista
+Espiar | Esikatsele
+Espaço | Välilyönti
+Abrir com… | Avaa sovelluksessa…
+Manter no Dock | Pidä Dockissa
+Recortar | Leikkaa
+Copiar | Kopioi
+Copiar caminho | Kopioi polkuna
+Duplicar | Monista
+Extrair para… | Pura kansioon…
+Extrair aqui | Pura tähän
+Compactar | Pakkaa
+Renomear | Nimeä uudelleen
+Mover para a Lixeira | Siirrä roskakoriin
+Propriedades | Ominaisuudet
+Extrair tudo para… | Pura kaikki kansioon…
+Colar | Liitä
+Esconder arquivos ocultos | Piilota piilotetut tiedostot
+Mostrar arquivos ocultos | Näytä piilotetut tiedostot
+Atualizar | Päivitä
+Manter esta pasta no Dock | Pidä tämä kansio Dockissa
+Abrir no Terminal | Avaa Päätteessä
+Abrir no Explorer do Windows | Avaa Resurssienhallinnassa
+Local | Sijainti
+Uso | Käyttö
+Modificado | Muokkauspäivämäärä
+Disco | Asema
+Pasta | Tiedostokansio
+Disco removível | Siirrettävä levy
+Disco local | Paikallinen levy
+Pastas | Kansiot
+No futuro | Tulevaisuudessa
+Hoje | Tänään
+Ontem | Eilen
+Nesta semana | Aiemmin tällä viikolla
+Semana passada | Viime viikolla
+Neste mês | Aiemmin tässä kuussa
+Mês passado | Viime kuussa
+Neste ano | Aiemmin tänä vuonna
+Há mais tempo | Kauan sitten
+Enormes, de 1 GB ou mais | Valtavat (vähintään 1 Gt)
+Muito grandes, de 128 MB a 1 GB | Hyvin suuret (128 Mt – 1 Gt)
+Grandes, de 16 a 128 MB | Suuret (16–128 Mt)
+Médios, de 1 a 16 MB | Keskikokoiset (1–16 Mt)
+Pequenos, de 16 KB a 1 MB | Pienet (16 kt – 1 Mt)
+Minúsculos, até 16 KB | Hyvin pienet (enintään 16 kt)
+Vazios | Tyhjät
+{0} de {1} usados | {0} / {1} käytetty
+Hoje, {0} | Tänään klo {0}
+Ontem, {0} | Eilen klo {0}
+Salvar | Tallenna
+Selecionar pasta | Valitse kansio
+Cancelar | Peruuta
+Usar a janela do Windows desta vez | Käytä tällä kertaa Windowsin ikkunaa
+{0} livres de {1} | {0} / {1} vapaana
+Ajustes do MacFiles | MacFilesin asetukset
+Geral | Yleiset
+Barra lateral | Sivupalkki
+No lugar do Explorer | Resurssienhallinta
+Atalhos | Pikanäppäimet
+Sobre | Tietoja
+Iniciar com o Windows | Käynnistä Windowsin mukana
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Pysyy valmiina taustalla, jotta kansiot avautuvat heti.
+Aparência | Ulkoasu
+Tema | Teema
+Automático | Autom.
+Claro | Vaalea
+Escuro | Tumma
+Azul | Sininen
+Roxo | Violetti
+Rosa | Vaaleanpunainen
+Vermelho | Punainen
+Laranja | Oranssi
+Verde | Vihreä
+Grafite | Grafiitti
+Cor de destaque | Korostusväri
+Encerrar o MacFiles | Lopeta MacFiles
+Encerrar | Lopeta
+Mostrar como | Näkymä
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Voit muuttaa kokoa missä tahansa kansiossa pitämällä Ctrl-näppäintä painettuna ja pyörittämällä hiiren rullaa. Pienintä kuvaketta pienempi koko vaihtaa Tiedot-näkymään.
+Ordem | Lajittelu
+Sentido | Suunta
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Jos haluat ryhmitellä vain yhden kansion, käytä sen ikkunan yläreunassa olevaa lajittelupainiketta.
+Animar os arquivos ao mover | Animoi tiedostot niiden siirtyessä
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Käytöstä poistettu osio pysyy suljettuna: avaa se napsauttamalla nimeä. Viimeisimmät häviää kokonaan.
+Pastas fixadas | Kiinnitetyt kansiot
+Nenhuma: use o botão direito em uma pasta para fixar | Ei yhtään: kiinnitä kansio napsauttamalla sitä hiiren kakkospainikkeella
+Abrir pastas e discos no MacFiles | Avaa kansiot ja asemat MacFilesissa
+Trocar as janelas do Explorer | Korvaa Resurssienhallinnan ikkunat
+Trocar as janelas de Abrir e Salvar | Korvaa Avaa- ja Tallenna-ikkunat
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Ensimmäinen asetus muuttaa käyttäjätilisi rekisteriä ja palauttaa sen ennalleen, kun poistat asetuksen käytöstä. Toinen hoitaa Win+E-näppäinyhdistelmän ja ohjelmat, jotka avaavat Resurssienhallinnan. Roskakori ja Ohjauspaneeli avautuvat edelleen siinä.
+Programas que ficam com a janela do Windows | Ohjelmat, joissa käytetään Windowsin ikkunaa
+Nomes, separados por vírgula | Nimet pilkuilla erotettuina
+Exemplo: photoshop, winword. | Esimerkki: photoshop, winword.
+Fixar pastas e programas no Dock | Pidä kansiot ja ohjelmat Dockissa
+Conectado | Yhdistetty
+Não encontrado | Ei löytynyt
+Precisa da versão {0} | Vaatii version {0}
+O MacBar está fechado | MacBar on suljettu
+Não encontrada | Ei löytynyt
+Escolher… | Valitse…
+Onde está o MacBar? | Missä MacBar on?
+Pasta do MacBar | MacBarin kansio
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Versio {0} on asennettu. Päivitä MacBar sen asetuksissa ja avaa tämä sivu uudelleen.
+Não há um MacBar.exe nessa pasta. | Kansiossa ei ole MacBar.exe-tiedostoa.
+Guias | Välilehdet
+Reabrir a última fechada | Avaa viimeksi suljettu uudelleen
+Nova janela | Uusi ikkuna
+Ver | Näytä
+Espiar o arquivo | Esikatsele tiedostoa
+Mudar o tamanho, até virar detalhes | Muuta kokoa, pienimmillään Tiedot
+roda do mouse | hiiren rulla
+Trocar a visualização | Vaihda näkymää
+Ctrl+1 a Ctrl+5 | Ctrl+1 – Ctrl+5
+Digitar um caminho | Kirjoita polku
+Arquivos | Tiedostot
+Versão | Versio
+Atualização | Päivitys
+Atualizar sozinho | Päivitä automaattisesti
+Há a versão {0} | Versio {0} on saatavilla
+Versão nova | Uusi versio
+Procurar | Tarkista
+Atualizar agora | Päivitä nyt
+Baixando: {0}% | Ladataan: {0} %
+Você já tem a última | Sinulla on uusin versio
+Sem conexão para procurar agora | Tarkistus ei onnistu nyt: ei yhteyttä
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Tarkistaa GitHubin kuuden tunnin välein ja päivittää, kun yhtään MacFiles-ikkunaa ei ole auki.
+Pasta dos ajustes | Asetuskansio
+Este zip está danificado ou incompleto. | Zip-tiedosto on vioittunut tai epätäydellinen.
+O Windows não deixa abrir esta pasta. | Windows ei salli tämän kansion avaamista.
+Esta pasta não existe mais. | Tätä kansiota ei enää ole.
+Não deu para abrir esta pasta. | Kansiota ei voitu avata.
+A atualização publicada não tem a assinatura certa. | Julkaistun päivityksen allekirjoitus ei ole oikea.
+O arquivo baixado não confere com o publicado. | Ladattu tiedosto ei vastaa julkaistua.
+O pacote veio incompleto. | Paketti on epätäydellinen.
+O arquivo é grande demais. | Tiedosto on liian suuri.
+Este item não está mais no zip. | Kohde ei ole enää zip-tiedostossa.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Zip-tiedosto on suojattu salasanalla, eikä MacFiles osaa vielä avata sellaisia. Valitse toinen ohjelma valinnalla ”Avaa sovelluksessa…”.
+Baixando o .NET da Microsoft… | Ladataan .NET Microsoftilta…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Ladatussa .NET-tiedostossa ei ole Microsoftin allekirjoitusta, joten sitä ei avattu. Yritä uudelleen.
+Instalando o .NET. O Windows vai pedir sua permissão… | Asennetaan .NET. Windows pyytää lupaasi…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles tarvitsee .NET 11:n, ja sen asennus peruutettiin.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11:n asennus epäonnistui (koodi {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11:tä ei voi ladata ilman yhteyttä. Tarkista internetyhteys ja yritä uudelleen.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles vaatii Windows 10:n (2004) tai uudemman.
+Fechando o MacFiles… | Suljetaan MacFiles…
+Copiando os arquivos… | Kopioidaan tiedostoja…
+Criando os atalhos… | Luodaan pikakuvakkeita…
+Pronto | Valmis
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ei salli tallentamista tähän kansioon. Palaa takaisin ja valitse jokin oma kansiosi.
+Este arquivo não traz o MacFiles dentro. | Tämä tiedosto ei sisällä MacFilesia.
+O pacote está estragado. Baixe o instalador de novo. | Paketti on vioittunut. Lataa asennusohjelma uudelleen.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles on yhä auki. Lopeta se sen asetuksista ja yritä uudelleen.
+O MacFiles não está mais nesta pasta. | MacFiles ei ole enää tässä kansiossa.
+Tirando os atalhos… | Poistetaan pikakuvakkeita…
+Apagando os arquivos… | Poistetaan tiedostoja…
+Levando seus ajustes para a Lixeira… | Siirretään asetuksiasi roskakoriin…
+Instalador do MacFiles | MacFilesin asennus
+Minimizar | Pienennä
+Fechar janela | Sulje ikkuna
+Explorador de arquivos para Windows | Tiedostonhallinta Windowsille
+Desinstalar | Poista asennus
+Instalar | Asenna
+Idioma | Kieli
+Local de instalação | Asennussijainti
+Adicionar atalho na área de trabalho | Lisää pikakuvake työpöydälle
+Apagar os arquivos de configuração | Poista asetustiedostot
+Seus ajustes vão para a Lixeira | Asetuksesi siirretään roskakoriin
+Fechar | Sulje
+Versão {0} | Versio {0}
+Desinstalador do MacFiles | MacFilesin asennuksen poisto
+O MacFiles não está instalado | MacFilesia ei ole asennettu
+Desinstalar o MacFiles | Poista MacFilesin asennus
+Como você quer instalar? | Miten haluat asentaa?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Sovellus ja sen pikakuvakkeet poistetaan tietokoneesta. Tiedostosi pysyvät ennallaan.
+Escolha a pasta e os atalhos. | Valitse kansio ja pikakuvakkeet.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles tarvitsee .NET 11:n, joka puuttuu tästä tietokoneesta. Se ladataan Microsoftilta (enintään 75 Mt), ja Windows pyytää lupaasi.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles korvaa Resurssienhallinnan ikkunat sekä Avaa- ja Tallenna-ikkunat. Voit poistaa tämän käytöstä MacFilesin asetuksissa.
+Desinstalando o MacFiles | Poistetaan MacFilesin asennusta
+Instalando o MacFiles | Asennetaan MacFilesia
+Atualizando o MacFiles | Päivitetään MacFilesia
+Preparando… | Valmistellaan…
+Não deu certo | Jokin meni vikaan
+MacFiles desinstalado | MacFilesin asennus on poistettu
+Tudo pronto! | Kaikki valmista!
+Valeu por ter usado. | Kiitos, että käytit MacFilesia.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles on asennettu ja valmis avattavaksi.
+Abrir o MacFiles | Avaa MacFiles
+Onde instalar o MacFiles | Mihin MacFiles asennetaan?
+Escolher | Valitse
+Desenvolvido por | Kehittäjä:
+O idioma novo aparece quando o MacFiles reabrir. | Uusi kieli tulee käyttöön, kun MacFiles avataan uudelleen.
+Reabrir agora | Avaa uudelleen nyt
+bytes KB MB GB TB | tavua kt Mt Gt Tt

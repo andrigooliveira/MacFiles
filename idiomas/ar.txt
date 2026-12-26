@@ -1,0 +1,256 @@
+# Português | العربية
+Tamanho dos ícones | حجم الرموز
+Voltar | رجوع
+Avançar | للأمام
+Buscar | بحث
+Visualização | عرض
+Ordenar e agrupar | الفرز والتجميع
+Nova pasta | مجلد جديد
+Nova guia | علامة تبويب جديدة
+Ajustes | الإعدادات
+Favoritos | المفضلة
+Galeria | المعرض
+Fixados | المثبتة
+Arraste uma pasta para cá | اسحب مجلدًا إلى هنا
+Recentes | الأخيرة
+Nuvem | السحابة
+Locais | المواقع
+Este computador | هذا الكمبيوتر الشخصي
+Extrair tudo | استخراج الكل
+Abrir | فتح
+Abrir em nova guia | فتح في علامة تبويب جديدة
+Mostrar na pasta | إظهار في المجلد
+Desafixar | إزالة التثبيت
+Fixar na barra lateral | تثبيت في الشريط الجانبي
+Mover para cima | نقل لأعلى
+Mover para baixo | نقل لأسفل
+Fechar guia | إغلاق علامة التبويب
+Duplicar guia | تكرار علامة التبويب
+Fechar as outras guias | إغلاق علامات التبويب الأخرى
+Nada encontrado | لم يتم العثور على شيء
+Pasta vazia | هذا المجلد فارغ
+1 item | عنصر واحد
+{0} itens | العناصر: {0}
+{0} de {1} selecionados | المحدد: {0} من {1}
+procurando… | جارٍ البحث…
+Ícones | رموز
+Detalhes | تفاصيل
+Compacta | مضغوط
+Lado a lado | تجانب
+Conteúdo | محتوى
+Ver como | عرض كـ
+Ícones extragrandes | رموز كبيرة جدًا
+Ícones grandes | رموز كبيرة
+Ícones médios | رموز متوسطة
+Ícones pequenos | رموز صغيرة
+Imagem colada | صورة ملصقة
+Texto colado | نص ملصق
+Extraindo {0}… | جارٍ استخراج {0}…
+Extrair para | استخراج إلى
+Extraindo… | جارٍ الاستخراج…
+Vazio | فارغ
+Abrir com | فتح باستخدام
+Ordenar por | فرز حسب
+Nome | الاسم
+Data | التاريخ
+Tipo | النوع
+Tamanho | الحجم
+Crescente | تصاعدي
+Decrescente | تنازلي
+Agrupar por | تجميع حسب
+Nenhum | بلا
+Agrupar esta pasta por | تجميع هذا المجلد حسب
+Desafixar da barra lateral | إزالة التثبيت من الشريط الجانبي
+Espiar | معاينة
+Espaço | مسافة
+Abrir com… | فتح باستخدام…
+Manter no Dock | إبقاء في Dock
+Recortar | قص
+Copiar | نسخ
+Copiar caminho | نسخ كمسار
+Duplicar | تكرار
+Extrair para… | استخراج إلى…
+Extrair aqui | استخراج هنا
+Compactar | ضغط
+Renomear | إعادة تسمية
+Mover para a Lixeira | نقل إلى سلة المحذوفات
+Propriedades | خصائص
+Extrair tudo para… | استخراج الكل إلى…
+Colar | لصق
+Esconder arquivos ocultos | إخفاء الملفات المخفية
+Mostrar arquivos ocultos | إظهار الملفات المخفية
+Atualizar | تحديث
+Manter esta pasta no Dock | إبقاء هذا المجلد في Dock
+Abrir no Terminal | فتح في الوحدة الطرفية
+Abrir no Explorer do Windows | فتح في مستكشف الملفات
+Local | الموقع
+Uso | الاستخدام
+Modificado | تاريخ التعديل
+Disco | محرك أقراص
+Pasta | مجلد ملفات
+Disco removível | قرص قابل للإزالة
+Disco local | قرص محلي
+Pastas | المجلدات
+No futuro | في المستقبل
+Hoje | اليوم
+Ontem | أمس
+Nesta semana | في وقت سابق من هذا الأسبوع
+Semana passada | الأسبوع الماضي
+Neste mês | في وقت سابق من هذا الشهر
+Mês passado | الشهر الماضي
+Neste ano | في وقت سابق من هذا العام
+Há mais tempo | منذ وقت طويل
+Enormes, de 1 GB ou mais | ضخمة، 1 غيغابايت أو أكثر
+Muito grandes, de 128 MB a 1 GB | كبيرة جدًا، من 128 ميغابايت إلى 1 غيغابايت
+Grandes, de 16 a 128 MB | كبيرة، من 16 إلى 128 ميغابايت
+Médios, de 1 a 16 MB | متوسطة، من 1 إلى 16 ميغابايت
+Pequenos, de 16 KB a 1 MB | صغيرة، من 16 كيلوبايت إلى 1 ميغابايت
+Minúsculos, até 16 KB | صغيرة جدًا، حتى 16 كيلوبايت
+Vazios | فارغة
+{0} de {1} usados | المستخدم: {0} من {1}
+Hoje, {0} | اليوم، {0}
+Ontem, {0} | أمس، {0}
+Salvar | حفظ
+Selecionar pasta | تحديد مجلد
+Cancelar | إلغاء
+Usar a janela do Windows desta vez | استخدام نافذة Windows هذه المرة
+{0} livres de {1} | المتاح: {0} من {1}
+Ajustes do MacFiles | إعدادات MacFiles
+Geral | عام
+Barra lateral | الشريط الجانبي
+No lugar do Explorer | بدلًا من المستكشف
+Atalhos | الاختصارات
+Sobre | حول
+Iniciar com o Windows | التشغيل مع بدء Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | يبقى جاهزًا في الخلفية لتُفتح المجلدات فورًا.
+Aparência | المظهر
+Tema | النسق
+Automático | تلقائي
+Claro | فاتح
+Escuro | داكن
+Azul | أزرق
+Roxo | أرجواني
+Rosa | وردي
+Vermelho | أحمر
+Laranja | برتقالي
+Verde | أخضر
+Grafite | غرافيت
+Cor de destaque | لون التمييز
+Encerrar o MacFiles | إنهاء MacFiles
+Encerrar | إنهاء
+Mostrar como | إظهار كـ
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | في أي مجلد، اضغط على Ctrl وحرّك عجلة الماوس لتغيير الحجم. بعد أصغر رمز، يتحول العرض إلى التفاصيل.
+Ordem | الفرز
+Sentido | الاتجاه
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | لتجميع مجلد واحد فقط، استخدم زر الفرز في أعلى نافذته.
+Animar os arquivos ao mover | تحريك الملفات بسلاسة عند نقلها
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | القسم المتوقف يبقى مطويًا: انقر فوق اسمه لفتحه. أما «الأخيرة» فيختفي تمامًا.
+Pastas fixadas | المجلدات المثبتة
+Nenhuma: use o botão direito em uma pasta para fixar | لا يوجد: انقر بزر الماوس الأيمن فوق مجلد لتثبيته
+Abrir pastas e discos no MacFiles | فتح المجلدات ومحركات الأقراص في MacFiles
+Trocar as janelas do Explorer | استبدال نوافذ مستكشف الملفات
+Trocar as janelas de Abrir e Salvar | استبدال نافذتي الفتح والحفظ
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | الخيار الأول يغيّر السجل لحساب المستخدم الخاص بك، ويعيده كما كان عند إيقافه. والثاني يتولى Win+E والبرامج التي تفتح مستكشف الملفات. وتبقى سلة المحذوفات ولوحة التحكم في المستكشف.
+Programas que ficam com a janela do Windows | البرامج التي تحتفظ بنافذة Windows
+Nomes, separados por vírgula | الأسماء، مفصولة بفواصل
+Exemplo: photoshop, winword. | مثال: photoshop, winword.
+Fixar pastas e programas no Dock | تثبيت المجلدات والبرامج في Dock
+Conectado | متصل
+Não encontrado | غير موجود
+Precisa da versão {0} | يتطلب الإصدار {0}
+O MacBar está fechado | MacBar مغلق
+Não encontrada | غير موجود
+Escolher… | اختيار…
+Onde está o MacBar? | أين يوجد MacBar؟
+Pasta do MacBar | مجلد MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | الإصدار المثبت هو {0}. حدّثه من إعدادات MacBar ثم افتح هذه الصفحة مرة أخرى.
+Não há um MacBar.exe nessa pasta. | لا يوجد MacBar.exe في هذا المجلد.
+Guias | علامات التبويب
+Reabrir a última fechada | إعادة فتح آخر علامة تبويب مغلقة
+Nova janela | نافذة جديدة
+Ver | عرض
+Espiar o arquivo | معاينة الملف
+Mudar o tamanho, até virar detalhes | تغيير الحجم، حتى عرض التفاصيل
+roda do mouse | عجلة الماوس
+Trocar a visualização | تغيير طريقة العرض
+Ctrl+1 a Ctrl+5 | من Ctrl+1 إلى Ctrl+5
+Digitar um caminho | كتابة مسار
+Arquivos | الملفات
+Versão | الإصدار
+Atualização | التحديث
+Atualizar sozinho | التحديث تلقائيًا
+Há a versão {0} | يتوفر الإصدار {0}
+Versão nova | إصدار جديد
+Procurar | تحقق
+Atualizar agora | تحديث الآن
+Baixando: {0}% | جارٍ التنزيل: {0}%
+Você já tem a última | لديك أحدث إصدار
+Sem conexão para procurar agora | يتعذر التحقق الآن: لا يوجد اتصال
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | يتحقق من GitHub كل ست ساعات، ويثبّت التحديث عندما لا تكون أي نافذة من MacFiles مفتوحة.
+Pasta dos ajustes | مجلد الإعدادات
+Este zip está danificado ou incompleto. | ملف zip هذا تالف أو غير مكتمل.
+O Windows não deixa abrir esta pasta. | لا يسمح Windows بفتح هذا المجلد.
+Esta pasta não existe mais. | لم يعد هذا المجلد موجودًا.
+Não deu para abrir esta pasta. | تعذر فتح هذا المجلد.
+A atualização publicada não tem a assinatura certa. | التحديث المنشور لا يحمل التوقيع الصحيح.
+O arquivo baixado não confere com o publicado. | الملف الذي تم تنزيله لا يطابق الملف المنشور.
+O pacote veio incompleto. | الحزمة غير مكتملة.
+O arquivo é grande demais. | الملف كبير جدًا.
+Este item não está mais no zip. | لم يعد هذا العنصر موجودًا في ملف zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ملف zip هذا محمي بكلمة مرور، ولا يستطيع MacFiles فتح هذا النوع بعد. استخدم «فتح باستخدام…» لاختيار برنامج آخر.
+Baixando o .NET da Microsoft… | جارٍ تنزيل .NET من Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ملف .NET الذي تم تنزيله لا يحمل توقيع Microsoft، لذلك لم يتم فتحه. حاول مرة أخرى.
+Instalando o .NET. O Windows vai pedir sua permissão… | جارٍ تثبيت .NET. سيطلب Windows إذنك…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | يحتاج MacFiles إلى .NET 11 ليعمل، وقد أُلغي تثبيته.
+Não deu para instalar o .NET 11 (código {0}). | تعذر تثبيت .NET 11 (الرمز {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | لا يوجد اتصال لتنزيل .NET 11. تحقق من الإنترنت وحاول مرة أخرى.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | يتطلب MacFiles نظام Windows 10 (2004) أو أحدث.
+Fechando o MacFiles… | جارٍ إغلاق MacFiles…
+Copiando os arquivos… | جارٍ نسخ الملفات…
+Criando os atalhos… | جارٍ إنشاء الاختصارات…
+Pronto | تم
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | لا يسمح Windows بالحفظ في هذا المجلد. ارجع واختر أحد مجلداتك.
+Este arquivo não traz o MacFiles dentro. | لا يحتوي هذا الملف على MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | الحزمة تالفة. نزّل برنامج التثبيت مرة أخرى.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | لا يزال MacFiles مفتوحًا. أنهِه من الإعدادات وحاول مرة أخرى.
+O MacFiles não está mais nesta pasta. | لم يعد MacFiles موجودًا في هذا المجلد.
+Tirando os atalhos… | جارٍ إزالة الاختصارات…
+Apagando os arquivos… | جارٍ حذف الملفات…
+Levando seus ajustes para a Lixeira… | جارٍ نقل إعداداتك إلى سلة المحذوفات…
+Instalador do MacFiles | برنامج تثبيت MacFiles
+Minimizar | تصغير
+Fechar janela | إغلاق النافذة
+Explorador de arquivos para Windows | مستكشف ملفات لنظام Windows
+Desinstalar | إلغاء التثبيت
+Instalar | تثبيت
+Idioma | اللغة
+Local de instalação | موقع التثبيت
+Adicionar atalho na área de trabalho | إضافة اختصار إلى سطح المكتب
+Apagar os arquivos de configuração | حذف ملفات الإعدادات
+Seus ajustes vão para a Lixeira | ستُنقل إعداداتك إلى سلة المحذوفات
+Fechar | إغلاق
+Versão {0} | الإصدار {0}
+Desinstalador do MacFiles | برنامج إلغاء تثبيت MacFiles
+O MacFiles não está instalado | MacFiles غير مثبت
+Desinstalar o MacFiles | إلغاء تثبيت MacFiles
+Como você quer instalar? | كيف تريد التثبيت؟
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | سيُزال التطبيق واختصاراته من الكمبيوتر. وتبقى ملفاتك كما هي.
+Escolha a pasta e os atalhos. | اختر المجلد والاختصارات.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | يحتاج MacFiles إلى .NET 11، وهو غير موجود على هذا الكمبيوتر. سيتم تنزيله من Microsoft (حتى 75 ميغابايت)، وسيطلب Windows إذنك.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | يحل MacFiles محل نوافذ مستكشف الملفات ونافذتي الفتح والحفظ. يمكنك إيقاف ذلك من الإعدادات.
+Desinstalando o MacFiles | جارٍ إلغاء تثبيت MacFiles
+Instalando o MacFiles | جارٍ تثبيت MacFiles
+Atualizando o MacFiles | جارٍ تحديث MacFiles
+Preparando… | جارٍ التحضير…
+Não deu certo | حدث خطأ ما
+MacFiles desinstalado | تم إلغاء تثبيت MacFiles
+Tudo pronto! | كل شيء جاهز!
+Valeu por ter usado. | شكرًا لاستخدامك التطبيق.
+O MacFiles está instalado e pode ser aberto agora. | تم تثبيت MacFiles ويمكنك فتحه الآن.
+Abrir o MacFiles | فتح MacFiles
+Onde instalar o MacFiles | مكان تثبيت MacFiles
+Escolher | اختيار
+Desenvolvido por | تطوير
+O idioma novo aparece quando o MacFiles reabrir. | ستظهر اللغة الجديدة عند إعادة فتح MacFiles.
+Reabrir agora | إعادة الفتح الآن
+bytes KB MB GB TB | بايت كيلوبايت ميغابايت غيغابايت تيرابايت

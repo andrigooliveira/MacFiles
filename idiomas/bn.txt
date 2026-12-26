@@ -1,0 +1,256 @@
+# Português | বাংলা
+Tamanho dos ícones | আইকনের আকার
+Voltar | পিছনে
+Avançar | সামনে
+Buscar | অনুসন্ধান করুন
+Visualização | ভিউ
+Ordenar e agrupar | সাজান ও গ্রুপ করুন
+Nova pasta | নতুন ফোল্ডার
+Nova guia | নতুন ট্যাব
+Ajustes | সেটিংস
+Favoritos | পছন্দসই
+Galeria | গ্যালারি
+Fixados | পিন করা
+Arraste uma pasta para cá | এখানে একটি ফোল্ডার টেনে আনুন
+Recentes | সাম্প্রতিক
+Nuvem | ক্লাউড
+Locais | অবস্থানসমূহ
+Este computador | এই PC
+Extrair tudo | সব এক্সট্র্যাক্ট করুন
+Abrir | খুলুন
+Abrir em nova guia | নতুন ট্যাবে খুলুন
+Mostrar na pasta | ফোল্ডারে দেখান
+Desafixar | আনপিন করুন
+Fixar na barra lateral | সাইডবারে পিন করুন
+Mover para cima | উপরে সরান
+Mover para baixo | নিচে সরান
+Fechar guia | ট্যাব বন্ধ করুন
+Duplicar guia | ট্যাবের প্রতিলিপি করুন
+Fechar as outras guias | অন্য ট্যাবগুলি বন্ধ করুন
+Nada encontrado | কিছুই পাওয়া যায়নি
+Pasta vazia | এই ফোল্ডারটি খালি
+1 item | 1টি আইটেম
+{0} itens | {0}টি আইটেম
+{0} de {1} selecionados | {1}টির মধ্যে {0}টি নির্বাচিত
+procurando… | খোঁজা হচ্ছে…
+Ícones | আইকন
+Detalhes | বিশদ
+Compacta | কমপ্যাক্ট
+Lado a lado | টাইল
+Conteúdo | সামগ্রী
+Ver como | যেভাবে দেখবেন
+Ícones extragrandes | অতিরিক্ত বড় আইকন
+Ícones grandes | বড় আইকন
+Ícones médios | মাঝারি আইকন
+Ícones pequenos | ছোট আইকন
+Imagem colada | পেস্ট করা ছবি
+Texto colado | পেস্ট করা টেক্সট
+Extraindo {0}… | {0} এক্সট্র্যাক্ট করা হচ্ছে…
+Extrair para | যেখানে এক্সট্র্যাক্ট করবেন
+Extraindo… | এক্সট্র্যাক্ট করা হচ্ছে…
+Vazio | খালি
+Abrir com | এটি দিয়ে খুলুন
+Ordenar por | এই অনুসারে সাজান
+Nome | নাম
+Data | তারিখ
+Tipo | ধরন
+Tamanho | আকার
+Crescente | ঊর্ধ্বক্রম
+Decrescente | অধঃক্রম
+Agrupar por | এই অনুসারে গ্রুপ করুন
+Nenhum | কোনোটি নয়
+Agrupar esta pasta por | এই ফোল্ডারটি যে অনুসারে গ্রুপ করবেন
+Desafixar da barra lateral | সাইডবার থেকে আনপিন করুন
+Espiar | প্রিভিউ
+Espaço | স্পেস
+Abrir com… | এটি দিয়ে খুলুন…
+Manter no Dock | Dock-এ রাখুন
+Recortar | কাট করুন
+Copiar | কপি করুন
+Copiar caminho | পাথ হিসাবে কপি করুন
+Duplicar | প্রতিলিপি করুন
+Extrair para… | অন্য ফোল্ডারে এক্সট্র্যাক্ট করুন…
+Extrair aqui | এখানেই এক্সট্র্যাক্ট করুন
+Compactar | সংকুচিত করুন
+Renomear | পুনঃনামকরণ করুন
+Mover para a Lixeira | রিসাইকেল বিনে সরান
+Propriedades | বৈশিষ্ট্য
+Extrair tudo para… | সব অন্য ফোল্ডারে এক্সট্র্যাক্ট করুন…
+Colar | পেস্ট করুন
+Esconder arquivos ocultos | লুকানো ফাইল দেখাবেন না
+Mostrar arquivos ocultos | লুকানো ফাইল দেখান
+Atualizar | রিফ্রেশ করুন
+Manter esta pasta no Dock | এই ফোল্ডারটি Dock-এ রাখুন
+Abrir no Terminal | টার্মিনাল-এ খুলুন
+Abrir no Explorer do Windows | ফাইল এক্সপ্লোরারে খুলুন
+Local | অবস্থান
+Uso | ব্যবহার
+Modificado | পরিবর্তনের তারিখ
+Disco | ড্রাইভ
+Pasta | ফাইল ফোল্ডার
+Disco removível | অপসারণযোগ্য ডিস্ক
+Disco local | স্থানীয় ডিস্ক
+Pastas | ফোল্ডার
+No futuro | ভবিষ্যতে
+Hoje | আজ
+Ontem | গতকাল
+Nesta semana | এই সপ্তাহের শুরুতে
+Semana passada | গত সপ্তাহে
+Neste mês | এই মাসের শুরুতে
+Mês passado | গত মাসে
+Neste ano | এই বছরের শুরুতে
+Há mais tempo | অনেক দিন আগে
+Enormes, de 1 GB ou mais | বিশাল, 1 GB বা তার বেশি
+Muito grandes, de 128 MB a 1 GB | খুব বড়, 128 MB থেকে 1 GB
+Grandes, de 16 a 128 MB | বড়, 16 থেকে 128 MB
+Médios, de 1 a 16 MB | মাঝারি, 1 থেকে 16 MB
+Pequenos, de 16 KB a 1 MB | ছোট, 16 KB থেকে 1 MB
+Minúsculos, até 16 KB | অতি ছোট, সর্বোচ্চ 16 KB
+Vazios | খালি
+{0} de {1} usados | {1}-এর মধ্যে {0} ব্যবহৃত
+Hoje, {0} | আজ, {0}
+Ontem, {0} | গতকাল, {0}
+Salvar | সংরক্ষণ করুন
+Selecionar pasta | ফোল্ডার নির্বাচন করুন
+Cancelar | বাতিল করুন
+Usar a janela do Windows desta vez | এবার Windows-এর উইন্ডো ব্যবহার করুন
+{0} livres de {1} | {1}-এর মধ্যে {0} খালি
+Ajustes do MacFiles | MacFiles সেটিংস
+Geral | সাধারণ
+Barra lateral | সাইডবার
+No lugar do Explorer | এক্সপ্লোরারের বদলে
+Atalhos | শর্টকাট
+Sobre | পরিচিতি
+Iniciar com o Windows | Windows-এর সঙ্গে চালু করুন
+Fica pronto em segundo plano, para as pastas abrirem na hora. | ব্যাকগ্রাউন্ডে তৈরি থাকে, যাতে ফোল্ডার সঙ্গে সঙ্গে খোলে।
+Aparência | চেহারা
+Tema | থিম
+Automático | অটো
+Claro | হালকা
+Escuro | গাঢ়
+Azul | নীল
+Roxo | বেগুনি
+Rosa | গোলাপি
+Vermelho | লাল
+Laranja | কমলা
+Verde | সবুজ
+Grafite | গ্রাফাইট
+Cor de destaque | অ্যাকসেন্ট রং
+Encerrar o MacFiles | MacFiles থেকে প্রস্থান করুন
+Encerrar | প্রস্থান করুন
+Mostrar como | যেভাবে দেখাবে
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | যেকোনো ফোল্ডারে Ctrl চেপে মাউসের চাকা ঘোরালে আকার বদলায়। সবচেয়ে ছোট আইকনের পরে বিশদ ভিউ আসে।
+Ordem | সাজানো
+Sentido | ক্রম
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | শুধু একটি ফোল্ডার গ্রুপ করতে সেটির উইন্ডোর উপরে থাকা সাজানোর বোতামটি ব্যবহার করুন।
+Animar os arquivos ao mover | ফাইল সরার সময় অ্যানিমেশন দেখান
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | বন্ধ করা বিভাগ গুটিয়ে থাকে: খুলতে সেটির নামে ক্লিক করুন। “সাম্প্রতিক” পুরোপুরি সরে যায়।
+Pastas fixadas | পিন করা ফোল্ডার
+Nenhuma: use o botão direito em uma pasta para fixar | কিছু নেই: পিন করতে কোনো ফোল্ডারে ডান-ক্লিক করুন
+Abrir pastas e discos no MacFiles | ফোল্ডার ও ড্রাইভ MacFiles-এ খুলুন
+Trocar as janelas do Explorer | ফাইল এক্সপ্লোরারের উইন্ডোর বদলে MacFiles
+Trocar as janelas de Abrir e Salvar | খোলা ও সংরক্ষণের উইন্ডোর বদলে MacFiles
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | প্রথমটি আপনার ব্যবহারকারীর রেজিস্ট্রি বদলায় এবং বন্ধ করলে আগের অবস্থায় ফিরিয়ে দেয়। দ্বিতীয়টি Win+E এবং যেসব প্রোগ্রাম ফাইল এক্সপ্লোরার খোলে সেগুলি সামলায়। রিসাইকেল বিন ও কন্ট্রোল প্যানেল ফাইল এক্সপ্লোরারেই খুলবে।
+Programas que ficam com a janela do Windows | যেসব প্রোগ্রামে Windows-এর উইন্ডোই থাকবে
+Nomes, separados por vírgula | নাম, কমা দিয়ে আলাদা করা
+Exemplo: photoshop, winword. | উদাহরণ: photoshop, winword.
+Fixar pastas e programas no Dock | ফোল্ডার ও প্রোগ্রাম Dock-এ রাখুন
+Conectado | সংযুক্ত
+Não encontrado | পাওয়া যায়নি
+Precisa da versão {0} | {0} সংস্করণ প্রয়োজন
+O MacBar está fechado | MacBar বন্ধ আছে
+Não encontrada | পাওয়া যায়নি
+Escolher… | বেছে নিন…
+Onde está o MacBar? | MacBar কোথায় আছে?
+Pasta do MacBar | MacBar ফোল্ডার
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | {0} সংস্করণ ইনস্টল করা আছে। MacBar-এর সেটিংস থেকে আপডেট করে এই পৃষ্ঠাটি আবার খুলুন।
+Não há um MacBar.exe nessa pasta. | ওই ফোল্ডারে MacBar.exe নেই।
+Guias | ট্যাব
+Reabrir a última fechada | শেষ বন্ধ করা ট্যাব আবার খুলুন
+Nova janela | নতুন উইন্ডো
+Ver | দেখা
+Espiar o arquivo | ফাইলের প্রিভিউ দেখুন
+Mudar o tamanho, até virar detalhes | আকার বদলান, বিশদ ভিউ পর্যন্ত
+roda do mouse | মাউসের চাকা
+Trocar a visualização | ভিউ বদলান
+Ctrl+1 a Ctrl+5 | Ctrl+1 থেকে Ctrl+5
+Digitar um caminho | পাথ টাইপ করুন
+Arquivos | ফাইল
+Versão | সংস্করণ
+Atualização | আপডেট
+Atualizar sozinho | নিজে থেকে আপডেট হোক
+Há a versão {0} | {0} সংস্করণ পাওয়া যাচ্ছে
+Versão nova | নতুন সংস্করণ
+Procurar | দেখুন
+Atualizar agora | এখনই আপডেট করুন
+Baixando: {0}% | ডাউনলোড হচ্ছে: {0}%
+Você já tem a última | আপনার কাছে সর্বশেষ সংস্করণই আছে
+Sem conexão para procurar agora | সংযোগ নেই, এখন আপডেট খোঁজা যাচ্ছে না
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | প্রতি ছয় ঘণ্টায় GitHub-এ খোঁজে এবং MacFiles-এর কোনো উইন্ডো খোলা না থাকলে আপডেট করে।
+Pasta dos ajustes | সেটিংস ফোল্ডার
+Este zip está danificado ou incompleto. | এই zip ফাইলটি ক্ষতিগ্রস্ত বা অসম্পূর্ণ।
+O Windows não deixa abrir esta pasta. | Windows এই ফোল্ডারটি খুলতে দিচ্ছে না।
+Esta pasta não existe mais. | এই ফোল্ডারটি আর নেই।
+Não deu para abrir esta pasta. | এই ফোল্ডারটি খোলা যায়নি।
+A atualização publicada não tem a assinatura certa. | প্রকাশিত আপডেটটির স্বাক্ষর সঠিক নয়।
+O arquivo baixado não confere com o publicado. | ডাউনলোড করা ফাইলটি প্রকাশিত ফাইলের সঙ্গে মেলে না।
+O pacote veio incompleto. | প্যাকেজটি অসম্পূর্ণ।
+O arquivo é grande demais. | ফাইলটি খুব বড়।
+Este item não está mais no zip. | এই আইটেমটি আর zip ফাইলে নেই।
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | এই zip ফাইলে পাসওয়ার্ড আছে, আর MacFiles এখনও এমন ফাইল খুলতে পারে না। অন্য প্রোগ্রাম বেছে নিতে “এটি দিয়ে খুলুন…” ব্যবহার করুন।
+Baixando o .NET da Microsoft… | Microsoft থেকে .NET ডাউনলোড হচ্ছে…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | ডাউনলোড করা .NET ফাইলে Microsoft-এর স্বাক্ষর নেই, তাই সেটি খোলা হয়নি। আবার চেষ্টা করুন।
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET ইনস্টল হচ্ছে। Windows আপনার অনুমতি চাইবে…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles চালাতে .NET 11 প্রয়োজন, কিন্তু সেটির ইনস্টলেশন বাতিল করা হয়েছে।
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 ইনস্টল করা যায়নি (কোড {0})।
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 ডাউনলোড করার জন্য সংযোগ নেই। ইন্টারনেট দেখে নিয়ে আবার চেষ্টা করুন।
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-এর জন্য Windows 10 (2004) বা তার পরের সংস্করণ প্রয়োজন।
+Fechando o MacFiles… | MacFiles বন্ধ হচ্ছে…
+Copiando os arquivos… | ফাইল কপি হচ্ছে…
+Criando os atalhos… | শর্টকাট তৈরি হচ্ছে…
+Pronto | সম্পন্ন
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows এই ফোল্ডারে সংরক্ষণ করতে দিচ্ছে না। পিছনে গিয়ে আপনার নিজের কোনো ফোল্ডার বেছে নিন।
+Este arquivo não traz o MacFiles dentro. | এই ফাইলের ভিতরে MacFiles নেই।
+O pacote está estragado. Baixe o instalador de novo. | প্যাকেজটি নষ্ট হয়ে গেছে। ইনস্টলারটি আবার ডাউনলোড করুন।
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles এখনও খোলা আছে। সেটির সেটিংসে গিয়ে “প্রস্থান করুন” বেছে নিন, তারপর আবার চেষ্টা করুন।
+O MacFiles não está mais nesta pasta. | MacFiles আর এই ফোল্ডারে নেই।
+Tirando os atalhos… | শর্টকাট সরানো হচ্ছে…
+Apagando os arquivos… | ফাইল মুছে ফেলা হচ্ছে…
+Levando seus ajustes para a Lixeira… | আপনার সেটিংস রিসাইকেল বিনে সরানো হচ্ছে…
+Instalador do MacFiles | MacFiles ইনস্টলার
+Minimizar | মিনিমাইজ করুন
+Fechar janela | উইন্ডো বন্ধ করুন
+Explorador de arquivos para Windows | Windows-এর জন্য ফাইল এক্সপ্লোরার
+Desinstalar | আনইনস্টল করুন
+Instalar | ইনস্টল করুন
+Idioma | ভাষা
+Local de instalação | ইনস্টলের অবস্থান
+Adicionar atalho na área de trabalho | ডেস্কটপে শর্টকাট যোগ করুন
+Apagar os arquivos de configuração | সেটিংস ফাইল মুছে ফেলুন
+Seus ajustes vão para a Lixeira | আপনার সেটিংস রিসাইকেল বিনে যাবে
+Fechar | বন্ধ করুন
+Versão {0} | সংস্করণ {0}
+Desinstalador do MacFiles | MacFiles আনইনস্টলার
+O MacFiles não está instalado | MacFiles ইনস্টল করা নেই
+Desinstalar o MacFiles | MacFiles আনইনস্টল করুন
+Como você quer instalar? | কীভাবে ইনস্টল করতে চান?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | অ্যাপ ও তার শর্টকাট এই কম্পিউটার থেকে সরানো হবে। আপনার ফাইল যেমন আছে তেমনই থাকবে।
+Escolha a pasta e os atalhos. | ফোল্ডার ও শর্টকাট বেছে নিন।
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-এর জন্য .NET 11 প্রয়োজন, যা এই কম্পিউটারে নেই। এটি Microsoft থেকে ডাউনলোড হবে (সর্বোচ্চ 75 MB), এবং Windows আপনার অনুমতি চাইবে।
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | ফাইল এক্সপ্লোরার এবং খোলা ও সংরক্ষণের উইন্ডোর বদলে MacFiles খুলবে। এটি MacFiles-এর সেটিংস থেকে বন্ধ করা যায়।
+Desinstalando o MacFiles | MacFiles আনইনস্টল হচ্ছে
+Instalando o MacFiles | MacFiles ইনস্টল হচ্ছে
+Atualizando o MacFiles | MacFiles আপডেট হচ্ছে
+Preparando… | প্রস্তুত হচ্ছে…
+Não deu certo | কাজটি হয়নি
+MacFiles desinstalado | MacFiles আনইনস্টল হয়েছে
+Tudo pronto! | সব তৈরি!
+Valeu por ter usado. | ব্যবহার করার জন্য ধন্যবাদ।
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ইনস্টল হয়েছে, এখনই খুলতে পারেন।
+Abrir o MacFiles | MacFiles খুলুন
+Onde instalar o MacFiles | MacFiles কোথায় ইনস্টল করবেন
+Escolher | বেছে নিন
+Desenvolvido por | ডেভেলপার:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles আবার খুললে নতুন ভাষা দেখা যাবে।
+Reabrir agora | এখনই আবার খুলুন
+bytes KB MB GB TB | বাইট KB MB GB TB

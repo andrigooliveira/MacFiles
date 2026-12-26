@@ -1,0 +1,256 @@
+# Português | Gàidhlig
+Tamanho dos ícones | Meud nan ìomhaigheagan
+Voltar | Air ais
+Avançar | Air adhart
+Buscar | Lorg
+Visualização | Sealladh
+Ordenar e agrupar | Seòrsaich is buidhnich
+Nova pasta | Pasgan ùr
+Nova guia | Taba ùr
+Ajustes | Roghainnean
+Favoritos | Annsachdan
+Galeria | Gailearaidh
+Fixados | Prìnichte
+Arraste uma pasta para cá | Slaod pasgan an-seo
+Recentes | O chionn goirid
+Nuvem | Neul
+Locais | Àitichean
+Este computador | Am PC seo
+Extrair tudo | Thoir a-mach na h-uile
+Abrir | Fosgail
+Abrir em nova guia | Fosgail ann an taba ùr
+Mostrar na pasta | Seall sa phasgan
+Desafixar | Dì-phrìnich
+Fixar na barra lateral | Prìnich ris a’ bhàr-taoibh
+Mover para cima | Gluais suas
+Mover para baixo | Gluais sìos
+Fechar guia | Dùin an taba
+Duplicar guia | Dùblaich an taba
+Fechar as outras guias | Dùin na tabaichean eile
+Nada encontrado | Cha deach dad a lorg
+Pasta vazia | Tha am pasgan seo falamh
+1 item | 1 nì
+{0} itens | Nithean: {0}
+{0} de {1} selecionados | {0} à {1} air an taghadh
+procurando… | ga lorg…
+Ícones | Ìomhaigheagan
+Detalhes | Fiosrachadh
+Compacta | Teann
+Lado a lado | Leacagan
+Conteúdo | Susbaint
+Ver como | Seall mar
+Ícones extragrandes | Ìomhaigheagan glè mhòr
+Ícones grandes | Ìomhaigheagan mòra
+Ícones médios | Ìomhaigheagan meadhanach
+Ícones pequenos | Ìomhaigheagan beaga
+Imagem colada | Dealbh a chaidh a chur ann
+Texto colado | Teacsa a chaidh a chur ann
+Extraindo {0}… | A’ toirt a-mach {0}…
+Extrair para | Thoir a-mach gu
+Extraindo… | Ga thoirt a-mach…
+Vazio | Falamh
+Abrir com | Fosgail le
+Ordenar por | Seòrsaich a-rèir
+Nome | Ainm
+Data | Ceann-là
+Tipo | Seòrsa
+Tamanho | Meud
+Crescente | A’ dìreadh
+Decrescente | A’ teàrnadh
+Agrupar por | Buidhnich a-rèir
+Nenhum | Chan eil gin
+Agrupar esta pasta por | Buidhnich am pasgan seo a-rèir
+Desafixar da barra lateral | Dì-phrìnich on bhàr-taoibh
+Espiar | Ro-shealladh
+Espaço | Space
+Abrir com… | Fosgail le…
+Manter no Dock | Cùm san Dock
+Recortar | Gearr às
+Copiar | Dèan lethbhreac
+Copiar caminho | Dèan lethbhreac dhen t-slighe
+Duplicar | Dùblaich
+Extrair para… | Thoir a-mach gu…
+Extrair aqui | Thoir a-mach an-seo
+Compactar | Dùmhlaich
+Renomear | Thoir ainm ùr air
+Mover para a Lixeira | Gluais dhan bhiona
+Propriedades | Roghainnean
+Extrair tudo para… | Thoir a-mach na h-uile gu…
+Colar | Cuir ann
+Esconder arquivos ocultos | Cuir faidhlichean falaichte am falach
+Mostrar arquivos ocultos | Seall faidhlichean falaichte
+Atualizar | Ath-nuadhaich
+Manter esta pasta no Dock | Cùm am pasgan seo san Dock
+Abrir no Terminal | Fosgail san tèirmineal
+Abrir no Explorer do Windows | Fosgail ann an taisgealaiche nam faidhle
+Local | Àite
+Uso | Cleachdadh
+Modificado | Air atharrachadh
+Disco | Draibh
+Pasta | Pasgan fhaidhlichean
+Disco removível | Diosga so-ghiùlain
+Disco local | Diosga ionadail
+Pastas | Pasganan
+No futuro | San àm ri teachd
+Hoje | An-diugh
+Ontem | An-dè
+Nesta semana | Na bu tràithe an t-seachdain seo
+Semana passada | An t-seachdain seo chaidh
+Neste mês | Na bu tràithe am mìos seo
+Mês passado | Am mìos seo chaidh
+Neste ano | Na bu tràithe am bliadhna
+Há mais tempo | O chionn fhada
+Enormes, de 1 GB ou mais | Uabhasach mòr, 1 GB no barrachd
+Muito grandes, de 128 MB a 1 GB | Glè mhòr, 128 MB gu 1 GB
+Grandes, de 16 a 128 MB | Mòr, 16 gu 128 MB
+Médios, de 1 a 16 MB | Meadhanach, 1 gu 16 MB
+Pequenos, de 16 KB a 1 MB | Beag, 16 KB gu 1 MB
+Minúsculos, até 16 KB | Glè bheag, suas gu 16 KB
+Vazios | Falamh
+{0} de {1} usados | {0} à {1} air a chleachdadh
+Hoje, {0} | An-diugh, {0}
+Ontem, {0} | An-dè, {0}
+Salvar | Sàbhail
+Selecionar pasta | Tagh pasgan
+Cancelar | Sguir dheth
+Usar a janela do Windows desta vez | Cleachd uinneag Windows an turas seo
+{0} livres de {1} | {0} saor à {1}
+Ajustes do MacFiles | Roghainnean MacFiles
+Geral | Coitcheann
+Barra lateral | Bàr-taoibh
+No lugar do Explorer | An àite Explorer
+Atalhos | Ath-ghoiridean
+Sobre | Mu dhèidhinn
+Iniciar com o Windows | Tòisich le Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Bidh e deiseil sa chùlaibh, ach am fosgail pasganan sa bhad.
+Aparência | Coltas
+Tema | Ùrlar
+Automático | Fèin-obr.
+Claro | Soilleir
+Escuro | Dorcha
+Azul | Gorm
+Roxo | Purpaidh
+Rosa | Pinc
+Vermelho | Dearg
+Laranja | Orains
+Verde | Uaine
+Grafite | Grafait
+Cor de destaque | Dath soillseachaidh
+Encerrar o MacFiles | Fàg MacFiles
+Encerrar | Fàg
+Mostrar como | Seall mar
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Ann am pasgan sam bith, cùm Ctrl sìos is cuir car dhe chuibhle na luchaige gus am meud atharrachadh. Às dèidh na h-ìomhaigheige as lugha, chì thu am fiosrachadh.
+Ordem | Òrdugh
+Sentido | Comhair
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Airson aon phasgan a-mhàin a bhuidhneachadh, cleachd am putan seòrsachaidh aig barr na h-uinneige aige.
+Animar os arquivos ao mover | Beothaich faidhlichean nuair a ghluaiseas iad
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Fuirichidh earrann a chaidh a chur dheth dùinte: briog air a h-ainm gus a fosgladh. Thèid “O chionn goirid” à sealladh gu tur.
+Pastas fixadas | Pasganan prìnichte
+Nenhuma: use o botão direito em uma pasta para fixar | Chan eil gin: dèan briogadh deas air pasgan gus a phrìneachadh
+Abrir pastas e discos no MacFiles | Fosgail pasganan is draibhean ann am MacFiles
+Trocar as janelas do Explorer | Gabh àite uinneagan taisgealaiche nam faidhle
+Trocar as janelas de Abrir e Salvar | Gabh àite nan uinneagan Fosgail is Sàbhail
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Atharraichidh a’ chiad roghainn an clàr-lann airson a’ chunntais agad fhèin, is thèid aiseag nuair a chuireas tu dheth i. Làimhsichidh an dàrna tè Win+E is na prògraman a dh’fhosglas taisgealaiche nam faidhle. Fosglaidh am biona is a’ phanail-smachd an-sin fhathast.
+Programas que ficam com a janela do Windows | Prògraman a chumas uinneag Windows
+Nomes, separados por vírgula | Ainmean, le cromagan eatarra
+Exemplo: photoshop, winword. | Mar eisimpleir: photoshop, winword.
+Fixar pastas e programas no Dock | Cùm pasganan is prògraman san Dock
+Conectado | Ceangailte
+Não encontrado | Cha deach a lorg
+Precisa da versão {0} | Tha feum air tionndadh {0}
+O MacBar está fechado | Tha MacBar dùinte
+Não encontrada | Cha deach a lorg
+Escolher… | Tagh…
+Onde está o MacBar? | Càit a bheil MacBar?
+Pasta do MacBar | Pasgan MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Tha tionndadh {0} stàlaichte. Ùraich e ann an Roghainnean MacBar is fosgail an duilleag seo a-rithist.
+Não há um MacBar.exe nessa pasta. | Chan eil MacBar.exe sa phasgan sin.
+Guias | Tabaichean
+Reabrir a última fechada | Ath-fhosgail an taba mu dheireadh a dhùin thu
+Nova janela | Uinneag ùr
+Ver | Sealladh
+Espiar o arquivo | Ro-shealladh air an fhaidhle
+Mudar o tamanho, até virar detalhes | Atharraich am meud, sìos gun fhiosrachadh
+roda do mouse | cuibhle na luchaige
+Trocar a visualização | Atharraich an sealladh
+Ctrl+1 a Ctrl+5 | Ctrl+1 gu Ctrl+5
+Digitar um caminho | Sgrìobh slighe
+Arquivos | Faidhlichean
+Versão | Tionndadh
+Atualização | Ùrachaidhean
+Atualizar sozinho | Ùraich gu fèin-obrachail
+Há a versão {0} | Tha tionndadh {0} ri fhaighinn
+Versão nova | Tionndadh ùr
+Procurar | Lorg
+Atualizar agora | Ùraich an-dràsta
+Baixando: {0}% | Ga luchdadh a-nuas: {0}%
+Você já tem a última | Tha an tionndadh as ùire agad
+Sem conexão para procurar agora | Cha ghabh lorg an-dràsta: chan eil ceangal ann
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Bheir e sùil air GitHub gach sia uairean a thìde is nì e ùrachadh nuair nach eil uinneag MacFiles fosgailte.
+Pasta dos ajustes | Pasgan nan roghainnean
+Este zip está danificado ou incompleto. | Tha an zip seo coirbte no neo-iomlan.
+O Windows não deixa abrir esta pasta. | Cha leig Windows leat am pasgan seo fhosgladh.
+Esta pasta não existe mais. | Chan eil am pasgan seo ann tuilleadh.
+Não deu para abrir esta pasta. | Cha b’ urrainn dhuinn am pasgan seo fhosgladh.
+A atualização publicada não tem a assinatura certa. | Chan eil an soidhneadh ceart air an ùrachadh a chaidh fhoillseachadh.
+O arquivo baixado não confere com o publicado. | Chan eil am faidhle a chaidh a luchdadh a-nuas co-ionnan ris an fhear a chaidh fhoillseachadh.
+O pacote veio incompleto. | Tha a’ phacaid neo-iomlan.
+O arquivo é grande demais. | Tha am faidhle ro mhòr.
+Este item não está mais no zip. | Chan eil an nì seo san zip tuilleadh.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Tha facal-faire air an zip seo, is chan urrainn dha MacFiles an leithid fhosgladh fhathast. Cleachd “Fosgail le…” gus prògram eile a thaghadh.
+Baixando o .NET da Microsoft… | A’ luchdadh a-nuas .NET o Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Chan eil soidhneadh Microsoft air an .NET a chaidh a luchdadh a-nuas, is mar sin cha deach fhosgladh. Feuch ris a-rithist.
+Instalando o .NET. O Windows vai pedir sua permissão… | A’ stàladh .NET. Iarraidh Windows cead ort…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Tha feum aig MacFiles air .NET 11 gus fosgladh, is chaidh sgur dhen stàladh aige.
+Não deu para instalar o .NET 11 (código {0}). | Cha b’ urrainn dhuinn .NET 11 a stàladh (còd {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Chan eil ceangal ann gus .NET 11 a luchdadh a-nuas. Thoir sùil air an eadar-lìon is feuch ris a-rithist.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Tha feum aig MacFiles air Windows 10 (2004) no nas ùire.
+Fechando o MacFiles… | A’ dùnadh MacFiles…
+Copiando os arquivos… | A’ dèanamh lethbhreac dhe na faidhlichean…
+Criando os atalhos… | A’ cruthachadh nan ath-ghoiridean…
+Pronto | Deiseil
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Cha leig Windows leat sàbhaladh sa phasgan seo. Rach air ais is tagh pasgan a tha leat fhèin.
+Este arquivo não traz o MacFiles dentro. | Chan eil MacFiles san fhaidhle seo.
+O pacote está estragado. Baixe o instalador de novo. | Tha a’ phacaid coirbte. Luchdaich a-nuas an stàlaichear a-rithist.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | Tha MacFiles fosgailte fhathast. Tagh Fàg sna Roghainnean aige is feuch ris a-rithist.
+O MacFiles não está mais nesta pasta. | Chan eil MacFiles sa phasgan seo tuilleadh.
+Tirando os atalhos… | A’ toirt air falbh nan ath-ghoiridean…
+Apagando os arquivos… | A’ sguabadh às nam faidhlichean…
+Levando seus ajustes para a Lixeira… | A’ gluasad nan roghainnean agad dhan bhiona…
+Instalador do MacFiles | Stàlaichear MacFiles
+Minimizar | Fìor-lùghdaich
+Fechar janela | Dùin an uinneag
+Explorador de arquivos para Windows | Taisgealaiche fhaidhlichean airson Windows
+Desinstalar | Dì-stàlaich
+Instalar | Stàlaich
+Idioma | Cànan
+Local de instalação | Àite an stàlaidh
+Adicionar atalho na área de trabalho | Cuir ath-ghoirid ris an deasg
+Apagar os arquivos de configuração | Sguab às faidhlichean nan roghainnean
+Seus ajustes vão para a Lixeira | Thèid na roghainnean agad dhan bhiona
+Fechar | Dùin
+Versão {0} | Tionndadh {0}
+Desinstalador do MacFiles | Dì-stàlaichear MacFiles
+O MacFiles não está instalado | Chan eil MacFiles stàlaichte
+Desinstalar o MacFiles | Dì-stàlaich MacFiles
+Como você quer instalar? | Ciamar a tha thu airson a stàladh?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Thèid an aplacaid is na h-ath-ghoiridean aice a thoirt air falbh on PC. Fuirichidh na faidhlichean agad mar a tha iad.
+Escolha a pasta e os atalhos. | Tagh am pasgan is na h-ath-ghoiridean.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Tha feum aig MacFiles air .NET 11, is chan eil e air a’ PC seo. Thèid a luchdadh a-nuas o Microsoft (suas gu 75 MB), is iarraidh Windows cead ort.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | Gabhaidh MacFiles àite uinneagan taisgealaiche nam faidhle is nan uinneagan Fosgail is Sàbhail. ’S urrainn dhut seo a chur dheth sna Roghainnean aige.
+Desinstalando o MacFiles | A’ dì-stàladh MacFiles
+Instalando o MacFiles | A’ stàladh MacFiles
+Atualizando o MacFiles | Ag ùrachadh MacFiles
+Preparando… | Ag ullachadh…
+Não deu certo | Chaidh rudeigin ceàrr
+MacFiles desinstalado | Chaidh MacFiles a dhì-stàladh
+Tudo pronto! | Deiseil!
+Valeu por ter usado. | Tapadh leat airson a chleachdadh.
+O MacFiles está instalado e pode ser aberto agora. | Tha MacFiles stàlaichte is deiseil ri fhosgladh.
+Abrir o MacFiles | Fosgail MacFiles
+Onde instalar o MacFiles | Càit an tèid MacFiles a stàladh
+Escolher | Tagh
+Desenvolvido por | Air a leasachadh le
+O idioma novo aparece quando o MacFiles reabrir. | Nochdaidh an cànan ùr nuair a dh’fhosglas MacFiles a-rithist.
+Reabrir agora | Ath-fhosgail an-dràsta
+bytes KB MB GB TB | baidht KB MB GB TB

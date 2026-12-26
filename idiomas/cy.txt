@@ -1,0 +1,256 @@
+# Português | Cymraeg
+Tamanho dos ícones | Maint yr eiconau
+Voltar | Yn ôl
+Avançar | Ymlaen
+Buscar | Chwilio
+Visualização | Gwedd
+Ordenar e agrupar | Trefnu a grwpio
+Nova pasta | Ffolder newydd
+Nova guia | Tab newydd
+Ajustes | Gosodiadau
+Favoritos | Ffefrynnau
+Galeria | Oriel
+Fixados | Wedi’u pinio
+Arraste uma pasta para cá | Llusgwch ffolder yma
+Recentes | Diweddar
+Nuvem | Cwmwl
+Locais | Lleoliadau
+Este computador | Y cyfrifiadur hwn
+Extrair tudo | Echdynnu’r cyfan
+Abrir | Agor
+Abrir em nova guia | Agor mewn tab newydd
+Mostrar na pasta | Dangos yn y ffolder
+Desafixar | Dad-binio
+Fixar na barra lateral | Pinio i’r bar ochr
+Mover para cima | Symud i fyny
+Mover para baixo | Symud i lawr
+Fechar guia | Cau’r tab
+Duplicar guia | Dyblygu’r tab
+Fechar as outras guias | Cau’r tabiau eraill
+Nada encontrado | Heb ganfod dim
+Pasta vazia | Mae’r ffolder yn wag
+1 item | 1 eitem
+{0} itens | {0} eitem
+{0} de {1} selecionados | {0} o {1} wedi’u dewis
+procurando… | yn chwilio…
+Ícones | Eiconau
+Detalhes | Manylion
+Compacta | Cryno
+Lado a lado | Teils
+Conteúdo | Cynnwys
+Ver como | Gweld fel
+Ícones extragrandes | Eiconau mawr iawn
+Ícones grandes | Eiconau mawr
+Ícones médios | Eiconau canolig
+Ícones pequenos | Eiconau bach
+Imagem colada | Delwedd wedi’i gludo
+Texto colado | Testun wedi’i gludo
+Extraindo {0}… | Yn echdynnu {0}…
+Extrair para | Echdynnu i
+Extraindo… | Yn echdynnu…
+Vazio | Gwag
+Abrir com | Agor gyda
+Ordenar por | Trefnu yn ôl
+Nome | Enw
+Data | Dyddiad
+Tipo | Math
+Tamanho | Maint
+Crescente | Esgynnol
+Decrescente | Disgynnol
+Agrupar por | Grwpio yn ôl
+Nenhum | Dim
+Agrupar esta pasta por | Grwpio’r ffolder hon yn ôl
+Desafixar da barra lateral | Dad-binio o’r bar ochr
+Espiar | Cipolwg
+Espaço | Bylchwr
+Abrir com… | Agor gyda…
+Manter no Dock | Cadw yn y Dock
+Recortar | Torri
+Copiar | Copïo
+Copiar caminho | Copïo’r llwybr
+Duplicar | Dyblygu
+Extrair para… | Echdynnu i…
+Extrair aqui | Echdynnu yma
+Compactar | Cywasgu
+Renomear | Ailenwi
+Mover para a Lixeira | Symud i’r Bin Ailgylchu
+Propriedades | Priodweddau
+Extrair tudo para… | Echdynnu’r cyfan i…
+Colar | Gludo
+Esconder arquivos ocultos | Cuddio ffeiliau cudd
+Mostrar arquivos ocultos | Dangos ffeiliau cudd
+Atualizar | Adnewyddu
+Manter esta pasta no Dock | Cadw’r ffolder hon yn y Dock
+Abrir no Terminal | Agor yn y Derfynell
+Abrir no Explorer do Windows | Agor yn Chwilotwr Ffeiliau
+Local | Lleoliad
+Uso | Defnydd
+Modificado | Addaswyd
+Disco | Gyriant
+Pasta | Ffolder ffeiliau
+Disco removível | Disg Symudadwy
+Disco local | Disg Lleol
+Pastas | Ffolderi
+No futuro | Yn y dyfodol
+Hoje | Heddiw
+Ontem | Ddoe
+Nesta semana | Yn gynharach yr wythnos hon
+Semana passada | Yr wythnos ddiwethaf
+Neste mês | Yn gynharach y mis hwn
+Mês passado | Y mis diwethaf
+Neste ano | Yn gynharach eleni
+Há mais tempo | Amser maith yn ôl
+Enormes, de 1 GB ou mais | Enfawr, 1 GB neu fwy
+Muito grandes, de 128 MB a 1 GB | Mawr iawn, 128 MB i 1 GB
+Grandes, de 16 a 128 MB | Mawr, 16 i 128 MB
+Médios, de 1 a 16 MB | Canolig, 1 i 16 MB
+Pequenos, de 16 KB a 1 MB | Bach, 16 KB i 1 MB
+Minúsculos, até 16 KB | Bach iawn, hyd at 16 KB
+Vazios | Gwag
+{0} de {1} usados | {0} o {1} wedi’u defnyddio
+Hoje, {0} | Heddiw, {0}
+Ontem, {0} | Ddoe, {0}
+Salvar | Cadw
+Selecionar pasta | Dewis ffolder
+Cancelar | Canslo
+Usar a janela do Windows desta vez | Defnyddio ffenestr Windows y tro hwn
+{0} livres de {1} | {0} yn rhydd o {1}
+Ajustes do MacFiles | Gosodiadau MacFiles
+Geral | Cyffredinol
+Barra lateral | Bar ochr
+No lugar do Explorer | Yn lle’r Chwilotwr
+Atalhos | Llwybrau byr
+Sobre | Ynghylch
+Iniciar com o Windows | Cychwyn gyda Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Mae’n barod yn y cefndir, er mwyn i ffolderi agor ar unwaith.
+Aparência | Golwg
+Tema | Thema
+Automático | Awto
+Claro | Golau
+Escuro | Tywyll
+Azul | Glas
+Roxo | Porffor
+Rosa | Pinc
+Vermelho | Coch
+Laranja | Oren
+Verde | Gwyrdd
+Grafite | Graffit
+Cor de destaque | Lliw acen
+Encerrar o MacFiles | Gadael MacFiles
+Encerrar | Gadael
+Mostrar como | Dangos fel
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Mewn unrhyw ffolder, daliwch Ctrl a throi olwyn y llygoden i newid y maint. Ar ôl yr eicon lleiaf, daw’r manylion.
+Ordem | Trefn
+Sentido | Cyfeiriad
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | I grwpio un ffolder yn unig, defnyddiwch y botwm trefnu ar frig ei ffenestr.
+Animar os arquivos ao mover | Animeiddio ffeiliau wrth eu symud
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Mae adran sydd wedi’i diffodd yn aros ar gau: cliciwch ei henw i’w hagor. Mae Diweddar yn diflannu’n llwyr.
+Pastas fixadas | Ffolderi wedi’u pinio
+Nenhuma: use o botão direito em uma pasta para fixar | Dim un: de-gliciwch ffolder i’w phinio
+Abrir pastas e discos no MacFiles | Agor ffolderi a gyriannau yn MacFiles
+Trocar as janelas do Explorer | Disodli ffenestri Chwilotwr Ffeiliau
+Trocar as janelas de Abrir e Salvar | Disodli’r ffenestri Agor a Chadw
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Mae’r cyntaf yn newid y gofrestrfa ar gyfer eich cyfrif chi, ac yn ei hadfer pan fyddwch yn ei ddiffodd. Mae’r ail yn gofalu am Win+E a’r rhaglenni sy’n agor Chwilotwr Ffeiliau. Yno y bydd y Bin Ailgylchu a’r Panel Rheoli yn agor o hyd.
+Programas que ficam com a janela do Windows | Rhaglenni sy’n cadw ffenestr Windows
+Nomes, separados por vírgula | Enwau, gyda choma rhyngddynt
+Exemplo: photoshop, winword. | Enghraifft: photoshop, winword.
+Fixar pastas e programas no Dock | Cadw ffolderi a rhaglenni yn y Dock
+Conectado | Wedi cysylltu
+Não encontrado | Heb ei ganfod
+Precisa da versão {0} | Mae angen fersiwn {0}
+O MacBar está fechado | Mae MacBar ar gau
+Não encontrada | Heb ei chanfod
+Escolher… | Dewis…
+Onde está o MacBar? | Ble mae MacBar?
+Pasta do MacBar | Ffolder MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Fersiwn {0} sydd wedi’i gosod. Diweddarwch hi yng Ngosodiadau MacBar ac agorwch y dudalen hon eto.
+Não há um MacBar.exe nessa pasta. | Does dim MacBar.exe yn y ffolder honno.
+Guias | Tabiau
+Reabrir a última fechada | Ailagor y tab olaf a gaewyd
+Nova janela | Ffenestr newydd
+Ver | Gweld
+Espiar o arquivo | Cipolwg ar y ffeil
+Mudar o tamanho, até virar detalhes | Newid y maint, hyd at y manylion
+roda do mouse | olwyn y llygoden
+Trocar a visualização | Newid y wedd
+Ctrl+1 a Ctrl+5 | Ctrl+1 i Ctrl+5
+Digitar um caminho | Teipio llwybr
+Arquivos | Ffeiliau
+Versão | Fersiwn
+Atualização | Diweddariadau
+Atualizar sozinho | Diweddaru’n awtomatig
+Há a versão {0} | Mae fersiwn {0} ar gael
+Versão nova | Fersiwn newydd
+Procurar | Gwirio
+Atualizar agora | Diweddaru nawr
+Baixando: {0}% | Yn llwytho i lawr: {0}%
+Você já tem a última | Mae’r fersiwn ddiweddaraf gennych
+Sem conexão para procurar agora | Dim modd gwirio nawr: dim cysylltiad
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Mae’n gwirio GitHub bob chwe awr ac yn diweddaru pan na fydd ffenestr MacFiles ar agor.
+Pasta dos ajustes | Ffolder y gosodiadau
+Este zip está danificado ou incompleto. | Mae’r zip hwn wedi’i ddifrodi neu’n anghyflawn.
+O Windows não deixa abrir esta pasta. | Dydy Windows ddim yn gadael i’r ffolder hon agor.
+Esta pasta não existe mais. | Dydy’r ffolder hon ddim yn bodoli mwyach.
+Não deu para abrir esta pasta. | Doedd dim modd agor y ffolder hon.
+A atualização publicada não tem a assinatura certa. | Dydy’r llofnod cywir ddim ar y diweddariad a gyhoeddwyd.
+O arquivo baixado não confere com o publicado. | Dydy’r ffeil a lwythwyd i lawr ddim yn cyfateb i’r un a gyhoeddwyd.
+O pacote veio incompleto. | Mae’r pecyn yn anghyflawn.
+O arquivo é grande demais. | Mae’r ffeil yn rhy fawr.
+Este item não está mais no zip. | Dydy’r eitem hon ddim yn y zip mwyach.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Mae cyfrinair ar y zip hwn, a dydy MacFiles ddim yn gallu agor rhai felly eto. Defnyddiwch “Agor gyda…” i ddewis rhaglen arall.
+Baixando o .NET da Microsoft… | Yn llwytho .NET i lawr o Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Dydy’r .NET a lwythwyd i lawr ddim wedi’i lofnodi gan Microsoft, felly chafodd e ddim ei agor. Rhowch gynnig arall arni.
+Instalando o .NET. O Windows vai pedir sua permissão… | Yn gosod .NET. Bydd Windows yn gofyn am eich caniatâd…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | Mae angen .NET 11 ar MacFiles i agor, a chafodd ei osod ei ganslo.
+Não deu para instalar o .NET 11 (código {0}). | Doedd dim modd gosod .NET 11 (cod {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Dim cysylltiad i lwytho .NET 11 i lawr. Gwiriwch y rhyngrwyd a rhowch gynnig arall arni.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | Mae angen Windows 10 (2004) neu fwy diweddar ar MacFiles.
+Fechando o MacFiles… | Yn cau MacFiles…
+Copiando os arquivos… | Yn copïo’r ffeiliau…
+Criando os atalhos… | Yn creu’r llwybrau byr…
+Pronto | Wedi gorffen
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Dydy Windows ddim yn gadael cadw yn y ffolder hon. Ewch yn ôl a dewiswch un o’ch ffolderi eich hun.
+Este arquivo não traz o MacFiles dentro. | Dydy MacFiles ddim yn y ffeil hon.
+O pacote está estragado. Baixe o instalador de novo. | Mae’r pecyn wedi’i ddifrodi. Llwythwch y gosodwr i lawr eto.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | Mae MacFiles ar agor o hyd. Dewiswch Gadael yn ei Osodiadau a rhowch gynnig arall arni.
+O MacFiles não está mais nesta pasta. | Dydy MacFiles ddim yn y ffolder hon mwyach.
+Tirando os atalhos… | Yn tynnu’r llwybrau byr…
+Apagando os arquivos… | Yn dileu’r ffeiliau…
+Levando seus ajustes para a Lixeira… | Yn symud eich gosodiadau i’r Bin Ailgylchu…
+Instalador do MacFiles | Gosodwr MacFiles
+Minimizar | Lleihau
+Fechar janela | Cau’r ffenestr
+Explorador de arquivos para Windows | Chwilotwr ffeiliau ar gyfer Windows
+Desinstalar | Dadosod
+Instalar | Gosod
+Idioma | Iaith
+Local de instalação | Lleoliad gosod
+Adicionar atalho na área de trabalho | Ychwanegu llwybr byr at y bwrdd gwaith
+Apagar os arquivos de configuração | Dileu’r ffeiliau gosodiadau
+Seus ajustes vão para a Lixeira | Bydd eich gosodiadau’n mynd i’r Bin Ailgylchu
+Fechar | Cau
+Versão {0} | Fersiwn {0}
+Desinstalador do MacFiles | Dadosodwr MacFiles
+O MacFiles não está instalado | Dydy MacFiles ddim wedi’i osod
+Desinstalar o MacFiles | Dadosod MacFiles
+Como você quer instalar? | Sut hoffech chi osod?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Bydd yr ap a’i lwybrau byr yn cael eu tynnu o’r cyfrifiadur. Bydd eich ffeiliau’n aros fel y maen nhw.
+Escolha a pasta e os atalhos. | Dewiswch y ffolder a’r llwybrau byr.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | Mae angen .NET 11 ar MacFiles, a dydy e ddim ar y cyfrifiadur hwn. Bydd yn cael ei lwytho i lawr o Microsoft (hyd at 75 MB), a bydd Windows yn gofyn am eich caniatâd.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | Mae MacFiles yn disodli ffenestri Chwilotwr Ffeiliau a’r ffenestri Agor a Chadw. Gallwch ddiffodd hyn yn ei Osodiadau.
+Desinstalando o MacFiles | Yn dadosod MacFiles
+Instalando o MacFiles | Yn gosod MacFiles
+Atualizando o MacFiles | Yn diweddaru MacFiles
+Preparando… | Yn paratoi…
+Não deu certo | Aeth rhywbeth o’i le
+MacFiles desinstalado | MacFiles wedi’i ddadosod
+Tudo pronto! | Popeth yn barod!
+Valeu por ter usado. | Diolch am ei ddefnyddio.
+O MacFiles está instalado e pode ser aberto agora. | Mae MacFiles wedi’i osod ac yn barod i’w agor.
+Abrir o MacFiles | Agor MacFiles
+Onde instalar o MacFiles | Ble i osod MacFiles
+Escolher | Dewis
+Desenvolvido por | Datblygwyd gan
+O idioma novo aparece quando o MacFiles reabrir. | Bydd yr iaith newydd yn ymddangos pan fydd MacFiles yn ailagor.
+Reabrir agora | Ailagor nawr
+bytes KB MB GB TB | beit KB MB GB TB

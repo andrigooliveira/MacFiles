@@ -1,0 +1,256 @@
+# Português | कोंकणी
+Tamanho dos ícones | आयकनांचो आकार
+Voltar | फाटीं
+Avançar | फुडें
+Buscar | सोदचें
+Visualização | दृश्य
+Ordenar e agrupar | क्रम आनी गट
+Nova pasta | नवो फोल्डर
+Nova guia | नवो टॅब
+Ajustes | सेटिंग्स
+Favoritos | आवडीचे
+Galeria | गॅलरी
+Fixados | पिन केल्ले
+Arraste uma pasta para cá | फोल्डर हांगा ओडून हाडचो
+Recentes | हालींचे
+Nuvem | क्लावड
+Locais | थळां
+Este computador | हो PC
+Extrair tudo | सगळें काडचें
+Abrir | उगडचें
+Abrir em nova guia | नव्या टॅबांत उगडचें
+Mostrar na pasta | फोल्डरांत दाखोवचें
+Desafixar | अनपिन करचें
+Fixar na barra lateral | साइडबाराचेर पिन करचें
+Mover para cima | वयर हालोवचें
+Mover para baixo | सकयल हालोवचें
+Fechar guia | टॅब बंद करचो
+Duplicar guia | टॅबाची दुसरी प्रत करची
+Fechar as outras guias | हेर टॅब बंद करचे
+Nada encontrado | कांयच मेळूंक ना
+Pasta vazia | हो फोल्डर रितो आसा
+1 item | 1 आयटम
+{0} itens | {0} आयटम
+{0} de {1} selecionados | {1} मदले {0} वेंचल्यात
+procurando… | सोदता…
+Ícones | आयकन
+Detalhes | तपशील
+Compacta | संक्षिप्त
+Lado a lado | टायल्स
+Conteúdo | मजकूर
+Ver como | अशें पळोवचें
+Ícones extragrandes | खूब व्हड आयकन
+Ícones grandes | व्हड आयकन
+Ícones médios | मध्यम आयकन
+Ícones pequenos | ल्हान आयकन
+Imagem colada | दसयल्ली प्रतिमा
+Texto colado | दसयल्लो उतारो
+Extraindo {0}… | {0} काडटा…
+Extrair para | फोल्डरांत काडचें
+Extraindo… | काडटा…
+Vazio | रितें
+Abrir com | हाचे वांगडा उगडचें
+Ordenar por | हाचे प्रमाण क्रम लावचो
+Nome | नांव
+Data | तारीख
+Tipo | प्रकार
+Tamanho | आकार
+Crescente | चडटो
+Decrescente | देंवतो
+Agrupar por | हाचे प्रमाण गट करचे
+Nenhum | कांयच ना
+Agrupar esta pasta por | ह्या फोल्डराचे हाचे प्रमाण गट करचे
+Desafixar da barra lateral | साइडबारावयल्यान अनपिन करचें
+Espiar | पूर्वनियाळ
+Espaço | स्पेस
+Abrir com… | हाचे वांगडा उगडचें…
+Manter no Dock | Dock-आंत दवरचें
+Recortar | कापचें
+Copiar | नक्कल करची
+Copiar caminho | पाथाची नक्कल करची
+Duplicar | दुसरी प्रत करची
+Extrair para… | फोल्डरांत काडचें…
+Extrair aqui | हांगा काडचें
+Compactar | कॉम्प्रेस करचें
+Renomear | नांव बदलचें
+Mover para a Lixeira | रिसायकल बिनांत हालोवचें
+Propriedades | गुणधर्म
+Extrair tudo para… | सगळें फोल्डरांत काडचें…
+Colar | दसोवचें
+Esconder arquivos ocultos | लिपिल्ल्यो फायली दाखोवच्यो न्हय
+Mostrar arquivos ocultos | लिपिल्ल्यो फायली दाखोवच्यो
+Atualizar | रिफ्रेश करचें
+Manter esta pasta no Dock | हो फोल्डर Dock-आंत दवरचो
+Abrir no Terminal | टर्मिनलांत उगडचें
+Abrir no Explorer do Windows | फायल एक्सप्लोररांत उगडचें
+Local | थळ
+Uso | वापर
+Modificado | बदल केल्ली तारीख
+Disco | ड्रायव्ह
+Pasta | फायल फोल्डर
+Disco removível | काडपा सारकी डिस्क
+Disco local | थळावी डिस्क
+Pastas | फोल्डर
+No futuro | फुडारांत
+Hoje | आयज
+Ontem | काल
+Nesta semana | ह्या सप्तकांत
+Semana passada | फाटल्या सप्तकांत
+Neste mês | ह्या म्हयन्यांत
+Mês passado | फाटल्या म्हयन्यांत
+Neste ano | ह्या वर्सा
+Há mais tempo | खूब आदीं
+Enormes, de 1 GB ou mais | भोव व्हड, 1 GB वा चड
+Muito grandes, de 128 MB a 1 GB | खूब व्हड, 128 MB ते 1 GB
+Grandes, de 16 a 128 MB | व्हड, 16 ते 128 MB
+Médios, de 1 a 16 MB | मध्यम, 1 ते 16 MB
+Pequenos, de 16 KB a 1 MB | ल्हान, 16 KB ते 1 MB
+Minúsculos, até 16 KB | खूब ल्हान, 16 KB मेरेन
+Vazios | रित्यो
+{0} de {1} usados | {1} मदले {0} वापरल्यात
+Hoje, {0} | आयज, {0}
+Ontem, {0} | काल, {0}
+Salvar | सांबाळचें
+Selecionar pasta | फोल्डर वेंचचो
+Cancelar | रद्द करचें
+Usar a janela do Windows desta vez | ह्या खेपे Windows-ची विंडो वापरची
+{0} livres de {1} | {1} मदले {0} मेकळे
+Ajustes do MacFiles | MacFiles सेटिंग्स
+Geral | सामान्य
+Barra lateral | साइडबार
+No lugar do Explorer | एक्सप्लोररा बदला
+Atalhos | शॉर्टकट
+Sobre | विशीं
+Iniciar com o Windows | Windows वांगडा सुरू करचें
+Fica pronto em segundo plano, para as pastas abrirem na hora. | फाटभूंयेर तयार उरता, देखून फोल्डर रोखडेच उगडटात.
+Aparência | रूप
+Tema | थीम
+Automático | आपसूक
+Claro | उजवाडी
+Escuro | काळखी
+Azul | निळो
+Roxo | जांबळो
+Rosa | गुलाबी
+Vermelho | तांबडो
+Laranja | नारिंगी
+Verde | पाचवो
+Grafite | ग्रॅफायट
+Cor de destaque | ॲक्सेंट रंग
+Encerrar o MacFiles | MacFiles-आंतल्यान भायर सरचें
+Encerrar | भायर सरचें
+Mostrar como | अशें दाखोवचें
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | खंयच्याय फोल्डरांत Ctrl दामून माऊस व्हील घुंवडायल्यार आकार बदलता. सगळ्यांत ल्हान आयकना उपरांत तपशील दृश्य येता.
+Ordem | क्रम
+Sentido | दिका
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | फकत एकाच फोल्डराचे गट करपाक, ताच्या विंडोंत वयर आशिल्लें क्रमाचें बटन वापरचें.
+Animar os arquivos ao mover | फायली हालतना ॲनिमेशन दाखोवचें
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | बंद केल्लो विभाग धांपिल्लो उरता: उगडपाक ताच्या नांवाचेर क्लिक करचें. “हालींचे” पुरायपणान ना जाता.
+Pastas fixadas | पिन केल्ले फोल्डर
+Nenhuma: use o botão direito em uma pasta para fixar | कांयच ना: पिन करपाक फोल्डराचेर राइट-क्लिक करचें
+Abrir pastas e discos no MacFiles | फोल्डर आनी ड्रायव्ह MacFiles-आंत उगडचे
+Trocar as janelas do Explorer | फायल एक्सप्लोरराच्यो विंडो बदलच्यो
+Trocar as janelas de Abrir e Salvar | उगडपाच्यो आनी सांबाळपाच्यो विंडो बदलच्यो
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | पयलो पर्याय तुमच्या वापरप्याच्या खात्याची रजिस्ट्री बदलता आनी बंद केल्यार ती पयलीं सारकी करता. दुसरो Win+E आनी फायल एक्सप्लोरर उगडपी प्रोग्राम सांबाळटा. रिसायकल बिन आनी कंट्रोल पॅनल एक्सप्लोररांतच उगडटात.
+Programas que ficam com a janela do Windows | Windows-चीच विंडो वापरपी प्रोग्राम
+Nomes, separados por vírgula | नांवां, स्वल्पविरामान वेगळीं केल्लीं
+Exemplo: photoshop, winword. | देख: photoshop, winword.
+Fixar pastas e programas no Dock | फोल्डर आनी प्रोग्राम Dock-आंत दवरचे
+Conectado | जोडलां
+Não encontrado | मेळूंक ना
+Precisa da versão {0} | आवृत्ती {0} जाय
+O MacBar está fechado | MacBar बंद आसा
+Não encontrada | मेळूंक ना
+Escolher… | वेंचचें…
+Onde está o MacBar? | MacBar खंय आसा?
+Pasta do MacBar | MacBar-चो फोल्डर
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | आवृत्ती {0} इन्स्टॉल केल्ली आसा. MacBar-च्या सेटिंग्सांतल्यान ती अपडेट करची आनी हें पान परतून उगडचें.
+Não há um MacBar.exe nessa pasta. | त्या फोल्डरांत MacBar.exe ना.
+Guias | टॅब
+Reabrir a última fechada | निमणो बंद केल्लो टॅब परतून उगडचो
+Nova janela | नवी विंडो
+Ver | दृश्य
+Espiar o arquivo | फायलीचो पूर्वनियाळ
+Mudar o tamanho, até virar detalhes | आकार बदलचो, तपशील दृश्या मेरेन
+roda do mouse | माऊस व्हील
+Trocar a visualização | दृश्य बदलचें
+Ctrl+1 a Ctrl+5 | Ctrl+1 ते Ctrl+5
+Digitar um caminho | पाथ टायप करचो
+Arquivos | फायली
+Versão | आवृत्ती
+Atualização | अपडेट
+Atualizar sozinho | आपसूक अपडेट करचें
+Há a versão {0} | आवृत्ती {0} उपलब्ध आसा
+Versão nova | नवी आवृत्ती
+Procurar | तपासचें
+Atualizar agora | आतां अपडेट करचें
+Baixando: {0}% | डावनलोड जाता: {0}%
+Você já tem a última | तुमचे कडेन निमाणी आवृत्ती आसा
+Sem conexão para procurar agora | आतां तपासूंक जायना: कनेक्शन ना
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | दर स वरांनी GitHub-आचेर तपासता आनी MacFiles-ची एकूय विंडो उगडी नासतना अपडेट करता.
+Pasta dos ajustes | सेटिंग्सांचो फोल्डर
+Este zip está danificado ou incompleto. | ही zip इबाडिल्ली वा अर्दवट आसा.
+O Windows não deixa abrir esta pasta. | Windows हो फोल्डर उगडूंक दिना.
+Esta pasta não existe mais. | हो फोल्डर आतां अस्तित्वांत ना.
+Não deu para abrir esta pasta. | हो फोल्डर उगडूंक जालो ना.
+A atualização publicada não tem a assinatura certa. | उजवाडायिल्ल्या अपडेटाची सही बरोबर ना.
+O arquivo baixado não confere com o publicado. | डावनलोड केल्ली फायल उजवाडायिल्ल्या फायलीकडेन जुळना.
+O pacote veio incompleto. | पॅकेज अर्दवट आसा.
+O arquivo é grande demais. | फायल खूब व्हड आसा.
+Este item não está mais no zip. | हो आयटम आतां zip-आंत ना.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | ह्या zip-आक पासवर्ड आसा आनी MacFiles अजून तसल्यो zip उगडूंक शकना. दुसरो प्रोग्राम वेंचपाक “हाचे वांगडा उगडचें…” वापरचें.
+Baixando o .NET da Microsoft… | Microsoft कडल्यान .NET डावनलोड जाता…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | डावनलोड केल्ल्या .NET-आचेर Microsoft-ची सही ना, देखून तें उगडूंक ना. परतून यत्न करचो.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET इन्स्टॉल जाता. Windows तुमची परवानगी मागतलें…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles उगडपाक .NET 11 जाय, आनी ताचें इन्स्टॉलेशन रद्द जालें.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 इन्स्टॉल करूंक जालें ना (कोड {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 डावनलोड करपाक कनेक्शन ना. इंटरनेट तपासचें आनी परतून यत्न करचो.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles-आक Windows 10 (2004) वा ते उपरांतची आवृत्ती जाय.
+Fechando o MacFiles… | MacFiles बंद जाता…
+Copiando os arquivos… | फायलींची नक्कल जाता…
+Criando os atalhos… | शॉर्टकट तयार जातात…
+Pronto | जालें
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ह्या फोल्डरांत सांबाळूंक दिना. फाटीं वचचें आनी तुमचो स्वताचो फोल्डर वेंचचो.
+Este arquivo não traz o MacFiles dentro. | ह्या फायलींत MacFiles ना.
+O pacote está estragado. Baixe o instalador de novo. | पॅकेज इबाडलां. इन्स्टॉलर परतून डावनलोड करचो.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles अजून उगडें आसा. ताच्या सेटिंग्सांत “भायर सरचें” वेंचचें आनी परतून यत्न करचो.
+O MacFiles não está mais nesta pasta. | MacFiles आतां ह्या फोल्डरांत ना.
+Tirando os atalhos… | शॉर्टकट काडून उडयता…
+Apagando os arquivos… | फायली वगळायता…
+Levando seus ajustes para a Lixeira… | तुमचीं सेटिंग्स रिसायकल बिनांत हालयता…
+Instalador do MacFiles | MacFiles इन्स्टॉलर
+Minimizar | ल्हान करचें
+Fechar janela | विंडो बंद करची
+Explorador de arquivos para Windows | Windows खातीर फायल एक्सप्लोरर
+Desinstalar | अनइन्स्टॉल करचें
+Instalar | इन्स्टॉल करचें
+Idioma | भास
+Local de instalação | इन्स्टॉल करपाचें थळ
+Adicionar atalho na área de trabalho | डेस्कटॉपाचेर शॉर्टकट जोडचो
+Apagar os arquivos de configuração | सेटिंग्सांच्यो फायली वगळावच्यो
+Seus ajustes vão para a Lixeira | तुमचीं सेटिंग्स रिसायकल बिनांत वतलीं
+Fechar | बंद करचें
+Versão {0} | आवृत्ती {0}
+Desinstalador do MacFiles | MacFiles अनइन्स्टॉलर
+O MacFiles não está instalado | MacFiles इन्स्टॉल केल्लें ना
+Desinstalar o MacFiles | MacFiles अनइन्स्टॉल करचें
+Como você quer instalar? | तुमकां कशें इन्स्टॉल करपाचें आसा?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | ॲप आनी ताचे शॉर्टकट संगणकावयल्यान वतले. तुमच्यो फायली आसात तश्योच उरतल्यो.
+Escolha a pasta e os atalhos. | फोल्डर आनी शॉर्टकट वेंचचे.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles-आक .NET 11 जाय, जें ह्या संगणकाचेर ना. तें Microsoft कडल्यान डावनलोड जातलें (75 MB मेरेन), आनी Windows तुमची परवानगी मागतलें.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles फायल एक्सप्लोरराच्या तशेंच उगडपाच्या आनी सांबाळपाच्या विंडोंची सुवात घेता. ताच्या सेटिंग्सांत हें बंद करूं येता.
+Desinstalando o MacFiles | MacFiles अनइन्स्टॉल जाता
+Instalando o MacFiles | MacFiles इन्स्टॉल जाता
+Atualizando o MacFiles | MacFiles अपडेट जाता
+Preparando… | तयारी जाता…
+Não deu certo | कितें तरी चुकलें
+MacFiles desinstalado | MacFiles अनइन्स्टॉल जालें
+Tudo pronto! | सगळें तयार!
+Valeu por ter usado. | वापरिल्ल्या खातीर देव बरें करूं.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles इन्स्टॉल जालां आनी आतां उगडूं येता.
+Abrir o MacFiles | MacFiles उगडचें
+Onde instalar o MacFiles | MacFiles खंय इन्स्टॉल करचें
+Escolher | वेंचचें
+Desenvolvido por | विकसक:
+O idioma novo aparece quando o MacFiles reabrir. | MacFiles परतून उगडटकच नवी भास दिसतली.
+Reabrir agora | आतां परतून उगडचें
+bytes KB MB GB TB | बायट KB MB GB TB

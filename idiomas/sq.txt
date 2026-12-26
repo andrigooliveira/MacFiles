@@ -1,0 +1,256 @@
+# Português | Shqip
+Tamanho dos ícones | Madhësia e ikonave
+Voltar | Prapa
+Avançar | Përpara
+Buscar | Kërko
+Visualização | Pamja
+Ordenar e agrupar | Renditja dhe grupimi
+Nova pasta | Dosje e re
+Nova guia | Skedë e re
+Ajustes | Cilësimet
+Favoritos | Të preferuarat
+Galeria | Galeria
+Fixados | Të gozhduara
+Arraste uma pasta para cá | Zvarrit një dosje këtu
+Recentes | Të fundit
+Nuvem | Reja
+Locais | Vendndodhjet
+Este computador | Ky kompjuter
+Extrair tudo | Nxirr të gjitha
+Abrir | Hap
+Abrir em nova guia | Hap në skedë të re
+Mostrar na pasta | Shfaq në dosje
+Desafixar | Zhgozhdo
+Fixar na barra lateral | Gozhdo në shiritin anësor
+Mover para cima | Zhvendos lart
+Mover para baixo | Zhvendos poshtë
+Fechar guia | Mbyll skedën
+Duplicar guia | Dyfisho skedën
+Fechar as outras guias | Mbyll skedat e tjera
+Nada encontrado | Nuk u gjet asgjë
+Pasta vazia | Kjo dosje është bosh
+1 item | 1 artikull
+{0} itens | {0} artikuj
+{0} de {1} selecionados | {0} nga {1} të zgjedhur
+procurando… | po kërkon…
+Ícones | Ikona
+Detalhes | Detaje
+Compacta | Kompakte
+Lado a lado | Pllaka
+Conteúdo | Përmbajtja
+Ver como | Shiko si
+Ícones extragrandes | Ikona shumë të mëdha
+Ícones grandes | Ikona të mëdha
+Ícones médios | Ikona mesatare
+Ícones pequenos | Ikona të vogla
+Imagem colada | Imazh i ngjitur
+Texto colado | Tekst i ngjitur
+Extraindo {0}… | Po nxirret {0}…
+Extrair para | Nxirr te
+Extraindo… | Po nxirret…
+Vazio | Bosh
+Abrir com | Hap me
+Ordenar por | Rendit sipas
+Nome | Emri
+Data | Data
+Tipo | Lloji
+Tamanho | Madhësia
+Crescente | Rritëse
+Decrescente | Zbritëse
+Agrupar por | Grupo sipas
+Nenhum | Asnjë
+Agrupar esta pasta por | Grupo këtë dosje sipas
+Desafixar da barra lateral | Zhgozhdo nga shiriti anësor
+Espiar | Shiko paraprakisht
+Espaço | Hapësirë
+Abrir com… | Hap me…
+Manter no Dock | Mbaj në Dock
+Recortar | Prit
+Copiar | Kopjo
+Copiar caminho | Kopjo si shteg
+Duplicar | Dyfisho
+Extrair para… | Nxirr te…
+Extrair aqui | Nxirr këtu
+Compactar | Ngjesh
+Renomear | Riemërto
+Mover para a Lixeira | Zhvendos në Koshin e riciklimit
+Propriedades | Vetitë
+Extrair tudo para… | Nxirr të gjitha te…
+Colar | Ngjit
+Esconder arquivos ocultos | Mos shfaq skedarët e fshehur
+Mostrar arquivos ocultos | Shfaq skedarët e fshehur
+Atualizar | Rifresko
+Manter esta pasta no Dock | Mbaj këtë dosje në Dock
+Abrir no Terminal | Hap në Terminal
+Abrir no Explorer do Windows | Hap në Eksploruesin e skedarëve
+Local | Vendndodhja
+Uso | Përdorimi
+Modificado | Data e modifikimit
+Disco | Disk
+Pasta | Dosje skedarësh
+Disco removível | Disk i lëvizshëm
+Disco local | Disk lokal
+Pastas | Dosjet
+No futuro | Në të ardhmen
+Hoje | Sot
+Ontem | Dje
+Nesta semana | Më herët këtë javë
+Semana passada | Javën e kaluar
+Neste mês | Më herët këtë muaj
+Mês passado | Muajin e kaluar
+Neste ano | Më herët këtë vit
+Há mais tempo | Shumë kohë më parë
+Enormes, de 1 GB ou mais | Gjigantë, 1 GB ose më shumë
+Muito grandes, de 128 MB a 1 GB | Shumë të mëdhenj, 128 MB deri në 1 GB
+Grandes, de 16 a 128 MB | Të mëdhenj, 16 deri në 128 MB
+Médios, de 1 a 16 MB | Mesatarë, 1 deri në 16 MB
+Pequenos, de 16 KB a 1 MB | Të vegjël, 16 KB deri në 1 MB
+Minúsculos, até 16 KB | Shumë të vegjël, deri në 16 KB
+Vazios | Bosh
+{0} de {1} usados | {0} nga {1} në përdorim
+Hoje, {0} | Sot, {0}
+Ontem, {0} | Dje, {0}
+Salvar | Ruaj
+Selecionar pasta | Zgjidh dosjen
+Cancelar | Anulo
+Usar a janela do Windows desta vez | Përdor dritaren e Windows këtë herë
+{0} livres de {1} | {0} të lira nga {1}
+Ajustes do MacFiles | Cilësimet e MacFiles
+Geral | Të përgjithshme
+Barra lateral | Shiriti anësor
+No lugar do Explorer | Në vend të Eksploruesit
+Atalhos | Shkurtoret
+Sobre | Rreth
+Iniciar com o Windows | Nis bashkë me Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Qëndron gati në sfond, që dosjet të hapen menjëherë.
+Aparência | Pamja e jashtme
+Tema | Tema
+Automático | Automatike
+Claro | E çelët
+Escuro | E errët
+Azul | Blu
+Roxo | Vjollcë
+Rosa | Rozë
+Vermelho | E kuqe
+Laranja | Portokalli
+Verde | E gjelbër
+Grafite | Grafit
+Cor de destaque | Ngjyra e theksimit
+Encerrar o MacFiles | Dil nga MacFiles
+Encerrar | Dil
+Mostrar como | Shfaq si
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Në çdo dosje, Ctrl dhe rrota e miut ndryshojnë madhësinë. Pas ikonës më të vogël, kalohet te detajet.
+Ordem | Renditja
+Sentido | Drejtimi
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Për të grupuar vetëm një dosje, përdor butonin e renditjes në krye të dritares së saj.
+Animar os arquivos ao mover | Animo skedarët kur zhvendosen
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Një seksion i çaktivizuar mbetet i palosur: kliko mbi emrin e tij për ta hapur. Seksioni “Të fundit” zhduket plotësisht.
+Pastas fixadas | Dosjet e gozhduara
+Nenhuma: use o botão direito em uma pasta para fixar | Asnjë: kliko me të djathtën mbi një dosje për ta gozhduar
+Abrir pastas e discos no MacFiles | Hap dosjet dhe disqet në MacFiles
+Trocar as janelas do Explorer | Zëvendëso dritaret e Eksploruesit të skedarëve
+Trocar as janelas de Abrir e Salvar | Zëvendëso dritaret e hapjes dhe të ruajtjes
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | E para ndryshon regjistrin e përdoruesit tënd dhe e kthen siç ishte kur e çaktivizon. E dyta merret me Win+E dhe me programet që hapin Eksploruesin e skedarëve. Koshi i riciklimit dhe Paneli i kontrollit vazhdojnë të hapen atje.
+Programas que ficam com a janela do Windows | Programet që mbajnë dritaren e Windows
+Nomes, separados por vírgula | Emrat, të ndarë me presje
+Exemplo: photoshop, winword. | Shembull: photoshop, winword.
+Fixar pastas e programas no Dock | Gozhdo dosje dhe programe në Dock
+Conectado | I lidhur
+Não encontrado | Nuk u gjet
+Precisa da versão {0} | Kërkon versionin {0}
+O MacBar está fechado | MacBar është i mbyllur
+Não encontrada | Nuk u gjet
+Escolher… | Zgjidh…
+Onde está o MacBar? | Ku ndodhet MacBar?
+Pasta do MacBar | Dosja e MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Është i instaluar versioni {0}. Përditësoje te Cilësimet e MacBar dhe hape përsëri këtë faqe.
+Não há um MacBar.exe nessa pasta. | Në këtë dosje nuk ka MacBar.exe.
+Guias | Skedat
+Reabrir a última fechada | Rihap skedën e fundit të mbyllur
+Nova janela | Dritare e re
+Ver | Pamja
+Espiar o arquivo | Shiko paraprakisht skedarin
+Mudar o tamanho, até virar detalhes | Ndrysho madhësinë, deri te detajet
+roda do mouse | rrota e miut
+Trocar a visualização | Ndrysho pamjen
+Ctrl+1 a Ctrl+5 | Ctrl+1 deri në Ctrl+5
+Digitar um caminho | Shkruaj një shteg
+Arquivos | Skedarët
+Versão | Versioni
+Atualização | Përditësimi
+Atualizar sozinho | Përditëso automatikisht
+Há a versão {0} | Ofrohet versioni {0}
+Versão nova | Version i ri
+Procurar | Kontrollo
+Atualizar agora | Përditëso tani
+Baixando: {0}% | Po shkarkohet: {0}%
+Você já tem a última | Ke versionin më të fundit
+Sem conexão para procurar agora | Nuk mund të kontrollohet tani: nuk ka lidhje
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Kontrollon në GitHub çdo gjashtë orë dhe përditësohet kur nuk është e hapur asnjë dritare e MacFiles.
+Pasta dos ajustes | Dosja e cilësimeve
+Este zip está danificado ou incompleto. | Ky zip është i dëmtuar ose i paplotë.
+O Windows não deixa abrir esta pasta. | Windows nuk lejon hapjen e kësaj dosjeje.
+Esta pasta não existe mais. | Kjo dosje nuk ekziston më.
+Não deu para abrir esta pasta. | Kjo dosje nuk u hap dot.
+A atualização publicada não tem a assinatura certa. | Përditësimi i publikuar nuk ka nënshkrimin e duhur.
+O arquivo baixado não confere com o publicado. | Skedari i shkarkuar nuk përputhet me atë të publikuar.
+O pacote veio incompleto. | Paketa është e paplotë.
+O arquivo é grande demais. | Skedari është tepër i madh.
+Este item não está mais no zip. | Ky artikull nuk është më në zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Ky zip është i mbrojtur me fjalëkalim dhe MacFiles ende nuk i hap skedarët e tillë. Përdor “Hap me…” për të zgjedhur një program tjetër.
+Baixando o .NET da Microsoft… | Po shkarkohet .NET nga Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | .NET i shkarkuar nuk ka nënshkrimin e Microsoft, prandaj nuk u hap. Provo përsëri.
+Instalando o .NET. O Windows vai pedir sua permissão… | Po instalohet .NET. Windows do të kërkojë lejen tënde…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles ka nevojë për .NET 11 që të hapet, por instalimi i tij u anulua.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 nuk u instalua dot (kodi {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Nuk ka lidhje për të shkarkuar .NET 11. Kontrollo internetin dhe provo përsëri.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles kërkon Windows 10 (2004) ose më të ri.
+Fechando o MacFiles… | Po mbyllet MacFiles…
+Copiando os arquivos… | Po kopjohen skedarët…
+Criando os atalhos… | Po krijohen shkurtoret…
+Pronto | U krye
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows nuk lejon të shkruhet në këtë dosje. Kthehu prapa dhe zgjidh një dosje tënden.
+Este arquivo não traz o MacFiles dentro. | Ky skedar nuk e përmban MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | Paketa është e dëmtuar. Shkarkoje përsëri instaluesin.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles është ende i hapur. Dil prej tij te Cilësimet e tij dhe provo përsëri.
+O MacFiles não está mais nesta pasta. | MacFiles nuk ndodhet më në këtë dosje.
+Tirando os atalhos… | Po hiqen shkurtoret…
+Apagando os arquivos… | Po fshihen skedarët…
+Levando seus ajustes para a Lixeira… | Cilësimet po zhvendosen në Koshin e riciklimit…
+Instalador do MacFiles | Instaluesi i MacFiles
+Minimizar | Minimizo
+Fechar janela | Mbyll dritaren
+Explorador de arquivos para Windows | Eksplorues skedarësh për Windows
+Desinstalar | Çinstalo
+Instalar | Instalo
+Idioma | Gjuha
+Local de instalação | Vendi i instalimit
+Adicionar atalho na área de trabalho | Shto një shkurtore në desktop
+Apagar os arquivos de configuração | Fshi skedarët e cilësimeve
+Seus ajustes vão para a Lixeira | Cilësimet e tua shkojnë në Koshin e riciklimit
+Fechar | Mbyll
+Versão {0} | Versioni {0}
+Desinstalador do MacFiles | Çinstaluesi i MacFiles
+O MacFiles não está instalado | MacFiles nuk është i instaluar
+Desinstalar o MacFiles | Çinstalo MacFiles
+Como você quer instalar? | Si dëshiron ta instalosh?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Aplikacioni dhe shkurtoret e tij do të hiqen nga kompjuteri. Skedarët e tu mbeten siç janë.
+Escolha a pasta e os atalhos. | Zgjidh dosjen dhe shkurtoret.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles ka nevojë për .NET 11, që mungon në këtë kompjuter. Ai do të shkarkohet nga Microsoft (deri në 75 MB) dhe Windows do të kërkojë lejen tënde.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles zëvendëson dritaret e Eksploruesit të skedarëve dhe ato të hapjes e të ruajtjes. Mund ta çaktivizosh te Cilësimet e tij.
+Desinstalando o MacFiles | Po çinstalohet MacFiles
+Instalando o MacFiles | Po instalohet MacFiles
+Atualizando o MacFiles | Po përditësohet MacFiles
+Preparando… | Po përgatitet…
+Não deu certo | Diçka shkoi keq
+MacFiles desinstalado | MacFiles u çinstalua
+Tudo pronto! | Gjithçka gati!
+Valeu por ter usado. | Faleminderit që e përdore.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles është i instaluar dhe gati për t’u hapur.
+Abrir o MacFiles | Hap MacFiles
+Onde instalar o MacFiles | Ku të instalohet MacFiles
+Escolher | Zgjidh
+Desenvolvido por | Zhvilluar nga
+O idioma novo aparece quando o MacFiles reabrir. | Gjuha e re do të shfaqet kur MacFiles të rihapet.
+Reabrir agora | Rihap tani
+bytes KB MB GB TB | bajt KB MB GB TB

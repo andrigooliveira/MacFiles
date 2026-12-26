@@ -1,0 +1,256 @@
+# Português | Lëtzebuergesch
+Tamanho dos ícones | Gréisst vun den Symboler
+Voltar | Zréck
+Avançar | Weider
+Buscar | Sichen
+Visualização | Usiicht
+Ordenar e agrupar | Sortéieren a gruppéieren
+Nova pasta | Neien Dossier
+Nova guia | Neien Tab
+Ajustes | Astellungen
+Favoritos | Favoritten
+Galeria | Galerie
+Fixados | Ugepinnt
+Arraste uma pasta para cá | Zitt en Dossier heihinner
+Recentes | Rezent
+Nuvem | Cloud
+Locais | Plazen
+Este computador | Dëse PC
+Extrair tudo | Alles extrahéieren
+Abrir | Opmaachen
+Abrir em nova guia | An engem neien Tab opmaachen
+Mostrar na pasta | Am Dossier weisen
+Desafixar | Lassmaachen
+Fixar na barra lateral | Un d’Säiteleescht upinnen
+Mover para cima | No uewe réckelen
+Mover para baixo | No ënne réckelen
+Fechar guia | Tab zoumaachen
+Duplicar guia | Tab duplizéieren
+Fechar as outras guias | Aner Tabs zoumaachen
+Nada encontrado | Näischt fonnt
+Pasta vazia | Dësen Dossier ass eidel
+1 item | 1 Element
+{0} itens | {0} Elementer
+{0} de {1} selecionados | {0} vun {1} ausgewielt
+procurando… | gëtt gesicht…
+Ícones | Symboler
+Detalhes | Detailer
+Compacta | Kompakt
+Lado a lado | Kachelen
+Conteúdo | Inhalt
+Ver como | Usiicht als
+Ícones extragrandes | Extra grouss Symboler
+Ícones grandes | Grouss Symboler
+Ícones médios | Mëttelgrouss Symboler
+Ícones pequenos | Kleng Symboler
+Imagem colada | Agefüügt Bild
+Texto colado | Agefüügten Text
+Extraindo {0}… | {0} gëtt extrahéiert…
+Extrair para | Extrahéieren an
+Extraindo… | Gëtt extrahéiert…
+Vazio | Eidel
+Abrir com | Opmaache mat
+Ordenar por | Sortéieren no
+Nome | Numm
+Data | Datum
+Tipo | Typ
+Tamanho | Gréisst
+Crescente | Opsteigend
+Decrescente | Ofsteigend
+Agrupar por | Gruppéieren no
+Nenhum | Keng
+Agrupar esta pasta por | Dësen Dossier gruppéieren no
+Desafixar da barra lateral | Vun der Säiteleescht lassmaachen
+Espiar | Virschau
+Espaço | Espace
+Abrir com… | Opmaache mat…
+Manter no Dock | Am Dock behalen
+Recortar | Ausschneiden
+Copiar | Kopéieren
+Copiar caminho | Pad kopéieren
+Duplicar | Duplizéieren
+Extrair para… | Extrahéieren an…
+Extrair aqui | Hei extrahéieren
+Compactar | Kompriméieren
+Renomear | Ëmbenennen
+Mover para a Lixeira | An de Pabeierkuerf réckelen
+Propriedades | Eegenschaften
+Extrair tudo para… | Alles extrahéieren an…
+Colar | Afügen
+Esconder arquivos ocultos | Verstoppt Fichieren ausblenden
+Mostrar arquivos ocultos | Verstoppt Fichiere weisen
+Atualizar | Aktualiséieren
+Manter esta pasta no Dock | Dësen Dossier am Dock behalen
+Abrir no Terminal | Am Terminal opmaachen
+Abrir no Explorer do Windows | Am Explorer opmaachen
+Local | Plaz
+Uso | Notzung
+Modificado | Geännert den
+Disco | Lafwierk
+Pasta | Dossier
+Disco removível | Wiessellafwierk
+Disco local | Lokalen Disk
+Pastas | Dossieren
+No futuro | An der Zukunft
+Hoje | Haut
+Ontem | Gëschter
+Nesta semana | Virdrun dës Woch
+Semana passada | Lescht Woch
+Neste mês | Virdrun dëse Mount
+Mês passado | Leschte Mount
+Neste ano | Virdrun dëst Joer
+Há mais tempo | Viru laanger Zäit
+Enormes, de 1 GB ou mais | Rieseg, 1 GB oder méi
+Muito grandes, de 128 MB a 1 GB | Ganz grouss, 128 MB bis 1 GB
+Grandes, de 16 a 128 MB | Grouss, 16 bis 128 MB
+Médios, de 1 a 16 MB | Mëttel, 1 bis 16 MB
+Pequenos, de 16 KB a 1 MB | Kleng, 16 KB bis 1 MB
+Minúsculos, até 16 KB | Wënzeg, bis 16 KB
+Vazios | Eidel
+{0} de {1} usados | {0} vun {1} benotzt
+Hoje, {0} | Haut, {0}
+Ontem, {0} | Gëschter, {0}
+Salvar | Späicheren
+Selecionar pasta | Dossier auswielen
+Cancelar | Ofbriechen
+Usar a janela do Windows desta vez | Dës Kéier d’Windows-Fënster benotzen
+{0} livres de {1} | {0} vun {1} fräi
+Ajustes do MacFiles | MacFiles-Astellungen
+Geral | Allgemeng
+Barra lateral | Säiteleescht
+No lugar do Explorer | Amplaz vum Explorer
+Atalhos | Ofkierzungen
+Sobre | Iwwer
+Iniciar com o Windows | Mat Windows starten
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Bleift am Hannergrond prett, fir datt Dossieren direkt opginn.
+Aparência | Ausgesinn
+Tema | Design
+Automático | Auto
+Claro | Hell
+Escuro | Donkel
+Azul | Blo
+Roxo | Mof
+Rosa | Rosa
+Vermelho | Rout
+Laranja | Orange
+Verde | Gréng
+Grafite | Graphit
+Cor de destaque | Akzentfaarf
+Encerrar o MacFiles | MacFiles ophalen
+Encerrar | Ophalen
+Mostrar como | Weisen als
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | An all Dossier ännert Dir d’Gréisst mat Ctrl an dem Mausrad. Ënnert dem klengste Symbol wiesselt d’Usiicht op Detailer.
+Ordem | Sortéierung
+Sentido | Richtung
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Fir nëmmen een Dossier ze gruppéieren, benotzt de Sortéierknäppchen uewen a senger Fënster.
+Animar os arquivos ao mover | Fichieren beim Réckelen animéieren
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Eng ausgeschalt Sektioun bleift zougeklappt: klickt op hiren Numm, fir se opzemaachen. Rezent verschwënnt ganz.
+Pastas fixadas | Ugepinnt Dossieren
+Nenhuma: use o botão direito em uma pasta para fixar | Keng: klickt mat der rietser Maustast op en Dossier, fir en unzepinnen
+Abrir pastas e discos no MacFiles | Dossieren a Lafwierker a MacFiles opmaachen
+Trocar as janelas do Explorer | Explorer-Fënsteren ersetzen
+Trocar as janelas de Abrir e Salvar | Fënstere fir Opmaachen a Späicheren ersetzen
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Déi éischt Optioun ännert d’Registry vun Ärem Benotzerkont a setzt se zréck, wann Dir se ausschalt. Déi zweet këmmert sech ëm Win+E an ëm Programmer, déi den Explorer opruffen. De Pabeierkuerf an d’Systemsteierung ginn nach ëmmer do op.
+Programas que ficam com a janela do Windows | Programmer, déi d’Windows-Fënster behalen
+Nomes, separados por vírgula | Nimm, mat Komma getrennt
+Exemplo: photoshop, winword. | Beispill: photoshop, winword.
+Fixar pastas e programas no Dock | Dossieren a Programmer am Dock behalen
+Conectado | Verbonnen
+Não encontrado | Net fonnt
+Precisa da versão {0} | Brauch d’Versioun {0}
+O MacBar está fechado | MacBar ass zou
+Não encontrada | Net fonnt
+Escolher… | Auswielen…
+Onde está o MacBar? | Wou ass MacBar?
+Pasta do MacBar | MacBar-Dossier
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | D’Versioun {0} ass installéiert. Aktualiséiert MacBar a sengen Astellungen a maacht dës Säit nei op.
+Não há um MacBar.exe nessa pasta. | An dësem Dossier gëtt et keng MacBar.exe.
+Guias | Tabs
+Reabrir a última fechada | De leschten zouenen Tab nei opmaachen
+Nova janela | Nei Fënster
+Ver | Usiicht
+Espiar o arquivo | Virschau vum Fichier
+Mudar o tamanho, até virar detalhes | Gréisst änneren, bis bei d’Detailer
+roda do mouse | Mausrad
+Trocar a visualização | Usiicht wiesselen
+Ctrl+1 a Ctrl+5 | Ctrl+1 bis Ctrl+5
+Digitar um caminho | Pad aginn
+Arquivos | Fichieren
+Versão | Versioun
+Atualização | Update
+Atualizar sozinho | Automatesch aktualiséieren
+Há a versão {0} | D’Versioun {0} ass disponibel
+Versão nova | Nei Versioun
+Procurar | Nokucken
+Atualizar agora | Elo aktualiséieren
+Baixando: {0}% | Gëtt erofgelueden: {0} %
+Você já tem a última | Dir hutt schonn déi neist Versioun
+Sem conexão para procurar agora | Keng Verbindung, fir elo nozekucken
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Kuckt all sechs Stonnen op GitHub no an aktualiséiert, wa keng MacFiles-Fënster op ass.
+Pasta dos ajustes | Dossier mat den Astellungen
+Este zip está danificado ou incompleto. | Dësen Zip-Fichier ass beschiedegt oder net komplett.
+O Windows não deixa abrir esta pasta. | Windows erlaabt et net, dësen Dossier opzemaachen.
+Esta pasta não existe mais. | Dësen Dossier gëtt et net méi.
+Não deu para abrir esta pasta. | Dësen Dossier konnt net opgemaach ginn.
+A atualização publicada não tem a assinatura certa. | De publizéierten Update huet net déi richteg Signatur.
+O arquivo baixado não confere com o publicado. | Den erofgeluedene Fichier stëmmt net mat deem publizéierten iwwereneen.
+O pacote veio incompleto. | De Pak ass net komplett.
+O arquivo é grande demais. | De Fichier ass ze grouss.
+Este item não está mais no zip. | Dëst Element ass net méi am Zip-Fichier.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Dësen Zip-Fichier ass mat engem Passwuert geschützt, an esou Fichiere kann MacFiles nach net opmaachen. Benotzt „Opmaache mat…“, fir en anere Programm auszewielen.
+Baixando o .NET da Microsoft… | .NET gëtt vu Microsoft erofgelueden…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Den erofgeluedenen .NET-Fichier ass net vu Microsoft signéiert a gouf dofir net opgemaach. Probéiert nach eng Kéier.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET gëtt installéiert. Windows freet Iech ëm Erlaabnis…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles brauch .NET 11, fir opzegoen, an dem seng Installatioun gouf ofgebrach.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 konnt net installéiert ginn (Code {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | Keng Verbindung, fir .NET 11 erofzelueden. Kuckt Är Internetverbindung no a probéiert nach eng Kéier.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles brauch Windows 10 (2004) oder méi nei.
+Fechando o MacFiles… | MacFiles gëtt zougemaach…
+Copiando os arquivos… | Fichiere gi kopéiert…
+Criando os atalhos… | Ofkierzunge ginn erstallt…
+Pronto | Fäerdeg
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows erlaabt et net, an dësen Dossier ze späicheren. Gitt zréck a wielt een Ären eegenen Dossier.
+Este arquivo não traz o MacFiles dentro. | An dësem Fichier ass MacFiles net dran.
+O pacote está estragado. Baixe o instalador de novo. | De Pak ass beschiedegt. Luet den Installatiounsprogramm nei erof.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles ass nach op. Klickt a sengen Astellungen op Ophalen a probéiert nach eng Kéier.
+O MacFiles não está mais nesta pasta. | MacFiles ass net méi an dësem Dossier.
+Tirando os atalhos… | Ofkierzunge ginn ewechgeholl…
+Apagando os arquivos… | Fichiere gi geläscht…
+Levando seus ajustes para a Lixeira… | Är Astellunge ginn an de Pabeierkuerf geréckelt…
+Instalador do MacFiles | MacFiles-Installatioun
+Minimizar | Miniméieren
+Fechar janela | Fënster zoumaachen
+Explorador de arquivos para Windows | Fichiers-Explorer fir Windows
+Desinstalar | Desinstalléieren
+Instalar | Installéieren
+Idioma | Sprooch
+Local de instalação | Installatiounsplaz
+Adicionar atalho na área de trabalho | Ofkierzung um Desktop derbäisetzen
+Apagar os arquivos de configuração | Konfiguratiounsfichiere läschen
+Seus ajustes vão para a Lixeira | Är Astellunge kommen an de Pabeierkuerf
+Fechar | Zoumaachen
+Versão {0} | Versioun {0}
+Desinstalador do MacFiles | MacFiles-Desinstallatioun
+O MacFiles não está instalado | MacFiles ass net installéiert
+Desinstalar o MacFiles | MacFiles desinstalléieren
+Como você quer instalar? | Wéi wëllt Dir installéieren?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | D’App an hir Ofkierzunge gi vum Computer ewechgeholl. Är Fichiere bleiwen, wéi se sinn.
+Escolha a pasta e os atalhos. | Wielt den Dossier an d’Ofkierzungen aus.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles brauch .NET 11, dat op dësem Computer feelt. Et gëtt vu Microsoft erofgelueden (bis zu 75 MB), a Windows freet Iech ëm Erlaabnis.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles ersetzt d’Explorer-Fënsteren an d’Fënstere fir Opmaachen a Späicheren. Dir kënnt dat a sengen Astellungen ausschalten.
+Desinstalando o MacFiles | MacFiles gëtt desinstalléiert
+Instalando o MacFiles | MacFiles gëtt installéiert
+Atualizando o MacFiles | MacFiles gëtt aktualiséiert
+Preparando… | Gëtt virbereet…
+Não deu certo | Et huet net geklappt
+MacFiles desinstalado | MacFiles ass desinstalléiert
+Tudo pronto! | Alles prett!
+Valeu por ter usado. | Merci fir d’Benotzen.
+O MacFiles está instalado e pode ser aberto agora. | MacFiles ass installéiert a kann elo opgemaach ginn.
+Abrir o MacFiles | MacFiles opmaachen
+Onde instalar o MacFiles | Wou MacFiles installéieren
+Escolher | Auswielen
+Desenvolvido por | Entwéckelt vun
+O idioma novo aparece quando o MacFiles reabrir. | Déi nei Sprooch erschéngt, wann MacFiles nei opgeet.
+Reabrir agora | Elo nei opmaachen
+bytes KB MB GB TB | Bytes KB MB GB TB

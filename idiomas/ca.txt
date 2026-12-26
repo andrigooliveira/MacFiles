@@ -1,0 +1,256 @@
+# Português | Català
+Tamanho dos ícones | Mida de les icones
+Voltar | Enrere
+Avançar | Endavant
+Buscar | Cerca
+Visualização | Visualització
+Ordenar e agrupar | Ordena i agrupa
+Nova pasta | Carpeta nova
+Nova guia | Pestanya nova
+Ajustes | Configuració
+Favoritos | Favorits
+Galeria | Galeria
+Fixados | Ancorat
+Arraste uma pasta para cá | Arrossega una carpeta aquí
+Recentes | Recents
+Nuvem | Núvol
+Locais | Ubicacions
+Este computador | Aquest ordinador
+Extrair tudo | Extreu-ho tot
+Abrir | Obre
+Abrir em nova guia | Obre en una pestanya nova
+Mostrar na pasta | Mostra a la carpeta
+Desafixar | Desancora
+Fixar na barra lateral | Ancora a la barra lateral
+Mover para cima | Mou amunt
+Mover para baixo | Mou avall
+Fechar guia | Tanca la pestanya
+Duplicar guia | Duplica la pestanya
+Fechar as outras guias | Tanca les altres pestanyes
+Nada encontrado | No s’ha trobat res
+Pasta vazia | Aquesta carpeta és buida
+1 item | 1 element
+{0} itens | {0} elements
+{0} de {1} selecionados | {0} de {1} seleccionats
+procurando… | s’està cercant…
+Ícones | Icones
+Detalhes | Detalls
+Compacta | Compacta
+Lado a lado | Mosaics
+Conteúdo | Contingut
+Ver como | Mostra com a
+Ícones extragrandes | Icones extragrans
+Ícones grandes | Icones grans
+Ícones médios | Icones mitjanes
+Ícones pequenos | Icones petites
+Imagem colada | Imatge enganxada
+Texto colado | Text enganxat
+Extraindo {0}… | S’està extraient {0}…
+Extrair para | Extreu a
+Extraindo… | S’està extraient…
+Vazio | Buit
+Abrir com | Obre amb
+Ordenar por | Ordena per
+Nome | Nom
+Data | Data
+Tipo | Tipus
+Tamanho | Mida
+Crescente | Ascendent
+Decrescente | Descendent
+Agrupar por | Agrupa per
+Nenhum | Cap
+Agrupar esta pasta por | Agrupa aquesta carpeta per
+Desafixar da barra lateral | Desancora de la barra lateral
+Espiar | Visualització prèvia
+Espaço | Espai
+Abrir com… | Obre amb…
+Manter no Dock | Mantén al Dock
+Recortar | Retalla
+Copiar | Copia
+Copiar caminho | Copia com a camí
+Duplicar | Duplica
+Extrair para… | Extreu a…
+Extrair aqui | Extreu aquí
+Compactar | Comprimeix
+Renomear | Canvia el nom
+Mover para a Lixeira | Mou a la Paperera de reciclatge
+Propriedades | Propietats
+Extrair tudo para… | Extreu-ho tot a…
+Colar | Enganxa
+Esconder arquivos ocultos | Amaga els fitxers ocults
+Mostrar arquivos ocultos | Mostra els fitxers ocults
+Atualizar | Actualitza
+Manter esta pasta no Dock | Mantén aquesta carpeta al Dock
+Abrir no Terminal | Obrir al terminal
+Abrir no Explorer do Windows | Obre a l’Explorador de fitxers
+Local | Ubicació
+Uso | Ús
+Modificado | Data de modificació
+Disco | Unitat
+Pasta | Carpeta de fitxers
+Disco removível | Disc extraïble
+Disco local | Disc local
+Pastas | Carpetes
+No futuro | En el futur
+Hoje | Avui
+Ontem | Ahir
+Nesta semana | A principis d’aquesta setmana
+Semana passada | La setmana passada
+Neste mês | A principis d’aquest mes
+Mês passado | El mes passat
+Neste ano | A principis d’aquest any
+Há mais tempo | Fa molt de temps
+Enormes, de 1 GB ou mais | Enormes, d’1 GB o més
+Muito grandes, de 128 MB a 1 GB | Molt grans, de 128 MB a 1 GB
+Grandes, de 16 a 128 MB | Grans, de 16 a 128 MB
+Médios, de 1 a 16 MB | Mitjans, d’1 a 16 MB
+Pequenos, de 16 KB a 1 MB | Petits, de 16 KB a 1 MB
+Minúsculos, até 16 KB | Diminuts, fins a 16 KB
+Vazios | Buits
+{0} de {1} usados | {0} de {1} en ús
+Hoje, {0} | Avui, {0}
+Ontem, {0} | Ahir, {0}
+Salvar | Desa
+Selecionar pasta | Selecciona una carpeta
+Cancelar | Cancel·la
+Usar a janela do Windows desta vez | Utilitza la finestra del Windows aquesta vegada
+{0} livres de {1} | {0} lliures de {1}
+Ajustes do MacFiles | Configuració del MacFiles
+Geral | General
+Barra lateral | Barra lateral
+No lugar do Explorer | En lloc de l’Explorador
+Atalhos | Dreceres
+Sobre | Quant a
+Iniciar com o Windows | Inicia amb el Windows
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Es queda a punt en segon terme perquè les carpetes s’obrin a l’instant.
+Aparência | Aparença
+Tema | Tema
+Automático | Auto
+Claro | Clar
+Escuro | Fosc
+Azul | Blau
+Roxo | Porpra
+Rosa | Rosa
+Vermelho | Vermell
+Laranja | Taronja
+Verde | Verd
+Grafite | Grafit
+Cor de destaque | Color d’èmfasi
+Encerrar o MacFiles | Surt del MacFiles
+Encerrar | Surt
+Mostrar como | Mostra com a
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | En qualsevol carpeta, Ctrl i la roda del ratolí canvien la mida. Per sota de la icona més petita, es passa a detalls.
+Ordem | Ordre
+Sentido | Sentit
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Per agrupar una sola carpeta, fes servir el botó d’ordre de la part superior de la seva finestra.
+Animar os arquivos ao mover | Anima els fitxers quan es mouen
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Una secció desactivada queda replegada: fes clic al seu nom per obrir-la. Recents desapareix del tot.
+Pastas fixadas | Carpetes ancorades
+Nenhuma: use o botão direito em uma pasta para fixar | Cap: fes clic amb el botó dret en una carpeta per ancorar-la
+Abrir pastas e discos no MacFiles | Obre les carpetes i les unitats al MacFiles
+Trocar as janelas do Explorer | Substitueix les finestres de l’Explorador
+Trocar as janelas de Abrir e Salvar | Substitueix les finestres d’Obre i Desa
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | La primera opció canvia el registre del teu usuari i el deixa com estava quan la desactives. La segona s’encarrega de Win+E i dels programes que obren l’Explorador. La Paperera de reciclatge i el Tauler de control s’hi continuen obrint.
+Programas que ficam com a janela do Windows | Programes que conserven la finestra del Windows
+Nomes, separados por vírgula | Noms separats per comes
+Exemplo: photoshop, winword. | Exemple: photoshop, winword.
+Fixar pastas e programas no Dock | Mantén carpetes i programes al Dock
+Conectado | Connectat
+Não encontrado | No s’ha trobat
+Precisa da versão {0} | Cal la versió {0}
+O MacBar está fechado | El MacBar està tancat
+Não encontrada | No s’ha trobat
+Escolher… | Tria…
+Onde está o MacBar? | On és el MacBar?
+Pasta do MacBar | Carpeta del MacBar
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | La versió {0} està instal·lada. Actualitza-la des de la Configuració del MacBar i torna a obrir aquesta pàgina.
+Não há um MacBar.exe nessa pasta. | No hi ha cap MacBar.exe en aquesta carpeta.
+Guias | Pestanyes
+Reabrir a última fechada | Torna a obrir l’última tancada
+Nova janela | Finestra nova
+Ver | Visualització
+Espiar o arquivo | Visualització prèvia del fitxer
+Mudar o tamanho, até virar detalhes | Canvia la mida, fins a passar a detalls
+roda do mouse | roda del ratolí
+Trocar a visualização | Canvia la visualització
+Ctrl+1 a Ctrl+5 | De Ctrl+1 a Ctrl+5
+Digitar um caminho | Escriu un camí
+Arquivos | Fitxers
+Versão | Versió
+Atualização | Actualitzacions
+Atualizar sozinho | Actualitza automàticament
+Há a versão {0} | La versió {0} està disponible
+Versão nova | Versió nova
+Procurar | Cerca
+Atualizar agora | Actualitza ara
+Baixando: {0}% | S’està baixant: {0}%
+Você já tem a última | Ja tens l’última versió
+Sem conexão para procurar agora | No hi ha connexió per cercar ara
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Cerca al GitHub cada sis hores i s’actualitza quan no hi ha cap finestra del MacFiles oberta.
+Pasta dos ajustes | Carpeta de configuració
+Este zip está danificado ou incompleto. | Aquest zip està malmès o incomplet.
+O Windows não deixa abrir esta pasta. | El Windows no permet obrir aquesta carpeta.
+Esta pasta não existe mais. | Aquesta carpeta ja no existeix.
+Não deu para abrir esta pasta. | No s’ha pogut obrir aquesta carpeta.
+A atualização publicada não tem a assinatura certa. | L’actualització publicada no té la signatura correcta.
+O arquivo baixado não confere com o publicado. | El fitxer baixat no coincideix amb el publicat.
+O pacote veio incompleto. | El paquet està incomplet.
+O arquivo é grande demais. | El fitxer és massa gran.
+Este item não está mais no zip. | Aquest element ja no és al zip.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | Aquest zip té contrasenya, i el MacFiles encara no obre fitxers zip amb contrasenya. Fes servir «Obre amb…» per triar un altre programa.
+Baixando o .NET da Microsoft… | S’està baixant el .NET de Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | El .NET baixat no té la signatura de Microsoft i, per tant, no s’ha obert. Torna-ho a provar.
+Instalando o .NET. O Windows vai pedir sua permissão… | S’està instal·lant el .NET. El Windows et demanarà permís…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | El MacFiles necessita el .NET 11 per obrir-se, i la instal·lació s’ha cancel·lat.
+Não deu para instalar o .NET 11 (código {0}). | No s’ha pogut instal·lar el .NET 11 (codi {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | No hi ha connexió per baixar el .NET 11. Comprova la connexió a Internet i torna-ho a provar.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | El MacFiles requereix el Windows 10 (2004) o posterior.
+Fechando o MacFiles… | S’està tancant el MacFiles…
+Copiando os arquivos… | S’estan copiant els fitxers…
+Criando os atalhos… | S’estan creant les dreceres…
+Pronto | Fet
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | El Windows no permet desar en aquesta carpeta. Torna enrere i tria una carpeta teva.
+Este arquivo não traz o MacFiles dentro. | Aquest fitxer no conté el MacFiles.
+O pacote está estragado. Baixe o instalador de novo. | El paquet està malmès. Torna a baixar l’instal·lador.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | El MacFiles encara està obert. Tria «Surt» a la seva Configuració i torna-ho a provar.
+O MacFiles não está mais nesta pasta. | El MacFiles ja no és en aquesta carpeta.
+Tirando os atalhos… | S’estan suprimint les dreceres…
+Apagando os arquivos… | S’estan suprimint els fitxers…
+Levando seus ajustes para a Lixeira… | S’està movent la teva configuració a la Paperera de reciclatge…
+Instalador do MacFiles | Instal·lador del MacFiles
+Minimizar | Minimitza
+Fechar janela | Tanca la finestra
+Explorador de arquivos para Windows | Explorador de fitxers per al Windows
+Desinstalar | Desinstal·la
+Instalar | Instal·la
+Idioma | Idioma
+Local de instalação | Ubicació de la instal·lació
+Adicionar atalho na área de trabalho | Afegeix una drecera a l’escriptori
+Apagar os arquivos de configuração | Suprimeix els fitxers de configuració
+Seus ajustes vão para a Lixeira | La teva configuració anirà a la Paperera de reciclatge
+Fechar | Tanca
+Versão {0} | Versió {0}
+Desinstalador do MacFiles | Desinstal·lador del MacFiles
+O MacFiles não está instalado | El MacFiles no està instal·lat
+Desinstalar o MacFiles | Desinstal·la el MacFiles
+Como você quer instalar? | Com el vols instal·lar?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | L’aplicació i les seves dreceres se suprimiran de l’ordinador. Els teus fitxers es queden com estan.
+Escolha a pasta e os atalhos. | Tria la carpeta i les dreceres.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | El MacFiles necessita el .NET 11, que falta en aquest ordinador. Es baixarà de Microsoft (fins a 75 MB) i el Windows et demanarà permís.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | El MacFiles substitueix les finestres de l’Explorador i les d’Obre i Desa. Ho pots desactivar a la seva Configuració.
+Desinstalando o MacFiles | S’està desinstal·lant el MacFiles
+Instalando o MacFiles | S’està instal·lant el MacFiles
+Atualizando o MacFiles | S’està actualitzant el MacFiles
+Preparando… | S’està preparant…
+Não deu certo | Alguna cosa ha anat malament
+MacFiles desinstalado | S’ha desinstal·lat el MacFiles
+Tudo pronto! | Tot a punt!
+Valeu por ter usado. | Gràcies per haver-lo fet servir.
+O MacFiles está instalado e pode ser aberto agora. | El MacFiles està instal·lat i ja es pot obrir.
+Abrir o MacFiles | Obre el MacFiles
+Onde instalar o MacFiles | On vols instal·lar el MacFiles
+Escolher | Tria
+Desenvolvido por | Desenvolupat per
+O idioma novo aparece quando o MacFiles reabrir. | L’idioma nou apareixerà quan el MacFiles es torni a obrir.
+Reabrir agora | Torna a obrir ara
+bytes KB MB GB TB | bytes KB MB GB TB

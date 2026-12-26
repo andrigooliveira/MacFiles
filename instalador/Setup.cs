@@ -69,7 +69,7 @@ public static class Installer
             Places.WriteLinks(folder, desktop, startup);
             Places.TakeFolders(folder);
             Places.Register(folder, Version);
-            Lang.Save(); // o app abre na lingua escolhida aqui
+            if (SetupWindow.Spoke) Lang.Choose(Lang.Code); // sem escolha aqui, o app segue o Windows
             Step(1, Tr("Pronto"));
         });
     }

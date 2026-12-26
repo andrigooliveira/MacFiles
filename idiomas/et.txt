@@ -1,0 +1,256 @@
+# Português | Eesti
+Tamanho dos ícones | Ikoonide suurus
+Voltar | Tagasi
+Avançar | Edasi
+Buscar | Otsi
+Visualização | Vaade
+Ordenar e agrupar | Sortimine ja rühmitamine
+Nova pasta | Uus kaust
+Nova guia | Uus vahekaart
+Ajustes | Sätted
+Favoritos | Lemmikud
+Galeria | Galerii
+Fixados | Kinnitatud
+Arraste uma pasta para cá | Lohistage kaust siia
+Recentes | Hiljutised
+Nuvem | Pilv
+Locais | Asukohad
+Este computador | See arvuti
+Extrair tudo | Ekstrakti kõik
+Abrir | Ava
+Abrir em nova guia | Ava uuel vahekaardil
+Mostrar na pasta | Kuva kaustas
+Desafixar | Vabasta
+Fixar na barra lateral | Kinnita külgribale
+Mover para cima | Nihuta üles
+Mover para baixo | Nihuta alla
+Fechar guia | Sule vahekaart
+Duplicar guia | Dubleeri vahekaart
+Fechar as outras guias | Sule muud vahekaardid
+Nada encontrado | Midagi ei leitud
+Pasta vazia | See kaust on tühi
+1 item | 1 üksus
+{0} itens | {0} üksust
+{0} de {1} selecionados | Valitud {0}/{1}
+procurando… | otsimine…
+Ícones | Ikoonid
+Detalhes | Üksikasjad
+Compacta | Kompaktne
+Lado a lado | Paanid
+Conteúdo | Sisu
+Ver como | Vaade
+Ícones extragrandes | Eriti suured ikoonid
+Ícones grandes | Suured ikoonid
+Ícones médios | Keskmised ikoonid
+Ícones pequenos | Väikesed ikoonid
+Imagem colada | Kleebitud pilt
+Texto colado | Kleebitud tekst
+Extraindo {0}… | {0} ekstraktimine…
+Extrair para | Ekstraktimise asukoht
+Extraindo… | Ekstraktimine…
+Vazio | Tühi
+Abrir com | Ava rakendusega
+Ordenar por | Sortimisalus
+Nome | Nimi
+Data | Kuupäev
+Tipo | Tüüp
+Tamanho | Suurus
+Crescente | Tõusev
+Decrescente | Laskuv
+Agrupar por | Rühmitusalus
+Nenhum | Pole
+Agrupar esta pasta por | Selle kausta rühmitusalus
+Desafixar da barra lateral | Vabasta külgribalt
+Espiar | Eelvaade
+Espaço | Tühik
+Abrir com… | Ava rakendusega…
+Manter no Dock | Hoia Dockis
+Recortar | Lõika
+Copiar | Kopeeri
+Copiar caminho | Kopeeri teena
+Duplicar | Dubleeri
+Extrair para… | Ekstrakti asukohta…
+Extrair aqui | Ekstrakti siia
+Compactar | Tihenda
+Renomear | Nimeta ümber
+Mover para a Lixeira | Teisalda prügikasti
+Propriedades | Atribuudid
+Extrair tudo para… | Ekstrakti kõik asukohta…
+Colar | Kleebi
+Esconder arquivos ocultos | Peida peidetud failid
+Mostrar arquivos ocultos | Kuva peidetud failid
+Atualizar | Värskenda
+Manter esta pasta no Dock | Hoia see kaust Dockis
+Abrir no Terminal | Ava terminalis
+Abrir no Explorer do Windows | Ava File Exploreris
+Local | Asukoht
+Uso | Kasutus
+Modificado | Muutmiskuupäev
+Disco | Draiv
+Pasta | Failikaust
+Disco removível | Irdketas
+Disco local | Kohalik ketas
+Pastas | Kaustad
+No futuro | Tulevikus
+Hoje | Täna
+Ontem | Eile
+Nesta semana | Varem sel nädalal
+Semana passada | Eelmisel nädalal
+Neste mês | Varem sel kuul
+Mês passado | Eelmisel kuul
+Neste ano | Varem sel aastal
+Há mais tempo | Ammu
+Enormes, de 1 GB ou mais | Hiiglaslikud, vähemalt 1 GB
+Muito grandes, de 128 MB a 1 GB | Väga suured, 128 MB – 1 GB
+Grandes, de 16 a 128 MB | Suured, 16–128 MB
+Médios, de 1 a 16 MB | Keskmised, 1–16 MB
+Pequenos, de 16 KB a 1 MB | Väikesed, 16 KB – 1 MB
+Minúsculos, até 16 KB | Tillukesed, kuni 16 KB
+Vazios | Tühjad
+{0} de {1} usados | Kasutusel {0}/{1}
+Hoje, {0} | Täna, {0}
+Ontem, {0} | Eile, {0}
+Salvar | Salvesta
+Selecionar pasta | Vali kaust
+Cancelar | Loobu
+Usar a janela do Windows desta vez | Kasuta seekord Windowsi akent
+{0} livres de {1} | Vaba {0}, kokku {1}
+Ajustes do MacFiles | MacFilesi sätted
+Geral | Üldine
+Barra lateral | Külgriba
+No lugar do Explorer | File Exploreri asemel
+Atalhos | Kiirklahvid
+Sobre | Teave
+Iniciar com o Windows | Käivita koos Windowsiga
+Fica pronto em segundo plano, para as pastas abrirem na hora. | Püsib taustal valmis, et kaustad avaneksid kohe.
+Aparência | Välimus
+Tema | Kujundus
+Automático | Automaatne
+Claro | Hele
+Escuro | Tume
+Azul | Sinine
+Roxo | Lilla
+Rosa | Roosa
+Vermelho | Punane
+Laranja | Oranž
+Verde | Roheline
+Grafite | Grafiit
+Cor de destaque | Rõhuvärv
+Encerrar o MacFiles | Välju MacFilesist
+Encerrar | Välju
+Mostrar como | Kuvamisviis
+Em qualquer pasta, Ctrl e a roda do mouse mudam o tamanho. Abaixo do menor ícone, vira detalhes. | Ctrl ja hiireratas muudavad suurust igas kaustas. Kõige väiksemast ikoonist edasi tuleb üksikasjade vaade.
+Ordem | Sortimine
+Sentido | Suund
+Para agrupar só uma pasta, use o botão de ordem no alto da janela dela. | Ainult ühe kausta rühmitamiseks kasutage selle akna ülaosas olevat sortimisnuppu.
+Animar os arquivos ao mover | Animeeri failide liikumine
+Uma seção desligada fica recolhida: clique no nome dela para abrir. Recentes some por completo. | Väljalülitatud jaotis jääb ahendatuks: avamiseks klõpsake selle nime. Jaotis Hiljutised kaob täielikult.
+Pastas fixadas | Kinnitatud kaustad
+Nenhuma: use o botão direito em uma pasta para fixar | Pole: kinnitamiseks paremklõpsake kausta
+Abrir pastas e discos no MacFiles | Ava kaustad ja draivid MacFilesis
+Trocar as janelas do Explorer | Asenda File Exploreri aknad
+Trocar as janelas de Abrir e Salvar | Asenda avamis- ja salvestamisaknad
+A primeira muda o registro do seu usuário e volta ao que era quando você desliga. A segunda cuida do Win+E e dos programas que chamam o Explorer. Lixeira e Painel de Controle continuam nele. | Esimene muudab teie kasutaja registrit ja taastab väljalülitamisel endise oleku. Teine hoolitseb Win+E ja File Explorerit avavate programmide eest. Prügikast ja juhtpaneel avanevad endiselt File Exploreris.
+Programas que ficam com a janela do Windows | Programmid, mis jäävad Windowsi akna juurde
+Nomes, separados por vírgula | Nimed, komadega eraldatud
+Exemplo: photoshop, winword. | Näide: photoshop, winword.
+Fixar pastas e programas no Dock | Kinnita kaustu ja programme Docki
+Conectado | Ühendatud
+Não encontrado | Ei leitud
+Precisa da versão {0} | Vajalik versioon: {0}
+O MacBar está fechado | MacBar on suletud
+Não encontrada | Ei leitud
+Escolher… | Vali…
+Onde está o MacBar? | Kus on MacBar?
+Pasta do MacBar | MacBari kaust
+A versão {0} está instalada. Atualize pelos Ajustes do MacBar e abra esta página de novo. | Installitud on versioon {0}. Värskendage MacBari sätetes ja avage see leht uuesti.
+Não há um MacBar.exe nessa pasta. | Selles kaustas pole faili MacBar.exe.
+Guias | Vahekaardid
+Reabrir a última fechada | Ava viimati suletud vahekaart uuesti
+Nova janela | Uus aken
+Ver | Vaade
+Espiar o arquivo | Faili eelvaade
+Mudar o tamanho, até virar detalhes | Suuruse muutmine kuni üksikasjade vaateni
+roda do mouse | hiireratas
+Trocar a visualização | Vaate vahetamine
+Ctrl+1 a Ctrl+5 | Ctrl+1 kuni Ctrl+5
+Digitar um caminho | Tee sisestamine
+Arquivos | Failid
+Versão | Versioon
+Atualização | Värskendus
+Atualizar sozinho | Värskenda automaatselt
+Há a versão {0} | Saadaval on versioon {0}
+Versão nova | Uus versioon
+Procurar | Otsi
+Atualizar agora | Värskenda kohe
+Baixando: {0}% | Allalaadimine: {0}%
+Você já tem a última | Teil on uusim versioon
+Sem conexão para procurar agora | Praegu ei saa otsida: ühendus puudub
+Procura no GitHub a cada seis horas e troca quando nenhuma janela do MacFiles está aberta. | Otsib värskendusi GitHubist iga kuue tunni järel ja installib need siis, kui ükski MacFilesi aken pole avatud.
+Pasta dos ajustes | Sätete kaust
+Este zip está danificado ou incompleto. | See zip-fail on rikutud või poolik.
+O Windows não deixa abrir esta pasta. | Windows ei luba seda kausta avada.
+Esta pasta não existe mais. | Seda kausta pole enam olemas.
+Não deu para abrir esta pasta. | Seda kausta ei saanud avada.
+A atualização publicada não tem a assinatura certa. | Avaldatud värskendusel pole õiget allkirja.
+O arquivo baixado não confere com o publicado. | Allalaaditud fail ei vasta avaldatule.
+O pacote veio incompleto. | Pakett on poolik.
+O arquivo é grande demais. | Fail on liiga suur.
+Este item não está mais no zip. | Seda üksust pole enam zip-failis.
+Este zip tem senha, e o MacFiles ainda não abre zips com senha. Use “Abrir com…” para escolher outro programa. | See zip-fail on parooliga kaitstud ja MacFiles ei oska selliseid veel avada. Mõne muu programmi valimiseks kasutage käsku „Ava rakendusega…“.
+Baixando o .NET da Microsoft… | .NET-i allalaadimine Microsoftilt…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | Allalaaditud .NET-il pole Microsofti allkirja, seega seda ei avatud. Proovige uuesti.
+Instalando o .NET. O Windows vai pedir sua permissão… | .NET-i installimine. Windows küsib teie luba…
+O MacFiles precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacFiles vajab töötamiseks .NET 11, kuid selle installimine katkestati.
+Não deu para instalar o .NET 11 (código {0}). | .NET 11 installimine ebaõnnestus (kood {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | .NET 11 allalaadimiseks puudub ühendus. Kontrollige internetiühendust ja proovige uuesti.
+O MacFiles precisa do Windows 10 (2004) ou mais novo. | MacFiles vajab Windows 10 (2004) või uuemat versiooni.
+Fechando o MacFiles… | MacFilesi sulgemine…
+Copiando os arquivos… | Failide kopeerimine…
+Criando os atalhos… | Otseteede loomine…
+Pronto | Valmis
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows ei luba sellesse kausta salvestada. Minge tagasi ja valige mõni oma kaust.
+Este arquivo não traz o MacFiles dentro. | See fail ei sisalda MacFilesi.
+O pacote está estragado. Baixe o instalador de novo. | Pakett on rikutud. Laadige installer uuesti alla.
+O MacFiles ainda está aberto. Encerre nos Ajustes dele e tente de novo. | MacFiles on veel avatud. Väljuge sellest rakenduse sätetes ja proovige uuesti.
+O MacFiles não está mais nesta pasta. | MacFilesi pole enam selles kaustas.
+Tirando os atalhos… | Otseteede eemaldamine…
+Apagando os arquivos… | Failide kustutamine…
+Levando seus ajustes para a Lixeira… | Sätete teisaldamine prügikasti…
+Instalador do MacFiles | MacFilesi installer
+Minimizar | Minimeeri
+Fechar janela | Sule aken
+Explorador de arquivos para Windows | Failihaldur Windowsile
+Desinstalar | Desinstalli
+Instalar | Installi
+Idioma | Keel
+Local de instalação | Installikoht
+Adicionar atalho na área de trabalho | Lisa töölauale otsetee
+Apagar os arquivos de configuração | Kustuta sätete failid
+Seus ajustes vão para a Lixeira | Teie sätted teisaldatakse prügikasti
+Fechar | Sule
+Versão {0} | Versioon {0}
+Desinstalador do MacFiles | MacFilesi desinstaller
+O MacFiles não está instalado | MacFiles pole installitud
+Desinstalar o MacFiles | Desinstalli MacFiles
+Como você quer instalar? | Kuidas soovite installida?
+O app e os atalhos dele saem do computador. Seus arquivos ficam como estão. | Rakendus ja selle otseteed eemaldatakse arvutist. Teie failid jäävad alles.
+Escolha a pasta e os atalhos. | Valige kaust ja otseteed.
+O MacFiles precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacFiles vajab .NET 11, mida selles arvutis pole. See laaditakse alla Microsoftilt (kuni 75 MB) ja Windows küsib teie luba.
+O MacFiles entra no lugar das janelas do Explorer e das de Abrir e Salvar. Dá para desligar nos Ajustes dele. | MacFiles asendab File Exploreri aknad ning avamis- ja salvestamisaknad. Selle saab rakenduse sätetes välja lülitada.
+Desinstalando o MacFiles | MacFilesi desinstallimine
+Instalando o MacFiles | MacFilesi installimine
+Atualizando o MacFiles | MacFilesi värskendamine
+Preparando… | Ettevalmistamine…
+Não deu certo | Ei õnnestunud
+MacFiles desinstalado | MacFiles on desinstallitud
+Tudo pronto! | Kõik on valmis!
+Valeu por ter usado. | Aitäh kasutamast!
+O MacFiles está instalado e pode ser aberto agora. | MacFiles on installitud ja kohe avamiseks valmis.
+Abrir o MacFiles | Ava MacFiles
+Onde instalar o MacFiles | Kuhu MacFiles installida
+Escolher | Vali
+Desenvolvido por | Arendaja:
+O idioma novo aparece quando o MacFiles reabrir. | Uus keel ilmub pärast MacFilesi taasavamist.
+Reabrir agora | Ava uuesti
+bytes KB MB GB TB | baiti KB MB GB TB
