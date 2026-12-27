@@ -202,6 +202,7 @@ public sealed class FileView : FrameworkElement
         Scrolled?.Invoke();
     }
 
+    internal void CountForTrial() => Count();
     void Count() { SelectedCount = _items.Count(e => e.Selected); SelectionChanged?.Invoke(); }
 
     public void SelectAll() { if (!Many) return; foreach (var e in _items) e.Selected = true; Count(); InvalidateVisual(); }
@@ -262,8 +263,8 @@ public sealed class FileView : FrameworkElement
 
     // Colunas da lista: as da direita somem quando falta espaco.
     double SizeWidth => 92;
-    double KindWidth => ActualWidth > 760 ? 170 : 0;
-    double DateWidth => ActualWidth > 520 ? 160 : 0;
+    double KindWidth => Disks ? ActualWidth > 600 ? 120 : 0 : ActualWidth > 760 ? 170 : 0;
+    double DateWidth => ActualWidth > 520 ? Disks && ActualWidth > 760 ? 210 : 160 : 0;
     double NameWidth => Math.Max(80, ActualWidth - 24 - 34 - SizeWidth - KindWidth - DateWidth - 12);
 
     int HitTestIndex(Point p, bool loose = false)
@@ -365,7 +366,7 @@ public sealed class FileView : FrameworkElement
             Faded(dc, e, () => Write(dc, label, at));
             if (!e.IsDrive) return;
             DrawUse(dc, e, new(c.X + 14, at.Y + label.Height + 7, c.Width - 28, 5), accent);
-            Write(dc, Text(Folder.UseText(e), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
+            Write(dc, Text(Folder.FreeText(e.Free, e.Size), c.Width - 8, Theme.Of("Dim"), size: 11.5, align: TextAlignment.Center), new(c.X + 4, at.Y + label.Height + 16));
         }
     }
 
@@ -407,7 +408,7 @@ public sealed class FileView : FrameworkElement
             {
                 var (at, w) = content && Aside > 0 ? (c.Right - Aside, Aside - 14) : (x, width);
                 DrawUse(dc, e, new(at, content && Aside > 0 ? c.Y + 15 : top + 23, w, 5), white ? Brushes.White : accent);
-                Small(Folder.UseText(e), content && Aside > 0 ? c.Y + 27 : top + 33, at, w);
+                Small(Folder.FreeText(e.Free, e.Size), content && Aside > 0 ? c.Y + 27 : top + 33, at, w);
                 if (content && Aside > 0) Small(e.Kind, top + 19, x, width);
                 return;
             }
@@ -422,7 +423,7 @@ public sealed class FileView : FrameworkElement
     static void DrawUse(DrawingContext dc, Entry e, Rect r, Brush color)
     {
         if (e.Size <= 0 || r.Width < 10) return;
-        var used = Math.Clamp(1 - e.Free / (double)e.Size, 0, 1);
+        var used = Folder.Used(e);
         dc.DrawRoundedRectangle(Theme.Of("TrackBrush"), null, r, r.Height / 2, r.Height / 2);
         dc.DrawRoundedRectangle(used > 0.9 ? Full : color, null, new(r.X, r.Y, Math.Max(r.Height, r.Width * used), r.Height), r.Height / 2, r.Height / 2);
     }
@@ -460,9 +461,13 @@ public sealed class FileView : FrameworkElement
             if (ShowWhere && e.Where is { } where) Write(dc, Text(where, Math.Max(1, DateWidth + KindWidth - 10), soft, size: 12, name: true), new(dateAt, y));
             else
             {
-                if (e.IsDrive && DateWidth > 0) DrawUse(dc, e, new(dateAt, c.Y + Row / 2 - 3, DateWidth - 24, 6), white ? Brushes.White : accent);
+                if (e.IsDrive && DateWidth > 0)
+                {
+                    DrawUse(dc, e, new(dateAt, c.Y + Row / 2 - 3, DateWidth - 90, 6), white ? Brushes.White : accent);
+                    Write(dc, Text(Folder.SizeText(e.Size - e.Free), 70, soft, size: 12), new(dateAt + DateWidth - 80, y));
+                }
                 if (DateWidth > 0 && !e.IsDrive) Write(dc, Text(Folder.DateText(e.Modified), DateWidth - 10, soft, size: 12), new(dateAt, y));
-                if (KindWidth > 0) Write(dc, Text(e.IsDrive ? Folder.UseText(e) : e.Kind, KindWidth - 4, soft, size: 12), new(kindAt, y));
+                if (KindWidth > 0) Write(dc, Text(e.IsDrive ? Folder.SizeText(e.Free) : e.Kind, KindWidth - 4, soft, size: 12), new(kindAt, y));
             }
             if (!e.IsFolder || e.IsDrive) Write(dc, Text(Folder.SizeText(e.Size), SizeWidth - 14, soft, size: 12, align: TextAlignment.Right), new(sizeAt, y));
         }
@@ -474,7 +479,7 @@ public sealed class FileView : FrameworkElement
         }
         Title(Tr("Nome"), SortBy.Name, nameAt - 24, NameWidth);
         Title(ShowWhere ? Tr("Local") : Disks ? Tr("Uso") : Tr("Modificado"), SortBy.Date, dateAt, DateWidth);
-        if (!ShowWhere) Title(Disks ? Tr("Espaço") : Tr("Tipo"), SortBy.Kind, kindAt, KindWidth);
+        if (!ShowWhere) Title(Disks ? Tr("Disponível") : Tr("Tipo"), SortBy.Kind, kindAt, KindWidth);
         Title(Tr("Tamanho"), SortBy.Size, sizeAt + 24, SizeWidth);
         dc.DrawRectangle(Theme.Of("LineBrush"), null, new(10, Head - 1, Math.Max(0, ActualWidth - 24), 1));
     }

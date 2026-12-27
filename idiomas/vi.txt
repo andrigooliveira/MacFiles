@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Trung bình, 1 – 16 MB
 Pequenos, de 16 KB a 1 MB | Nhỏ, 16 KB – 1 MB
 Minúsculos, até 16 KB | Rất nhỏ, tối đa 16 KB
 Vazios | Trống
-{0} de {1} usados | Đã dùng {0} / {1}
+Disponível | Còn trống
 Hoje, {0} | Hôm nay, {0}
 Ontem, {0} | Hôm qua, {0}
 Salvar | Lưu

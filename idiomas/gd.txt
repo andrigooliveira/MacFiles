@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Meadhanach, 1 gu 16 MB
 Pequenos, de 16 KB a 1 MB | Beag, 16 KB gu 1 MB
 Minúsculos, até 16 KB | Glè bheag, suas gu 16 KB
 Vazios | Falamh
-{0} de {1} usados | {0} à {1} air a chleachdadh
+Disponível | Saor
 Hoje, {0} | An-diugh, {0}
 Ontem, {0} | An-dè, {0}
 Salvar | Sàbhail

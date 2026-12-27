@@ -131,8 +131,7 @@ public static class Folder
                     foreach (var w in words) if (!e.FileName.Contains(w, StringComparison.CurrentCultureIgnoreCase)) return false;
                     return true;
                 },
-                // Atalhos de pasta podem dar voltas sem fim.
-                ShouldRecursePredicate = (ref FileSystemEntry e) => (e.Attributes & FileAttributes.ReparsePoint) == 0 || (e.Attributes & (FileAttributes)0x400000) != 0
+                ShouldRecursePredicate = Deeper
             };
             foreach (var e in all)
             {
@@ -162,6 +161,8 @@ public static class Folder
             if (a.IsFolder != b.IsFolder) return a.IsFolder ? -1 : 1;
             var c = by switch
             {
+                SortBy.Date when a.IsDrive && b.IsDrive => Used(a).CompareTo(Used(b)),
+                SortBy.Kind when a.IsDrive && b.IsDrive => a.Free.CompareTo(b.Free),
                 SortBy.Date => a.Modified.CompareTo(b.Modified),
                 SortBy.Size => a.Size.CompareTo(b.Size),
                 SortBy.Kind => string.Compare(a.Extension, b.Extension, StringComparison.Ordinal),
@@ -170,6 +171,9 @@ public static class Folder
             return c != 0 ? c * sign : SortKey.Compare(a.Key!, b.Key!) * (by == SortBy.Name ? sign : 1);
         });
     }
+
+    /// <summary>De 0 a 1, quanto do disco esta cheio.</summary>
+    public static double Used(Entry drive) => drive.Size <= 0 ? 0 : Math.Clamp(1 - drive.Free / (double)drive.Size, 0, 1);
 
     static void Assign(Entry[] items, GroupBy group)
     {
@@ -200,8 +204,39 @@ public static class Folder
         return char.IsDigit(c) ? (0, "0 – 9") : char.IsLetter(c) ? (1, char.ToUpper(c, Culture).ToString()) : (-1, "#");
     }
 
-    /// <summary>"312 GB de 476 GB usados".</summary>
-    public static string UseText(Entry drive) => Tr("{0} de {1} usados", SizeText(drive.Size - drive.Free), SizeText(drive.Size));
+    /// <summary>"164 GB livres de 476 GB".</summary>
+    public static string FreeText(long free, long size) => Tr("{0} livres de {1}", SizeText(free), SizeText(size));
+
+    /// <summary>Soma os arquivos e tudo o que ha dentro das pastas, e vai contando quanto ja somou.</summary>
+    public static long Weigh(Entry[] items, Action<long> soFar, CancellationToken stop)
+    {
+        var total = 0L;
+        var last = Environment.TickCount64;
+        // Em uma busca, uma pasta e um arquivo de dentro dela podem estar escolhidos juntos.
+        var folders = items.Where(e => e.IsFolder).Select(e => e.Path).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        bool Inside(Entry e) { for (var up = Path.GetDirectoryName(e.Path); up is not null; up = Path.GetDirectoryName(up)) if (folders.Contains(up)) return true; return false; }
+        void Add(long bytes)
+        {
+            stop.ThrowIfCancellationRequested();
+            total += bytes;
+            if (Environment.TickCount64 - last > 250) { soFar(total); last = Environment.TickCount64; }
+        }
+        foreach (var e in items)
+        {
+            if (Inside(e)) continue;
+            if (!e.IsFolder) { Add(e.Size); continue; }
+            try
+            {
+                if (Zips.Split(e.Path) is { } z) { foreach (var i in Zips.Search(z.File, z.Inner, [])) Add(i.Size); continue; }
+                foreach (var bytes in new FileSystemEnumerable<long>(e.Path, (ref FileSystemEntry f) => f.IsDirectory ? 0 : f.Length, Rules(true, true)) { ShouldRecursePredicate = Deeper }) Add(bytes);
+            }
+            catch (Exception x) when (x is IOException or UnauthorizedAccessException or InvalidDataException) { } // sumiu ou nao abre: fica de fora
+        }
+        return total;
+    }
+
+    /// <summary>Atalhos de pasta podem dar voltas sem fim.</summary>
+    static bool Deeper(ref FileSystemEntry e) => (e.Attributes & FileAttributes.ReparsePoint) == 0 || (e.Attributes & (FileAttributes)0x400000) != 0;
 
     public static string SizeText(long bytes)
     {

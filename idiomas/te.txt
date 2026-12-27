@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | మధ్యస్థం, 1 నుండి 16 MB
 Pequenos, de 16 KB a 1 MB | చిన్నవి, 16 KB నుండి 1 MB
 Minúsculos, até 16 KB | అతి చిన్నవి, 16 KB వరకు
 Vazios | ఖాళీ
-{0} de {1} usados | {1}లో {0} ఉపయోగించబడింది
+Disponível | ఖాళీ
 Hoje, {0} | ఈ రోజు, {0}
 Ontem, {0} | నిన్న, {0}
 Salvar | సేవ్ చేయండి

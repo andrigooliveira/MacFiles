@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | กลาง 1 ถึง 16 MB
 Pequenos, de 16 KB a 1 MB | เล็ก 16 KB ถึง 1 MB
 Minúsculos, até 16 KB | เล็กมาก ไม่เกิน 16 KB
 Vazios | ว่าง
-{0} de {1} usados | ใช้ไป {0} จาก {1}
+Disponível | ว่าง
 Hoje, {0} | วันนี้ {0}
 Ontem, {0} | เมื่อวานนี้ {0}
 Salvar | บันทึก

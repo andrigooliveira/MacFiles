@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | O‘rtacha, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Kichik, 16 KB – 1 MB
 Minúsculos, até 16 KB | Juda kichik, 16 KB gacha
 Vazios | Bo‘sh
-{0} de {1} usados | Band: {0} / {1}
+Disponível | Bo‘sh
 Hoje, {0} | Bugun, {0}
 Ontem, {0} | Kecha, {0}
 Salvar | Saqlash

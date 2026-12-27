@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Canolig, 1 i 16 MB
 Pequenos, de 16 KB a 1 MB | Bach, 16 KB i 1 MB
 Minúsculos, até 16 KB | Bach iawn, hyd at 16 KB
 Vazios | Gwag
-{0} de {1} usados | {0} o {1} wedi’u defnyddio
+Disponível | Ar gael
 Hoje, {0} | Heddiw, {0}
 Ontem, {0} | Ddoe, {0}
 Salvar | Cadw

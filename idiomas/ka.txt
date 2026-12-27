@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | საშუალო, 1–16 მბ
 Pequenos, de 16 KB a 1 MB | პატარა, 16 კბ – 1 მბ
 Minúsculos, até 16 KB | პაწაწინა, 16 კბ-მდე
 Vazios | ცარიელი
-{0} de {1} usados | გამოყენებულია {0} / {1}
+Disponível | თავისუფალი
 Hoje, {0} | დღეს, {0}
 Ontem, {0} | გუშინ, {0}
 Salvar | შენახვა

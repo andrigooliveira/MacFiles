@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Middels (1–16 MB)
 Pequenos, de 16 KB a 1 MB | Liten (16 kB – 1 MB)
 Minúsculos, até 16 KB | Veldig liten (opptil 16 kB)
 Vazios | Tomme
-{0} de {1} usados | {0} av {1} brukt
+Disponível | Ledig
 Hoje, {0} | I dag kl. {0}
 Ontem, {0} | I går kl. {0}
 Salvar | Lagre

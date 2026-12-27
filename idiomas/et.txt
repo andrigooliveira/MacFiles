@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Keskmised, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Väikesed, 16 KB – 1 MB
 Minúsculos, até 16 KB | Tillukesed, kuni 16 KB
 Vazios | Tühjad
-{0} de {1} usados | Kasutusel {0}/{1}
+Disponível | Vaba
 Hoje, {0} | Täna, {0}
 Ontem, {0} | Eile, {0}
 Salvar | Salvesta

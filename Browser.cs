@@ -202,7 +202,7 @@ sealed class Browser : Window
         StateChanged += (_, _) => _root.Margin = WindowState == WindowState.Maximized ? new(7) : default;
         SourceInitialized += (_, _) => Dress();
         Theme.Changed += Dress;
-        Closed += (_, _) => { Theme.Changed -= Dress; foreach (var t in _tabs) t.Dispose(); };
+        Closed += (_, _) => { Theme.Changed -= Dress; foreach (var t in _tabs) t.Dispose(); StopWeighing(); };
         Closing += (_, _) => { if (_picker is null && IsVisible && WindowState == WindowState.Normal) { (Settings.Current.Width, Settings.Current.Height) = (ActualWidth, ActualHeight); Settings.Current.Save(false); } };
         PreviewKeyDown += Keys;
         PreviewMouseDown += (_, e) => { if (e.ChangedButton == MouseButton.XButton1) _tab.Back(); if (e.ChangedButton == MouseButton.XButton2) _tab.Forward(); };
@@ -831,10 +831,56 @@ sealed class Browser : Window
         var text = n == 1 ? Tr("1 item") : Tr("{0} itens", n.ToString("N0", Culture));
         if (v.SelectedCount > 0)
         {
-            var bytes = v.Selection.Where(e => !e.IsFolder).Sum(e => e.Size);
-            text = Tr("{0} de {1} selecionados", v.SelectedCount.ToString("N0", Culture), n.ToString("N0", Culture)) + (bytes > 0 ? " · " + Folder.SizeText(bytes) : "");
+            text = Tr("{0} de {1} selecionados", v.SelectedCount.ToString("N0", Culture), n.ToString("N0", Culture));
+            if (Weight() is { Length: > 0 } weight) text += " · " + weight;
         }
+        else StopWeighing();
         _status.Text = _tab.Query != "" && _tab.Busy ? text + " · " + Tr("procurando…") : text;
+    }
+
+    // ---- Tamanho da selecao ----
+
+    internal string StatusForTrial => _status.Text;
+
+    CancellationTokenSource? _weighing;
+    (int Count, int Hash) _weighed;
+    string _weight = "";
+    bool _weighAgain;
+
+    /// <summary>Quanto pesa o que esta escolhido. As pastas sao somadas por fora, e o valor cresce na barra ate terminar.</summary>
+    string Weight()
+    {
+        Entry[] all = [.. _tab.View.Selection];
+        if (all.All(e => e.IsDrive)) { StopWeighing(); return Folder.FreeText(all.Sum(e => e.Free), all.Sum(e => e.Size)); }
+        if (all.All(e => !e.IsFolder)) { StopWeighing(); return Folder.SizeText(all.Sum(e => e.Size)); }
+        var hash = new HashCode();
+        foreach (var e in all) hash.Add(e.Path);
+        var now = (all.Length, hash.ToHashCode());
+        // A mesma selecao, com a pasta relida: o valor de antes fica ate o novo chegar.
+        if (now == _weighed && _weighing is not null) { _weighAgain = true; return _weight; }
+        if (now != _weighed) { StopWeighing(); (_weighed, _weight) = (now, "…"); }
+        Weigh(all);
+        return _weight;
+    }
+
+    void StopWeighing() { _weighing?.Cancel(); (_weighing, _weighed, _weighAgain) = (null, default, false); }
+
+    async void Weigh(Entry[] all)
+    {
+        var mine = _weighing = new();
+        var fresh = _weight == "…";
+        void Tell(string text) { if (_weighing != mine || _weight == text) return; var again = _weighAgain; _weight = text; Count(); _weighAgain = again; }
+        try
+        {
+            await Task.Delay(fresh ? 120 : 1500, mine.Token); // quem passa por varias pastas com a seta nao soma todas
+            var sum = await Task.Run(() => Folder.Weigh(all, n => Dispatcher.BeginInvoke(() => { if (fresh) Tell(Folder.SizeText(n) + "…"); }), mine.Token));
+            var again = _weighAgain;
+            Tell(Folder.SizeText(sum));
+            if (_weighing != mine) return;
+            _weighing = null;
+            if (again) Count();
+        }
+        catch (OperationCanceledException) { }
     }
 
     void SyncBar()
@@ -1150,8 +1196,9 @@ sealed class Browser : Window
     MenuItem SortItems()
     {
         var s = Settings.Current;
+        var disks = _tab.Path == Folder.Computer;
         var m = new MenuItem { Header = Tr("Ordenar por"), Icon = Icon("sliders", 16) };
-        foreach (var (by, text) in new[] { (SortBy.Name, Tr("Nome")), (SortBy.Date, Tr("Data")), (SortBy.Kind, Tr("Tipo")), (SortBy.Size, Tr("Tamanho")) }) m.Items.Add(Choice(text, s.Sort == by, () => SortTo(by, by is SortBy.Date or SortBy.Size)));
+        foreach (var (by, text) in new[] { (SortBy.Name, Tr("Nome")), (SortBy.Date, disks ? Tr("Uso") : Tr("Data")), (SortBy.Kind, disks ? Tr("Disponível") : Tr("Tipo")), (SortBy.Size, Tr("Tamanho")) }) m.Items.Add(Choice(text, s.Sort == by, () => SortTo(by, by is SortBy.Date or SortBy.Size)));
         m.Items.Add(new Separator());
         m.Items.Add(Choice(Tr("Crescente"), !s.Descending, () => SortTo(s.Sort, false)));
         m.Items.Add(Choice(Tr("Decrescente"), s.Descending, () => SortTo(s.Sort, true)));

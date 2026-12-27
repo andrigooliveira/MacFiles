@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ഇടത്തരം, 1 മുതൽ 16 MB വരെ
 Pequenos, de 16 KB a 1 MB | ചെറുത്, 16 KB മുതൽ 1 MB വരെ
 Minúsculos, até 16 KB | തീരെ ചെറുത്, 16 KB വരെ
 Vazios | ശൂന്യം
-{0} de {1} usados | {1}-ൽ {0} ഉപയോഗിച്ചു
+Disponível | ഒഴിവുള്ളത്
 Hoje, {0} | ഇന്ന്, {0}
 Ontem, {0} | ഇന്നലെ, {0}
 Salvar | സംരക്ഷിക്കുക

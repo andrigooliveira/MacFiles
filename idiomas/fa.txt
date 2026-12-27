@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | متوسط، 1 تا 16 مگابایت
 Pequenos, de 16 KB a 1 MB | کوچک، 16 کیلوبایت تا 1 مگابایت
 Minúsculos, até 16 KB | خیلی کوچک، تا 16 کیلوبایت
 Vazios | خالی
-{0} de {1} usados | {0} از {1} استفاده شده
+Disponível | آزاد
 Hoje, {0} | امروز، {0}
 Ontem, {0} | دیروز، {0}
 Salvar | ذخیره

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Mesatarë, 1 deri në 16 MB
 Pequenos, de 16 KB a 1 MB | Të vegjël, 16 KB deri në 1 MB
 Minúsculos, até 16 KB | Shumë të vegjël, deri në 16 KB
 Vazios | Bosh
-{0} de {1} usados | {0} nga {1} në përdorim
+Disponível | Të lira
 Hoje, {0} | Sot, {0}
 Ontem, {0} | Dje, {0}
 Salvar | Ruaj

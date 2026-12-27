@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Mëttel, 1 bis 16 MB
 Pequenos, de 16 KB a 1 MB | Kleng, 16 KB bis 1 MB
 Minúsculos, até 16 KB | Wënzeg, bis 16 KB
 Vazios | Eidel
-{0} de {1} usados | {0} vun {1} benotzt
+Disponível | Fräi
 Hoje, {0} | Haut, {0}
 Ontem, {0} | Gëschter, {0}
 Salvar | Späicheren

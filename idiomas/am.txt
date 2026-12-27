@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | መካከለኛ፣ ከ1 እስከ 16 ሜባ
 Pequenos, de 16 KB a 1 MB | ትንሽ፣ ከ16 ኪባ እስከ 1 ሜባ
 Minúsculos, até 16 KB | በጣም ትንሽ፣ እስከ 16 ኪባ
 Vazios | ባዶ
-{0} de {1} usados | ከ{1} ውስጥ {0} ጥቅም ላይ ውሏል
+Disponível | ነፃ
 Hoje, {0} | ዛሬ፣ {0}
 Ontem, {0} | ትናንት፣ {0}
 Salvar | አስቀምጥ

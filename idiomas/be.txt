@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Сярэднія, ад 1 да 16 МБ
 Pequenos, de 16 KB a 1 MB | Малыя, ад 16 КБ да 1 МБ
 Minúsculos, até 16 KB | Драбнюткія, да 16 КБ
 Vazios | Пустыя
-{0} de {1} usados | Занята {0} з {1}
+Disponível | Вольна
 Hoje, {0} | Сёння, {0}
 Ontem, {0} | Учора, {0}
 Salvar | Захаваць

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | நடுத்தரமானவை, 1 முதல் 
 Pequenos, de 16 KB a 1 MB | சிறியவை, 16 KB முதல் 1 MB வரை
 Minúsculos, até 16 KB | மிகச் சிறியவை, 16 KB வரை
 Vazios | காலியானவை
-{0} de {1} usados | {1} இல் {0} பயன்பாட்டில்
+Disponível | காலி
 Hoje, {0} | இன்று, {0}
 Ontem, {0} | நேற்று, {0}
 Salvar | சேமி

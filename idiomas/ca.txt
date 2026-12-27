@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Mitjans, d’1 a 16 MB
 Pequenos, de 16 KB a 1 MB | Petits, de 16 KB a 1 MB
 Minúsculos, até 16 KB | Diminuts, fins a 16 KB
 Vazios | Buits
-{0} de {1} usados | {0} de {1} en ús
+Disponível | Disponible
 Hoje, {0} | Avui, {0}
 Ontem, {0} | Ahir, {0}
 Salvar | Desa

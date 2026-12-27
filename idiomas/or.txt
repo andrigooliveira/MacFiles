@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ମଧ୍ୟମ, 1ରୁ 16 MB
 Pequenos, de 16 KB a 1 MB | ଛୋଟ, 16 KBରୁ 1 MB
 Minúsculos, até 16 KB | ଅତି ଛୋଟ, ସର୍ବାଧିକ 16 KB
 Vazios | ଖାଲି
-{0} de {1} usados | {1}ରୁ {0} ବ୍ୟବହୃତ
+Disponível | ଖାଲି
 Hoje, {0} | ଆଜି, {0}
 Ontem, {0} | ଗତକାଲି, {0}
 Salvar | ସେଭ୍ କରନ୍ତୁ

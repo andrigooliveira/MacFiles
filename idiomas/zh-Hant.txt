@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | 中（1 - 16 MB）
 Pequenos, de 16 KB a 1 MB | 小（16 KB - 1 MB）
 Minúsculos, até 16 KB | 極小（16 KB 以下）
 Vazios | 空白
-{0} de {1} usados | 已使用 {0}，共 {1}
+Disponível | 可用空間
 Hoje, {0} | 今天 {0}
 Ontem, {0} | 昨天 {0}
 Salvar | 儲存

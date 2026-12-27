@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Keskikokoiset (1–16 Mt)
 Pequenos, de 16 KB a 1 MB | Pienet (16 kt – 1 Mt)
 Minúsculos, até 16 KB | Hyvin pienet (enintään 16 kt)
 Vazios | Tyhjät
-{0} de {1} usados | {0} / {1} käytetty
+Disponível | Vapaana
 Hoje, {0} | Tänään klo {0}
 Ontem, {0} | Eilen klo {0}
 Salvar | Tallenna

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Уртача, 1–16 МБ
 Pequenos, de 16 KB a 1 MB | Кечкенә, 16 КБ – 1 МБ
 Minúsculos, até 16 KB | Бик кечкенә, 16 КБ-ка кадәр
 Vazios | Буш файллар
-{0} de {1} usados | {1} эченнән {0} кулланылган
+Disponível | Буш
 Hoje, {0} | Бүген, {0}
 Ontem, {0} | Кичә, {0}
 Salvar | Саклау

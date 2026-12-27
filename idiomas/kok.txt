@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | मध्यम, 1 ते 16 MB
 Pequenos, de 16 KB a 1 MB | ल्हान, 16 KB ते 1 MB
 Minúsculos, até 16 KB | खूब ल्हान, 16 KB मेरेन
 Vazios | रित्यो
-{0} de {1} usados | {1} मदले {0} वापरल्यात
+Disponível | मेकळे
 Hoje, {0} | आयज, {0}
 Ontem, {0} | काल, {0}
 Salvar | सांबाळचें

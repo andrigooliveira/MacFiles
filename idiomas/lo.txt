@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ກາງ, 1 ຫາ 16 MB
 Pequenos, de 16 KB a 1 MB | ນ້ອຍ, 16 KB ຫາ 1 MB
 Minúsculos, até 16 KB | ນ້ອຍຫຼາຍ, ບໍ່ເກີນ 16 KB
 Vazios | ຫວ່າງເປົ່າ
-{0} de {1} usados | ໃຊ້ໄປ {0} ຈາກ {1}
+Disponível | ຫວ່າງ
 Hoje, {0} | ມື້ນີ້, {0}
 Ontem, {0} | ມື້ວານນີ້, {0}
 Salvar | ບັນທຶກ

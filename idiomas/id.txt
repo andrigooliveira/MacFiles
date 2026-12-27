@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Sedang, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Kecil, 16 KB–1 MB
 Minúsculos, até 16 KB | Sangat kecil, hingga 16 KB
 Vazios | Kosong
-{0} de {1} usados | {0} dari {1} terpakai
+Disponível | Tersedia
 Hoje, {0} | Hari ini, {0}
 Ontem, {0} | Kemarin, {0}
 Salvar | Simpan

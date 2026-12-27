@@ -234,6 +234,69 @@ static class Trials
                     w.Close();
                     break;
                 }
+                case "peso": // peso: o tamanho do que esta escolhido, na barra de baixo, e os discos
+                {
+                    void Check(string what, bool ok, string more = "") => Say((ok ? "ok    " : "FALHA ") + what + (more == "" ? "" : ": " + more));
+                    var root = Path.Combine(_dir, "peso");
+                    if (Directory.Exists(root)) Directory.Delete(root, true);
+                    var sub = Directory.CreateDirectory(Path.Combine(root, "Pasta", "Dentro")).FullName;
+                    Directory.CreateDirectory(Path.Combine(root, "Vazia"));
+                    File.WriteAllBytes(Path.Combine(root, "Pasta", "a.bin"), new byte[300 << 10]);
+                    File.WriteAllBytes(Path.Combine(sub, "b.bin"), new byte[200 << 10]);
+                    File.SetAttributes(Path.Combine(sub, "b.bin"), FileAttributes.Hidden);
+                    File.WriteAllBytes(Path.Combine(root, "c.bin"), new byte[100 << 10]);
+                    System.IO.Compression.ZipFile.CreateFromDirectory(Path.Combine(root, "Pasta"), Path.Combine(root, "z.zip"), System.IO.Compression.CompressionLevel.Optimal, true);
+                    var w = Open(root);
+                    await Quiet(900);
+                    async Task<string> With(int wait, params string[] names)
+                    {
+                        var v = w.Current.View;
+                        v.SelectNone();
+                        foreach (var e in v.Items) e.Selected = names.Contains(e.Name);
+                        v.CountForTrial();
+                        await Task.Delay(wait);
+                        return w.StatusForTrial;
+                    }
+                    bool Ends(string s, long kb) => s.EndsWith(" · " + Folder.SizeText(kb << 10));
+                    string s;
+                    Check("um arquivo", Ends(s = await With(50, "c.bin"), 100), s);
+                    Check("uma pasta, com o que ha dentro e o oculto", Ends(s = await With(600, "Pasta"), 500), s);
+                    Check("pasta e arquivo", Ends(s = await With(600, "Pasta", "c.bin"), 600), s);
+                    Check("pasta vazia", Ends(s = await With(600, "Vazia"), 0), s);
+                    Check("nada escolhido", !(s = await With(50)).Contains('·'), s);
+                    await With(0, "Pasta");
+                    Check("trocar no meio nao mistura", Ends(s = await With(700, "c.bin"), 100), s);
+                    await With(600, "Pasta");
+                    File.WriteAllBytes(Path.Combine(root, "Pasta", "d.bin"), new byte[100 << 10]);
+                    File.WriteAllText(Path.Combine(root, "novo.txt"), "x");
+                    await Task.Delay(4000);
+                    Check("refaz a conta quando a pasta muda", Ends(s = w.StatusForTrial, 600), s);
+                    Photo(w, "peso");
+                    w.Go(Path.Combine(root, "z.zip"));
+                    await Quiet(900);
+                    Check("pasta dentro de um zip", Ends(s = await With(600, "Pasta"), 500), s);
+                    // Uma busca em que a pasta e um arquivo dela aparecem juntos.
+                    var both = Folder.Weigh([new Entry { Name = "Pasta", Path = Path.Combine(root, "Pasta"), IsFolder = true }, new Entry { Name = "b.bin", Path = Path.Combine(sub, "b.bin"), Size = 200 << 10 }], _ => { }, default);
+                    Check("nao conta duas vezes", both == 600 << 10, both.ToString());
+                    var clock = Stopwatch.StartNew();
+                    var big = await Task.Run(() => Folder.Weigh([new Entry { Name = "Windows", Path = Environment.GetFolderPath(Environment.SpecialFolder.Windows), IsFolder = true }], _ => { }, default));
+                    Say($"pasta do Windows: {Folder.SizeText(big)} em {clock.ElapsedMilliseconds} ms");
+                    w.Go(Folder.Computer);
+                    await Quiet(900);
+                    var disks = w.Current.View;
+                    foreach (var mode in new[] { ViewMode.Icons, ViewMode.Tiles, ViewMode.Content, ViewMode.Details }) { w.LookForTrial(mode); await Quiet(400); disks.Select(0); await Quiet(100); Photo(w, "discos-" + mode); }
+                    Check("um disco escolhido", w.StatusForTrial.EndsWith(" · " + Folder.FreeText(disks.Items[0].Free, disks.Items[0].Size)), w.StatusForTrial);
+                    foreach (var (by, value) in new (SortBy, Func<Entry, double>)[] { (SortBy.Date, Folder.Used), (SortBy.Kind, e => e.Free), (SortBy.Size, e => e.Size) })
+                    {
+                        (Settings.Current.Sort, Settings.Current.Descending) = (by, true);
+                        w.Current.Resort();
+                        var got = w.Current.View.Items.Select(value).ToArray();
+                        Check("discos por " + by, got.SequenceEqual(got.OrderDescending()), string.Join(" ", w.Current.View.Items.Select(e => e.Path)));
+                    }
+                    (Settings.Current.Sort, Settings.Current.Descending) = (SortBy.Name, false);
+                    w.Close();
+                    break;
+                }
                 case "tamanho": // a de reserva fecha por ultimo, como ao encerrar
                 {
                     void Check(string what, bool ok, string more = "") => Say((ok ? "ok    " : "FALHA ") + what + (more == "" ? "" : ": " + more));

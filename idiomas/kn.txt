@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ಮಧ್ಯಮ, 1 ರಿಂದ 16 MB
 Pequenos, de 16 KB a 1 MB | ಚಿಕ್ಕದು, 16 KB ರಿಂದ 1 MB
 Minúsculos, até 16 KB | ಅತಿ ಚಿಕ್ಕದು, 16 KB ವರೆಗೆ
 Vazios | ಖಾಲಿ
-{0} de {1} usados | {1} ರಲ್ಲಿ {0} ಬಳಕೆಯಾಗಿದೆ
+Disponível | ಖಾಲಿ
 Hoje, {0} | ಇಂದು, {0}
 Ontem, {0} | ನಿನ್ನೆ, {0}
 Salvar | ಉಳಿಸಿ

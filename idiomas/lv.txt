@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Vidēji, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Mazi, 16 KB–1 MB
 Minúsculos, até 16 KB | Sīki, līdz 16 KB
 Vazios | Tukši
-{0} de {1} usados | Aizņemts: {0} no {1}
+Disponível | Brīvs
 Hoje, {0} | Šodien, {0}
 Ontem, {0} | Vakar, {0}
 Salvar | Saglabāt

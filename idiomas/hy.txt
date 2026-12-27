@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Միջին՝ 1–16 ՄԲ
 Pequenos, de 16 KB a 1 MB | Փոքր՝ 16 ԿԲ – 1 ՄԲ
 Minúsculos, até 16 KB | Շատ փոքր՝ մինչև 16 ԿԲ
 Vazios | Դատարկ
-{0} de {1} usados | Օգտագործված է՝ {0} / {1}
+Disponível | Ազատ
 Hoje, {0} | Այսօր, {0}
 Ontem, {0} | Երեկ, {0}
 Salvar | Պահել

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Μεσαία, 1 έως 16 MB
 Pequenos, de 16 KB a 1 MB | Μικρά, 16 KB έως 1 MB
 Minúsculos, até 16 KB | Πολύ μικρά, έως 16 KB
 Vazios | Κενά
-{0} de {1} usados | Σε χρήση {0} από {1}
+Disponível | Διαθέσιμα
 Hoje, {0} | Σήμερα, {0}
 Ontem, {0} | Χθες, {0}
 Salvar | Αποθήκευση

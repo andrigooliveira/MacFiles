@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medii, 1 – 16 MB
 Pequenos, de 16 KB a 1 MB | Mici, 16 KB – 1 MB
 Minúsculos, até 16 KB | Minuscule, până la 16 KB
 Vazios | Goale
-{0} de {1} usados | {0} utilizați din {1}
+Disponível | Disponibil
 Hoje, {0} | Astăzi, {0}
 Ontem, {0} | Ieri, {0}
 Salvar | Salvare

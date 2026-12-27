@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Katamtaman, 1 hanggang 16 MB
 Pequenos, de 16 KB a 1 MB | Maliit, 16 KB hanggang 1 MB
 Minúsculos, até 16 KB | Napakaliit, hanggang 16 KB
 Vazios | Walang laman
-{0} de {1} usados | {0} sa {1} ang nagamit
+Disponível | Available
 Hoje, {0} | Ngayong araw, {0}
 Ontem, {0} | Kahapon, {0}
 Salvar | I-save

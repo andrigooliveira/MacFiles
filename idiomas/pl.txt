@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Średnie, od 1 do 16 MB
 Pequenos, de 16 KB a 1 MB | Małe, od 16 KB do 1 MB
 Minúsculos, até 16 KB | Malutkie, do 16 KB
 Vazios | Puste
-{0} de {1} usados | Zajęte {0} z {1}
+Disponível | Wolne
 Hoje, {0} | Dzisiaj, {0}
 Ontem, {0} | Wczoraj, {0}
 Salvar | Zapisz

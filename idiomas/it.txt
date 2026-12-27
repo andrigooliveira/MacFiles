@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medi, da 1 a 16 MB
 Pequenos, de 16 KB a 1 MB | Piccoli, da 16 KB a 1 MB
 Minúsculos, até 16 KB | Minuscoli, fino a 16 KB
 Vazios | Vuoti
-{0} de {1} usados | {0} usati su {1}
+Disponível | Disponibile
 Hoje, {0} | Oggi, {0}
 Ontem, {0} | Ieri, {0}
 Salvar | Salva

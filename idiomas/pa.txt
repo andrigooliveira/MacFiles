@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ਦਰਮਿਆਨੀਆਂ, 1 ਤੋਂ 16 MB
 Pequenos, de 16 KB a 1 MB | ਛੋਟੀਆਂ, 16 KB ਤੋਂ 1 MB
 Minúsculos, até 16 KB | ਬਹੁਤ ਛੋਟੀਆਂ, 16 KB ਤੱਕ
 Vazios | ਖਾਲੀ
-{0} de {1} usados | {1} ਵਿੱਚੋਂ {0} ਵਰਤੇ ਗਏ
+Disponível | ਖਾਲੀ
 Hoje, {0} | ਅੱਜ, {0}
 Ontem, {0} | ਕੱਲ੍ਹ, {0}
 Salvar | ਸੁਰੱਖਿਅਤ ਕਰੋ

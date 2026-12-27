@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Орташа, 1–16 МБ
 Pequenos, de 16 KB a 1 MB | Кішкентай, 16 КБ – 1 МБ
 Minúsculos, até 16 KB | Өте кішкентай, 16 КБ-қа дейін
 Vazios | Бос файлдар
-{0} de {1} usados | {1} ішінен {0} бос емес
+Disponível | Бос
 Hoje, {0} | Бүгін, {0}
 Ontem, {0} | Кеше, {0}
 Salvar | Сақтау

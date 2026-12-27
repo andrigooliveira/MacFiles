@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Gemiddeld (1 – 16 MB)
 Pequenos, de 16 KB a 1 MB | Klein (16 KB – 1 MB)
 Minúsculos, até 16 KB | Heel klein (tot 16 KB)
 Vazios | Leeg
-{0} de {1} usados | {0} van {1} gebruikt
+Disponível | Beschikbaar
 Hoje, {0} | Vandaag, {0}
 Ontem, {0} | Gisteren, {0}
 Salvar | Opslaan

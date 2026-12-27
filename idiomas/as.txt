@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | মধ্যমীয়া, 1ৰ পৰা 16 MB
 Pequenos, de 16 KB a 1 MB | সৰু, 16 KBৰ পৰা 1 MB
 Minúsculos, até 16 KB | অতি সৰু, সৰ্বাধিক 16 KB
 Vazios | খালী
-{0} de {1} usados | {1}ৰ ভিতৰত {0} ব্যৱহৃত
+Disponível | খালী
 Hoje, {0} | আজি, {0}
 Ontem, {0} | কালি, {0}
 Salvar | ছেভ কৰক

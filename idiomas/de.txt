@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Mittel (1 – 16 MB)
 Pequenos, de 16 KB a 1 MB | Klein (16 KB – 1 MB)
 Minúsculos, até 16 KB | Winzig (bis 16 KB)
 Vazios | Leer
-{0} de {1} usados | {0} von {1} belegt
+Disponível | Verfügbar
 Hoje, {0} | Heute, {0}
 Ontem, {0} | Gestern, {0}
 Salvar | Speichern

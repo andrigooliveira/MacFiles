@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Srednje velike, od 1 do 16 MB
 Pequenos, de 16 KB a 1 MB | Majhne, od 16 KB do 1 MB
 Minúsculos, até 16 KB | Drobne, do 16 KB
 Vazios | Prazne
-{0} de {1} usados | Zasedeno: {0} od {1}
+Disponível | Prosto
 Hoje, {0} | Danes, {0}
 Ontem, {0} | Včeraj, {0}
 Salvar | Shrani

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Ertainak, 1 – 16 MB
 Pequenos, de 16 KB a 1 MB | Txikiak, 16 KB – 1 MB
 Minúsculos, até 16 KB | Oso txikiak, gehienez 16 KB
 Vazios | Hutsak
-{0} de {1} usados | {0} / {1} erabilita
+Disponível | Erabilgarri
 Hoje, {0} | Gaur, {0}
 Ontem, {0} | Atzo, {0}
 Salvar | Gorde

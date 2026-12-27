@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ᎠᏰᎵ ᎢᎦᎢ, 1 - 16 MB
 Pequenos, de 16 KB a 1 MB | ᎤᏍᏗ, 16 KB - 1 MB
 Minúsculos, até 16 KB | ᎤᏟ ᎤᏍᏗ, 0 - 16 KB
 Vazios | ᏝᎪᎱᏍᏗ
-{0} de {1} usados | {0} ᎾᎿ {1} ᎬᏔᏅ
+Disponível | ᎡᎵᏊ ᎬᏙᏗ
 Hoje, {0} | ᎪᎯ ᎢᎦ, {0}
 Ontem, {0} | ᏒᎯ, {0}
 Salvar | ᎭᎵᏏᏅᏓ

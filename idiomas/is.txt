@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Meðalstórar (1–16 MB)
 Pequenos, de 16 KB a 1 MB | Litlar (16 KB–1 MB)
 Minúsculos, até 16 KB | Örsmáar (allt að 16 KB)
 Vazios | Tómar
-{0} de {1} usados | {0} af {1} í notkun
+Disponível | Laust
 Hoje, {0} | Í dag kl. {0}
 Ontem, {0} | Í gær kl. {0}
 Salvar | Vista

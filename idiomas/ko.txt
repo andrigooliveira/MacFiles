@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | 보통(1~16MB)
 Pequenos, de 16 KB a 1 MB | 작음(16KB~1MB)
 Minúsculos, até 16 KB | 아주 작음(16KB 이하)
 Vazios | 비어 있음(0KB)
-{0} de {1} usados | {1} 중 {0} 사용
+Disponível | 사용 가능
 Hoje, {0} | 오늘 {0}
 Ontem, {0} | 어제 {0}
 Salvar | 저장

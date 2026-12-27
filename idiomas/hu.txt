@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Közepes, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Kicsi, 16 KB – 1 MB
 Minúsculos, até 16 KB | Apró, legfeljebb 16 KB
 Vazios | Üres
-{0} de {1} usados | {0} foglalt, összesen {1}
+Disponível | Szabad
 Hoje, {0} | Ma, {0}
 Ontem, {0} | Tegnap, {0}
 Salvar | Mentés

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medium, 1 to 16 MB
 Pequenos, de 16 KB a 1 MB | Small, 16 KB to 1 MB
 Minúsculos, até 16 KB | Tiny, up to 16 KB
 Vazios | Empty
-{0} de {1} usados | {0} of {1} used
+Disponível | Available
 Hoje, {0} | Today, {0}
 Ontem, {0} | Yesterday, {0}
 Salvar | Save

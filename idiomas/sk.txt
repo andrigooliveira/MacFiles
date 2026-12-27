@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Stredné, 1 až 16 MB
 Pequenos, de 16 KB a 1 MB | Malé, 16 KB až 1 MB
 Minúsculos, até 16 KB | Drobné, do 16 KB
 Vazios | Prázdne
-{0} de {1} usados | Využité {0} z {1}
+Disponível | Voľné miesto
 Hoje, {0} | Dnes, {0}
 Ontem, {0} | Včera, {0}
 Salvar | Uložiť

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | មធ្យម, ពី 1 ដល់ 16 MB
 Pequenos, de 16 KB a 1 MB | តូច, ពី 16 KB ដល់ 1 MB
 Minúsculos, até 16 KB | តូចបំផុត, រហូតដល់ 16 KB
 Vazios | ទទេ
-{0} de {1} usados | បានប្រើ {0} ក្នុងចំណោម {1}
+Disponível | ទំនេរ
 Hoje, {0} | ថ្ងៃនេះ, {0}
 Ontem, {0} | ម្សិលមិញ, {0}
 Salvar | រក្សាទុក

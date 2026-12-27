@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medji, minn 1 sa 16 MB
 Pequenos, de 16 KB a 1 MB | Żgħar, minn 16 KB sa 1 MB
 Minúsculos, até 16 KB | Żgħar ħafna, sa 16 KB
 Vazios | Vojta
-{0} de {1} usados | {0} użati minn {1}
+Disponível | Disponibbli
 Hoje, {0} | Illum, {0}
 Ontem, {0} | Ilbieraħ, {0}
 Salvar | Issejvja

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medelstora (1–16 MB)
 Pequenos, de 16 KB a 1 MB | Små (16 kB–1 MB)
 Minúsculos, até 16 KB | Mycket små (upp till 16 kB)
 Vazios | Tomma
-{0} de {1} usados | {0} av {1} används
+Disponível | Ledigt
 Hoje, {0} | Idag {0}
 Ontem, {0} | Igår {0}
 Salvar | Spara

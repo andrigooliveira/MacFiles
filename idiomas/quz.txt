@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Chawpi, 1 – 16 MB
 Pequenos, de 16 KB a 1 MB | Huch'uy, 16 KB – 1 MB
 Minúsculos, até 16 KB | Ancha huch'uy, 16 KB-kama
 Vazios | Ch'usaqkuna
-{0} de {1} usados | Llamk'achisqa: {0} / {1}
+Disponível | Qhisi
 Hoje, {0} | Kunan p'unchaw, {0}
 Ontem, {0} | Qayna p'unchaw, {0}
 Salvar | Waqaychay

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | בינוניים, מ-1 עד 16 MB
 Pequenos, de 16 KB a 1 MB | קטנים, מ-16 KB עד 1 MB
 Minúsculos, até 16 KB | זעירים, עד 16 KB
 Vazios | ריקים
-{0} de {1} usados | {0} מתוך {1} בשימוש
+Disponível | פנוי
 Hoje, {0} | היום, {0}
 Ontem, {0} | אתמול, {0}
 Salvar | שמור

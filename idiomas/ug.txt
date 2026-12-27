@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | ئوتتۇراھال، 1 دىن 16 MB غىچە
 Pequenos, de 16 KB a 1 MB | كىچىك، 16 KB دىن 1 MB غىچە
 Minúsculos, até 16 KB | ناھايىتى كىچىك، 16 KB غىچە
 Vazios | بوش
-{0} de {1} usados | ئىشلىتىلگىنى: {0} / {1}
+Disponível | بوش
 Hoje, {0} | بۈگۈن، {0}
 Ontem, {0} | تۈنۈگۈن، {0}
 Salvar | ساقلاش

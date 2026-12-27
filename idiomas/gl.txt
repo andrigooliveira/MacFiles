@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Medianos, de 1 a 16 MB
 Pequenos, de 16 KB a 1 MB | Pequenos, de 16 KB a 1 MB
 Minúsculos, até 16 KB | Diminutos, ata 16 KB
 Vazios | Baleiros
-{0} de {1} usados | {0} de {1} en uso
+Disponível | Dispoñible
 Hoje, {0} | Hoxe, {0}
 Ontem, {0} | Onte, {0}
 Salvar | Gardar

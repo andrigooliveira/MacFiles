@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Waenga, 1 ki te 16 MB
 Pequenos, de 16 KB a 1 MB | Iti, 16 KB ki te 1 MB
 Minúsculos, até 16 KB | Iti rawa, tae atu ki te 16 KB
 Vazios | Piako
-{0} de {1} usados | {0} o te {1} kua whakamahia
+Disponível | E wātea ana
 Hoje, {0} | I tēnei rā, {0}
 Ontem, {0} | Inanahi, {0}
 Salvar | Tiaki

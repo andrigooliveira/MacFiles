@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Vidutiniai, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Maži, 16 KB–1 MB
 Minúsculos, até 16 KB | Mažyčiai, iki 16 KB
 Vazios | Tušti
-{0} de {1} usados | Naudojama {0} iš {1}
+Disponível | Laisva
 Hoje, {0} | Šiandien, {0}
 Ontem, {0} | Vakar, {0}
 Salvar | Įrašyti

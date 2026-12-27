@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Середні, від 1 до 16 МБ
 Pequenos, de 16 KB a 1 MB | Малі, від 16 КБ до 1 МБ
 Minúsculos, até 16 KB | Крихітні, до 16 КБ
 Vazios | Порожні
-{0} de {1} usados | Зайнято {0} з {1}
+Disponível | Вільно
 Hoje, {0} | Сьогодні, {0}
 Ontem, {0} | Учора, {0}
 Salvar | Зберегти

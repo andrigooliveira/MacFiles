@@ -38,7 +38,6 @@ Neste mês | No início deste mês
 Mês passado | O mês passado
 Neste ano | No início deste ano
 Há mais tempo | Há muito tempo
-{0} de {1} usados | {0} de {1} utilizados
 Salvar | Guardar
 Ajustes do MacFiles | Definições do MacFiles
 No lugar do Explorer | Em vez do Explorador

@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Orta, 1–16 MB
 Pequenos, de 16 KB a 1 MB | Kiçik, 16 KB – 1 MB
 Minúsculos, até 16 KB | Çox kiçik, ən çoxu 16 KB
 Vazios | Boş
-{0} de {1} usados | İstifadə olunub: {0} / {1}
+Disponível | Boş yer
 Hoje, {0} | Bu gün, {0}
 Ontem, {0} | Dünən, {0}
 Salvar | Saxla

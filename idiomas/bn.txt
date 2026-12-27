@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | মাঝারি, 1 থেকে 16 MB
 Pequenos, de 16 KB a 1 MB | ছোট, 16 KB থেকে 1 MB
 Minúsculos, até 16 KB | অতি ছোট, সর্বোচ্চ 16 KB
 Vazios | খালি
-{0} de {1} usados | {1}-এর মধ্যে {0} ব্যবহৃত
+Disponível | খালি
 Hoje, {0} | আজ, {0}
 Ontem, {0} | গতকাল, {0}
 Salvar | সংরক্ষণ করুন

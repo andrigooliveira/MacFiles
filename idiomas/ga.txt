@@ -107,7 +107,7 @@ Médios, de 1 a 16 MB | Meánach, 1 go 16 MB
 Pequenos, de 16 KB a 1 MB | Beag, 16 KB go 1 MB
 Minúsculos, até 16 KB | An-bheag, suas le 16 KB
 Vazios | Folamh
-{0} de {1} usados | {0} as {1} in úsáid
+Disponível | Saor
 Hoje, {0} | Inniu, {0}
 Ontem, {0} | Inné, {0}
 Salvar | Sábháil
